@@ -457,6 +457,26 @@
       "destination": "/arabic-roots/plugin/support/index.html"
     },
     {
+      "source": "/ar/arabic-roots/plugin",
+      "destination": "/ar/arabic-roots/plugin/index.html"
+    },
+    {
+      "source": "/fr/arabic-roots/plugin",
+      "destination": "/fr/arabic-roots/plugin/index.html"
+    },
+    {
+      "source": "/ms/arabic-roots/plugin",
+      "destination": "/ms/arabic-roots/plugin/index.html"
+    },
+    {
+      "source": "/tr/arabic-roots/plugin",
+      "destination": "/tr/arabic-roots/plugin/index.html"
+    },
+    {
+      "source": "/ur/arabic-roots/plugin",
+      "destination": "/ur/arabic-roots/plugin/index.html"
+    },
+    {
       "source": "/learn/beginner-tajweed-curriculum",
       "destination": "/beginner-tajweed-curriculum.html"
     },
