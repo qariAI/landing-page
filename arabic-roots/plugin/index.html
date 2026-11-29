@@ -1,15 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>QariAI Arabic Roots: ChatGPT Plugin for Quran Word Roots | QariAI</title>
 <link rel="canonical" href="https://qariai.app/arabic-roots/plugin">
+<link rel="alternate" hreflang="en" href="https://qariai.app/arabic-roots/plugin">
+<link rel="alternate" hreflang="ar" href="https://qariai.app/ar/arabic-roots/plugin">
+<link rel="alternate" hreflang="fr" href="https://qariai.app/fr/arabic-roots/plugin">
+<link rel="alternate" hreflang="ms" href="https://qariai.app/ms/arabic-roots/plugin">
+<link rel="alternate" hreflang="tr" href="https://qariai.app/tr/arabic-roots/plugin">
+<link rel="alternate" hreflang="ur" href="https://qariai.app/ur/arabic-roots/plugin">
+<link rel="alternate" hreflang="x-default" href="https://qariai.app/arabic-roots/plugin">
 <meta name="description" content="Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.">
 <meta property="og:title" content="QariAI Arabic Roots: ChatGPT Plugin for Quran Word Roots | QariAI">
 <meta property="og:description" content="Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.">
 <meta property="og:url" content="https://qariai.app/arabic-roots/plugin">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ur_PK">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
 <meta property="og:site_name" content="QariAI">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +30,7 @@
 <meta name="twitter:description" content="Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.">
 <meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png">
 <meta name="theme-color" content="#059669">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "QariAI Arabic Roots", "description": "Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.", "url": "https://qariai.app/arabic-roots/plugin", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "QariAI", "url": "https://qariai.app"}, "publisher": {"@type": "Organization", "name": "Qaf Studio"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://qariai.app/arabic-roots/plugin#webpage", "url": "https://qariai.app/arabic-roots/plugin", "name": "QariAI Arabic Roots: ChatGPT Plugin for Quran Word Roots | QariAI", "description": "Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "QariAI", "url": "https://qariai.app"}, "publisher": {"@type": "Organization", "name": "Qaf Studio"}, "about": {"@id": "https://qariai.app/arabic-roots/plugin#app"}, "mainEntity": {"@id": "https://qariai.app/arabic-roots/plugin#app"}}, {"@type": "SoftwareApplication", "@id": "https://qariai.app/arabic-roots/plugin#app", "name": "QariAI Arabic Roots", "url": "https://qariai.app/arabic-roots/plugin", "description": "Ask ChatGPT for the root and morphology of any word in the Quran, covering all 6,236 verses, then run a five-minute drill in the same chat. A ChatGPT plugin by Qaf Studio.", "inLanguage": "en", "applicationCategory": "EducationalApplication", "operatingSystem": "Web (ChatGPT plugin)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["lookup_root_or_word", "get_root_drill", "check_root_answer", "get_verse_morphology", "find_verses_by_root"], "publisher": {"@type": "Organization", "name": "Qaf Studio"}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
@@ -86,6 +99,10 @@
     .card{padding:24px}.prompts{gap:14px}.summary-box{padding:34px 32px}.word{font-size:48px}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  [dir=rtl] ul,[dir=rtl] ol{margin:0 22px 14px 0}
+  [dir=rtl] .prompt{border-left:1px solid #e7e5e4;border-right:4px solid #059669}
+  .tool{direction:ltr;unicode-bidi:isolate;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px}
+  .chips.langs{margin-top:20px;border-top:0;padding-top:0}
 </style>
 </head>
 <body>
@@ -99,37 +116,37 @@
 
 <main class="article">
   <p class="eyebrow">ChatGPT plugin · by Qaf Studio</p>
-  <h1>QariAI Arabic Roots</h1>
-  <p class="lead">Ask about a word from an ayah, see its root, then do a five-minute drill in the same chat.</p>
+  <h1>Quran word roots, right inside ChatGPT</h1>
+  <p class="lead">Ask about any word in the Quran, see its root and morphology from the Quranic Arabic Corpus, then run a five-minute drill without leaving the chat.</p>
 
   <div class="stack">
-    <section class="card"><h2>How it works</h2>
-<ol class="steps"><li><span class="n">1</span><span><strong>Ask.</strong> Name a word and its verse, such as 21:33.</span></li><li><span class="n">2</span><span><strong>See the root.</strong> Get the word’s Arabic root and how the word is built from it.</span></li><li><span class="n">3</span><span><strong>Drill.</strong> Do a five-minute drill without leaving the chat.</span></li></ol></section>
-
     <section>
-      <p class="label">Try these prompts</p>
-      <div class="prompts"><div class="prompt" dir="auto">“Show the morphology of every word in Quran 1:1.”</div><div class="prompt" dir="auto">“How many times does the root سبح occur in the Quran, and in which verses?”</div><div class="prompt" dir="auto">“What is the root of يَسْبَحُونَ in Quran 21:33?”</div><div class="prompt" dir="auto">“Break down the word يَسْبَحُونَ from 21:33 and show me how it is built from its root.”</div><div class="prompt" dir="auto">“Start a five-minute root drill on يَسْبَحُونَ from 21:33.”</div></div>
-    </section>
-
-    <section class="card">
-      <h2>What it covers</h2>
-      <p>Complete, verified Quranic Arabic Corpus morphology for all 6,236 verses, about 128,000 segments, plus root occurrence counts across the whole Quran.</p>
+      <p class="label">Try these two prompts</p>
+      <div class="prompts"><div class="prompt" dir="auto">“What is the root of يَسْبَحُونَ in Quran 21:33?”</div><div class="prompt" dir="auto">“Start a five-minute root drill on يَسْبَحُونَ from 21:33.”</div></div>
     </section>
 
     <section class="card">
       <h2>The five tools</h2>
       <ul>
-        <li><strong>lookup_root_or_word</strong>: looks up a root or a word and shows its root and meaning.</li>
-        <li><strong>get_root_drill</strong>: starts a short drill on a root.</li>
-        <li><strong>check_root_answer</strong>: checks your answer to a drill question.</li>
-        <li><strong>get_verse_morphology</strong>: shows every word of a verse with its root, lemma, part of speech and features.</li>
-        <li><strong>find_verses_by_root</strong>: lists every verse that uses a root, with a count by lemma and paging.</li>
+        <li><strong class="tool">lookup_root_or_word</strong>: looks up a root or a word and shows its root and meaning.</li>
+        <li><strong class="tool">get_root_drill</strong>: starts a short drill on a root.</li>
+        <li><strong class="tool">check_root_answer</strong>: checks your answer to a drill question.</li>
+        <li><strong class="tool">get_verse_morphology</strong>: shows every word of a verse with its root, lemma, part of speech and features.</li>
+        <li><strong class="tool">find_verses_by_root</strong>: lists every verse that uses a root, with a count by lemma and paging.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>Data and credits</h2>
-      <p>Morphology from the <a href="https://corpus.quran.com" target="_blank" rel="noopener noreferrer">Quranic Arabic Corpus</a> by Kais Dukes, used under the GNU GPL. Quran text and the Tanzil forms are not included; results carry annotation only.</p>
+      <p>Morphology from the <a href="https://corpus.quran.com" target="_blank" rel="noopener noreferrer">Quranic Arabic Corpus</a> by Kais Dukes, used under the GNU GPL. It covers all 6,236 verses (about 128,000 segments) plus root occurrence counts across the whole Quran. Quran text and the Tanzil forms are not included; results carry annotation only.</p>
+    </section>
+
+    <section class="faq">
+      <h2>FAQ</h2>
+      <details><summary>What data does it use?</summary><p>Verified morphology from the Quranic Arabic Corpus (corpus.quran.com) for all 6,236 verses, plus root occurrence counts.</p></details>
+      <details><summary>Is it free?</summary><p>Yes. There is no account, no sign-up and no ads. The limits of your own ChatGPT plan still apply.</p></details>
+      <details><summary>Does it store my data?</summary><p>No. The plugin is read-only and stores no user data, answers or progress; each drill stands on its own. See the <a href="/arabic-roots/plugin/privacy">privacy policy</a>.</p></details>
+      <details><summary>What does it not do?</summary><p>It gives no rulings and is not tafsir. It does not assess your recitation: for live Tajweed analysis, use the QariAI Android app.</p></details>
     </section>
 
     <section class="summary-box">
@@ -137,13 +154,14 @@
       <p>Want feedback on how you recite? Live Tajweed analysis is in the QariAI Android app.</p>
       <a class="btn" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
     </section>
-
-    <section class="card"><h2>Good to know</h2>
-<ul><li>Read-only: it needs no account and stores no user data. No ads.</li><li>Educational use only: not a source of religious rulings or tafsir.</li><li>See the <a href="/arabic-roots/plugin/privacy">privacy policy</a>, <a href="/arabic-roots/plugin/terms">terms</a> and <a href="/arabic-roots/plugin/support">support</a>.</li></ul></section>
   </div>
   <nav aria-label="Arabic Roots plugin pages" class="chips">
     <p class="label">Arabic Roots plugin</p>
     <div><a href="/arabic-roots/plugin" aria-current="page">Overview</a><a href="/arabic-roots/plugin/privacy">Privacy</a><a href="/arabic-roots/plugin/terms">Terms</a><a href="/arabic-roots/plugin/support">Support</a></div>
+  </nav>
+  <nav aria-label="Languages" class="chips langs">
+    <p class="label">Languages</p>
+    <div><a href="/arabic-roots/plugin" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/arabic-roots/plugin" hreflang="ar" lang="ar">العربية</a><a href="/fr/arabic-roots/plugin" hreflang="fr" lang="fr">Français</a><a href="/ms/arabic-roots/plugin" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/arabic-roots/plugin" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/arabic-roots/plugin" hreflang="ur" lang="ur">اردو</a></div>
   </nav>
 </main>
 
