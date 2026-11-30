@@ -80,6 +80,7 @@
   .summary-box p{color:rgba(255,255,255,.9);margin-bottom:18px;font-size:16px}
   a.btn{display:inline-block;background:#fff;color:#047857;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;font-size:15px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
   a.btn:hover{background:#f0fdf4;color:#047857}
+  .code{direction:ltr;text-align:left;background:#f5f5f4;border:1px solid #e7e5e4;border-radius:10px;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;color:#292524;overflow-x:auto;white-space:pre;margin:0 0 14px}
   .faq details{background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:14px 16px;margin:0 0 10px}
   .faq summary{cursor:pointer;font-weight:700;font-size:15.5px}
   .faq details p{margin:10px 0 0;font-size:15px}
@@ -139,6 +140,16 @@
     <section class="card">
       <h2>البيانات والمصادر</h2>
       <p>التحليل الصرفي من <a href="https://corpus.quran.com" target="_blank" rel="noopener noreferrer">المدوّنة القرآنية العربية (Quranic Arabic Corpus)</a> لكايس دوكس (Kais Dukes)، ويُستخدم بموجب رخصة GNU GPL. يشمل جميع الآيات الـ6236 (نحو 128 ألف مقطع) مع عدد ورود كل جذر في القرآن كله. لا يتضمن نص القرآن ولا صيغ Tanzil؛ والنتائج تحمل التحليل فقط.</p>
+    </section>
+
+    <section class="card">
+      <h2>الاستخدام مع عملاء الذكاء الاصطناعي الآخرين</h2>
+      <p>يعمل الخادم نفسه، للقراءة فقط، مع عملاء آخرين يدعمون MCP. ولا يحتاج إلى تسجيل دخول.</p>
+      <p class="label">رابط الخادم</p>
+      <pre class="code" dir="ltr">https://mcp.qariai.app/mcp</pre>
+      <p class="label">أمر Claude Code</p>
+      <pre class="code" dir="ltr">claude mcp add --transport http qariai-arabic-roots https://mcp.qariai.app/mcp</pre>
+      <p>يمكن أيضًا توجيه Grok (موصّل مخصّص) وCursor وVS Code إلى هذا الرابط؛ راجع وثائق كل عميل لمعرفة طريقة إضافة خادم MCP بعيد.</p>
     </section>
 
     <section class="faq">
