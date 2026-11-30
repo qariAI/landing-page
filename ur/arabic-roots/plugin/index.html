@@ -80,6 +80,7 @@
   .summary-box p{color:rgba(255,255,255,.9);margin-bottom:18px;font-size:16px}
   a.btn{display:inline-block;background:#fff;color:#047857;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;font-size:15px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
   a.btn:hover{background:#f0fdf4;color:#047857}
+  .code{direction:ltr;text-align:left;background:#f5f5f4;border:1px solid #e7e5e4;border-radius:10px;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;color:#292524;overflow-x:auto;white-space:pre;margin:0 0 14px}
   .faq details{background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:14px 16px;margin:0 0 10px}
   .faq summary{cursor:pointer;font-weight:700;font-size:15.5px}
   .faq details p{margin:10px 0 0;font-size:15px}
@@ -139,6 +140,16 @@
     <section class="card">
       <h2>ڈیٹا اور حوالہ جات</h2>
       <p>صرفی تجزیہ کائس ڈیوکس (Kais Dukes) کے <a href="https://corpus.quran.com" target="_blank" rel="noopener noreferrer">Quranic Arabic Corpus</a> سے لیا گیا ہے اور GNU GPL کے تحت استعمال ہوتا ہے۔ یہ تمام 6,236 آیات (تقریباً 128,000 اجزا) اور ہر مادّے کی پورے قرآن میں تکرار کی گنتی کا احاطہ کرتا ہے۔ قرآنی متن اور Tanzil کی صورتیں شامل نہیں؛ نتائج میں صرف تشریحی اندراجات ہوتے ہیں۔</p>
+    </section>
+
+    <section class="card">
+      <h2>دیگر AI کلائنٹس کے ساتھ استعمال</h2>
+      <p>یہی صرف پڑھنے والا سرور MCP کو سپورٹ کرنے والے دوسرے کلائنٹس میں بھی چلتا ہے۔ سائن اِن کی ضرورت نہیں۔</p>
+      <p class="label">سرور URL</p>
+      <pre class="code" dir="ltr">https://mcp.qariai.app/mcp</pre>
+      <p class="label">Claude Code کمانڈ</p>
+      <pre class="code" dir="ltr">claude mcp add --transport http qariai-arabic-roots https://mcp.qariai.app/mcp</pre>
+      <p>Grok (حسبِ ضرورت کنیکٹر)، Cursor اور VS Code کو بھی اسی URL پر لگایا جا سکتا ہے؛ ریموٹ MCP سرور شامل کرنے کا طریقہ ہر کلائنٹ کی اپنی دستاویزات میں دیکھیں۔</p>
     </section>
 
     <section class="faq">
