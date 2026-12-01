@@ -47,7 +47,7 @@ complements — but does not replace — a qualified human teacher.
 - Hifz practice: https://qariai.app/hifz
 - Quran learning games (six games for Tajweed, Arabic letters and Quranic vocabulary): https://qariai.app/quran-games
 - Quranic Cryptogram, a free two-minute web game where players decode Surah al-Fatihah by matching symbols to Arabic letters: https://cryptogram.qariai.app/
-- Connect, a free Quran crossword web game (fill missing letters, connect Qur’anic words through shared letters, 10 levels): https://cryptogram.qariai.app/connect
+- Quran Quest, a free Quran crossword web game (fill missing letters, connect Qur’anic words through shared letters, 10 levels): https://cryptogram.qariai.app/connect
 - Learn hub (all guides): https://qariai.app/academy
 - Khatti, a free offline Arabic calligraphy studio by QariAI (letter guides, handwriting playground, The Scribe’s Path): https://qariai.app/khatti/
 - Download (Google Play): https://play.google.com/store/apps/details?id=app.qari.ai
