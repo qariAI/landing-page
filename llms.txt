@@ -77,6 +77,7 @@ complements — but does not replace — a qualified human teacher.
 - Ayn (ع) pronunciation (where the sound forms, mistakes to avoid, Quranic practice words): https://qariai.app/learn/pronounce-ayn
 - Partnerships (revenue share for Islamic creators, free pilots for mosques and madrasahs): https://qariai.app/partners
 - Arabic Roots (learn Quranic vocabulary by root: 139 roots grouped by meaning, plus a free flashcard, quiz and build-the-word app): https://qariai.app/arabic-roots
+- Arabic Roots A to Z (all 139 Quranic roots, each with its derived words, patterns, meanings and where it appears in the Qur'an): https://qariai.app/arabic-roots/roots
 - Arabic Roots ChatGPT plugin (ask about a word from an ayah in ChatGPT, see its root, then do a five-minute drill; complete verified Quranic Arabic Corpus morphology for all 6,236 verses, plus root counts across the Quran; by Qaf Studio): https://qariai.app/arabic-roots/plugin
 - Arabic Roots ChatGPT plugin, translations: Arabic https://qariai.app/ar/arabic-roots/plugin, French https://qariai.app/fr/arabic-roots/plugin, Malay https://qariai.app/ms/arabic-roots/plugin, Turkish https://qariai.app/tr/arabic-roots/plugin, Urdu https://qariai.app/ur/arabic-roots/plugin
 - Tajweed for beginners (level-by-level learning path: Makharij, core rules, Surah recitation): https://qariai.app/learn/beginner-tajweed-curriculum

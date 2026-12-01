@@ -831,6 +831,566 @@
     {
       "source": "/learn/izhar-explained",
       "destination": "/izhar-explained.html"
+    },
+    {
+      "source": "/arabic-roots/roots",
+      "destination": "/arabic-roots/roots.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-l-h",
+      "destination": "/arabic-roots/root/a-l-h.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-w-l",
+      "destination": "/arabic-roots/root/q-w-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-w-n",
+      "destination": "/arabic-roots/root/k-w-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-b-b",
+      "destination": "/arabic-roots/root/r-b-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-m-n",
+      "destination": "/arabic-roots/root/a-m-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-l-m",
+      "destination": "/arabic-roots/root/e-l-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-w-m",
+      "destination": "/arabic-roots/root/q-w-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-t-y",
+      "destination": "/arabic-roots/root/a-t-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-f-r",
+      "destination": "/arabic-roots/root/k-f-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-y-n",
+      "destination": "/arabic-roots/root/b-y-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/sh-y-a",
+      "destination": "/arabic-roots/root/sh-y-a.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-s-l",
+      "destination": "/arabic-roots/root/r-s-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/y-w-m",
+      "destination": "/arabic-roots/root/y-w-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-r-d",
+      "destination": "/arabic-roots/root/a-r-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-m-w",
+      "destination": "/arabic-roots/root/s-m-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-dh-b",
+      "destination": "/arabic-roots/root/e-dh-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-m-l",
+      "destination": "/arabic-roots/root/e-m-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-e-l",
+      "destination": "/arabic-roots/root/j-e-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-h-m",
+      "destination": "/arabic-roots/root/r-h-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-n-s",
+      "destination": "/arabic-roots/root/a-n-s.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-a-y",
+      "destination": "/arabic-roots/root/r-a-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-t-b",
+      "destination": "/arabic-roots/root/k-t-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-d-y",
+      "destination": "/arabic-roots/root/h-d-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/z-l-m",
+      "destination": "/arabic-roots/root/z-l-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-f-s",
+      "destination": "/arabic-roots/root/n-f-s.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-b-l",
+      "destination": "/arabic-roots/root/q-b-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-z-l",
+      "destination": "/arabic-roots/root/n-z-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/dh-k-r",
+      "destination": "/arabic-roots/root/dh-k-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-q-q",
+      "destination": "/arabic-roots/root/h-q-q.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-dh-b",
+      "destination": "/arabic-roots/root/k-dh-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-y-a",
+      "destination": "/arabic-roots/root/j-y-a.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-b-d",
+      "destination": "/arabic-roots/root/e-b-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-kh-dh",
+      "destination": "/arabic-roots/root/a-kh-dh.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-l-q",
+      "destination": "/arabic-roots/root/kh-l-q.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-q-y",
+      "destination": "/arabic-roots/root/w-q-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-kh-r",
+      "destination": "/arabic-roots/root/a-kh-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-m-r",
+      "destination": "/arabic-roots/root/a-m-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-e-d",
+      "destination": "/arabic-roots/root/b-e-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/gh-f-r",
+      "destination": "/arabic-roots/root/gh-f-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-l-y",
+      "destination": "/arabic-roots/root/w-l-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-e-w",
+      "destination": "/arabic-roots/root/d-e-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-k-m",
+      "destination": "/arabic-roots/root/h-k-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/m-l-k",
+      "destination": "/arabic-roots/root/m-l-k.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-n-n",
+      "destination": "/arabic-roots/root/j-n-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-y-r",
+      "destination": "/arabic-roots/root/kh-y-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-w-r",
+      "destination": "/arabic-roots/root/n-w-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-s-n",
+      "destination": "/arabic-roots/root/h-s-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-l-l",
+      "destination": "/arabic-roots/root/d-l-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-y-y",
+      "destination": "/arabic-roots/root/h-y-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-m-e",
+      "destination": "/arabic-roots/root/s-m-e.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-n-y",
+      "destination": "/arabic-roots/root/b-n-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-r-j",
+      "destination": "/arabic-roots/root/kh-r-j.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-l-h",
+      "destination": "/arabic-roots/root/s-l-h.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-b-l",
+      "destination": "/arabic-roots/root/s-b-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/t-b-e",
+      "destination": "/arabic-roots/root/t-b-e.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-t-l",
+      "destination": "/arabic-roots/root/q-t-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/m-th-l",
+      "destination": "/arabic-roots/root/m-th-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-l-b",
+      "destination": "/arabic-roots/root/q-l-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/sh-r-k",
+      "destination": "/arabic-roots/root/sh-r-k.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-th-r",
+      "destination": "/arabic-roots/root/k-th-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-w-a",
+      "destination": "/arabic-roots/root/s-w-a.html"
+    },
+    {
+      "source": "/arabic-roots/root/m-w-t",
+      "destination": "/arabic-roots/root/m-w-t.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-b-r",
+      "destination": "/arabic-roots/root/k-b-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/sh-h-d",
+      "destination": "/arabic-roots/root/sh-h-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-b-a",
+      "destination": "/arabic-roots/root/n-b-a.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-s-r",
+      "destination": "/arabic-roots/root/n-s-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-d-q",
+      "destination": "/arabic-roots/root/s-d-q.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-e-d",
+      "destination": "/arabic-roots/root/w-e-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-s-r",
+      "destination": "/arabic-roots/root/b-s-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-w-d",
+      "destination": "/arabic-roots/root/r-w-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/l-q-y",
+      "destination": "/arabic-roots/root/l-q-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-e-m",
+      "destination": "/arabic-roots/root/n-e-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-l-m",
+      "destination": "/arabic-roots/root/s-l-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-n-w",
+      "destination": "/arabic-roots/root/d-n-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-d-r",
+      "destination": "/arabic-roots/root/q-d-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-dh-r",
+      "destination": "/arabic-roots/root/n-dh-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-m-e",
+      "destination": "/arabic-roots/root/j-m-e.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-z-r",
+      "destination": "/arabic-roots/root/n-z-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-a-l",
+      "destination": "/arabic-roots/root/s-a-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/t-w-e",
+      "destination": "/arabic-roots/root/t-w-e.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-z-m",
+      "destination": "/arabic-roots/root/e-z-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-l-f",
+      "destination": "/arabic-roots/root/kh-l-f.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-h-l",
+      "destination": "/arabic-roots/root/a-h-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-kh-l",
+      "destination": "/arabic-roots/root/d-kh-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-w-l",
+      "destination": "/arabic-roots/root/a-w-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-w-f",
+      "destination": "/arabic-roots/root/kh-w-f.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-z-q",
+      "destination": "/arabic-roots/root/r-z-q.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-sh-r",
+      "destination": "/arabic-roots/root/b-sh-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/y-d-y",
+      "destination": "/arabic-roots/root/y-d-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-z-z",
+      "destination": "/arabic-roots/root/e-z-z.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-m-m",
+      "destination": "/arabic-roots/root/a-m-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-z-y",
+      "destination": "/arabic-roots/root/j-z-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-b-w",
+      "destination": "/arabic-roots/root/a-b-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-h-r",
+      "destination": "/arabic-roots/root/n-h-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-f-q",
+      "destination": "/arabic-roots/root/n-f-q.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-k-l",
+      "destination": "/arabic-roots/root/a-k-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-s-b",
+      "destination": "/arabic-roots/root/h-s-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/f-e-l",
+      "destination": "/arabic-roots/root/f-e-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-j-r",
+      "destination": "/arabic-roots/root/a-j-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-j-d",
+      "destination": "/arabic-roots/root/w-j-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-d-w",
+      "destination": "/arabic-roots/root/e-d-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/r-j-e",
+      "destination": "/arabic-roots/root/r-j-e.html"
+    },
+    {
+      "source": "/arabic-roots/root/f-d-l",
+      "destination": "/arabic-roots/root/f-d-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-b-r",
+      "destination": "/arabic-roots/root/s-b-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-dh-n",
+      "destination": "/arabic-roots/root/a-dh-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/sh-d-d",
+      "destination": "/arabic-roots/root/sh-d-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-l-d",
+      "destination": "/arabic-roots/root/w-l-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-y-n",
+      "destination": "/arabic-roots/root/d-y-n.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-l-w",
+      "destination": "/arabic-roots/root/s-l-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-h-b",
+      "destination": "/arabic-roots/root/s-h-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-r-b",
+      "destination": "/arabic-roots/root/q-r-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/b-gh-y",
+      "destination": "/arabic-roots/root/b-gh-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/a-kh-w",
+      "destination": "/arabic-roots/root/a-kh-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-b-b",
+      "destination": "/arabic-roots/root/h-b-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-b-h",
+      "destination": "/arabic-roots/root/s-b-h.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-j-d",
+      "destination": "/arabic-roots/root/s-j-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/l-y-l",
+      "destination": "/arabic-roots/root/l-y-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/q-r-a",
+      "destination": "/arabic-roots/root/q-r-a.html"
+    },
+    {
+      "source": "/arabic-roots/root/kh-l-d",
+      "destination": "/arabic-roots/root/kh-l-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/t-w-b",
+      "destination": "/arabic-roots/root/t-w-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/n-j-w",
+      "destination": "/arabic-roots/root/n-j-w.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-w-y",
+      "destination": "/arabic-roots/root/s-w-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-r-m",
+      "destination": "/arabic-roots/root/h-r-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/z-w-j",
+      "destination": "/arabic-roots/root/z-w-j.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-q-b",
+      "destination": "/arabic-roots/root/e-q-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-r-d",
+      "destination": "/arabic-roots/root/e-r-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-j-h",
+      "destination": "/arabic-roots/root/w-j-h.html"
+    },
+    {
+      "source": "/arabic-roots/root/w-h-y",
+      "destination": "/arabic-roots/root/w-h-y.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-w-b",
+      "destination": "/arabic-roots/root/s-w-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/sh-k-r",
+      "destination": "/arabic-roots/root/sh-k-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/h-m-d",
+      "destination": "/arabic-roots/root/h-m-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/e-q-l",
+      "destination": "/arabic-roots/root/e-q-l.html"
+    },
+    {
+      "source": "/arabic-roots/root/k-r-m",
+      "destination": "/arabic-roots/root/k-r-m.html"
+    },
+    {
+      "source": "/arabic-roots/root/j-h-d",
+      "destination": "/arabic-roots/root/j-h-d.html"
+    },
+    {
+      "source": "/arabic-roots/root/f-t-h",
+      "destination": "/arabic-roots/root/f-t-h.html"
+    },
+    {
+      "source": "/arabic-roots/root/s-f-r",
+      "destination": "/arabic-roots/root/s-f-r.html"
+    },
+    {
+      "source": "/arabic-roots/root/d-r-s",
+      "destination": "/arabic-roots/root/d-r-s.html"
+    },
+    {
+      "source": "/arabic-roots/root/t-l-b",
+      "destination": "/arabic-roots/root/t-l-b.html"
+    },
+    {
+      "source": "/arabic-roots/root/f-h-m",
+      "destination": "/arabic-roots/root/f-h-m.html"
     }
   ]
 }
