@@ -353,6 +353,14 @@
   ],
   "rewrites": [
     {
+      "source": "/tajweed-challenge",
+      "destination": "/tajweed-challenge.html"
+    },
+    {
+      "source": "/tajweed-challenge/thank-you",
+      "destination": "/tajweed-challenge.html"
+    },
+    {
       "source": "/feedback",
       "destination": "/feedback.html"
     },
