@@ -1,5 +1,7 @@
 # Tajweed Challenge launch checklist
 
+See the [pre-launch runbook](tajweed-challenge-prelaunch.md) for the original PDF drop folder, protected review, Brevo templates and dashboard setup.
+
 Run the local preview with Node 20 or later.
 
 ```sh

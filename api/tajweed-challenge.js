@@ -85,6 +85,11 @@ async function handle(req, res, env, request, local = false) {
         typeof body.marketing !== 'boolean' || body.website) return reply(400, 'invalid');
 
     if (body.marketing) {
+      // Hosted previews can send confirmation only to the nominated test inbox.
+      const staging = env.VERCEL_ENV === 'preview' || (!local && env.VERCEL_ENV !== 'production');
+      if (staging && email !== env.TAJWEED_STAGING_TEST_EMAIL?.trim().toLowerCase()) {
+        return reply(403, 'preview_inbox_required');
+      }
       const list = Number(env.BREVO_TAJWEED_LIST_ID);
       const template = Number(env.BREVO_TAJWEED_DOI_TEMPLATE_ID);
       if (!env.BREVO_API_KEY || !Number.isSafeInteger(list) || list < 1 ||

@@ -1,4 +1,5 @@
 const { createServer } = require('node:http');
+const { timingSafeEqual } = require('node:crypto');
 const { readFile } = require('node:fs/promises');
 const { resolve } = require('node:path');
 const { handle } = require('../api/tajweed-challenge');
@@ -47,7 +48,22 @@ function samplePdf(name) {
     'trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n' + pdf.length + '\n%%EOF\n';
 }
 
-function mockProvider(state) {
+const reviewFiles = {
+  guide: 'QariAI-Tajweed-Checklist.pdf',
+  planner: 'QariAI-7-Day-Challenge.pdf',
+};
+
+async function loadReviewPdfs(directory) {
+  return Object.fromEntries(await Promise.all(Object.entries(reviewFiles).map(async ([id, filename]) => {
+    const bytes = await readFile(resolve(directory, filename));
+    if (bytes.length > 4_000_000 || bytes.subarray(0, 5).toString() !== '%PDF-') {
+      throw new Error(filename + ' must be a PDF no larger than 4 MB');
+    }
+    return [id, bytes];
+  })));
+}
+
+function mockProvider(state, pdfs) {
   const data = new Map();
   return async (input, options) => {
     const url = new URL(input);
@@ -82,18 +98,33 @@ function mockProvider(state) {
       return contact ? Response.json(contact) : new Response(null, { status: 404 });
     }
     if (url.hostname === 'mock.test' && ['/guide', '/planner'].includes(url.pathname)) {
-      return new Response(samplePdf(url.pathname.slice(1)), { headers: { 'Content-Type': 'application/pdf' } });
+      const id = url.pathname.slice(1);
+      return new Response(pdfs ? pdfs[id] : samplePdf(id), { headers: { 'Content-Type': 'application/pdf' } });
     }
     throw new Error('Unexpected outbound request in mock preview');
   };
 }
 
-function createPreview(overrides = {}) {
+function createPreview(overrides = {}, { pdfs, password } = {}) {
   const state = { confirmations: [], contacts: new Map(), brevoFailure: false };
-  const provider = mockProvider(state);
+  const provider = mockProvider(state, pdfs);
+  const expected = password && Buffer.from('Basic ' + Buffer.from('review:' + password).toString('base64'));
   const server = createServer(async (req, res) => {
-    const path = new URL(req.url, 'http://localhost').pathname;
     try {
+      const host = req.headers.host;
+      if (host !== '127.0.0.1:' + server.address().port && host !== 'localhost:' + server.address().port) {
+        return res.writeHead(400).end();
+      }
+      if (expected) {
+        const actual = Buffer.from(req.headers.authorization || '');
+        if (actual.length !== expected.length || !timingSafeEqual(actual, expected)) {
+          return res.writeHead(401, {
+            'WWW-Authenticate': 'Basic realm="QariAI local review", charset="UTF-8"',
+            'Cache-Control': 'no-store',
+          }).end();
+        }
+      }
+      const path = new URL(req.url, 'http://localhost').pathname;
       if (path === '/api/tajweed-challenge') {
         const chunks = [];
         let size = 0;
@@ -118,6 +149,7 @@ function createPreview(overrides = {}) {
       const bytes = await readFile(resolve(__dirname, '..', file));
       res.writeHead(200, {
         'Content-Type': type,
+        'Cache-Control': 'no-store',
         'Referrer-Policy': 'no-referrer',
         'Content-Security-Policy': "connect-src 'self'; script-src 'self'",
       }).end(bytes);
@@ -128,10 +160,25 @@ function createPreview(overrides = {}) {
   return { server, state };
 }
 
-module.exports = { createPreview };
+module.exports = { createPreview, loadReviewPdfs };
+async function main() {
+  const args = process.argv.slice(2);
+  const port = Number(args.find((arg) => /^\d+$/.test(arg)) || 4173);
+  const password = process.env.TAJWEED_LOCAL_REVIEW_PASSWORD;
+  const protectedReview = args.includes('--protected') || args.includes('--review');
+  if (protectedReview && (!password || password.length < 12)) {
+    throw new Error('Set TAJWEED_LOCAL_REVIEW_PASSWORD to at least 12 characters before starting protected review');
+  }
+  const pdfs = args.includes('--review') ?
+    await loadReviewPdfs(resolve(__dirname, '..', '..', 'tajweed-review-assets')) : undefined;
+  createPreview({}, { pdfs, password }).server.listen(port, '127.0.0.1', () => {
+    console.log((pdfs ? 'Original PDF review' : 'Sample PDF preview') +
+      ' at http://127.0.0.1:' + port + '/tajweed-challenge');
+  });
+}
 if (require.main === module) {
-  const port = Number(process.argv[2] || 4173);
-  createPreview().server.listen(port, '127.0.0.1', () => {
-    console.log('Mock Tajweed preview at http://127.0.0.1:' + port + '/tajweed-challenge');
+  main().catch((error) => {
+    console.error(error.message);
+    process.exitCode = 1;
   });
 }

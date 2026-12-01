@@ -41,7 +41,7 @@
       tag.async = true;
       tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
       tag.referrerPolicy = 'no-referrer';
-      document.head.append(tag);
+      if (location.hostname === 'qariai.app') document.head.append(tag);
     }
     window.gtag('event', name, { ...Object.fromEntries(attribution), ...extra, page_location: pageLocation, page_referrer: '' });
   }
@@ -114,6 +114,7 @@
       if (!response.ok) {
         $('signup-error').textContent = ({
           400: 'Enter a valid email address and try again.',
+          403: 'Use the nominated test inbox to try the email course in this preview.',
           409: 'A request is already in progress. Please try again in a moment.',
           429: 'Too many attempts. Please try again in a few minutes.',
         })[response.status] || 'We couldn’t start the challenge. Please try again shortly.';

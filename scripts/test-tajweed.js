@@ -1,10 +1,13 @@
 const assert = require('node:assert/strict');
 const { once } = require('node:events');
 const { test } = require('node:test');
-const { createPreview } = require('./preview-tajweed');
+const { mkdtemp, readFile, rm, writeFile } = require('node:fs/promises');
+const { tmpdir } = require('node:os');
+const { join } = require('node:path');
+const { createPreview, loadReviewPdfs } = require('./preview-tajweed');
 
-async function setup(t, env) {
-  const { server, state } = createPreview(env);
+async function setup(t, env, options) {
+  const { server, state } = createPreview(env, options);
   server.listen(0, '127.0.0.1');
   await once(server, 'listening');
   t.after(() => new Promise((done) => server.close(done)));
@@ -12,8 +15,8 @@ async function setup(t, env) {
   const api = base + '/api/tajweed-challenge';
   return {
     api, base, state,
-    signup: (email, marketing = false) => fetch(api, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, marketing }),
+    signup: (email, marketing = false, headers = {}) => fetch(api, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ email, marketing }),
     }),
   };
 }
@@ -86,8 +89,62 @@ test('rate limit blocks repeated attempts', async (t) => {
 });
 
 test('unapproved assets keep signup closed', async (t) => {
-  const { signup } = await setup(t, { TAJWEED_PDFS_APPROVED: 'false' });
+  const allowed = await setup(t);
+  const response = await allowed.signup('reader@example.test');
+  const cookie = response.headers.get('set-cookie').split(';')[0];
+  const { api, signup } = await setup(t, { TAJWEED_PDFS_APPROVED: 'false' });
   assert.equal((await signup('reader@example.test')).status, 503);
+  assert.equal((await fetch(api + '?pdf=guide', { headers: { Cookie: cookie } })).status, 503);
+});
+
+test('protected local review serves supplied PDF bytes only after auth and signup', async (t) => {
+  const directory = await mkdtemp(join(tmpdir(), 'tajweed-review-'));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  const guide = '%PDF-1.4\nChecklist review test';
+  const planner = '%PDF-1.4\nSeven-day review test';
+  const guidePath = join(directory, 'QariAI-Tajweed-Checklist.pdf');
+  const plannerPath = join(directory, 'QariAI-7-Day-Challenge.pdf');
+  await assert.rejects(loadReviewPdfs(directory), { code: 'ENOENT' });
+  await writeFile(guidePath, guide);
+  await writeFile(plannerPath, 'not a PDF');
+  await assert.rejects(loadReviewPdfs(directory), /QariAI-7-Day-Challenge.pdf must be a PDF/);
+  await writeFile(plannerPath, planner);
+  const pdfs = await loadReviewPdfs(directory);
+  const password = 'fixture-review-only';
+  const { api, base, signup } = await setup(t, {}, { pdfs, password });
+  const headers = { Authorization: 'Basic ' + Buffer.from('review:' + password).toString('base64') };
+  assert.equal((await fetch(base + '/tajweed-challenge')).status, 401);
+  assert.equal((await fetch(base + '/tajweed-challenge', { headers })).status, 200);
+  assert.equal((await signup('reader@example.test')).status, 401);
+  assert.equal((await fetch(api + '?pdf=guide', { headers })).status, 403);
+  const response = await signup('reader@example.test', false, headers);
+  headers.Cookie = response.headers.get('set-cookie').split(';')[0];
+  for (const [file, expected] of Object.entries({ guide, planner })) {
+    assert.equal(await (await fetch(api + '?pdf=' + file, { headers })).text(), expected);
+  }
+});
+
+test('Vercel preview cannot request confirmation for anyone outside the test inbox', async (t) => {
+  const { signup, state } = await setup(t, {
+    VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
+  });
+  assert.equal((await signup('existing@example.test', true)).status, 403);
+  assert.equal((await signup('existing@example.test', false)).status, 200);
+  assert.equal((await signup('qa@example.test', true)).status, 200);
+  assert.deepEqual(state.confirmations.map(({ email }) => email), ['qa@example.test']);
+});
+
+test('Brevo templates use the confirmation or unsubscribe placeholder for their purpose', async () => {
+  const directory = join(__dirname, '..', 'outreach', 'tajweed-challenge');
+  const confirmation = await readFile(join(directory, 'confirm.html'), 'utf8');
+  assert.match(confirmation, /href="{{ params\.DOIurl }}"/);
+  assert.doesNotMatch(confirmation, /{{unsubscribe}}/);
+  for (let day = 1; day <= 5; day++) {
+    const lesson = await readFile(join(directory, 'day-' + day + '.html'), 'utf8');
+    assert.match(lesson, new RegExp('<title>Day ' + day));
+    assert.match(lesson, /href="{{unsubscribe}}"/);
+    assert.doesNotMatch(lesson, /params\.DOIurl/);
+  }
 });
 
 test('client assets do not contain server credentials or provider configuration', async (t) => {
