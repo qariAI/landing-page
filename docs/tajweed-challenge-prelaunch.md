@@ -47,25 +47,42 @@ Current check. The landing-page Vercel project has a production-only `BREVO_API_
 
 [Templates](https://help.brevo.com/hc/en-us/articles/360019787120-Create-an-email-template) · [API confirmation link](https://developers.brevo.com/reference/create-doi-contact) · [List settings](https://help.brevo.com/hc/en-us/articles/17470494783890-Manage-your-list-settings) · [Workflow entry and exit](https://help.brevo.com/hc/en-us/articles/19649907878546-Define-and-manage-the-audience-entry-and-exit-conditions-for-an-automation)
 
+## Phase 3 Upstash verification
+
+**PASS, 3 December 2026.** The owner reported that the live staging setup runner completed with “Verification passed.” Both sample PDFs are stored in private Upstash Blob storage and verified. Live Redis PING and EVAL, cookie-gated downloads, signed reads for both PDFs, anonymous read rejection, and duplicate prevention passed. The runner mocked Brevo. Real DOI, email delivery, and hosted Preview acceptance remain pending.
+
 ## Vercel, storage and Redis
 
 1. Open **Vercel → qariais-projects → landing-page → Settings → Git**. Verify the repository is **qariAI/landing-page** and the Production Branch is **main**. Under **Deployments**, filter by `feat/tajweed-challenge-funnel` and check the deployment environment says **Preview**.
 2. In **Settings → Deployment Protection → Vercel Authentication**, enable **(Legacy) Only Preview Deployments** only with the owner's approval for all branch previews. This keeps production URLs public. If only **Standard Protection** is available, stop for review because it also affects generated production URLs. Before entering branch-scoped settings, open the staging URL in a signed-out browser and verify it prompts for Vercel access. Verify the production homepage still loads publicly. [Vercel protection scopes](https://vercel.com/docs/deployment-protection)
 3. Check **Vercel → Storage** and **Upstash Console → Redis** for an approved existing dev/test database. Verify quotas, permissions and that it supports write commands and EVAL. Use the database's **REST API** details. If managed through Vercel, open the existing resource's **Settings → Projects** and inspect its current environment connections before changing them. No Redis variables appeared on the landing-page project during inspection. Do not add an integration that creates a paid database. [Upstash integration](https://upstash.com/docs/redis/howto/vercelintegration)
-4. Choose existing authenticated object storage that serves PDF bytes directly over HTTPS with an Authorization bearer token, a PDF content type, and no redirects. Stage only sample PDFs until the originals have teacher approval. Keep upload permissions with the owner. Use dedicated credentials that can read only the staging objects.
+4. Reuse the verified private Upstash Blob bucket and the two labelled samples. The hosted PR revision still reads bearer-authenticated PDF URLs. Bring the exact signed-read implementation verified by the local runner into the PR branch before provisioning the Blob variables or redeploying the funnel. Reconcile the table below with that implementation's actual variable names and credential requirements. Keep the sample gate off until then.
 5. In **Vercel → landing-page → Settings → Environment Variables → Add**, choose **Preview** and select **feat/tajweed-challenge-funnel** for each variable below. Use **Sensitive** for credentials where available. Enter secret values directly in the dashboard. Leave production values in place. Use a separate signing secret from production so Redis keys also remain distinct if an approved database is shared. Verify Vercel automatically exposes system variables so the server can distinguish Preview from Production.
-6. After credentials and protection are in place, open **Deployments → branch deployment → ⋯ → Redeploy** and verify that the selected deployment is **Preview**. Run checks with an authorized Vercel account. The initial hosted preview stays closed without the required PDF settings, and staged marketing requests can only target the nominated inbox. Leave `TAJWEED_PDFS_APPROVED` off in production until review and approval are recorded. [Branch-scoped environment variables](https://vercel.com/docs/environment-variables#preview-environment-variables)
+6. Once protection and branch settings are verified and the signed-read revision is available, redeploy the matching **Preview** commit. Verify the deployment's commit and environment. Keep the sample gate off while preparing the deployment. Enable it only for the exact protected branch and verified samples after the approval checkpoint. Leave `TAJWEED_PDFS_APPROVED` off in production until review and approval are recorded. [Branch-scoped environment variables](https://vercel.com/docs/environment-variables#preview-environment-variables)
 
 | Preview variable | Value to enter |
 | --- | --- |
-| `TAJWEED_SIGNING_SECRET` | Fresh random value with at least 32 characters |
+| `TAJWEED_SIGNING_SECRET` | Fresh Preview-only value from 32 cryptographically random bytes, encoded as 64 hex characters |
 | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Existing approved test database REST values |
 | `BREVO_API_KEY` | Approved staging API credential from **Brevo → Settings → SMTP & API → API Keys**, after confirming permission and isolation |
 | `BREVO_TAJWEED_LIST_ID`, `BREVO_TAJWEED_DOI_TEMPLATE_ID` | Staging list and staging API DOI template IDs |
 | `TAJWEED_PUBLIC_ORIGIN` | HTTPS staging branch origin with no path |
 | `TAJWEED_STAGING_TEST_EMAIL` | One new controlled inbox, verified by the account owner |
-| `TAJWEED_GUIDE_URL`, `TAJWEED_PLANNER_URL`, `TAJWEED_PDF_TOKEN` | Two private sample PDF URLs and their read token |
-| `TAJWEED_PDFS_APPROVED` | Set to `true` for the protected Preview branch only after the staging sample assets are in place |
+| `TAJWEED_GUIDE_URL`, `TAJWEED_PLANNER_URL`, `TAJWEED_PDF_TOKEN` | Legacy hosted handler inputs. Replace with the signed-read revision's verified Upstash Blob inputs before configuring Preview. |
+| `TAJWEED_PDFS_APPROVED` | Keep unset or false during preparation. Enable only for approved live testing of the two samples on the protected branch. |
+
+### Runtime Brevo key and Preview acceptance
+
+In the existing Brevo account, open **Settings → SMTP & API → API Keys → Generate a new API key**. Use a separate standard API key named **QariAI Tajweed Challenge Preview runtime**. If Brevo offers permission selection for the key, it needs contact lookup and DOI contact creation. The application calls `GET /v3/contacts/{identifier}` and `POST /v3/contacts/doubleOptinConfirmation`. Transfer the key directly to Vercel as the branch-scoped, Sensitive `BREVO_API_KEY`. Confirm the list ID is for **Staging only**, the template ID is for the staging DOI template, and the nominated inbox is team-controlled. Keep workflow #3 inactive. [Brevo key setup](https://help.brevo.com/hc/en-us/articles/40159485019794-Create-and-manage-your-API-keys) · [DOI API](https://developers.brevo.com/reference/create-doi-contact)
+
+Before requesting approval for live testing:
+
+- [ ] Confirm the exact signed-read commit is deployed to Preview, and confirm the production branch is `main`.
+- [ ] Confirm Vercel Authentication covers the branch alias and exact deployment URL with no public exception. Verify the signed-out authentication challenge and public production homepage using page requests only.
+- [ ] Verify all environment variable scopes and names in Vercel without revealing their values. Confirm the staging DOI list and template IDs, branch HTTPS origin, exact inbox, and that workflow #3 is inactive.
+- [ ] Record the Preview commit and approval to begin live end-to-end testing. Keep the sample gate off and avoid signup submissions before approval.
+
+After approval, verify an unapproved inbox is rejected before Brevo is called. Verify the unchecked consent path sends no email and both PDFs require a valid access cookie. Verify signed private downloads match both sample files. Verify the nominated inbox receives one DOI, concurrent duplicates do not trigger a second, and list membership follows confirmation. Check the return URL, production GA4 isolation, and credential redaction in client responses and logs. Keep course delivery and unsubscribe checks pending until separately authorised for an isolated workflow. Production release also requires both teacher-approved originals.
 
 ## Release checklist
 
@@ -73,7 +90,8 @@ Current check. The landing-page Vercel project has a production-only `BREVO_API_
 - [x] Protected local sample preview and mocked integration checks in place.
 - [ ] Drop both original PDFs into the review folder and inspect exact versions.
 - [ ] Record qualified teacher approval before public distribution.
-- [ ] Verify Brevo sender, active workflow isolation, and approved Redis/private storage in the provider dashboards.
+- [x] Record successful live Upstash staging verification with Brevo mocked.
+- [ ] Verify the Brevo sender and staging workflow isolation in the provider dashboard.
 - [ ] Verify protected hosted staging with preview-scoped configuration and run real DOI, delivery, and unsubscribe checks using the dedicated test inbox.
 - [ ] Obtain launch approval before any production configuration, deployment, or course activation.
 
