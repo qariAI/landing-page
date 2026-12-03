@@ -20,6 +20,10 @@ async function handle(req, res, env, request, local = false, createBucket = open
     res.setHeader('Allow', 'GET, POST');
     return reply(405, 'method');
   }
+  if (!local && env.VERCEL_ENV !== 'preview') {
+    res.setHeader('Retry-After', '3600');
+    return reply(503, 'challenge_coming_soon');
+  }
 
   const secret = env.TAJWEED_SIGNING_SECRET;
   if (!secret || secret.length < 32) return reply(503, 'unavailable');
