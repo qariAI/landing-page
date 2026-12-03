@@ -73,7 +73,7 @@ Current check. The landing-page Vercel project has a production-only `BREVO_API_
 
 ### Runtime Brevo key and Preview acceptance
 
-In the existing Brevo account, open **Settings → SMTP & API → API Keys → Generate a new API key**. Use a separate standard API key named **QariAI Tajweed Challenge Preview runtime**. If Brevo offers permission selection for the key, it needs contact lookup and DOI contact creation. The application calls `GET /v3/contacts/{identifier}` and `POST /v3/contacts/doubleOptinConfirmation`. Transfer the key directly to Vercel as the branch-scoped, Sensitive `BREVO_API_KEY`. Confirm the list ID is for **Staging only**, the template ID is for the staging DOI template, and the nominated inbox is team-controlled. Keep workflow #3 inactive. [Brevo key setup](https://help.brevo.com/hc/en-us/articles/40159485019794-Create-and-manage-your-API-keys) · [DOI API](https://developers.brevo.com/reference/create-doi-contact)
+In the existing Brevo account, open **Settings → SMTP & API → API Keys → Generate a new API key**. Use a separate standard API key named **QariAI Tajweed Challenge Preview runtime**. Choose **Restricted**, grant **Contacts → All** (Brevo's lowest Contacts tier that permits POST), and leave other resources at **None**. Live DOI permission verification requires approval. Brevo may send the account owner an automatic security notification when the key is created. The application calls `GET /v3/contacts/{identifier}` and `POST /v3/contacts/doubleOptinConfirmation`. Transfer the key directly to Vercel as the branch-scoped, Sensitive `BREVO_API_KEY`. Confirm the list ID is for **Staging only**, the template ID is for the staging DOI template, and the nominated inbox is team-controlled. Keep workflow #3 inactive. [Brevo key setup](https://help.brevo.com/hc/en-us/articles/40159485019794-Create-and-manage-your-API-keys) · [DOI API](https://developers.brevo.com/reference/create-doi-contact)
 
 Before requesting approval for live testing:
 
@@ -83,6 +83,14 @@ Before requesting approval for live testing:
 - [ ] Record the Preview commit and approval to begin live end-to-end testing. Keep the sample gate off and avoid signup submissions before approval.
 
 After approval, verify an unapproved inbox is rejected before Brevo is called. Verify the unchecked consent path sends no email and both PDFs require a valid access cookie. Verify signed private downloads match both sample files. Verify the nominated inbox receives one DOI, concurrent duplicates do not trigger a second, and list membership follows confirmation. Check the return URL, production GA4 isolation, and credential redaction in client responses and logs. Keep course delivery and unsubscribe checks pending until separately authorised for an isolated workflow. Production release also requires both teacher-approved originals.
+
+Generate the signing secret just before entering it in Vercel. From your own PowerShell session, run:
+
+```powershell
+node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))" | Set-Clipboard
+```
+
+Paste it directly into the Sensitive `TAJWEED_SIGNING_SECRET` field. Clear the clipboard after saving. If Windows clipboard history or sync is enabled, use a password manager's generator and secure paste instead.
 
 ## Release checklist
 
