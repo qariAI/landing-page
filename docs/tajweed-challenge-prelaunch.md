@@ -56,7 +56,7 @@ Current check. The landing-page Vercel project has a production-only `BREVO_API_
 1. Open **Vercel → qariais-projects → landing-page → Settings → Git**. Verify the repository is **qariAI/landing-page** and the Production Branch is **main**. Under **Deployments**, filter by `feat/tajweed-challenge-funnel` and check the deployment environment says **Preview**.
 2. In **Settings → Deployment Protection → Vercel Authentication**, enable **(Legacy) Only Preview Deployments** only with the owner's approval for all branch previews. This keeps production URLs public. If only **Standard Protection** is available, stop for review because it also affects generated production URLs. Before entering branch-scoped settings, open the staging URL in a signed-out browser and verify it prompts for Vercel access. Verify the production homepage still loads publicly. [Vercel protection scopes](https://vercel.com/docs/deployment-protection)
 3. Check **Vercel → Storage** and **Upstash Console → Redis** for an approved existing dev/test database. Verify quotas, permissions and that it supports write commands and EVAL. Use the database's **REST API** details. If managed through Vercel, open the existing resource's **Settings → Projects** and inspect its current environment connections before changing them. No Redis variables appeared on the landing-page project during inspection. Do not add an integration that creates a paid database. [Upstash integration](https://upstash.com/docs/redis/howto/vercelintegration)
-4. Reuse the verified private Upstash Blob bucket and the two labelled samples. The hosted PR revision still reads bearer-authenticated PDF URLs. Bring the exact signed-read implementation verified by the local runner into the PR branch before provisioning the Blob variables or redeploying the funnel. Reconcile the table below with that implementation's actual variable names and credential requirements. Keep the sample gate off until then.
+4. Reuse the verified private Upstash Blob bucket and the two labelled samples. Keep the bucket token server-side and verify both samples with the masked runner below. Keep the original PDFs out of staging until they have teacher approval.
 5. In **Vercel → landing-page → Settings → Environment Variables → Add**, choose **Preview** and select **feat/tajweed-challenge-funnel** for each variable below. Use **Sensitive** for credentials where available. Enter secret values directly in the dashboard. Leave production values in place. Use a separate signing secret from production so Redis keys also remain distinct if an approved database is shared. Verify Vercel automatically exposes system variables so the server can distinguish Preview from Production.
 6. Once protection and branch settings are verified and the signed-read revision is available, redeploy the matching **Preview** commit. Verify the deployment's commit and environment. Keep the sample gate off while preparing the deployment. Enable it only for the exact protected branch and verified samples after the approval checkpoint. Leave `TAJWEED_PDFS_APPROVED` off in production until review and approval are recorded. [Branch-scoped environment variables](https://vercel.com/docs/environment-variables#preview-environment-variables)
 
@@ -68,7 +68,8 @@ Current check. The landing-page Vercel project has a production-only `BREVO_API_
 | `BREVO_TAJWEED_LIST_ID`, `BREVO_TAJWEED_DOI_TEMPLATE_ID` | Staging list and staging API DOI template IDs |
 | `TAJWEED_PUBLIC_ORIGIN` | HTTPS staging branch origin with no path |
 | `TAJWEED_STAGING_TEST_EMAIL` | One new controlled inbox, verified by the account owner |
-| `TAJWEED_GUIDE_URL`, `TAJWEED_PLANNER_URL`, `TAJWEED_PDF_TOKEN` | Legacy hosted handler inputs. Replace with the signed-read revision's verified Upstash Blob inputs before configuring Preview. |
+| `TAJWEED_PDF_STORAGE` | `upstash-blob` for the dedicated staging bucket |
+| `UPSTASH_BLOB_TOKEN` | Secret token from the private `qariai-tajweed-pdfs-staging` bucket |
 | `TAJWEED_PDFS_APPROVED` | Keep unset or false during preparation. Enable only for approved live testing of the two samples on the protected branch. |
 
 ### Runtime Brevo key and Preview acceptance
@@ -91,6 +92,36 @@ node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('h
 ```
 
 Paste it directly into the Sensitive `TAJWEED_SIGNING_SECRET` field. Clear the clipboard after saving. If Windows clipboard history or sync is enabled, use a password manager's generator and secure paste instead.
+
+### Recheck the existing Upstash samples
+
+The Upstash mode is available only where `VERCEL_ENV=preview`. It reads the two fixed sample paths using the server SDK and serves bytes through the existing cookie-gated API. Production uses its original PDF URL and bearer-token configuration and retains its own approval gate.
+
+Run the following from the landing-page directory using Node 20 or later and PowerShell 7.
+
+```powershell
+npm ci --ignore-scripts
+pwsh -NoProfile -File ./scripts/Setup-TajweedUpstashStaging.ps1
+```
+
+Enter the staging Redis and private Blob tokens at the masked prompts. The runner prints a credential-free report covering sample hashes, signed readback, anonymous rejection, Redis `PING` and `EVAL`, and duplicate suppression with Brevo mocked. This invocation performs no Blob writes. For an empty staging bucket, `-UploadSamples` creates only missing labelled fixtures with overwrite disabled.
+
+## Phase 3 staging acceptance
+
+Use only the owner-nominated team inbox, verified by a read-only Brevo lookup to have no existing contact record. The Preview API accepts that inbox for marketing requests, requires list **45** and DOI template **57**, and suppresses DOI for existing contacts. Before a live test, also add an exact-email filter to workflow **3** and verify that list **45** is isolated. Templates **57** and **59–63** are inactive. Brevo requires the linked lesson templates to be active to send. Check template readiness and obtain approval before enabling any live sends or activating the workflow.
+
+| Check | Expected result and evidence |
+| --- | --- |
+| Preview isolation | Branch is `feat/tajweed-challenge-funnel` and environment is Preview. A signed-out browser cannot open it. The production homepage and existing routes still respond. |
+| Signup and consent off | Use the nominated inbox with the course box unchecked. The thank-you screen and both sample PDFs work. Brevo logs show no DOI send, new contact or list enrollment. |
+| PDF delivery | Both files return PDF attachments after signup. A fresh browser without the signup cookie is denied. Match the downloaded SHA-256 hashes to the staged samples. Confirm that the server SDK can read both files and the unsigned storage requests are denied. |
+| DOI and recipient isolation | With approval, tick the course box for the nominated inbox. Expect one DOI from template 57. The inbox joins list 45 only after following the confirmation link, which returns to the protected Preview origin. A different synthetic address must receive a local Preview rejection before any Brevo request. |
+| Day 1 and duplicates | Check workflow history for one entry and one Day 1 email from template 59, with no delay after confirmation. Retry the nominated address with case and whitespace variations before and after confirmation. Expect no additional DOI or restarted course. |
+| Unsubscribe | Use Day 1’s unsubscribe link. Verify the contact exits workflow 3, then verify no Day 2–5 sends in the workflow and email logs across the scheduled delivery windows. |
+| Attribution | Open Preview with `utm_source=youtube&utm_medium=organic_video&utm_campaign=tajweed_challenge`. Inspect the local data layer before and after analytics consent. Expect the landing, signup, PDF and Play click events only after consent, preserved campaign slugs, and the same slugs in the decoded Play referrer. Verify no GA4 network collection from Preview and no email address in URLs or events. |
+| Production boundary | Use read-only checks of production URLs and provider configuration. Verify list 44 and the Firebase Master List were not selected, and confirm the nominated inbox appears only in list 45 following DOI. Never submit a production signup to test isolation. |
+
+After an approved test, restore the staging workflow and templates to their inactive pre-test state. Any separate full-course run needs a fresh owner-approved test identity or an explicitly approved reset of the staging test contact. Keep production subscribers out of the reset.
 
 ## Release checklist
 

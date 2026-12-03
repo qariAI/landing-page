@@ -1,5 +1,6 @@
 const { createHmac, randomUUID, timingSafeEqual } = require('node:crypto');
 const { isIP } = require('node:net');
+const { openBucket, readStagingPdf } = require('../lib/tajweed-staging-pdfs');
 
 const cookieName = 'qari_tajweed_access';
 const files = { guide: 'TAJWEED_GUIDE_URL', planner: 'TAJWEED_PLANNER_URL' };
@@ -12,7 +13,7 @@ module.exports = function handler(req, res) {
 };
 module.exports.handle = handle;
 
-async function handle(req, res, env, request, local = false) {
+async function handle(req, res, env, request, local = false, createBucket = openBucket) {
   res.setHeader('Cache-Control', 'no-store');
   const reply = (status, error) => res.status(status).json(error ? { ok: false, error } : { ok: true });
   if (!['GET', 'POST'].includes(req.method)) {
@@ -23,6 +24,10 @@ async function handle(req, res, env, request, local = false) {
   const secret = env.TAJWEED_SIGNING_SECRET;
   if (!secret || secret.length < 32) return reply(503, 'unavailable');
   const mac = (value) => createHmac('sha256', secret).update(value).digest('hex');
+  const useStagingBlob = env.VERCEL_ENV === 'preview' && env.TAJWEED_PDF_STORAGE === 'upstash-blob';
+  const materialsReady = () => env.TAJWEED_PDFS_APPROVED === 'true' && (useStagingBlob
+    ? Boolean(env.UPSTASH_BLOB_TOKEN)
+    : Boolean(env.TAJWEED_GUIDE_URL && env.TAJWEED_PLANNER_URL && env.TAJWEED_PDF_TOKEN));
 
   try {
     if (req.method === 'GET') {
@@ -33,17 +38,27 @@ async function handle(req, res, env, request, local = false) {
           !timingSafeEqual(Buffer.from(access[2]), Buffer.from(mac('access:' + access[1])))) {
         return reply(403, 'signup_required');
       }
-      if (env.TAJWEED_PDFS_APPROVED !== 'true' || !env[files[file]] || !env.TAJWEED_PDF_TOKEN) {
+      if (useStagingBlob ? !materialsReady()
+        : env.TAJWEED_PDFS_APPROVED !== 'true' || !env[files[file]] || !env.TAJWEED_PDF_TOKEN) {
         return reply(503, 'materials_unavailable');
       }
-      const pdf = await request(env[files[file]], {
-        headers: { Authorization: 'Bearer ' + env.TAJWEED_PDF_TOKEN },
-        redirect: 'error', signal: AbortSignal.timeout(8000),
-      });
-      if (!pdf.ok || !/^application\/pdf(?:;|$)/i.test(pdf.headers.get('content-type') || '')) {
-        return reply(502, 'materials_unavailable');
+      let bytes;
+      if (useStagingBlob) {
+        try {
+          bytes = await readStagingPdf(await createBucket(env.UPSTASH_BLOB_TOKEN), file);
+        } catch {
+          return reply(502, 'materials_unavailable');
+        }
+      } else {
+        const pdf = await request(env[files[file]], {
+          headers: { Authorization: 'Bearer ' + env.TAJWEED_PDF_TOKEN },
+          redirect: 'error', signal: AbortSignal.timeout(8000),
+        });
+        if (!pdf.ok || !/^application\/pdf(?:;|$)/i.test(pdf.headers.get('content-type') || '')) {
+          return reply(502, 'materials_unavailable');
+        }
+        bytes = Buffer.from(await pdf.arrayBuffer());
       }
-      const bytes = Buffer.from(await pdf.arrayBuffer());
       if (bytes.length > 4_000_000 || bytes.subarray(0, 5).toString() !== '%PDF-') {
         return reply(502, 'materials_unavailable');
       }
@@ -53,8 +68,7 @@ async function handle(req, res, env, request, local = false) {
       return res.status(200).send(bytes);
     }
 
-    if (env.TAJWEED_PDFS_APPROVED !== 'true' || !env.TAJWEED_GUIDE_URL ||
-        !env.TAJWEED_PLANNER_URL || !env.TAJWEED_PDF_TOKEN) return reply(503, 'materials_unavailable');
+    if (!materialsReady()) return reply(503, 'materials_unavailable');
     if (!/^application\/json(?:;|$)/i.test(req.headers['content-type'] || '')) return reply(415, 'invalid');
     const redis = async (...args) => {
       const response = await request(env.UPSTASH_REDIS_REST_URL, {
@@ -96,6 +110,7 @@ async function handle(req, res, env, request, local = false) {
           !Number.isSafeInteger(template) || template < 1 || !env.TAJWEED_PUBLIC_ORIGIN) {
         return reply(503, 'unavailable');
       }
+      if (staging && (list !== 45 || template !== 57)) return reply(503, 'unavailable');
       const redirectionUrl = new URL('/tajweed-challenge?confirmed=1', env.TAJWEED_PUBLIC_ORIGIN).href;
       const key = 'tajweed:doi:' + mac(email);
       const lock = randomUUID();
@@ -107,7 +122,8 @@ async function handle(req, res, env, request, local = false) {
           });
           if (!existing.ok && existing.status !== 404) throw new Error('Brevo lookup failed');
           const contact = existing.ok ? await existing.json() : {};
-          if (!contact.emailBlacklisted && !contact.listIds?.includes(list)) {
+          // Preview may create only a new test contact, even if the inbox was nominated by mistake.
+          if (!(staging && existing.ok) && !contact.emailBlacklisted && !contact.listIds?.includes(list)) {
             const confirmation = await request('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
               method: 'POST', headers, signal: AbortSignal.timeout(5000),
               body: JSON.stringify({ email, includeListIds: [list], templateId: template, redirectionUrl, contactPixelTrackingConsent: false }),

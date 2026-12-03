@@ -105,7 +105,7 @@ function mockProvider(state, pdfs) {
   };
 }
 
-function createPreview(overrides = {}, { pdfs, password } = {}) {
+function createPreview(overrides = {}, { pdfs, password, createBucket } = {}) {
   const state = { confirmations: [], contacts: new Map(), brevoFailure: false };
   const provider = mockProvider(state, pdfs);
   const expected = password && Buffer.from('Basic ' + Buffer.from('review:' + password).toString('base64'));
@@ -141,7 +141,7 @@ function createPreview(overrides = {}, { pdfs, password } = {}) {
         res.status = (status) => { res.statusCode = status; return res; };
         res.json = (body) => res.writeHead(res.statusCode, { 'Content-Type': 'application/json' }).end(JSON.stringify(body));
         res.send = (body) => res.end(body);
-        return await handle(req, res, { ...env, ...overrides }, provider, true);
+        return await handle(req, res, { ...env, ...overrides }, provider, true, createBucket);
       }
       const asset = assets.get(path);
       if (!asset) return res.writeHead(404).end();
@@ -160,7 +160,7 @@ function createPreview(overrides = {}, { pdfs, password } = {}) {
   return { server, state };
 }
 
-module.exports = { createPreview, loadReviewPdfs };
+module.exports = { createPreview, loadReviewPdfs, samplePdf };
 async function main() {
   const args = process.argv.slice(2);
   const port = Number(args.find((arg) => /^\d+$/.test(arg)) || 4173);
