@@ -1,11 +1,11 @@
 # QariAI Landing Page
 
+[**Try QariAI**](https://qariai.app) · [**Get it on Google Play**](https://play.google.com/store/apps/details?id=app.qari.ai)
+
 The marketing and content site for [QariAI](https://qariai.app) — an AI-powered Quran recitation coach that gives real-time Tajweed feedback and tracks Hifz (memorization) progress.
 
 This repository is the **static landing/content site**, not the QariAI app itself. It's what people see at qariai.app before downloading the app.
 
-🌐 **Live site:** https://qariai.app
-📱 **The app:** [Google Play](https://play.google.com/store/apps/details?id=app.qari.ai)
 📧 **Contact:** [salam@qariai.app](mailto:salam@qariai.app)
 
 ---
