@@ -513,6 +513,10 @@
       "destination": "/pronounce-ayn.html"
     },
     {
+      "source": "/watch/qalqalah-tajweed",
+      "destination": "/qalqalah-tajweed-video.html"
+    },
+    {
       "source": "/learn/qalqalah-explained",
       "destination": "/qalqalah-explained.html"
     },
