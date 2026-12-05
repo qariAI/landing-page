@@ -26,15 +26,104 @@ const roots = data.map((r) => {
   return { ...r, slug, letters: r.radicals.join(' '), compact: r.radicals.join(''), words };
 });
 const byRank = roots.slice().sort((a, b) => a.rank - b.rank);
+
+// ---- corpus facts (data/arabic-roots-corpus.json, built by scripts/build-root-corpus-stats.py) ----
+const corpus = JSON.parse(readFileSync(join(ROOT, 'data', 'arabic-roots-corpus.json'), 'utf8'));
+const SURAHS = ['Al-Fatihah','Al-Baqarah','Al Imran','An-Nisa','Al-Maidah','Al-Anam','Al-Araf','Al-Anfal','At-Tawbah','Yunus','Hud','Yusuf','Ar-Rad','Ibrahim','Al-Hijr','An-Nahl','Al-Isra','Al-Kahf','Maryam','Ta-Ha','Al-Anbiya','Al-Hajj','Al-Muminun','An-Nur','Al-Furqan','Ash-Shuara','An-Naml','Al-Qasas','Al-Ankabut','Ar-Rum','Luqman','As-Sajdah','Al-Ahzab','Saba','Fatir','Ya-Sin','As-Saffat','Sad','Az-Zumar','Ghafir','Fussilat','Ash-Shura','Az-Zukhruf','Ad-Dukhan','Al-Jathiyah','Al-Ahqaf','Muhammad','Al-Fath','Al-Hujurat','Qaf','Adh-Dhariyat','At-Tur','An-Najm','Al-Qamar','Ar-Rahman','Al-Waqiah','Al-Hadid','Al-Mujadilah','Al-Hashr','Al-Mumtahanah','As-Saff','Al-Jumuah','Al-Munafiqun','At-Taghabun','At-Talaq','At-Tahrim','Al-Mulk','Al-Qalam','Al-Haqqah','Al-Maarij','Nuh','Al-Jinn','Al-Muzzammil','Al-Muddaththir','Al-Qiyamah','Al-Insan','Al-Mursalat','An-Naba','An-Naziat','Abasa','At-Takwir','Al-Infitar','Al-Mutaffifin','Al-Inshiqaq','Al-Buruj','At-Tariq','Al-Ala','Al-Ghashiyah','Al-Fajr','Al-Balad','Ash-Shams','Al-Layl','Ad-Duha','Ash-Sharh','At-Tin','Al-Alaq','Al-Qadr','Al-Bayyinah','Az-Zalzalah','Al-Adiyat','Al-Qariah','At-Takathur','Al-Asr','Al-Humazah','Al-Fil','Quraysh','Al-Maun','Al-Kawthar','Al-Kafirun','An-Nasr','Al-Masad','Al-Ikhlas','Al-Falaq','An-Nas'];
+// Medinan surahs as classified by Tanzil (tanzil.net); all others Meccan.
+const MEDINAN = new Set([2,3,4,5,8,9,13,22,24,33,47,48,49,55,57,58,59,60,61,62,63,64,65,66,76,98,99,110]);
+const surahName = (n) => `${n}. ${SURAHS[n - 1]}`;
+const pct = (a, b) => Math.round((100 * a) / b);
+const FORM_MEANING = {
+  1: 'the basic meaning of the root',
+  2: 'usually intensive or causative: doing it a lot, or making someone do or be it',
+  3: 'doing it with or towards someone else',
+  4: 'usually causative: making something happen or bringing it about',
+  5: 'the reflexive of form II: taking it on oneself, often step by step',
+  6: 'doing it mutually, to each other',
+  7: 'something happening to the subject itself; close to a passive',
+  8: 'a reflexive form: doing it for or to oneself, or making an effort at it',
+  9: 'colours and physical traits',
+  10: 'seeking or asking for it, or considering something to be so',
+  11: 'colours and physical traits (a rare, stronger form IX)',
+};
+const FORM_WAZN = { 1: 'فَعَلَ', 2: 'فَعَّلَ', 3: 'فَاعَلَ', 4: 'أَفْعَلَ', 5: 'تَفَعَّلَ', 6: 'تَفَاعَلَ', 7: 'اِنْفَعَلَ', 8: 'اِفْتَعَلَ', 9: 'اِفْعَلَّ', 10: 'اِسْتَفْعَلَ', 11: 'اِفْعَالَّ' };
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
+// What a noun or adjective pattern does to a root (only patterns other than verb forms).
+const PATTERN_MEANING = {
+  'p:faail': 'the active participle: the one who does it',
+  'p:mafool': 'the passive participle: the one it is done to',
+  'p:mufil': 'the active participle of form IV: the one who brings it about',
+  'p:mufail': 'the active participle of form II: the one who does it intensively or causes it',
+  'p:mufal': 'the passive participle of a derived form: the one made so',
+  'p:mustafil': 'the active participle of form X',
+  'p:faeel': 'a lasting quality, or a noun of someone who has it',
+  'p:faaal': 'intensive: doing it constantly or abundantly',
+  'p:faool': 'intensive quality, or a verbal noun or broken plural',
+  'p:afal': 'comparative and superlative: more or most',
+  'p:afaal': 'a broken plural',
+  'p:tafeel': 'the verbal noun of form II',
+  'p:ifaal': 'the verbal noun of form IV',
+  'p:istifaal': 'the verbal noun of form X',
+  'p:mafal': 'a noun of place or time: where or when it happens',
+  'p:mafala': 'a noun of place or an abstract noun',
+  'p:mifaal': 'a noun of instrument: the tool for it',
+  'p:mifaala': 'a noun of instrument: the tool for it',
+  'p:fala': 'a single act or a noun of the thing',
+  'p:fiaal': 'a verbal noun, a noun, or a broken plural',
+  'p:fiaala': 'a verbal noun, often of a craft, role or state',
+  'p:faalan': 'a noun of fullness or intense state (fuʿlān / faʿlān)',
+};
+// Letter facts for reading the root aloud (makhraj and traits used in tajweed).
+const L = (name, makhraj, ...traits) => ({ name, makhraj, traits });
+const LETTERS = {
+  'أ': L('hamza', 'the deepest part of the throat', 'throat'), 'ء': L('hamza', 'the deepest part of the throat', 'throat'), 'ا': L('alif', 'the open mouth and throat (as a long vowel)'),
+  'ب': L('bāʾ', 'the two lips', 'qalqalah'), 'ت': L('tāʾ', 'the tip of the tongue against the roots of the upper front teeth', 'sun'),
+  'ث': L('thāʾ', 'the tip of the tongue at the edge of the upper front teeth', 'sun'), 'ج': L('jīm', 'the middle of the tongue against the palate', 'qalqalah'),
+  'ح': L('ḥāʾ', 'the middle of the throat', 'throat'), 'خ': L('khāʾ', 'the top of the throat', 'throat', 'heavy'),
+  'د': L('dāl', 'the tip of the tongue against the roots of the upper front teeth', 'qalqalah', 'sun'), 'ذ': L('dhāl', 'the tip of the tongue at the edge of the upper front teeth', 'sun'),
+  'ر': L('rāʾ', 'the tip of the tongue, a little behind the lām', 'ra', 'sun'), 'ز': L('zāy', 'the tip of the tongue near the lower front teeth', 'whistle', 'sun'),
+  'س': L('sīn', 'the tip of the tongue near the lower front teeth', 'whistle', 'sun'), 'ش': L('shīn', 'the middle of the tongue against the palate', 'sun'),
+  'ص': L('ṣād', 'the tip of the tongue near the lower front teeth', 'whistle', 'heavy', 'sun'), 'ض': L('ḍād', 'the side of the tongue against the upper molars', 'heavy', 'sun'),
+  'ط': L('ṭāʾ', 'the tip of the tongue against the roots of the upper front teeth', 'heavy', 'qalqalah', 'sun'), 'ظ': L('ẓāʾ', 'the tip of the tongue at the edge of the upper front teeth', 'heavy', 'sun'),
+  'ع': L('ʿayn', 'the middle of the throat', 'throat', 'ayn'), 'غ': L('ghayn', 'the top of the throat', 'throat', 'heavy'),
+  'ف': L('fāʾ', 'the lower lip against the upper front teeth'), 'ق': L('qāf', 'the back of the tongue against the soft palate', 'heavy', 'qalqalah'),
+  'ك': L('kāf', 'the back of the tongue, a little forward of the qāf'), 'ل': L('lām', 'the edge of the tongue against the gums', 'sun'),
+  'م': L('mīm', 'the two lips', 'nasal'), 'ن': L('nūn', 'the tip of the tongue against the gums', 'nasal', 'sun'),
+  'ه': L('hāʾ', 'the deepest part of the throat', 'throat'), 'و': L('wāw', 'the rounded lips'), 'ي': L('yāʾ', 'the middle of the tongue against the palate'),
+};
+const TRAIT = {
+  throat: 'a throat letter, so a nūn sākinah or tanwīn before it is read clearly (<a href="/learn/izhar-explained">iẓhār</a>)',
+  qalqalah: 'a <a href="/learn/qalqalah-explained">qalqalah letter</a>: with a sukūn it gets a slight echo',
+  heavy: 'a heavy (tafkhīm) letter, read with a full, deep mouth',
+  sun: 'a <a href="/learn/sun-and-moon-letters">sun letter</a>: after <span lang="ar" dir="rtl">ال</span> the lām is silent and this letter is doubled',
+  whistle: 'a whistling (ṣafīr) letter',
+  nasal: 'carries a <a href="/learn/ghunnah-explained">ghunnah</a> when doubled',
+  ra: 'read heavy or light depending on its vowel',
+  ayn: 'one of the hardest sounds for learners (<a href="/learn/pronounce-ayn">how to pronounce ʿayn</a>)',
+};
+// Root type from its letters: tells the learner why some forms look irregular.
+const rootType = (rad) => {
+  const [a, b, c] = rad; const weak = (x) => x === 'و' || x === 'ي'; const hz = (x) => 'أءإآ'.includes(x);
+  if (rad.length !== 3) return null;
+  if (b === c) return ['doubled (muḍāʿaf)', `the second and third letters are the same, so they often merge into one doubled letter (${a}${b}ّ)`];
+  if (weak(b)) return ['hollow (ajwaf)', `the middle letter is ${b === 'و' ? 'wāw' : 'yāʾ'}, which often turns into a long ā in the past tense (as in qāla from q-w-l), so the root can be hard to spot`];
+  if (weak(c)) return ['defective (nāqiṣ)', `the last letter is ${c === 'و' ? 'wāw' : 'yāʾ'}, which often becomes a long vowel or drops off at the end of the word`];
+  if (weak(a)) return ['assimilated (mithāl)', `the first letter is ${a === 'و' ? 'wāw' : 'yāʾ'}, which often drops in the present tense (as in yaʿidu from w-ʿ-d)`];
+  if (hz(a) || hz(b) || hz(c)) return ['hamzated (mahmūz)', 'it contains a hamza, which can sit on an alif, wāw or yāʾ, or stand alone, depending on the vowels around it'];
+  return ['sound (sālim)', 'all three letters are strong, so they stay visible in every form'];
+};
+const ids = Object.fromEntries(data.map((r) => [r.id, r]));
 const titleCase = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const quranUrl = (ref) => `https://quran.com/${ref.replace(':', '/')}`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const andList = (a) => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]);
 const clip = (s, max) => (s.length <= max ? s : s.slice(0, max - 1).replace(/[\s,;:.]+\S*$/, '') + '…');
 
 // "covering, disbelief, ingratitude" -> "covering, disbelief" ; keeps titles short enough to show in full on Google
 const shortCore = (core, room) => { const parts = core.split(/[;,]\s*/); let out = parts[0]; for (const p of parts.slice(1)) { if ((out + ', ' + p).length > room) break; out += ', ' + p; } return out; };
 
-const CSS = `*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,-apple-system,sans-serif;color:#1c1917;background:#fafaf9;line-height:1.7;-webkit-font-smoothing:antialiased}nav{padding:14px 0;border-bottom:1px solid rgba(0,0,0,.04);background:#fff;position:sticky;top:0;z-index:50}.nav-inner{max-width:800px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}.nav-brand img{width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply}.nav-cta,.btn{background:#059669;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;display:inline-block}.nav-cta:hover,.btn:hover{background:#047857}.article{max-width:800px;margin:0 auto;padding:40px 24px 80px}.crumbs{font-size:13px;color:#78716c;margin-bottom:18px}.crumbs a{color:#047857}.eyebrow{font-size:13px;font-weight:700;color:#059669;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}h1{font-size:34px;font-weight:800;line-height:1.2;margin-bottom:14px;letter-spacing:-.02em}h2{font-size:23px;font-weight:800;margin:40px 0 14px}h3{font-size:17px;font-weight:700;margin:20px 0 6px}p{margin-bottom:14px;font-size:16.5px;color:#292524}.lead{font-size:18px;color:#44403c}.root-big{font-family:Amiri,serif;font-size:64px;line-height:1.2;color:#064e3b;margin:6px 0 10px}.stats{display:flex;gap:28px;list-style:none;margin:18px 0 8px;flex-wrap:wrap}.stats strong{display:block;font-size:24px;color:#047857}.stats span{font-size:13px;color:#57534e}.tw{overflow-x:auto;border:1px solid #e7e5e4;border-radius:12px;background:#fff}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #f5f5f4;vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#78716c;background:#fafaf9}.ar{font-family:Amiri,serif;font-size:24px;direction:rtl;white-space:nowrap}.refs{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0}.refs a,.chips a{display:inline-block;padding:4px 12px;border:1px solid #d6d3d1;border-radius:999px;font-size:14px;color:#047857;text-decoration:none;background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.ex{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:12px 16px;margin-bottom:10px}.ex .ar{display:block;font-size:22px}.cta{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:14px;padding:22px;margin-top:40px}.cta p{margin-bottom:12px}a{color:#047857}.pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;font-size:15px;flex-wrap:wrap}.faq p{margin-bottom:8px}footer{max-width:800px;margin:0 auto;padding:0 24px 48px;font-size:13px;color:#78716c}footer a{color:#57534e}.az{columns:2;list-style:none;margin:0}.az li{break-inside:avoid;margin-bottom:6px;font-size:16px}#q{width:100%;padding:12px 14px;border:1px solid #d6d3d1;border-radius:10px;font-size:16px;margin:6px 0 4px;font-family:inherit}@media(max-width:600px){h1{font-size:28px}.az{columns:1}}`;
+const CSS = `.sr{position:absolute;left:-9999px}ul.plain{margin:0 0 14px 20px}ul.plain li{margin-bottom:8px;font-size:16px}*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,-apple-system,sans-serif;color:#1c1917;background:#fafaf9;line-height:1.7;-webkit-font-smoothing:antialiased}nav{padding:14px 0;border-bottom:1px solid rgba(0,0,0,.04);background:#fff;position:sticky;top:0;z-index:50}.nav-inner{max-width:800px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}.nav-brand img{width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply}.nav-cta,.btn{background:#059669;color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;display:inline-block}.nav-cta:hover,.btn:hover{background:#047857}.article{max-width:800px;margin:0 auto;padding:40px 24px 80px}.crumbs{font-size:13px;color:#78716c;margin-bottom:18px}.crumbs a{color:#047857}.eyebrow{font-size:13px;font-weight:700;color:#059669;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}h1{font-size:34px;font-weight:800;line-height:1.2;margin-bottom:14px;letter-spacing:-.02em}h2{font-size:23px;font-weight:800;margin:40px 0 14px}h3{font-size:17px;font-weight:700;margin:20px 0 6px}p{margin-bottom:14px;font-size:16.5px;color:#292524}.lead{font-size:18px;color:#44403c}.root-big{font-family:Amiri,serif;font-size:64px;line-height:1.2;color:#064e3b;margin:6px 0 10px}.stats{display:flex;gap:28px;list-style:none;margin:18px 0 8px;flex-wrap:wrap}.stats strong{display:block;font-size:24px;color:#047857}.stats span{font-size:13px;color:#57534e}.tw{overflow-x:auto;border:1px solid #e7e5e4;border-radius:12px;background:#fff}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #f5f5f4;vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#78716c;background:#fafaf9}.ar{font-family:Amiri,serif;font-size:24px;direction:rtl;white-space:nowrap}.refs{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0}.refs a,.chips a{display:inline-block;padding:4px 12px;border:1px solid #d6d3d1;border-radius:999px;font-size:14px;color:#047857;text-decoration:none;background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.ex{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:12px 16px;margin-bottom:10px}.ex .ar{display:block;font-size:22px}.cta{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:14px;padding:22px;margin-top:40px}.cta p{margin-bottom:12px}a{color:#047857}.pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;font-size:15px;flex-wrap:wrap}.faq p{margin-bottom:8px}footer{max-width:800px;margin:0 auto;padding:0 24px 48px;font-size:13px;color:#78716c}footer a{color:#57534e}.az{columns:2;list-style:none;margin:0}.az li{break-inside:avoid;margin-bottom:6px;font-size:16px}#q{width:100%;padding:12px 14px;border:1px solid #d6d3d1;border-radius:10px;font-size:16px;margin:6px 0 4px;font-family:inherit}@media(max-width:600px){h1{font-size:28px}.az{columns:1}}`;
 
 const head = ({ title, desc, path, ld }) => `<!doctype html>
 <html lang="en">
@@ -63,7 +152,7 @@ const head = ({ title, desc, path, ld }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<style>${CSS}</style>
+<link rel="stylesheet" href="/arabic-roots/roots.css?v=2">
 </head>
 <body>
 <nav><div class="nav-inner"><a href="/" class="nav-brand"><img src="/logo.png?v=20260923" alt="QariAI logo"></a><a href="/arabic-roots/app" class="nav-cta">Open the app</a></div></nav>
@@ -92,16 +181,56 @@ const rootPage = (r, i) => {
   const mk = (n) => `${r.compact} (${r.translit}) means ${r.core}. Words from this root: ${topList.slice(0, n).map((x) => `${x.translit} = ${shortCore(x.meaning, 28)}`).join('; ')}. Used ${r.quranCount} times in ${plural(ayahs, 'ayah', 'ayahs')} of the Qur’an.`;
   const desc = [3, 2, 1].map(mk).find((d) => d.length <= 158) ?? clip(mk(1), 158);
 
-  const intro = `The Arabic root <span lang="ar" dir="rtl">${esc(r.letters)}</span> (${esc(r.translit)}) is about <em>${esc(r.core)}</em>. In the Qur’an it shows up as ${topList.map((x) => `<span lang="ar" dir="rtl">${esc(x.vocalized)}</span> (${esc(x.translit)}, ${esc(x.meaning)})`).join(', ').replace(/, ([^,]*)$/, ' and $1')}. All of them keep the same three letters; the pattern around the letters changes the meaning.`;
+  const intro = `The Arabic root <span lang="ar" dir="rtl">${esc(r.letters)}</span> (${esc(r.translit)}) is about <em>${esc(r.core)}</em>. In the Qur’an it shows up as ${andList(topList.map((x) => `<span lang="ar" dir="rtl">${esc(x.vocalized)}</span> (${esc(x.translit)}, ${esc(x.meaning)})`))}. All of them keep the same three letters; the pattern around the letters changes the meaning.`;
 
+  // ---- corpus-based sections ----
+  const c = corpus[r.id];
+  const slugOf = Object.fromEntries(roots.map((x) => [x.id, x]));
+  const meccanN = c.surahCounts.filter(([s]) => !MEDINAN.has(s)).reduce((a, [, n]) => a + n, 0);
+  const mp = pct(meccanN, c.words), dp = 100 - mp;
+  const lean = mp >= 70 ? `so it is mainly a Meccan root, tied to the themes of the early revelation` : dp >= 60 ? `so it leans Medinan, where much of the Qur’an’s law and community guidance is` : `so it is spread across both periods`;
+  const spread = `<p>Words from ${esc(r.compact)} occur <strong>${c.words === 1 ? 'once' : c.words + ' times'}</strong> in ${plural(c.ayahs, 'ayah', 'ayahs')}, spread over <strong>${plural(c.surahs, 'surah', 'surahs')}</strong> of the 114. ${c.words > 1 ? `${mp}% of the occurrences are in Meccan surahs and ${dp}% in Medinan ones, ${lean}.` : `Its single occurrence is in a ${MEDINAN.has(c.surahCounts[0][0]) ? 'Medinan' : 'Meccan'} surah.`} ${c.first === c.last ? `It appears at <a href="${quranUrl(c.first)}" rel="noopener">${c.first}</a>.` : `In the order of the mushaf it first appears at <a href="${quranUrl(c.first)}" rel="noopener">${c.first}</a> and last at <a href="${quranUrl(c.last)}" rel="noopener">${c.last}</a>.`}</p>`;
+  const topS = c.bySurah.slice(0, c.surahs > 1 ? 6 : 1);
+  const surahTable = c.surahs > 1 ? `<div class="tw"><table><thead><tr><th>Surah</th><th>Period</th><th>Occurrences</th><th>Share</th></tr></thead><tbody>${topS.map(([s, n]) => `<tr><td><a href="https://quran.com/${s}" rel="noopener">${esc(surahName(s))}</a></td><td>${MEDINAN.has(s) ? 'Medinan' : 'Meccan'}</td><td>${n}</td><td>${pct(n, c.words)}%</td></tr>`).join('')}</tbody></table></div>` : '';
+
+  const KIND_ORDER = ['proper noun', 'noun', 'adjective', 'verb', 'active participle', 'passive participle', 'verbal noun', 'particle'];
+  const kinds = Object.entries(c.kinds).sort((a, b) => b[1] - a[1]);
+  const kindTxt = andList(kinds.map(([k, n]) => `${k === 'proper noun' ? 'a proper noun' : n === 1 ? 'a ' + k : k + 's'} (${n}×, ${pct(n, c.words)}%)`));
+  const verbs = c.kinds.verb ?? 0;
+  const asp = c.aspect ?? {};
+  const aspTxt = verbs === 1 ? ` The verb is ${asp.PERF ? 'in the past tense' : asp.IMPF ? 'in the present tense' : 'a command'}${c.passive ? ' and passive' : ''}.` : verbs ? ` Of the ${plural(verbs, 'verb', 'verbs')}, ${andList([['PERF', 'past tense'], ['IMPF', 'present tense'], ['IMPV', 'commands']].filter(([k]) => asp[k]).map(([k, l]) => `${asp[k]} ${asp[k] === 1 && verbs > 1 ? 'is' : verbs === 1 ? 'is' : 'are'} ${asp[k] === 1 && l === 'commands' ? 'a command' : l}`))}${c.passive ? `; ${c.passive} of them ${c.passive === 1 ? 'is' : 'are'} passive` : ''}.` : ' It is never used as a verb in the Qur’an, only as a noun or adjective.';
+  const forms = Object.entries(c.forms).map(([f, n]) => [Number(f), n]).sort((a, b) => b[1] - a[1]);
+  const formList = forms.length ? `<h3>Verb forms used</h3><ul class="plain">${forms.map(([f, n]) => `<li><strong>Form ${ROMAN[f]}</strong> <span class="ar" lang="ar" dir="rtl" style="font-size:20px">${FORM_WAZN[f]}</span> · ${plural(n, 'time', 'times')}: ${FORM_MEANING[f]}.${(() => { const ex = w.find((x) => x.pos === 'verb' && x.form === f); return ex ? ` Here: <span lang="ar" dir="rtl">${esc(ex.vocalized)}</span> (${esc(ex.translit)}), ${esc(ex.meaning)}.` : ''; })()}</li>`).join('')}</ul>` : '';
+  const usage = `<p>In the Qur’an, ${esc(r.compact)} is used as ${kindTxt}.${aspTxt} The Quranic Arabic Corpus groups these occurrences under ${plural(c.lemmas, 'dictionary word (lemma)', 'dictionary words (lemmas)')}.</p>${formList}`;
+
+  const pats = []; const seenP = new Set();
+  for (const x of w) if (x.patternId && PATTERN_MEANING[x.patternId] && !seenP.has(x.patternId)) { seenP.add(x.patternId); pats.push(x); }
+  const patterns = pats.length ? `<h2>How the patterns change the meaning</h2>
+<p>An Arabic pattern (wazn) is a template: put the root letters ${esc(r.letters)} into the slots of <span lang="ar" dir="rtl">ف ع ل</span> and the pattern adds its own meaning. The patterns this root uses:</p>
+<ul class="plain">${pats.map((x) => `<li><span class="ar" lang="ar" dir="rtl" style="font-size:20px">${esc(x.wazn)}</span> is ${PATTERN_MEANING[x.patternId]}. From ${esc(r.compact)}: <span lang="ar" dir="rtl">${esc(x.vocalized)}</span> (${esc(x.translit)}), ${esc(x.meaning)}.</li>`).join('')}</ul>` : '';
+
+  const rt = rootType(r.radicals);
+  const letters = `<h2>Reading the letters aloud</h2>
+${rt ? `<p>${esc(r.compact)} is a <strong>${rt[0]}</strong> root: ${esc(rt[1])}.</p>` : ''}
+<ul class="plain">${r.radicals.map((ch) => { const l = LETTERS[ch]; return l ? `<li><span class="ar" lang="ar" dir="rtl" style="font-size:22px">${ch}</span> <strong>${l.name}</strong> is pronounced from ${l.makhraj}${l.traits.length ? '; ' + l.traits.map((t) => TRAIT[t]).join('; ') : ''}.</li>` : ''; }).join('')}</ul>
+<p>See every letter’s point of articulation in the <a href="/academy/makharij-chart">makharij chart</a>, or the full list of <a href="/tajweed-rules">tajweed rules</a>.</p>`;
+
+  const co = (c.co ?? []).filter(([id]) => slugOf[id]);
+  const together = co.length ? `<h2>Roots that appear alongside ${esc(r.compact)}</h2>
+<p>These roots share the most ayahs with ${esc(r.compact)}, relative to how common they are. Learning them together helps you read whole verses, not single words.</p>
+<div class="chips">${co.map(([id, n]) => { const x = slugOf[id]; return `<a href="/arabic-roots/root/${x.slug}"><span lang="ar" dir="rtl">${esc(x.letters)}</span> · ${esc(shortCore(x.core, 22))} · ${plural(n, 'ayah', 'ayahs')}</a>`; }).join('')}</div>` : '';
+  const topSurah = c.bySurah[0];
   const examples = w.filter((x) => x.example?.ar && x.example?.en).slice(0, 3);
-  const sameGroup = roots.filter((x) => x.group === r.group && x.slug !== r.slug).sort((a, b) => Math.abs(a.rank - r.rank) - Math.abs(b.rank - r.rank)).slice(0, 8);
+  const coIds = new Set((corpus[r.id].co ?? []).map(([id]) => id));
+  const sameGroup = roots.filter((x) => x.group === r.group && x.slug !== r.slug && !coIds.has(x.id)).sort((a, b) => Math.abs(a.rank - r.rank) - Math.abs(b.rank - r.rank)).slice(0, 8);
   const prev = byRank[i - 1], next = byRank[i + 1];
   const rows = w.map((x) => `<tr><td class="ar" lang="ar" dir="rtl">${esc(x.vocalized)}</td><td>${esc(x.translit)}</td><td class="ar" lang="ar" dir="rtl" style="font-size:20px">${x.patternId ? esc(x.wazn ?? '') : '—'}</td><td>${esc(x.pos ?? '')}${x.form ? ` (form ${esc(x.form)})` : ''}</td><td><strong>${esc(x.meaning)}</strong></td><td>${x.quranCount > 0 ? `${x.quranCount}×${x.firstRef ? ` · <a href="${quranUrl(x.firstRef)}" rel="noopener">${esc(x.firstRef)}</a>` : ''}` : '—'}</td></tr>`).join('\n');
 
   const faq = [
     [`What does the Arabic root ${r.compact} (${r.translit}) mean?`, `It carries the core idea of ${r.core}. Words built from it, such as ${topList.map((x) => `${x.translit} (${x.meaning})`).join(', ')}, all share that idea.`],
     [`How many times does ${r.compact} appear in the Qur’an?`, `Words from the root ${r.compact} occur ${r.quranCount} times, across ${plural(ayahs, 'ayah', 'ayahs')}.`],
+    [`Which surah uses ${r.compact} the most?`, c.surahs > 1 ? `${andList(c.bySurah.filter(([, n]) => n === topSurah[1]).map(([sn]) => `Surah ${SURAHS[sn - 1]} (${sn})`))}, with ${topSurah[1]} of its ${c.words} occurrences${c.bySurah[1][1] === topSurah[1] ? ' each' : ''}. In total the root appears in ${c.surahs} of the 114 surahs, ${mp}% of the time in Meccan surahs.` : `It appears only in Surah ${SURAHS[topSurah[0] - 1]} (${topSurah[0]}), at ${c.first}.`],
+    [`What kind of root is ${r.compact}?`, `${rt ? `A ${rt[0]} root: ${rt[1]}. ` : ''}In the Qur’an it is used as ${kindTxt.replace(/<[^>]+>/g, '')}.`],
     [`How do I learn the words from ${r.compact}?`, `Learn the root first, then the patterns around it. The Arabic Roots app has flashcards, quizzes and a build-the-word game for ${r.compact} and the other ${roots.length - 1} core Quranic roots.`],
   ];
   const ld = { '@context': 'https://schema.org', '@graph': [
@@ -124,9 +253,17 @@ ${rows}
 </tbody></table></div>
 ${w.some((x) => !(x.quranCount > 0)) ? '<p style="font-size:14px;color:#57534e;margin-top:10px">A dash in the last column means the word belongs to the root’s wider family but is not used in the Qur’an in this form.</p>' : ''}
 ${examples.length ? `<h2>Examples</h2>\n${examples.map((x) => `<div class="ex"><span class="ar" lang="ar" dir="rtl">${esc(x.example.ar)}</span>${esc(x.example.en)}</div>`).join('\n')}` : ''}
-${r.firstRefs.length ? `<h2>Where it appears in the Qur’an</h2>
-<p>${esc(r.compact)} occurs in ${plural(ayahs, 'ayah', 'ayahs')}. The first ${r.firstRefs.length < ayahs ? r.firstRefs.length : 'ones'}:</p>
+<h2>Where it appears in the Qur’an</h2>
+${spread}
+${surahTable}
+${r.firstRefs.length > 1 ? `<h3>First ayahs with ${esc(r.compact)}</h3>
 <ul class="refs">${r.firstRefs.map((ref) => `<li><a href="${quranUrl(ref)}" rel="noopener">${ref}</a></li>`).join('')}</ul>` : ''}
+
+<h2>How the Qur’an uses ${esc(r.compact)}</h2>
+${usage}
+${patterns}
+${letters}
+${together}
 ${sameGroup.length ? `<h2>Related roots: ${esc(titleCase(r.group))}</h2>\n<div class="chips">${sameGroup.map((x) => `<a href="/arabic-roots/root/${x.slug}"><span lang="ar" dir="rtl">${esc(x.letters)}</span> · ${esc(shortCore(x.core, 24))}</a>`).join('')}</div>` : ''}
 
 <h2>Questions</h2>
@@ -165,6 +302,7 @@ mkdirSync(dir, { recursive: true });
 for (const f of readdirSync(dir)) if (f.endsWith('.html')) rmSync(join(dir, f));
 byRank.forEach((r, i) => writeFileSync(join(dir, `${r.slug}.html`), rootPage(r, i)));
 writeFileSync(join(ROOT, 'arabic-roots', 'roots.html'), indexPage());
+writeFileSync(join(ROOT, 'arabic-roots', 'roots.css'), CSS + '\n');
 
 // ---- keep routing in step (own entries only) ----
 const OWN = (s) => s.startsWith('/arabic-roots/root/') || s === '/arabic-roots/roots';
