@@ -105,7 +105,7 @@ const rootPage = (r, i) => {
     [`How do I learn the words from ${r.compact}?`, `Learn the root first, then the patterns around it. The Arabic Roots app has flashcards, quizzes and a build-the-word game for ${r.compact} and the other ${roots.length - 1} core Quranic roots.`],
   ];
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Article', headline: title.replace(' | QariAI', ''), description: desc, inLanguage: 'en', url: `${SITE}${path}`, dateModified: TODAY, publisher: { '@type': 'Organization', name: 'QariAI', url: SITE } },
+    { '@type': 'Article', headline: title.replace(' | QariAI', ''), description: desc, inLanguage: 'en', url: `${SITE}${path}`, mainEntityOfPage: `${SITE}${path}`, image: `${SITE}/screenshots/og-image.png`, datePublished: '2026-12-01', dateModified: TODAY, author: { '@type': 'Organization', name: 'QariAI', url: SITE }, publisher: { '@type': 'Organization', name: 'QariAI', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/logo.png` } } },
     crumbsLd(r.letters, path),
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ] };
