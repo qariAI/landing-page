@@ -65,6 +65,7 @@ complements — but does not replace — a qualified human teacher.
 - Maqamat in Quran recitation (the 7 maqamat with meanings, voice tips, how maqamat relate to tajweed, and FAQ): https://qariai.app/maqamat-quran-guide
 - Letters of Qalqalah explained (ق ط ب ج د, Qutb Jadd, the three levels, Quran examples, echo technique): https://qariai.app/learn/qalqalah-explained
 - Qalqalah video lesson (2 min: the five letters, Sughra vs Kubra, Al-Ikhlas and Al-Falaq examples, common mistakes): https://qariai.app/watch/qalqalah-tajweed
+- Ikhfa video lesson (2 min: the hidden noon, the 15 letters, 2-count ghunnah, Juz Amma examples incl. ikhfa vs izhar in Quraysh 106:4, common mistakes): https://qariai.app/watch/ikhfa-tajweed
 - Ghunnah in tajweed explained (the nasal sound on ن and م, two counts, the five rules, Quran examples): https://qariai.app/learn/ghunnah-explained
 - Madd in tajweed explained (prolongation of alif, waw and ya, the six types, counts, Quran examples): https://qariai.app/learn/madd-explained
 - Idgham in tajweed explained (merging noon sakinah and tanween before ي ر م ل و ن, with and without ghunnah, exceptions, Quran examples): https://qariai.app/learn/idgham-explained
