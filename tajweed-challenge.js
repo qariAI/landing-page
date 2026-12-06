@@ -82,13 +82,12 @@
   $('play').addEventListener('click', () => event('lead_play_click'));
   document.querySelector('.restart').href = cleanUrl(landing);
 
-  function showThanks(marketing, focus) {
+  function showThanks(focus) {
     $('signup').hidden = true;
     $('thanks').hidden = false;
-    $('course-note').hidden = !marketing;
     if (focus) $('thanks-title').focus();
   }
-  if (thankYou) showThanks(read('tajweed-signup') === 'course', false);
+  if (thankYou) showThanks(false);
   if (confirmed) {
     $('signup-title').textContent = 'Tajweed Challenge downloads';
     $('signup').querySelector('p').textContent = 'Enter your email to unlock both PDFs again.';
@@ -103,28 +102,26 @@
     button.disabled = true;
     button.textContent = 'Starting…';
     $('signup-error').textContent = '';
-    const { email, marketing, website } = Object.fromEntries(new FormData(form));
+    const { email, website } = Object.fromEntries(new FormData(form));
     try {
       const response = await fetch('/api/tajweed-challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, marketing: marketing === 'yes', website }),
+        body: JSON.stringify({ email, marketing: false, website }),
         signal: AbortSignal.timeout(20000),
       });
       if (!response.ok) {
         $('signup-error').textContent = ({
           400: 'Enter a valid email address and try again.',
-          403: 'Use the nominated test inbox to try the email course in this preview.',
-          409: 'A request is already in progress. Please try again in a moment.',
           429: 'Too many attempts. Please try again in a few minutes.',
         })[response.status] || 'We couldn’t start the challenge. Please try again shortly.';
         return;
       }
       form.reset();
       if (!read('tajweed-signup')) event('lead_signup_success');
-      write('tajweed-signup', marketing ? 'course' : 'downloads');
+      write('tajweed-signup', 'downloads');
       history.replaceState(null, '', cleanUrl(thanksPath));
-      showThanks(marketing === 'yes', true);
+      showThanks(true);
     } catch {
       $('signup-error').textContent = 'We couldn’t start the challenge. Please try again shortly.';
     } finally {

@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
-  <meta name="description" content="The free QariAI Tajweed Challenge is coming soon. Practise now with the QariAI Android app.">
+  <meta name="description" content="Build a Tajweed practice habit in seven days with two free QariAI downloads.">
   <title>7 Days to Better Tajweed | QariAI</title>
   <link rel="canonical" href="https://qariai.app/tajweed-challenge">
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="/tajweed-challenge.css">
+  <script defer src="/tajweed-challenge.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -29,14 +30,40 @@
         <li><strong>Practise with QariAI</strong><span>Try real-time Tajweed feedback in the Android app.</span></li>
       </ol>
     </section>
-    <section class="card" aria-labelledby="coming-soon">
-      <h2 id="coming-soon">The challenge is coming soon</h2>
-      <p>In the meantime, practise your recitation with QariAI on Android.</p>
-      <a class="primary" href="https://play.google.com/store/apps/details?id=app.qari.ai">Get QariAI on Google Play</a>
+    <section class="card" id="signup" aria-labelledby="signup-title">
+      <h2 id="signup-title">Get the free PDFs</h2>
+      <p>Unlock the guide and practice planner.</p>
+      <form id="challenge-form" method="post" action="/api/tajweed-challenge">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+        <div hidden><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="primary" type="submit">Start the challenge</button>
+        <p class="error" role="alert" id="signup-error"></p>
+        <p class="small">Your email unlocks the downloads. This challenge does not send email. Read our <a href="/privacy">privacy notice</a>.</p>
+      </form>
     </section>
+    <section class="card" id="thanks" aria-labelledby="thanks-title" hidden>
+      <p class="eyebrow">Your challenge starts here</p>
+      <h2 id="thanks-title" tabindex="-1">You’re ready to practise</h2>
+      <p>Download both PDFs to get started.</p>
+      <ul class="downloads">
+        <li><a href="/api/tajweed-challenge?pdf=guide" data-pdf="guide">Download Tajweed Checklist <span>PDF</span></a></li>
+        <li><a href="/api/tajweed-challenge?pdf=planner" data-pdf="planner">Download 7-Day Challenge <span>PDF</span></a></li>
+      </ul>
+      <p class="error" role="alert" id="download-error"></p>
+      <a class="primary" id="play" href="https://play.google.com/store/apps/details?id=app.qari.ai">Get QariAI on Google Play</a>
+      <a class="restart" href="/tajweed-challenge">Back to sign-up</a>
+    </section>
+    <noscript><p>Enable JavaScript to sign up and download the PDFs.</p></noscript>
   </main>
   <footer class="wrap">
     <a href="/privacy">Privacy</a>
+    <button type="button" class="settings" id="settings" aria-controls="analytics" aria-expanded="false">Analytics settings</button>
+    <section id="analytics" hidden aria-label="Analytics preferences">
+      <p class="small">Allow optional analytics to help QariAI measure visits, downloads and Google Play clicks.</p>
+      <button class="settings" id="allow" type="button">Allow analytics</button>
+      <button class="settings" id="decline" type="button">Keep analytics off</button>
+    </section>
   </footer>
 </body>
 </html>

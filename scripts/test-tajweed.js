@@ -5,7 +5,7 @@ const { mkdtemp, readFile, rm, writeFile } = require('node:fs/promises');
 const { tmpdir } = require('node:os');
 const { join } = require('node:path');
 const { createPreview, loadReviewPdfs, samplePdf } = require('./preview-tajweed');
-const { samplePaths } = require('../lib/tajweed-staging-pdfs');
+const { samplePaths, releasePaths } = require('../lib/tajweed-staging-pdfs');
 const { verifySample } = require('./check-tajweed-upstash');
 
 async function setup(t, env, options) {
@@ -33,7 +33,7 @@ test('invalid email, malformed JSON and non-boolean consent are rejected', async
   assert.equal(state.confirmations.length, 0);
 });
 
-test('PDFs require valid signup access, and marketing is optional', async (t) => {
+test('PDFs require valid signup access, and signup sends no email', async (t) => {
   const { api, signup, state } = await setup(t);
   assert.equal((await fetch(api + '?pdf=guide')).status, 403);
   assert.equal((await fetch(api + '?pdf=constructor')).status, 404);
@@ -84,18 +84,37 @@ test('Preview serves private SDK sample PDFs only after signup and rejects publi
   assert.equal((await fetch(api + '?pdf=guide', opts)).status, 502);
 });
 
-test('Production ignores Preview Blob settings and still requires production PDF approval', async (t) => {
+test('Production uses release objects only, behind the approval gate', async (t) => {
   const env = { VERCEL_ENV: 'production', TAJWEED_PDF_STORAGE: 'upstash-blob', UPSTASH_BLOB_TOKEN: 'mock-blob' };
-  const opts = { createBucket: () => assert.fail('Production must not open the staging bucket') };
+  const reads = [];
+  const opts = { createBucket: async () => ({ get: async (path) => {
+    reads.push(path);
+    const bytes = Buffer.from(samplePdf('guide'));
+    return { size: bytes.length, contentType: 'application/pdf', body: new Response(bytes).body };
+  } }) };
   const allowed = await setup(t, env, opts);
   const response = await allowed.signup('reader@example.test');
   assert.equal(response.status, 200);
   const cookie = response.headers.get('set-cookie').split(';')[0];
-  const pdf = await fetch(allowed.api + '?pdf=guide', { headers: { Cookie: cookie } });
-  assert.equal(await pdf.text(), samplePdf('guide'));
+  const optsWithCookie = { headers: { Cookie: cookie } };
+  for (const file of ['guide', 'planner']) {
+    const pdf = await fetch(allowed.api + '?pdf=' + file, optsWithCookie);
+    assert.equal(pdf.status, 200);
+  }
+  assert.deepEqual(reads, [releasePaths.guide, releasePaths.planner]);
   const closed = await setup(t, { ...env, TAJWEED_PDFS_APPROVED: 'false' }, opts);
   assert.equal((await closed.signup('reader@example.test')).status, 503);
-  assert.equal((await fetch(closed.api + '?pdf=guide', { headers: { Cookie: cookie } })).status, 503);
+  assert.equal((await fetch(closed.api + '?pdf=guide', optsWithCookie)).status, 503);
+  assert.equal(reads.length, 2);
+});
+
+test('Direct email course requests are denied and receive no access cookie', async (t) => {
+  const { signup, state } = await setup(t);
+  const response = await signup('reader@example.test', true);
+  assert.equal(response.status, 403);
+  assert.equal((await response.json()).error, 'email_course_disabled');
+  assert.equal(response.headers.get('set-cookie'), null);
+  assert.equal(state.confirmations.length, 0);
 });
 
 test('Blob privacy probe proves both signed objects work and accepts only a specific R2 authorization 400', async () => {
@@ -146,38 +165,6 @@ test('Blob privacy probe proves both signed objects work and accepts only a spec
   }
 });
 
-test('normalised concurrent duplicates request one confirmation', async (t) => {
-  const { signup, state } = await setup(t);
-  const responses = await Promise.all([signup(' Reader@Example.Test ', true), signup('reader@example.test', true)]);
-  assert.ok(responses.some((response) => response.status === 200));
-  assert.ok(responses.every((response) => [200, 409].includes(response.status)));
-  assert.equal((await signup('reader@example.test', true)).status, 200);
-  assert.deepEqual(state.confirmations, [{
-    email: 'reader@example.test', includeListIds: [17], templateId: 23,
-    redirectionUrl: 'https://mock.test/tajweed-challenge?confirmed=1', contactPixelTrackingConsent: false,
-  }]);
-});
-
-test('unsubscribed and enrolled contacts remain suppressed', async (t) => {
-  const { signup, state } = await setup(t);
-  state.contacts.set('unsubscribed@example.test', { emailBlacklisted: true });
-  state.contacts.set('enrolled@example.test', { listIds: [17] });
-  assert.equal((await signup('unsubscribed@example.test', true)).status, 200);
-  assert.equal((await signup('enrolled@example.test', true)).status, 200);
-  assert.equal(state.confirmations.length, 0);
-});
-
-test('Brevo failure returns a retryable error without unlocking PDFs', async (t) => {
-  const { signup, state } = await setup(t);
-  state.brevoFailure = true;
-  const failure = await signup('reader@example.test', true);
-  assert.equal(failure.status, 502);
-  assert.equal(failure.headers.get('set-cookie'), null);
-  state.brevoFailure = false;
-  assert.equal((await signup('reader@example.test', true)).status, 200);
-  assert.equal(state.confirmations.length, 1);
-});
-
 test('rate limit blocks repeated attempts', async (t) => {
   const { signup } = await setup(t);
   for (let index = 0; index < 10; index++) assert.equal((await signup('invalid')).status, 400);
@@ -220,41 +207,6 @@ test('protected local review serves supplied PDF bytes only after auth and signu
   for (const [file, expected] of Object.entries({ guide, planner })) {
     assert.equal(await (await fetch(api + '?pdf=' + file, { headers })).text(), expected);
   }
-});
-
-test('Vercel preview cannot request confirmation for anyone outside the test inbox', async (t) => {
-  const { signup, state } = await setup(t, {
-    VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
-    BREVO_TAJWEED_LIST_ID: '45', BREVO_TAJWEED_DOI_TEMPLATE_ID: '57',
-  });
-  assert.equal((await signup('existing@example.test', true)).status, 403);
-  assert.equal((await signup('existing@example.test', false)).status, 200);
-  assert.equal((await signup('qa@example.test', true)).status, 200);
-  assert.deepEqual(state.confirmations.map(({ email }) => email), ['qa@example.test']);
-  assert.deepEqual(state.confirmations[0].includeListIds, [45]);
-  assert.equal(state.confirmations[0].templateId, 57);
-});
-
-test('Vercel preview rejects a production list or unintended confirmation template', async (t) => {
-  for (const [list, template] of [[44, 57], [45, 58]]) {
-    const { signup, state } = await setup(t, {
-      VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
-      BREVO_TAJWEED_LIST_ID: String(list), BREVO_TAJWEED_DOI_TEMPLATE_ID: String(template),
-    });
-    assert.equal((await signup('qa@example.test', true)).status, 503);
-    assert.equal(state.confirmations.length, 0);
-  }
-});
-
-test('Vercel preview does not request DOI for a nominated inbox already on another list', async (t) => {
-  const { signup, state } = await setup(t, {
-    VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
-    BREVO_TAJWEED_LIST_ID: '45', BREVO_TAJWEED_DOI_TEMPLATE_ID: '57',
-  });
-  state.contacts.set('qa@example.test', { listIds: [44] });
-  assert.equal((await signup('qa@example.test', true)).status, 200);
-  assert.equal(state.confirmations.length, 0);
-  assert.deepEqual(state.contacts.get('qa@example.test').listIds, [44]);
 });
 
 test('Brevo templates use the confirmation or unsubscribe placeholder for their purpose', async () => {
