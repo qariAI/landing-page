@@ -66,3 +66,6 @@ footer > .settings { margin-left: 12px; }
   .steps { grid-column: 1; grid-row: 4; align-self: start; }
   .desktop { display: initial; }
 }
+
+.language-options { margin: 0 0 1rem; }
+.language-options select { display: block; max-width: 100%; margin-top: .25rem; padding: .4rem; font: inherit; }

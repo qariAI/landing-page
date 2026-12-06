@@ -33,6 +33,23 @@
     <section class="card" id="signup" aria-labelledby="signup-title">
       <h2 id="signup-title">Get the free PDFs</h2>
       <p>Unlock the guide and practice planner.</p>
+      <div class="language-options">
+        <label for="pdf-language">PDF language</label>
+        <select id="pdf-language">
+          <optgroup label="Available"><option value="en" selected>English</option></optgroup>
+          <optgroup label="Planned translations">
+            <option value="ar" lang="ar" dir="rtl">العربية</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="ur" lang="ur" dir="rtl">اردو</option>
+            <option value="ms" lang="ms">Bahasa Melayu</option>
+          </optgroup>
+        </select>
+        <div id="language-request-area" hidden>
+          <p class="small">English is available now. Requests for translations use optional analytics and include only the language choice and campaign attribution.</p>
+          <button type="button" id="request-language" class="settings">Request this translation</button>
+          <p id="language-status" class="small" role="status"></p>
+        </div>
+      </div>
       <form id="challenge-form" method="post" action="/api/tajweed-challenge">
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>

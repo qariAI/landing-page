@@ -76,6 +76,28 @@
   $('decline').addEventListener('click', () => setAnalytics(false));
   if (read('tajweed-analytics') === null) toggleSettings(true);
 
+  const language = $('pdf-language');
+  const requestedLanguages = new Set();
+  const plannedLanguages = new Set(['ar', 'fr', 'ur', 'ms']);
+  language.addEventListener('change', () => {
+    $('language-request-area').hidden = !plannedLanguages.has(language.value);
+    $('language-status').textContent = '';
+  });
+  $('request-language').addEventListener('click', () => {
+    const code = language.value;
+    if (!plannedLanguages.has(code)) return;
+    if (!analyticsConsent) {
+      $('language-status').textContent = 'Allow optional analytics to record your request.';
+      toggleSettings(true);
+      return;
+    }
+    if (!requestedLanguages.has(code)) {
+      event('lead_pdf_language_request', { language_code: code });
+      requestedLanguages.add(code);
+    }
+    $('language-status').textContent = 'Thanks. Your language preference was recorded.';
+  });
+
   const play = new URL($('play').href);
   if (attribution.size) play.searchParams.set('referrer', attribution.toString());
   $('play').href = play.href;

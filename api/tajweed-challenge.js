@@ -47,7 +47,7 @@ async function handle(req, res, env, request, local = false, createBucket = open
       let bytes;
       if (useBlob) {
         try {
-          bytes = await readStagingPdf(await createBucket(env.UPSTASH_BLOB_TOKEN), file, env.VERCEL_ENV === 'production' ? releasePaths : undefined);
+          bytes = await readStagingPdf(await createBucket(env.UPSTASH_BLOB_TOKEN), file, releasePaths);
         } catch {
           return reply(502, 'materials_unavailable');
         }

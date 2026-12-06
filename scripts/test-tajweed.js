@@ -50,7 +50,7 @@ test('PDFs require valid signup access, and signup sends no email', async (t) =>
   assert.equal(state.confirmations.length, 0);
 });
 
-test('Preview serves private SDK sample PDFs only after signup and rejects public blobs', async (t) => {
+test('Preview serves private SDK release PDFs only after signup and rejects public blobs', async (t) => {
   let downloads = 0;
   let publicUrl;
   const { api, signup } = await setup(t, {
@@ -61,7 +61,7 @@ test('Preview serves private SDK sample PDFs only after signup and rejects publi
       assert.equal(token, 'mock-blob');
       return { get: async (path) => {
         downloads++;
-        const file = Object.keys(samplePaths).find((key) => samplePaths[key] === path);
+        const file = Object.keys(releasePaths).find((key) => releasePaths[key] === path);
         assert.ok(file);
         const bytes = Buffer.from(samplePdf(file));
         return { size: bytes.length, contentType: 'application/pdf', body: new Response(bytes).body, url: publicUrl };
