@@ -9,6 +9,9 @@
   <title>7 Days to Better Tajweed | QariAI</title>
   <link rel="canonical" href="https://qariai.app/tajweed-challenge">
   <link rel="icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Spectral:wght@600;700&amp;display=swap">
   <link rel="stylesheet" href="/tajweed-challenge.css">
   <script defer src="/tajweed-challenge.js"></script>
 </head>
@@ -16,14 +19,25 @@
   <header class="masthead">
     <div class="wrap">
       <a class="brand" href="/" aria-label="QariAI home"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40">QariAI</a>
-      <a href="/academy">Academy</a>
+      <a class="academy" href="/academy">Academy <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main class="wrap layout">
     <section class="intro" aria-labelledby="headline">
       <p class="eyebrow">Free Tajweed challenge</p>
-      <h1 id="headline">7 Days to<br class="desktop"> Better Tajweed</h1>
-      <p class="lede">Build a daily Quran recitation habit with seven days of focused Tajweed practice.</p>
+      <h1 id="headline">7 Days to Better Tajweed</h1>
+      <p class="lede">Build a stronger Al-Fātiḥah recitation habit in five minutes a day. Download two free teacher-approved PDFs and practise with QariAI.</p>
+      <!-- Lesson colours identify whole examples. This new visual treatment needs teacher approval before release. -->
+      <figure class="verse-strip">
+        <figcaption>Practise with Al-Fātiḥah</figcaption>
+        <ul>
+          <li class="rule-doubling"><bdi lang="ar" dir="rtl">إِيَّاكَ</bdi><span>Doubled yāʾ</span></li>
+          <li class="rule-heavy"><bdi lang="ar" dir="rtl">الصِّرَاطَ</bdi><span>Heavy ṣād</span></li>
+          <li class="rule-throat"><bdi lang="ar" dir="rtl">الْحَمْدُ</bdi><span>Middle-throat ḥāʾ</span></li>
+          <li class="rule-madd"><bdi lang="ar" dir="rtl">مَالِكِ</bdi><span>Two-count madd</span></li>
+          <li class="rule-madd"><bdi lang="ar" dir="rtl">الضَّالِّينَ</bdi><span>Six-count madd</span></li>
+        </ul>
+      </figure>
       <ol class="steps">
         <li><strong>Start with the guide</strong><span>Keep a printable reference close as you practise.</span></li>
         <li><strong>Make a seven-day plan</strong><span>Use the practice planner to set aside time and track your progress.</span></li>
@@ -71,9 +85,23 @@
       <a class="primary" id="play" href="https://play.google.com/store/apps/details?id=app.qari.ai">Get QariAI on Google Play</a>
       <a class="restart" href="/tajweed-challenge">Back to sign-up</a>
     </section>
+    <aside class="studio" aria-labelledby="studio-title">
+      <div>
+        <span class="chapter">Coming Soon</span>
+        <h2 id="studio-title">QariAI Voice Studio</h2>
+        <p><strong>Guided Practice</strong> · Practise Al-Fātiḥah with a reference recording.</p>
+        <p><strong>Discover Your Qari</strong> · Explore which reference recording your take follows most closely.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="art-inner">
+          <span class="spark one"></span><span class="spark two"></span><span class="spark three"></span>
+          <div class="headphones"></div><span class="sound"><b></b><b></b><b></b><b></b></span>
+        </div>
+      </div>
+    </aside>
     <noscript><p>Enable JavaScript to sign up and download the PDFs.</p></noscript>
   </main>
-  <footer class="wrap">
+  <footer class="footer"><div class="wrap footer-links">
     <a href="/privacy">Privacy</a>
     <button type="button" class="settings" id="settings" aria-controls="analytics" aria-expanded="false">Analytics settings</button>
     <section id="analytics" hidden aria-label="Analytics preferences">
@@ -81,6 +109,6 @@
       <button class="settings" id="allow" type="button">Allow analytics</button>
       <button class="settings" id="decline" type="button">Keep analytics off</button>
     </section>
-  </footer>
+  </div></footer>
 </body>
 </html>
