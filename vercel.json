@@ -517,6 +517,50 @@
       "destination": "/qalqalah-tajweed-video.html"
     },
     {
+      "source": "/ar/watch/al-qalqala",
+      "destination": "/ar/watch-al-qalqala.html"
+    },
+    {
+      "source": "/fr/watch/qalqalah-tajwid",
+      "destination": "/fr/watch-qalqalah-tajwid.html"
+    },
+    {
+      "source": "/ms/watch/qalqalah-tajwid",
+      "destination": "/ms/watch-qalqalah-tajwid.html"
+    },
+    {
+      "source": "/tr/watch/kalkale-tecvid",
+      "destination": "/tr/watch-kalkale-tecvid.html"
+    },
+    {
+      "source": "/ur/watch/qalqalah-tajweed",
+      "destination": "/ur/watch-qalqalah-tajweed.html"
+    },
+    {
+      "source": "/watch/ikhfa-tajweed",
+      "destination": "/ikhfa-tajweed-video.html"
+    },
+    {
+      "source": "/ar/watch/al-ikhfa",
+      "destination": "/ar/watch-al-ikhfa.html"
+    },
+    {
+      "source": "/fr/watch/ikhfa-tajwid",
+      "destination": "/fr/watch-ikhfa-tajwid.html"
+    },
+    {
+      "source": "/ms/watch/ikhfa-tajwid",
+      "destination": "/ms/watch-ikhfa-tajwid.html"
+    },
+    {
+      "source": "/tr/watch/ihfa-tecvid",
+      "destination": "/tr/watch-ihfa-tecvid.html"
+    },
+    {
+      "source": "/ur/watch/ikhfa-tajweed",
+      "destination": "/ur/watch-ikhfa-tajweed.html"
+    },
+    {
       "source": "/learn/qalqalah-explained",
       "destination": "/qalqalah-explained.html"
     },
