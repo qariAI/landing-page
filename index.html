@@ -911,6 +911,121 @@ html .qariai-page>section#top#top.lx::before,html .qariai-page>section#whats-new
 html .qariai-page>section#how#how.lx{background:var(--lx-em9)!important}
 html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(prefers-reduced-motion:reduce){.lx *{animation:none!important;transition:none!important}}
+/* ── Demo v2: mirrors real app screens ── */
+.lx-rc{position:relative;border-radius:22px;padding:14px 14px 12px;text-align:center;color:#ECFDF5;background:radial-gradient(120% 80% at 50% 0%,#1A7F5A 0%,#0B5A40 45%,#06402E 100%);overflow:hidden}
+.lx-rc__mode{display:inline-flex;padding:3px;border-radius:999px;background:rgba(0,0,0,.22);font:700 12px var(--lx-sans)}
+.lx-rc__mode span{padding:6px 14px;border-radius:999px;color:rgba(236,253,245,.85)}
+.lx-rc__mode .on{background:#fff;color:var(--lx-em9)}
+.lx-mic{display:grid;place-items:center;margin:12px auto 4px;width:84px;height:84px;border-radius:50%;border:0;cursor:pointer;color:#fff;background:radial-gradient(circle,#17A673 0%,#0E7A55 70%);box-shadow:0 0 0 8px rgba(255,255,255,.08),0 0 0 16px rgba(255,255,255,.05),inset 0 0 0 2px rgba(255,255,255,.35);transition:transform .15s}
+.lx-mic:active{transform:scale(.95)}
+.lx-mic[aria-pressed="true"]{background:radial-gradient(circle,#F59E0B 0%,#D97706 75%);animation:lxPulse 1.4s infinite}
+@keyframes lxPulse{50%{box-shadow:0 0 0 12px rgba(245,158,11,.18),0 0 0 22px rgba(245,158,11,.08),inset 0 0 0 2px rgba(255,255,255,.35)}}
+.lx-mic:focus-visible,.lx-w:focus-visible,.lx-key:focus-visible,.lx-rootsel:focus-visible,.lx-quiz button:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:3px}
+.lx-rc .lx-wave{height:36px;margin:0}
+.lx-rc .lx-wave span{background:rgba(236,253,245,.3)}
+.lx-rc .lx-wave.is-live span{background:#6EE7B7}
+.lx-rc .lx-wave.is-rec span{background:#FCD34D}
+.lx-rc__ref{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);font:700 12.5px var(--lx-sans)}
+.lx-rc__ayah{font-size:clamp(1.25rem,5.6vw,1.5rem);line-height:1.9;margin:8px 0 2px}
+.lx-rc__hint{margin:0;font-size:13px;color:rgba(236,253,245,.85);min-height:18px}
+.lx-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-row2 .lx-btn{padding:0 10px;font-size:13.5px;border-radius:14px;min-height:48px}
+.lx-row2 .is-hl{background:var(--lx-gold4);color:var(--lx-navy);box-shadow:none}
+.lx-res__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.lx-res__head b{font:800 15px var(--lx-sans);color:var(--lx-em9)}
+.lx-res__head span{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(245,158,11,.18);color:#92400E}
+.lx-words{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:6px}
+.lx-w{position:relative;min-height:48px;min-width:48px;padding:4px 12px 4px 22px;border-radius:14px;border:1.5px solid transparent;font:400 1.35rem/1.6 var(--lx-ar);cursor:pointer;color:var(--lx-em9);transition:transform .15s}
+.lx-w i{position:absolute;left:7px;top:50%;transform:translateY(-50%);font:700 12px var(--lx-sans);font-style:normal;opacity:.75}
+.lx-w[aria-pressed="true"]{border-color:currentColor;transform:translateY(-2px)}
+.lx-w.is-in{animation:lxPop .35s both}
+.lx-k-ok{background:#D1FAE5;color:#065F46}
+.lx-k-makh{background:#FEE2E2;color:#B91C1C}
+.lx-k-madd{background:#DBEAFE;color:#1D4ED8}
+.lx-k-sifa{background:#EDE9FE;color:#6D28D9}
+.lx-k-mem{background:#FEF3C7;color:#92400E}
+.lx-k-oth{background:#FFEDD5;color:#C2410C}
+.lx-legend{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px 12px;margin:12px 0 10px;padding:0;list-style:none;font-size:11.5px;color:var(--lx-muted)}
+.lx-legend li{display:flex;align-items:center;gap:5px}
+.lx-legend i{width:16px;height:16px;border-radius:5px;display:grid;place-items:center;font:700 10px var(--lx-sans);font-style:normal}
+.lx-legend [data-k=ok] i{background:#D1FAE5;color:#065F46}.lx-legend [data-k=makh] i{background:#FEE2E2;color:#B91C1C}.lx-legend [data-k=madd] i{background:#DBEAFE;color:#1D4ED8}
+.lx-legend [data-k=sifa] i{background:#EDE9FE;color:#6D28D9}.lx-legend [data-k=mem] i{background:#FEF3C7;color:#92400E}.lx-legend [data-k=oth] i{background:#FFEDD5;color:#C2410C}
+.lx-tip small{display:block;font:700 10.5px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted)}
+.lx-tip__ic.lx-k-ok,.lx-tip__ic.lx-k-makh,.lx-tip__ic.lx-k-madd,.lx-tip__ic.lx-k-sifa{font:700 15px var(--lx-sans)}
+.lx-diff{margin-top:12px;padding:10px;border-radius:16px;background:var(--lx-cream2)}
+.lx-diff>span{display:block;font:600 12.5px var(--lx-sans);color:var(--lx-muted);margin-bottom:8px}
+.lx-diff>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-diff .lx-btn{font-size:13px;padding:0 8px;border-radius:14px}
+.lx-btn--ref{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px #6EE7B7}
+.lx-btn[disabled]{opacity:.45;cursor:default}
+/* Idris */
+.lx-idris{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 2px 10px;border-bottom:1px solid var(--lx-line)}
+.lx-idris__id{display:flex;align-items:center;gap:10px;min-width:0}
+.lx-idris__id b{display:block;font:800 15px var(--lx-sans)}
+.lx-idris__id b span{font-family:var(--lx-ar);font-weight:700;color:var(--lx-em9);margin-left:4px}
+.lx-idris__id small{display:block;font-size:11.5px;color:var(--lx-muted);line-height:1.3}
+.lx-gem{flex:none;width:34px;height:34px;display:grid;place-items:center;transform:rotate(45deg);border-radius:8px;background:linear-gradient(135deg,#FCD34D,#F59E0B);box-shadow:0 2px 0 #D97706}
+.lx-gem i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--lx-em7)}
+.lx-rootsel{flex:none;min-height:48px;padding:0 14px;border-radius:999px;border:1.5px solid #A7D7C5;background:#ECFDF5;color:var(--lx-em9);font:700 1.05rem var(--lx-ar);cursor:pointer}
+.lx-chat{max-height:300px;min-height:150px}
+.lx-msg--bot{line-height:1.6}
+.lx-msg--sys{font-size:12.5px;background:var(--lx-cream2);box-shadow:none}
+.lx-msg--me .lx-ar,.lx-msg--me span[lang=ar]{font-family:var(--lx-ar)}
+.lx-pat{color:#1D4ED8}
+.lx-quiz{display:flex;gap:6px;margin-top:8px;direction:rtl}
+.lx-quiz button{flex:1;min-height:48px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font-size:1.15rem;cursor:pointer;color:var(--lx-navy)}
+.lx-quiz .ok{background:#D1FAE5;border-color:#34D399;color:#065F46}
+.lx-quiz .no{background:#FEE2E2;border-color:#F87171;color:#B91C1C}
+.lx-qchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.lx-qchips .lx-chip{min-height:48px;border-radius:999px;background:#E8F5EF;border:1.5px solid #B7E0CF;padding:0 14px;font-size:12.5px;gap:6px}
+.lx-qchips .lx-chip span{font:700 1rem var(--lx-ar)}
+.lx-ask{display:flex;gap:8px;align-items:center}
+.lx-ask input{flex:1;min-width:0;height:48px;border-radius:999px;border:1.5px solid #B7E0CF;background:#fff;padding:0 16px;font:500 14px var(--lx-sans);color:var(--lx-navy)}
+.lx-ask input:focus{outline:2px solid var(--lx-em7);outline-offset:1px}
+.lx-send{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#7FBFA6;color:#fff;display:grid;place-items:center;cursor:pointer}
+.lx-send:hover{background:var(--lx-em7)}
+/* Build the word (Tarakeeb) */
+.lx-rotd__lbl{font:600 11px var(--lx-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:10px}
+.lx-rotd__lbl span{font-family:var(--lx-ar);letter-spacing:0;text-transform:none}
+.lx-rotd__row{display:flex;align-items:center;gap:12px}
+.lx-rotd__row>div:nth-child(2){flex:1;min-width:0}
+.lx-rotd__row strong{display:block;font:800 1.3rem/1.1 var(--lx-sans)}
+.lx-rotd__row small{font-size:12px;color:var(--lx-muted)}
+.lx-ptile{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;padding:8px 14px;min-width:84px}
+.lx-ptile b{font:700 1.7rem/1.2 var(--lx-ar)}
+.lx-ptile small{font:700 10px var(--lx-sans);letter-spacing:.08em;margin-top:2px}
+.lx-ptile--root{background:#FED7AA;color:#7C2D12;box-shadow:0 4px 0 #F0A55B}
+.lx-ptile--pat{background:#BFDBFE;color:#1E3A8A;box-shadow:0 4px 0 #8DB8F0}
+.lx-ptile--q{background:#F1F5F9;color:var(--lx-muted);box-shadow:0 4px 0 #CBD5E1;border:2px dashed #CBD5E1}
+.lx-ptile--q.ok{background:#D1FAE5;color:#065F46;box-shadow:0 4px 0 #6EE7B7;border-style:solid;border-color:transparent}
+.lx-ptile.sm{min-width:0;flex:1;padding:6px 4px;border-radius:14px}
+.lx-ptile.sm b{font-size:1.3rem}
+.lx-ptile.sm small{font-size:8.5px;text-align:center;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.lx-eq{display:flex;align-items:center;gap:5px}
+.lx-eq>span{font:700 16px var(--lx-sans);color:var(--lx-muted)}
+.lx-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.lx-key{min-height:56px;border:0;border-radius:14px;font-size:1.35rem;font-weight:700;cursor:pointer;color:var(--lx-navy);transition:transform .12s}
+.lx-key:active{transform:translateY(2px)}
+.lx-key.p1{background:#E9D5FF;box-shadow:0 4px 0 #C4A5EE}.lx-key.p2{background:#FED7AA;box-shadow:0 4px 0 #F0A55B}.lx-key.p3{background:#BFDBFE;box-shadow:0 4px 0 #8DB8F0}
+.lx-key.p4{background:#FDE68A;box-shadow:0 4px 0 #E8C55A}.lx-key.p5{background:#BBF7D0;box-shadow:0 4px 0 #7FDCA3}.lx-key.p6{background:#A7F3D0;box-shadow:0 4px 0 #6BD3AA}
+.lx-key.ok{background:var(--lx-em9);color:#fff;box-shadow:0 4px 0 #022C22}
+.lx-key.no{animation:lxShake .35s;box-shadow:0 0 0 2px var(--lx-coral)}
+.lx-key[disabled]{cursor:default}
+.lx-prog{display:flex;gap:5px;justify-content:center;margin-top:12px}
+.lx-prog i{width:22px;height:6px;border-radius:3px;background:#E2E8F0}
+.lx-prog .done{background:var(--lx-em7)}.lx-prog .now{background:var(--lx-gold4)}
+/* Games bento chips in each game's real look */
+.lx-games i.g-crypto{background:#0F2A5C;color:#FCD34D;box-shadow:inset 0 0 0 1px #FCD34D}
+.lx-games i.g-connect{background:var(--lx-em9);color:#fff}
+.lx-games i.g-quest{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lx-games i.g-wasl{background:#FED7AA;color:#7C2D12}
+.lx-games i.g-harf{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-line)}
+.lx-games i.g-taj{background:#DBEAFE;color:#1D4ED8}
+.lx-hud{display:flex;align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:16px;background:rgba(255,255,255,.08)}
+.lx-hud img{width:40px;height:40px;border-radius:50%;background:#fff}
+.lx-hud span{font-size:13px;color:#ECFDF5;line-height:1.35}
+.lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.6)}
+.lx-rootmeta{font-size:12.5px;color:var(--lx-muted);margin-top:-4px}
 .lx [hidden]{display:none!important}
 .lx-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:0;background:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .lx-nav .qbrand{min-height:48px;min-width:48px}
@@ -973,7 +1088,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-hero__copy">
           <span class="lx-eyebrow">AI Quran recitation coach</span>
           <h1 id="hero-title" class="lx-h1">Recite the Qur’an with confidence, <em>letter by letter.</em></h1>
-          <p class="lx-lede">QariAI listens as you recite and pinpoints the exact letter and vowel to fix, with Makharij tips, Tajweed lessons, Hifz practice and calm daily word games. Try it right here, no sign-up.</p>
+          <p class="lx-lede">QariAI listens as you recite and pinpoints the exact letter and vowel to fix, with Makharij tips, Tajweed lessons, Hifz practice, Idris your Arabic roots guide, and calm daily word games. Try it right here, no sign-up.</p>
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -996,65 +1111,95 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Try it live</span><span>Interactive preview</span></div>
             <div class="lx-tabs" role="tablist" aria-label="Demo">
               <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>Coach</button>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>Recite</button>
               <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Ask</button>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Ask Idris</button>
               <button class="lx-tab" role="tab" id="lx-t3" aria-controls="lx-p3" aria-selected="false" tabindex="-1">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Roots game</button>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Build a word</button>
             </div>
 
-            <!-- Tab 1: pronunciation coach -->
+            <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
             <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
-              <div class="lx-card">
-                <div class="lx-phrase lx-ar" lang="ar">ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
-                <div class="lx-translit"><b>Ihdinaṣ-ṣirāṭal-mustaqīm</b> · “Guide us to the straight path” (1:6)</div>
+              <div class="lx-rc">
+                <div class="lx-rc__mode" aria-hidden="true"><span class="on">Tajweed</span><span>Hifz</span></div>
+                <button type="button" class="lx-mic" id="lx-rec" aria-pressed="false" aria-label="Record yourself reciting">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>
+                </button>
                 <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
-                <div class="lx-actions">
-                  <button type="button" class="lx-btn lx-btn--ghost" id="lx-listen" aria-pressed="false">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg><span>Listen</span></button>
-                  <button type="button" class="lx-btn lx-btn--primary" id="lx-rec" aria-pressed="false">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg><span>Test yourself</span></button>
-                </div>
-                <p class="lx-status" id="lx-status" role="status" aria-live="polite">Listen first, then recite it yourself.</p>
-                <button type="button" class="lx-link" id="lx-sim">No mic? See a sample analysis</button>
+                <div class="lx-rc__ref">Recitation of Al-Fātiḥah 1:5–6</div>
+                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
+                <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">Tap the mic and recite these two verses</p>
               </div>
-              <div class="lx-card" id="lx-fb" hidden>
-                <div class="lx-legend" aria-hidden="true"><span><i style="background:#10B981"></i>Accurate</span><span><i style="background:#F59E0B"></i>Slight shift</span><span><i style="background:#E5484D"></i>Mispronounced</span></div>
-                <div class="lx-phones" id="lx-phones" style="margin:12px 0" aria-label="Letter by letter feedback, tap a letter for its tip"></div>
+              <div class="lx-row2">
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-listen" aria-pressed="false">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 010 7"/></svg><span>Listen first</span></button>
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-sim">See a sample result</button>
+              </div>
+              <div class="lx-card lx-res" id="lx-fb" hidden>
+                <div class="lx-res__head"><b>Analysis result</b><span>Example</span></div>
+                <div class="lx-words" id="lx-phones" lang="ar" aria-label="Word by word result. Tap a word for its tip."></div>
+                <ul class="lx-legend" aria-label="Legend">
+                  <li data-k="ok"><i>✓</i>Correct</li><li data-k="makh"><i>✗</i>Articulation</li><li data-k="madd"><i>↔</i>Madd length</li>
+                  <li data-k="sifa"><i>♪</i>Letter quality</li><li data-k="mem"><i>?</i>Word memory</li><li data-k="oth"><i>!</i>Other</li>
+                </ul>
                 <div class="lx-tip" id="lx-tip" aria-live="polite"></div>
-              </div>
-              <p class="lx-note" id="lx-p1note">Your voice stays on your device in this preview. It shows example feedback; <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">the app</a> analyses your real recitation.</p>
-            </div>
-
-            <!-- Tab 2: ask the coach -->
-            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
-              <div class="lx-chat" id="lx-chat" aria-live="polite">
-                <div class="lx-msg lx-msg--bot">As-salāmu ʿalaykum! Ask me about letters, roots or Tajweed. Pick a question below.</div>
-              </div>
-              <div class="lx-chips" id="lx-chips">
-                <button type="button" class="lx-chip" data-q="root">🌱 Break down the root ك-ت-ب</button>
-                <button type="button" class="lx-chip" data-q="ha">🔤 Difference between ح and ه?</button>
-                <button type="button" class="lx-chip" data-q="qalq">✨ What is Qalqalah?</button>
-              </div>
-              <p class="lx-note">Sample answers written by the QariAI team.</p>
-            </div>
-
-            <!-- Tab 3: roots match game -->
-            <div class="lx-panel" role="tabpanel" id="lx-p3" aria-labelledby="lx-t3" hidden>
-              <div class="lx-card lx-game__head">
-                <div>
-                  <div style="font:700 13px var(--lx-sans);margin-bottom:6px">Match each word to its meaning</div>
-                  <div class="lx-root" lang="ar" aria-label="Root ʿayn lām mīm"><span>ع</span><span>ل</span><span>م</span></div>
+                <div class="lx-diff">
+                  <span>Listen to the difference</span>
+                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Reference</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ Your recitation</button></div>
                 </div>
-                <div class="lx-timer" aria-label="Time left"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="none" stroke="#E2E8F0" stroke-width="5"/><circle id="lx-ring" cx="26" cy="26" r="22" fill="none" stroke="#047857" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="0"/></svg><b id="lx-time">15</b></div>
               </div>
-              <div class="lx-cols" id="lx-board">
-                <div id="lx-words"></div>
-                <div id="lx-means"></div>
+              <p class="lx-note">Your voice stays on this device: the preview plays it back but doesn’t score it. Results shown are an example; <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">the app</a> analyses your real recitation.</p>
+            </div>
+
+            <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
+              <div class="lx-idris">
+                <div class="lx-idris__id">
+                  <span class="lx-gem" aria-hidden="true"><i></i></span>
+                  <div><b>Idris <span lang="ar">إدريس</span></b><small>Arabic &amp; roots guide</small></div>
+                </div>
+                <button type="button" class="lx-rootsel" id="lx-rootsel" aria-label="Change root"><span lang="ar" id="lx-rootsel-t">ك ت ب</span> ▾</button>
+              </div>
+              <div class="lx-chat" id="lx-chat" aria-live="polite">
+                <div class="lx-msg lx-msg--bot">Ahlan! I’m Idris. Pick a root, then tap a chip: I’ll show its patterns, how often it appears in the Qur’an, or quiz you.</div>
+              </div>
+              <div class="lx-qchips" id="lx-chips">
+                <button type="button" class="lx-chip" data-q="quiz"><span lang="ar">اختبرني</span> Quiz me</button>
+                <button type="button" class="lx-chip" data-q="pat"><span lang="ar">الأوزان</span> Patterns</button>
+                <button type="button" class="lx-chip" data-q="quran"><span lang="ar">أمثلة قرآنية</span> In the Qur’an</button>
+              </div>
+              <form class="lx-ask" id="lx-ask" autocomplete="off">
+                <label class="lx-sr" for="lx-askin">Ask Idris</label>
+                <input id="lx-askin" type="text" maxlength="80" placeholder="Ask Idris about roots or patterns…">
+                <button type="submit" class="lx-send" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+              </form>
+              <p class="lx-note">Preview with answers from the QariAI roots catalogue. The full Idris chat is in the app.</p>
+            </div>
+
+            <!-- Tab 3: Build the word (mirrors Tarakeeb: root + pattern = word) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p3" aria-labelledby="lx-t3" hidden>
+              <div class="lx-card lx-rotd">
+                <div class="lx-rotd__lbl">Root of the day · <span lang="ar">جذر اليوم</span></div>
+                <div class="lx-rotd__row">
+                  <div class="lx-ptile lx-ptile--root"><b lang="ar">ع ل م</b><small>ROOT</small></div>
+                  <div><strong>knowledge</strong><small>Qur’an · 854× · 7 words</small></div>
+                  <div class="lx-timer" aria-label="Time left"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="none" stroke="#E2E8F0" stroke-width="5"/><circle id="lx-ring" cx="26" cy="26" r="22" fill="none" stroke="#047857" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="0"/></svg><b id="lx-time">15</b></div>
+                </div>
+              </div>
+              <div class="lx-card lx-build" id="lx-board">
+                <div class="lx-eq">
+                  <div class="lx-ptile lx-ptile--root sm"><b lang="ar">علم</b><small>ROOT</small></div>
+                  <span>+</span>
+                  <div class="lx-ptile lx-ptile--pat sm"><b lang="ar" id="lx-pat">فَعِيل</b><small id="lx-patn">PATTERN</small></div>
+                  <span>=</span>
+                  <div class="lx-ptile lx-ptile--q sm" id="lx-ans"><b>?</b><small id="lx-gl">&nbsp;</small></div>
+                </div>
+                <div class="lx-opts" id="lx-words"></div>
+                <div class="lx-prog" id="lx-means" aria-hidden="true"></div>
               </div>
               <div class="lx-card lx-result" id="lx-result" hidden></div>
-              <button type="button" class="lx-btn lx-btn--primary" id="lx-start" style="width:100%">Start 15-second round</button>
-              <p class="lx-note">One root, a whole family of words. Explore <a href="/arabic-roots">139 Quranic roots</a>.</p>
+              <button type="button" class="lx-btn lx-btn--primary" id="lx-start" style="width:100%">Start a 15-second round</button>
+              <p class="lx-note">Root + pattern = word, the way <a href="/arabic-roots">Arabic roots</a> work.</p>
             </div>
           </div>
         </div>
@@ -1102,14 +1247,15 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <article class="lx-b lx-b--wide">
           <span class="lx-tag">New</span>
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg></div>
-          <h3>Arabic Roots explorer</h3>
-          <p>Most Qur’anic words grow from a three-letter root. Learn one root and recognise a whole family of words.</p>
+          <h3>Tarakeeb: Arabic roots &amp; patterns</h3>
+          <p>Most Qur’anic words grow from a three-letter root. Learn the root, add a pattern, and a whole family of words opens up. With <b>Idris</b>, your Arabic &amp; roots guide.</p>
           <div class="lx-rootpick" role="group" aria-label="Pick a root">
             <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
             <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
             <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
             <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
           </div>
+          <p class="lx-rootmeta" id="lx-rootmeta"></p>
           <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
           <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Open this root →</a>
         </article>
@@ -1117,14 +1263,14 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <article class="lx-b lx-b--wide">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
           <h3>Six calm Qur’an games</h3>
-          <p>A few minutes a day of purposeful practice: letters, vocabulary, verses and Tajweed.</p>
+          <p>A few minutes a day of purposeful practice: a daily Qur’an Quest challenge, Connect crosswords, Cryptogram verses, letter tracing and more.</p>
           <div class="lx-games">
-            <a href="/quran-games"><i lang="ar">ق</i>Qur’an Quest</a>
-            <a href="/quran-games"><i lang="ar">ت</i>Tajweed Quest</a>
-            <a href="/quran-games"><i lang="ar">ح</i>Harf Writer</a>
-            <a href="/quran-games"><i lang="ar">و</i>Qur’an Connect</a>
-            <a href="/quran-games"><i lang="ar">ص</i>Wasl</a>
-            <a href="/quran-games"><i lang="ar">ر</i>Cryptogram</a>
+            <a href="/quran-games"><i class="g-quest" lang="ar">ق</i>Qur’an Quest</a>
+            <a href="/quran-games"><i class="g-taj" lang="ar">ت</i>Tajweed Quest</a>
+            <a href="/quran-games"><i class="g-harf" lang="ar">ح</i>Harf Writer</a>
+            <a href="/quran-games"><i class="g-connect" lang="ar">و</i>Qur’an Connect</a>
+            <a href="/quran-games"><i class="g-wasl" lang="ar">ص</i>Wasl</a>
+            <a href="/quran-games"><i class="g-crypto" lang="ar">ر</i>Cryptogram</a>
           </div>
         </article>
 
@@ -1174,6 +1320,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
           <h3>Build daily mastery</h3>
           <p>Your coach brings back what you struggled with until it sticks, one short session a day.</p>
+          <div class="lx-hud"><img src="/uploads/hudhud-avatar.webp" alt="" width="40" height="40" loading="lazy"><span><small>HudHud</small>5-day streak! Keep going, one ayah at a time.</span></div>
         </li>
       </ol>
       <div class="lx-trust">
@@ -1564,187 +1711,215 @@ if(window.IntersectionObserver)new IntersectionObserver(function(e){el.style.set
 setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('is-open')})})},60000)})();</script>
 <script>
 /* ══ 2026-12 homepage revamp: live demo sandbox (vanilla JS, no deps) ══
-   Honesty rules: this preview never uploads or scores audio. Feedback shown
-   is a fixed example and is labelled as such in the UI. */
+   Honesty rules: this preview never uploads or scores audio. The analysis
+   result is a fixed example and is labelled as such. Root data comes from the
+   QariAI roots catalogue + data/arabic-roots-corpus.json (Qur'an counts). */
 (function(){
   "use strict";
   var $=function(id){return document.getElementById(id);};
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function track(n,p){try{if(window.gtag)window.gtag('event',n,p||{});}catch(e){}}
   function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 
   /* ---- Tabs (WAI-ARIA tabs pattern) ---- */
   var tabs=[].slice.call(document.querySelectorAll('.lx-tab'));
   function select(t,focus){
     tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});
-    if(focus)t.focus();
-    track('demo_tab',{tab:t.id});
+    if(focus)t.focus(); track('demo_tab',{tab:t.id});
   }
   tabs.forEach(function(t,i){
     t.addEventListener('click',function(){select(t);});
-    t.addEventListener('keydown',function(e){
-      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d)return;
-      e.preventDefault(); select(tabs[(i+d+tabs.length)%tabs.length],true);
-    });
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true);});
   });
 
-  /* ---- Tab 1: pronunciation coach ---- */
-  var wave=$('lx-wave'),N=28,bars=[];
+  /* ---- Tab 1: recite + analysis result ---- */
+  var wave=$('lx-wave'),N=24,bars=[];
   for(var i=0;i<N;i++){var s=document.createElement('span');wave.appendChild(s);bars.push(s);}
   var raf=0,mode='';
-  function idle(){cancelAnimationFrame(raf);wave.className='lx-wave';bars.forEach(function(b){b.style.height='8px';});mode='';}
+  function idle(){cancelAnimationFrame(raf);wave.className='lx-wave';bars.forEach(function(b){b.style.height='6px';});mode='';}
   function animate(getLevel,cls){
     cancelAnimationFrame(raf);wave.className='lx-wave '+cls;var t0=performance.now();
-    (function loop(t){
-      var lv=getLevel(t-t0);
-      bars.forEach(function(b,k){var h=6+Math.abs(Math.sin((t-t0)/170+k*0.55))*lv*34*(0.55+0.45*Math.sin(k*1.7+t/400));b.style.height=Math.max(6,Math.min(44,h))+'px';});
-      raf=requestAnimationFrame(loop);
-    })(t0);
+    (function loop(t){var lv=getLevel(t-t0);
+      bars.forEach(function(b,k){var h=6+Math.abs(Math.sin((t-t0)/170+k*0.55))*lv*30*(0.55+0.45*Math.sin(k*1.7+t/400));b.style.height=Math.max(6,Math.min(36,h))+'px';});
+      raf=requestAnimationFrame(loop);})(t0);
   }
-  var status=$('lx-status'),listen=$('lx-listen'),rec=$('lx-rec'),sim=$('lx-sim');
+  var status=$('lx-status'),listen=$('lx-listen'),rec=$('lx-rec'),sim=$('lx-sim'),refBtn=$('lx-ref'),mine=$('lx-mine');
   function say(t){status.textContent=t;}
 
-  // Reference recitation (Mishary Alafasy, via EveryAyah). Falls back gracefully if blocked.
-  var audio=null;
-  function stopListen(){if(audio){audio.pause();}listen.setAttribute('aria-pressed','false');listen.querySelector('span').textContent='Listen';if(mode==='listen')idle();}
-  listen.addEventListener('click',function(){
-    if(listen.getAttribute('aria-pressed')==='true'){stopListen();return;}
-    stopRec(true);
-    if(!audio){audio=new Audio('https://everyayah.com/data/Alafasy_128kbps/001006.mp3');audio.preload='auto';
-      audio.addEventListener('ended',function(){stopListen();say('Now try it yourself: tap “Test yourself”.');});
-      audio.addEventListener('error',function(){stopListen();say('Reference audio is unavailable right now. The app includes full recitations.');});}
-    audio.currentTime=0;
-    var p=audio.play(); if(p&&p.catch)p.catch(function(){stopListen();say('Tap again to play the reference recitation.');});
-    mode='listen';listen.setAttribute('aria-pressed','true');listen.querySelector('span').textContent='Stop';
-    say('Playing a reference recitation of 1:6…');
-    animate(function(){return 0.85;},'is-live');
+  // Reference recitation of 1:5 then 1:6 (Mishary Alafasy via EveryAyah).
+  var REF=['https://everyayah.com/data/Alafasy_128kbps/001005.mp3','https://everyayah.com/data/Alafasy_128kbps/001006.mp3'];
+  var audio=null,refIdx=0,playing=null;
+  function stopAudio(){if(audio){audio.pause();}if(playing){playing.setAttribute('aria-pressed','false');}
+    listen.querySelector('span').textContent='Listen first';playing=null;if(mode==='listen')idle();}
+  function playRef(btn){
+    stopRec(true); stopAudio(); refIdx=0; playing=btn; btn.setAttribute('aria-pressed','true');
+    if(btn===listen)listen.querySelector('span').textContent='Stop';
+    mode='listen'; animate(function(){return 0.85;},'is-live'); say('Playing the reference recitation…');
+    next();
+    function next(){
+      audio=new Audio(REF[refIdx]);
+      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing===btn)next();else{stopAudio();say('Now tap the mic and recite it yourself');}});
+      audio.addEventListener('error',function(){stopAudio();say('Reference audio is unavailable right now. The app has full recitations.');});
+      var p=audio.play();if(p&&p.catch)p.catch(function(){stopAudio();});
+    }
     track('demo_listen');
-  });
+  }
+  listen.addEventListener('click',function(){if(playing===listen){stopAudio();return;}playRef(listen);});
+  refBtn.addEventListener('click',function(){if(playing===refBtn){stopAudio();return;}playRef(refBtn);});
 
-  // Mic: visualise the user's own voice locally, then show the example breakdown.
-  var stream=null,ctx=null,an=null,data=null,recTimer=0;
+  // Mic: live waveform + local recording for "Your recitation" playback. Nothing is uploaded.
+  var stream=null,ctx=null,an=null,data=null,recTimer=0,mr=null,chunks=[],myUrl=null,myAudio=null;
   function stopRec(silent){
     clearTimeout(recTimer);
+    if(mr&&mr.state!=='inactive'){try{mr.stop();}catch(e){}}
     if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}
     if(ctx){try{ctx.close();}catch(e){}ctx=null;}
-    if(rec.getAttribute('aria-pressed')==='true'){rec.setAttribute('aria-pressed','false');rec.querySelector('span').textContent='Test yourself';if(!silent)showFeedback('rec');}
+    if(rec.getAttribute('aria-pressed')==='true'){rec.setAttribute('aria-pressed','false');rec.setAttribute('aria-label','Record yourself reciting');if(!silent)showResult('rec');}
     if(mode==='rec')idle();
   }
   rec.addEventListener('click',function(){
     if(rec.getAttribute('aria-pressed')==='true'){stopRec(false);return;}
-    stopListen();
+    stopAudio();
     if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){noMic();return;}
-    say('Allow the microphone, then recite the ayah…');
+    say('Allow the microphone, then recite…');
     navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
       stream=s;var AC=window.AudioContext||window.webkitAudioContext;
       if(AC){ctx=new AC();an=ctx.createAnalyser();an.fftSize=256;data=new Uint8Array(an.fftSize);ctx.createMediaStreamSource(s).connect(an);}
-      mode='rec';rec.setAttribute('aria-pressed','true');rec.querySelector('span').textContent='Done';
-      say('Listening… recite the ayah, then tap Done.');
-      animate(function(){
-        if(!an)return .6; an.getByteTimeDomainData(data); var m=0;
-        for(var j=0;j<data.length;j++){var v=Math.abs(data[j]-128);if(v>m)m=v;}
-        return Math.min(1,m/48);
-      },'is-rec');
-      recTimer=setTimeout(function(){stopRec(false);},9000);
+      if(window.MediaRecorder){try{chunks=[];mr=new MediaRecorder(s);mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
+        mr.onstop=function(){if(chunks.length){if(myUrl)URL.revokeObjectURL(myUrl);myUrl=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));mine.disabled=false;}};mr.start();}catch(e){mr=null;}}
+      mode='rec';rec.setAttribute('aria-pressed','true');rec.setAttribute('aria-label','Stop recording');
+      say('Listening… tap the mic again when you finish');
+      animate(function(){if(!an)return .6;an.getByteTimeDomainData(data);var m=0;for(var j=0;j<data.length;j++){var v=Math.abs(data[j]-128);if(v>m)m=v;}return Math.min(1,m/48);},'is-rec');
+      recTimer=setTimeout(function(){stopRec(false);},15000);
       track('demo_mic_start');
     }).catch(function(){noMic();});
   });
-  function noMic(){say('No microphone access. Tap below to see what the feedback looks like.');sim.classList.add('lx-btn','lx-btn--gold');sim.style.textDecoration='none';sim.focus();}
-  sim.addEventListener('click',function(){stopRec(true);stopListen();showFeedback('sim');var fb=$('lx-fb');if(fb.scrollIntoView&&fb.getBoundingClientRect().bottom>innerHeight)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});});
+  function noMic(){say('No microphone access. Tap “See a sample result” instead.');sim.classList.add('is-hl');sim.focus();}
+  sim.addEventListener('click',function(){stopRec(true);stopAudio();showResult('sim');});
+  mine.addEventListener('click',function(){if(!myUrl)return;stopAudio();if(myAudio)myAudio.pause();myAudio=new Audio(myUrl);myAudio.play();});
 
-  var PH=[
-    ['ٱهْ','ih','ok'],['دِ','di','ok'],['نَا','nā','ok'],
-    ['صِّ','ṣ-ṣi','near','Heavy ص (tafkhīm)','ص is a heavy letter. Lift the back of your tongue towards the roof of your mouth so it doesn’t thin out into an English “s” (س).'],
-    ['رَٰ','rā','ok'],['طَ','ṭal','ok'],['مُسْ','mus','ok'],['تَ','ta','ok'],
-    ['قِي','qī','miss','ق came out as ك','ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full, and hold the long ī for two counts.'],
-    ['مْ','m','ok']
+  // Example result for 1:5–6, using the app's six result categories.
+  var CAT={ok:'Correct',makh:'Articulation (makhraj)',madd:'Madd length',sifa:'Letter quality (ṣifah)',mem:'Word memory',oth:'Other'};
+  var W=[
+    ['إِيَّاكَ','iyyāka','ok'],
+    ['نَعْبُدُ','naʿbudu','makh','ع came out like a glottal stop (ء)','ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.'],
+    ['وَإِيَّاكَ','wa-iyyāka','ok'],
+    ['نَسْتَعِينُ','nastaʿīn','madd','The madd on ī was cut short','Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.'],
+    ['ٱهْدِنَا','ihdinā','ok'],
+    ['ٱلصِّرَٰطَ','aṣ-ṣirāṭa','sifa','ص sounded light, like س','ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.'],
+    ['ٱلْمُسْتَقِيمَ','al-mustaqīm','makh','ق came out like ك','ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.']
   ];
-  var phones=$('lx-phones'),tip=$('lx-tip');
-  function setTip(p){
-    if(p[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic" style="background:rgba(16,185,129,.14);color:#047857">✓</span><div><b>“'+p[1]+'” sounds right</b>Accurate articulation and vowel length.</div>';return;}
-    tip.innerHTML='<span class="lx-tip__ic" aria-hidden="true">💡</span><div><b>'+p[3]+'</b>'+p[4]+'</div>';
+  var words=$('lx-phones'),tip=$('lx-tip');
+  function setTip(w){
+    if(w[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic lx-k-ok">✓</span><div><b>'+w[1]+': correct</b>Clear articulation and the right vowel lengths.</div>';return;}
+    var ic={makh:'✗',madd:'↔',sifa:'♪'}[w[2]];
+    tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
   }
-  function showFeedback(src){
-    var fb=$('lx-fb');fb.hidden=false;phones.innerHTML='';
-    PH.forEach(function(p,k){
-      var b=document.createElement('button');b.type='button';b.className='lx-ph';b.setAttribute('data-s',p[2]);b.setAttribute('aria-pressed','false');
-      b.setAttribute('aria-label',p[1]+': '+({ok:'accurate',near:'slight shift',miss:'mispronounced'})[p[2]]);
-      b.innerHTML='<span lang="ar">'+p[0]+'</span><small>'+p[1]+'</small>';
-      if(!reduce){b.classList.add('is-in');b.style.animationDelay=(k*60)+'ms';}
-      b.addEventListener('click',function(){[].forEach.call(phones.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');setTip(p);});
-      phones.appendChild(b);
+  function showResult(src){
+    var fb=$('lx-fb');fb.hidden=false;words.innerHTML='';
+    W.forEach(function(w,k){
+      var b=document.createElement('button');b.type='button';b.className='lx-w lx-k-'+w[2];b.setAttribute('aria-pressed','false');
+      b.setAttribute('aria-label',w[1]+': '+CAT[w[2]]);
+      b.innerHTML=w[0]+'<i aria-hidden="true">'+({ok:'✓',makh:'✗',madd:'↔',sifa:'♪'}[w[2]])+'</i>';
+      if(!reduce){b.classList.add('is-in');b.style.animationDelay=(k*70)+'ms';}
+      b.addEventListener('click',function(){[].forEach.call(words.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');setTip(w);});
+      words.appendChild(b);
     });
-    var first=phones.children[8];first.setAttribute('aria-pressed','true');setTip(PH[8]);
-    say(src==='rec'?'Here’s the kind of breakdown the app gives (example feedback).':'Example breakdown: tap any letter for its tip.');
+    words.children[6].setAttribute('aria-pressed','true');setTip(W[6]);
+    say(src==='rec'?'Done. Here’s the kind of result the app gives (example)':'Example result: tap any word for its tip');
+    if(fb.getBoundingClientRect().bottom>innerHeight&&fb.scrollIntoView)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
     track('demo_feedback',{source:src});
   }
 
-  /* ---- Tab 2: ask the coach (scripted sample answers) ---- */
-  var A={
-    root:{q:'Break down the root ك-ت-ب',a:'<div>The root <b class="lx-ar" lang="ar">ك ت ب</b> (k-t-b) carries the idea of <b>writing</b>. Its word family:</div><table><tr><td class="lx-ar" lang="ar">كَتَبَ</td><td>kataba</td><td>he wrote</td></tr><tr><td class="lx-ar" lang="ar">كِتَاب</td><td>kitāb</td><td>book, scripture</td></tr><tr><td class="lx-ar" lang="ar">كَاتِب</td><td>kātib</td><td>writer, scribe</td></tr><tr><td class="lx-ar" lang="ar">مَكْتُوب</td><td>maktūb</td><td>written, decreed</td></tr></table><div>See every form on the <a href="/arabic-roots/root/k-t-b">k-t-b root page</a>.</div>'},
-    ha:{q:'Difference between ح and ه?',a:'<div><b class="lx-ar" lang="ar">ح</b> (ḥā) comes from the <b>middle of the throat</b>: tighten it slightly and push air through for a strong, breathy hiss.</div><div style="margin-top:6px"><b class="lx-ar" lang="ar">ه</b> (hā) comes from the <b>deepest part of the throat</b>: a light, relaxed breath, like the English “h”.</div><div style="margin-top:6px">Compare <span class="lx-ar" lang="ar">رَحِيم</span> (raḥīm) with <span class="lx-ar" lang="ar">هُدًى</span> (hudā).</div>'},
-    qalq:{q:'What is Qalqalah?',a:'<div><b>Qalqalah</b> is a slight echo or bounce when one of five letters has a sukūn: <b class="lx-ar" lang="ar">ق ط ب ج د</b>, remembered as <span class="lx-ar" lang="ar">قُطْبُ جَدٍّ</span>.</div><div style="margin-top:6px">It’s strongest when you stop on the letter, as at the end of <span class="lx-ar" lang="ar">أَحَدْ</span>.</div><div style="margin-top:6px"><a href="/learn/qalqalah-explained">Learn the Qalqalah letters →</a></div>'}
+  /* ---- Roots catalogue (QariAI catalogue + Quranic Arabic Corpus counts) ---- */
+  var ROOTS={
+    ktb:{ar:'ك ت ب',tr:'k-t-b',slug:'k-t-b',mean:'writing',n:319,ay:279,su:61,top:'Al-Baqarah (48×)',
+      w:[['كِتَاب','kitāb','فِعَال','book, scripture'],['كَتَبَ','kataba','فَعَلَ','he wrote'],['كَاتِب','kātib','فَاعِل','writer'],['مَكْتُوب','maktūb','مَفْعُول','written'],['مَكْتَبَة','maktaba','مَفْعَلَة','library, bookshop']],
+      quiz:['مَكْتُوب','مَفْعُول',['فَاعِل','فِعَال']],total:8},
+    elm:{ar:'ع ل م',tr:'ʿ-l-m',slug:'e-l-m',mean:'knowledge',n:854,ay:728,su:85,top:'Al-Baqarah (102×)',
+      w:[['عَلِمَ','ʿalima','فَعَلَ','he knew'],['عَلِيم','ʿalīm','فَعِيل','all-knowing'],['مَعْلُوم','maʿlūm','مَفْعُول','known'],['مُعَلِّم','muʿallim','مُفَعِّل','teacher'],['تَعْلِيم','taʿlīm','تَفْعِيل','teaching']],
+      quiz:['مُعَلِّم','مُفَعِّل',['مَفْعُول','فَعِيل']],total:7},
+    rhm:{ar:'ر ح م',tr:'r-ḥ-m',slug:'r-h-m',mean:'mercy; womb',n:339,ay:313,su:62,top:'Al-Baqarah and Maryam (20× each)',
+      w:[['رَحْمَة','raḥma','فَعْلَة','mercy'],['رَحِيم','raḥīm','فَعِيل','merciful'],['رَحِمَ','raḥima','فَعَلَ','he showed mercy'],['أَرْحَام','arḥām','أَفْعَال','wombs, kinship ties'],['مَرْحُوم','marḥūm','مَفْعُول','shown mercy']],
+      quiz:['رَحِيم','فَعِيل',['فَعْلَة','مَفْعُول']],total:7},
+    sbr:{ar:'ص ب ر',tr:'ṣ-b-r',slug:'s-b-r',mean:'patience',n:103,ay:93,su:45,top:'Al-Baqarah (9×)',
+      w:[['صَبْر','ṣabr','فَعْل','patience'],['صَبَرَ','ṣabara','فَعَلَ','he was patient'],['صَابِر','ṣābir','فَاعِل','patient one'],['صَبَّار','ṣabbār','فَعَّال','very patient'],['صَبُور','ṣabūr','فَعُول','very patient']],
+      quiz:['صَبَّار','فَعَّال',['فَاعِل','فَعُول']],total:6}
   };
-  var chat=$('lx-chat');
-  [].forEach.call(document.querySelectorAll('.lx-chip'),function(c){
-    c.addEventListener('click',function(){
-      var x=A[c.getAttribute('data-q')];c.hidden=true;
-      var me=document.createElement('div');me.className='lx-msg lx-msg--me';me.textContent=x.q;chat.appendChild(me);
-      var bot=document.createElement('div');bot.className='lx-msg lx-msg--bot';bot.innerHTML='<span class="lx-typing" aria-label="Typing"><i></i><i></i><i></i></span>';chat.appendChild(bot);
-      chat.scrollTop=chat.scrollHeight;
-      setTimeout(function(){bot.innerHTML=x.a;chat.scrollTop=chat.scrollHeight;},reduce?0:650);
-      track('demo_ask',{q:c.getAttribute('data-q')});
-    });
-  });
+  var ORDER=['ktb','elm','rhm','sbr'];
 
-  /* ---- Tab 3: roots match (15 s) ---- */
-  var PAIRS=[['عِلْم','knowledge'],['عَالِم','scholar'],['عَلَّمَ','he taught'],['مَعْلُوم','known']];
-  var words=$('lx-words'),means=$('lx-means'),start=$('lx-start'),res=$('lx-result'),ring=$('lx-ring'),timeEl=$('lx-time');
-  var picked=null,score=0,tick=0,t0=0,LEN=15000,C=138.2;
-  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
-  function tile(txt,idx,ar){var b=document.createElement('button');b.type='button';b.className='lx-tile'+(ar?' lx-ar':'');b.textContent=txt;b.dataset.i=idx;b.setAttribute('aria-pressed','false');if(ar)b.lang='ar';return b;}
-  function render(){
-    words.innerHTML='';means.innerHTML='';
-    shuffle(PAIRS.map(function(p,i){return i;})).forEach(function(i){var b=tile(PAIRS[i][0],i,true);b.addEventListener('click',function(){pick(b);});words.appendChild(b);});
-    shuffle(PAIRS.map(function(p,i){return i;})).forEach(function(i){var b=tile(PAIRS[i][1],i,false);b.addEventListener('click',function(){match(b);});means.appendChild(b);});
+  /* ---- Tab 2: Idris ---- */
+  var chat=$('lx-chat'),cur='ktb';
+  function bubble(cls,html){var d=document.createElement('div');d.className='lx-msg '+cls;d.innerHTML=html;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;return d;}
+  function reply(html){var b=bubble('lx-msg--bot','<span class="lx-typing" aria-label="Idris is typing"><i></i><i></i><i></i></span>');setTimeout(function(){b.innerHTML=html;chat.scrollTop=chat.scrollHeight;wireQuiz(b);},reduce?0:600);}
+  function ans(kind){
+    var r=ROOTS[cur];
+    if(kind==='pat'){
+      return 'Patterns of <b class="lx-ar" lang="ar">'+r.ar+'</b> ('+r.tr+', “'+r.mean+'”):<table>'+r.w.map(function(w){return '<tr><td class="lx-ar" lang="ar">'+w[0]+'</td><td class="lx-ar lx-pat" lang="ar">'+w[2]+'</td><td>'+w[3]+'</td></tr>';}).join('')+'</table>Same root, different pattern, new meaning. <a href="/arabic-roots/root/'+r.slug+'">All '+r.total+' words →</a>';
+    }
+    if(kind==='quran'){
+      return 'The root <b class="lx-ar" lang="ar">'+r.ar+'</b> appears <b>'+r.n+'×</b> in the Qur’an, in '+r.ay+' verses across '+r.su+' surahs. It’s most frequent in '+r.top+'.<div style="margin-top:6px">Words you’ll meet: '+r.w.slice(0,3).map(function(w){return '<span class="lx-ar" lang="ar">'+w[0]+'</span> ('+w[1]+')';}).join(', ')+'.</div><a href="/arabic-roots/root/'+r.slug+'">See where it appears →</a>';
+    }
+    var q=r.quiz,opts=[q[1]].concat(q[2]).sort(function(){return Math.random()-.5;});
+    return 'Quick recall (10 seconds): what is the pattern of <b class="lx-ar" lang="ar">'+q[0]+'</b>?<div class="lx-quiz" data-a="'+esc(q[1])+'">'+opts.map(function(o){return '<button type="button" class="lx-ar" lang="ar">'+o+'</button>';}).join('')+'</div>';
   }
-  function pick(b){if(!tick||b.classList.contains('is-done'))return;if(picked)picked.setAttribute('aria-pressed','false');picked=b;b.setAttribute('aria-pressed','true');}
-  function match(m){
-    if(!tick||m.classList.contains('is-done'))return;
-    if(!picked){m.classList.remove('is-bad');void m.offsetWidth;m.classList.add('is-bad');return;}
-    if(picked.dataset.i===m.dataset.i){picked.classList.add('is-done');m.classList.add('is-done');picked.setAttribute('aria-pressed','false');picked.disabled=m.disabled=true;picked=null;score++;buzz(15);if(score===PAIRS.length)end(true);}
-    else{[picked,m].forEach(function(x){x.classList.remove('is-bad');void x.offsetWidth;x.classList.add('is-bad');});buzz([30,40,30]);}
+  function wireQuiz(b){var qz=b.querySelector('.lx-quiz');if(!qz)return;
+    [].forEach.call(qz.children,function(o){o.addEventListener('click',function(){if(qz.dataset.done)return;qz.dataset.done=1;var ok=o.textContent===qz.dataset.a;o.classList.add(ok?'ok':'no');buzz(ok?15:[30,40,30]);
+      if(!ok)[].forEach.call(qz.children,function(x){if(x.textContent===qz.dataset.a)x.classList.add('ok');});
+      reply(ok?'Correct! <span class="lx-ar" lang="ar">'+qz.dataset.a+'</span> it is. Want another root? Tap the root chip at the top.':'Not quite: it’s <span class="lx-ar" lang="ar">'+qz.dataset.a+'</span>. Tap “Patterns” to see the whole family.');});});}
+  [].forEach.call(document.querySelectorAll('.lx-chip'),function(c){
+    c.addEventListener('click',function(){var k=c.getAttribute('data-q');bubble('lx-msg--me',c.innerHTML);reply(ans(k));track('demo_ask',{q:k,root:cur});});
+  });
+  $('lx-rootsel').addEventListener('click',function(){cur=ORDER[(ORDER.indexOf(cur)+1)%ORDER.length];$('lx-rootsel-t').textContent=ROOTS[cur].ar;
+    bubble('lx-msg--bot lx-msg--sys','Root switched to <b class="lx-ar" lang="ar">'+ROOTS[cur].ar+'</b> (“'+ROOTS[cur].mean+'”).');});
+  $('lx-ask').addEventListener('submit',function(e){e.preventDefault();var inp=$('lx-askin'),v=inp.value.trim();if(!v)return;inp.value='';
+    bubble('lx-msg--me',esc(v));var l=v.toLowerCase();
+    var hit=ORDER.filter(function(k){var r=ROOTS[k];return v.replace(/[\s\-ـ]/g,'').indexOf(r.ar.replace(/ /g,''))>-1||l.indexOf(r.tr)>-1;})[0];
+    if(hit){cur=hit;$('lx-rootsel-t').textContent=ROOTS[cur].ar;}
+    var kind=/quiz|test|اختبر/.test(l)?'quiz':/qur|ayah|verse|قرآن/.test(l)?'quran':(hit||/pattern|wazn|وزن|أوزان/.test(l))?'pat':null;
+    reply(kind?ans(kind):'In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.');
+    track('demo_ask_typed');});
+
+  /* ---- Tab 3: Build the word (15 s) ---- */
+  var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعِّل','DOER','مُعَلِّم','teacher'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
+  var FAMILY=ROUNDS.map(function(r){return r[2];});
+  var opts=$('lx-words'),prog=$('lx-means'),start=$('lx-start'),res=$('lx-result'),ring=$('lx-ring'),timeEl=$('lx-time'),ansT=$('lx-ans');
+  var order=[],ri=0,score=0,tick=0,t0=0,LEN=15000,C=138.2,lock=false;
+  var PASTEL=['p1','p2','p3','p4','p5','p6'];
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function drawProg(){prog.innerHTML=order.map(function(_,k){return '<i class="'+(k<ri?'done':k===ri?'now':'')+'"></i>';}).join('');}
+  function round(){
+    var r=ROUNDS[order[ri]];$('lx-pat').textContent=r[0];$('lx-patn').textContent=r[1];
+    ansT.className='lx-ptile lx-ptile--q sm';ansT.querySelector('b').textContent='?';$('lx-gl').innerHTML='&nbsp;';
+    var o=shuffle([r[2]].concat(shuffle(FAMILY.filter(function(w){return w!==r[2];})).slice(0,2)));
+    opts.innerHTML='';
+    o.forEach(function(w,k){var b=document.createElement('button');b.type='button';b.className='lx-key lx-ar '+PASTEL[(ri+k)%6];b.lang='ar';b.textContent=w;b.disabled=!tick;
+      b.addEventListener('click',function(){pick(b,w===r[2],r);});opts.appendChild(b);});
+    drawProg();lock=false;
+  }
+  function pick(b,ok,r){
+    if(!tick||lock)return;
+    if(ok){lock=true;score++;buzz(15);b.classList.add('ok');ansT.classList.add('ok');ansT.querySelector('b').textContent=r[2];$('lx-gl').textContent=r[3];
+      setTimeout(function(){ri++;if(ri>=order.length)end(true);else round();},reduce?150:650);}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');setTimeout(function(){b.classList.remove('no');},600);buzz([30,40,30]);}
   }
   function end(win){
-    clearInterval(tick);tick=0;var secs=((performance.now()-t0)/1000).toFixed(1);
-    res.hidden=false;
-    res.innerHTML=win?'<strong>All 4 in '+secs+'s</strong>One root, four words. That’s how Qur’anic vocabulary grows.':'<strong>'+score+' of 4 matched</strong>Every word here shares the meaning “to know”. Try again?';
-    start.hidden=false;start.textContent='Play again';
-    track('demo_game_end',{score:score});
+    clearInterval(tick);tick=0;[].forEach.call(opts.children,function(x){x.disabled=true;});
+    var secs=((performance.now()-t0)/1000).toFixed(1);res.hidden=false;
+    res.innerHTML=win?'<strong>5 words in '+secs+'s</strong>One root, five patterns, five meanings.':'<strong>'+score+' of 5 built</strong>Each pattern gives the root a new role. Try again?';
+    start.hidden=false;start.textContent='Play again';ri=Math.min(ri,order.length);drawProg();track('demo_game_end',{score:score});
   }
   start.addEventListener('click',function(){
-    score=0;picked=null;res.hidden=true;start.hidden=true;render();t0=performance.now();
-    ring.style.stroke='#047857';
-    tick=setInterval(function(){
-      var left=Math.max(0,LEN-(performance.now()-t0));timeEl.textContent=Math.ceil(left/1000);
-      ring.setAttribute('stroke-dashoffset',(C*(1-left/LEN)).toFixed(1));
-      if(left<5000)ring.style.stroke='#D97706';
-      if(left<=0){[].forEach.call(document.querySelectorAll('#lx-board .lx-tile'),function(x){x.disabled=true;});end(false);}
-    },100);
-    var f=words.querySelector('button');if(f)f.focus();
-    track('demo_game_start');
+    order=shuffle(ROUNDS.map(function(_,k){return k;}));ri=0;score=0;res.hidden=true;start.hidden=true;t0=performance.now();ring.style.stroke='#047857';
+    tick=setInterval(function(){var left=Math.max(0,LEN-(performance.now()-t0));timeEl.textContent=Math.ceil(left/1000);ring.setAttribute('stroke-dashoffset',(C*(1-left/LEN)).toFixed(1));if(left<5000)ring.style.stroke='#D97706';if(left<=0)end(false);},100);
+    round();var f=opts.querySelector('button');if(f)f.focus();track('demo_game_start');
   });
-  render();[].forEach.call(document.querySelectorAll('#lx-board .lx-tile'),function(x){x.disabled=true;});
+  order=[0,1,2,3,4];round();
 
   /* ---- Bento: roots explorer micro-preview ---- */
-  var ROOTS={
-    ktb:{slug:'k-t-b',w:[['كَتَبَ','he wrote'],['كِتَاب','book'],['كَاتِب','writer'],['مَكْتُوب','written']]},
-    elm:{slug:'e-l-m',w:[['عِلْم','knowledge'],['عَلِيم','all-knowing'],['عَالَمِين','worlds'],['تَعَلَّمَ','he learned']]},
-    rhm:{slug:'r-h-m',w:[['رَحْمَة','mercy'],['رَحْمَٰن','the Most Merciful'],['رَحِيم','merciful'],['أَرْحَام','wombs, kinship']]},
-    sbr:{slug:'s-b-r',w:[['صَبْر','patience'],['صَابِر','patient one'],['اصْبِرْ','be patient'],['صَبَّار','very patient']]}
-  };
-  var der=$('lx-derived'),rl=$('lx-rootlink');
-  function showRoot(k){var r=ROOTS[k];der.innerHTML=r.w.map(function(w){return '<span><b lang="ar">'+w[0]+'</b>'+w[1]+'</span>';}).join('');rl.href='/arabic-roots/root/'+r.slug;}
+  var der=$('lx-derived'),rl=$('lx-rootlink'),rm=$('lx-rootmeta');
+  function showRoot(k){var r=ROOTS[k];der.innerHTML=r.w.slice(0,4).map(function(w){return '<span><b lang="ar">'+w[0]+'</b>'+w[3]+'</span>';}).join('');rl.href='/arabic-roots/root/'+r.slug;if(rm)rm.textContent='“'+r.mean+'” · Qur’an '+r.n+'× · '+r.total+' words';}
   [].forEach.call(document.querySelectorAll('.lx-rootpick button'),function(b){
     b.addEventListener('click',function(){[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');showRoot(b.dataset.root);});
   });
