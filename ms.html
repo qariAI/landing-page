@@ -743,6 +743,336 @@
     @media(max-width:520px){.kt{right:12px;left:12px;bottom:12px;width:auto;padding:8px 14px 10px}.kt-art{width:30%;margin-bottom:-6px}.kt-copy h2{font-size:1.4rem;margin-bottom:2px}.kt-copy p{font-size:.88rem;line-height:1.4}.kt-eyebrow{margin-bottom:2px}.kt-beta{margin-top:8px;padding-top:8px;font-size:.85rem}.kt-beta ol{line-height:1.55}.kt-beta strong{margin-bottom:3px}}
     @media(prefers-reduced-motion:reduce){.kt{transition:none;transform:none}.kw-text,.kw-swash{animation:none}}
 </style>
+<style id="lx-css">
+/* ══ 2026-12 homepage revamp: navbar, live demo hero, what's new, how it works ══ */
+:root{--lx-em9:#064E3B;--lx-em7:#047857;--lx-em5:#10B981;--lx-gold6:#D97706;--lx-gold4:#F59E0B;--lx-cream:#FAF8F5;--lx-cream2:#F5F2EB;--lx-navy:#0F172A;--lx-navy2:#1E293B;--lx-muted:#475569;--lx-line:rgba(15,23,42,.09);--lx-coral:#E5484D;--lx-ar:'Amiri','Noto Naskh Arabic',serif;--lx-sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+.qariai-page{background:var(--lx-cream)!important;overflow:clip!important}
+html{scroll-padding-top:76px}
+.lx *,.lx *::before,.lx *::after{box-sizing:border-box}
+.lx{font-family:var(--lx-sans);color:var(--lx-navy)}
+.lx-wrap{max-width:1200px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+.lx-pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23064E3B' stroke-width='1' opacity='.07'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Cpath d='M13.6 13.6h36.8v36.8H13.6z' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+.lx-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;min-width:48px;padding:0 22px;border-radius:999px;font:600 15px/1 var(--lx-sans);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.lx-btn:active{transform:scale(.97)}
+.lx-btn:focus-visible,.lx-tab:focus-visible,.lx-chip:focus-visible,.lx-navlinks a:focus-visible,.lx-tile:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lx-btn--primary{background:var(--lx-em9);color:#fff;box-shadow:0 8px 22px rgba(6,78,59,.25)}
+.lx-btn--primary:hover{background:var(--lx-em7)}
+.lx-btn--ghost{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px rgba(6,78,59,.22)}
+.lx-btn--ghost:hover{box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lx-btn--gold{background:var(--lx-gold4);color:var(--lx-navy)}
+.lx-btn svg{flex:none}
+/* Navbar */
+.lx-nav{position:sticky;top:0;z-index:120;background:rgba(250,248,245,.92);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--lx-line);padding-top:env(safe-area-inset-top)}
+.lx-nav__in{display:flex;align-items:center;gap:12px;height:64px}
+.lx-nav .qbrand{margin-right:auto}
+.lx-navlinks{display:none;gap:2px}
+.lx-navlinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;border-radius:999px;font:500 14.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
+.lx-navlinks a:hover{background:rgba(6,78,59,.07);color:var(--lx-em9)}
+.lx-lang{height:48px;min-width:48px;border:1px solid rgba(15,23,42,.14);border-radius:999px;background:#fff;color:var(--lx-navy);padding:0 10px;font:600 13px var(--lx-sans)}
+.lx-nav .lx-btn{padding:0 18px;font-size:14px}
+.lx-sublinks{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 0}
+.lx-sublinks::-webkit-scrollbar{display:none}
+.lx-sublinks a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:999px;background:#fff;border:1px solid var(--lx-line);font:600 13.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
+@media(min-width:900px){.lx-navlinks{display:flex}.lx-sublinks{display:none}.lx-nav__in{height:72px}}
+@media(max-width:380px){.lx-nav .qbrand__wordmark{display:none}}
+/* Hero */
+.lx-hero{position:relative;padding:18px 0 56px}
+.lx-hero__grid{display:grid;gap:32px;align-items:center}
+.lx-eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--lx-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lx-em7)}
+.lx-eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lx-gold4);box-shadow:0 0 0 4px rgba(245,158,11,.18)}
+.lx-h1{font:800 clamp(2.05rem,7.4vw,3.7rem)/1.04 var(--lx-sans);letter-spacing:-.035em;margin:14px 0 14px;color:var(--lx-navy)}
+.lx-h1 em{font-style:normal;color:var(--lx-em7);background:linear-gradient(transparent 68%,rgba(245,158,11,.32) 68%)}
+.lx-lede{font-size:clamp(1rem,3.8vw,1.15rem);line-height:1.55;color:var(--lx-muted);max-width:34em;margin:0 0 22px}
+.lx-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.lx-ctas .lx-btn{flex:1 1 auto}
+.lx-micro{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--lx-muted)}
+.lx-micro li{display:flex;align-items:center;gap:6px}
+.lx-micro svg{color:var(--lx-em7)}
+@media(min-width:980px){.lx-hero{padding:56px 0 88px}.lx-hero__grid{grid-template-columns:1.02fr .98fr;gap:56px}.lx-ctas .lx-btn{flex:0 0 auto}}
+/* Demo device */
+.lx-device{position:relative;margin:0 auto;width:100%;max-width:440px;background:var(--lx-navy);border-radius:34px;padding:10px;box-shadow:0 30px 70px rgba(15,23,42,.25),0 0 0 1px rgba(255,255,255,.06) inset}
+.lx-device::after{content:"";position:absolute;inset:-40px -30px auto auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.28),transparent 70%);z-index:-1}
+.lx-screen{background:var(--lx-cream);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;min-height:540px}
+.lx-screen__top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 8px;font:600 12px var(--lx-sans);color:var(--lx-muted)}
+.lx-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(6,78,59,.08);color:var(--lx-em9);font:700 11px var(--lx-sans);letter-spacing:.04em;text-transform:uppercase}
+.lx-pill i{width:6px;height:6px;border-radius:50%;background:var(--lx-em5);animation:lxBlink 1.6s infinite}
+@keyframes lxBlink{50%{opacity:.25}}
+.lx-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 10px;padding:4px;background:#fff;border-radius:16px;box-shadow:0 1px 0 var(--lx-line)}
+.lx-tab{min-height:52px;border:0;border-radius:12px;background:transparent;font:600 12.5px/1.15 var(--lx-sans);color:var(--lx-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;padding:4px}
+.lx-tab[aria-selected="true"]{background:var(--lx-em9);color:#fff}
+.lx-panel{flex:1;padding:14px 14px 16px;display:flex;flex-direction:column;gap:12px}
+.lx-panel[hidden]{display:none}
+.lx-card{background:#fff;border-radius:18px;padding:14px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 0 0 1px var(--lx-line)}
+.lx-ar{font-family:var(--lx-ar);direction:rtl}
+.lx-phrase{font-size:clamp(1.7rem,8vw,2.2rem);line-height:1.7;text-align:center;color:var(--lx-navy)}
+.lx-translit{text-align:center;font-size:13.5px;color:var(--lx-muted);margin-top:-2px}
+.lx-translit b{color:var(--lx-navy2);font-weight:600}
+.lx-wave{display:flex;align-items:center;justify-content:center;gap:3px;height:44px;margin:4px 0}
+.lx-wave span{width:4px;border-radius:4px;background:rgba(6,78,59,.22);height:8px;transition:height .08s}
+.lx-wave.is-live span{background:var(--lx-em7)}
+.lx-wave.is-rec span{background:var(--lx-gold6)}
+.lx-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-actions .lx-btn{padding:0 10px;font-size:13.5px;border-radius:14px;min-height:52px}
+.lx-status{font-size:12.5px;color:var(--lx-muted);text-align:center;min-height:18px}
+.lx-legend{display:flex;justify-content:center;gap:12px;font-size:11.5px;color:var(--lx-muted)}
+.lx-legend span{display:inline-flex;align-items:center;gap:5px}
+.lx-legend i{width:9px;height:9px;border-radius:3px}
+.lx-phones{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:6px}
+.lx-ph{min-width:48px;min-height:56px;border:0;border-radius:12px;padding:4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font-family:var(--lx-ar);font-size:1.35rem;line-height:1.2;background:#F1F5F9;color:var(--lx-navy);transition:transform .15s}
+.lx-ph small{font:600 10.5px var(--lx-sans);direction:ltr;opacity:.75}
+.lx-ph[data-s="ok"]{background:rgba(16,185,129,.14);color:var(--lx-em9)}
+.lx-ph[data-s="near"]{background:rgba(245,158,11,.2);color:#92400E}
+.lx-ph[data-s="miss"]{background:rgba(229,72,77,.15);color:#B42318}
+.lx-ph[aria-pressed="true"]{box-shadow:0 0 0 2px currentColor;transform:translateY(-2px)}
+.lx-ph.is-in{animation:lxPop .35s both}
+@keyframes lxPop{from{opacity:0;transform:scale(.7)}}
+.lx-tip{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--lx-navy2)}
+.lx-tip__ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(245,158,11,.16);color:var(--lx-gold6)}
+.lx-tip b{display:block;font-size:13.5px;color:var(--lx-navy)}
+.lx-note{font-size:11.5px;color:var(--lx-muted);text-align:center;line-height:1.4}
+.lx-note a{color:var(--lx-em7);font-weight:600}
+/* Tutor chat */
+.lx-chat{flex:1;display:flex;flex-direction:column;gap:10px;overflow-y:auto;max-height:360px;padding:2px}
+.lx-msg{max-width:92%;padding:10px 12px;border-radius:16px;font-size:13.5px;line-height:1.5}
+.lx-msg--me{align-self:flex-end;background:var(--lx-em9);color:#fff;border-bottom-right-radius:4px}
+.lx-msg--bot{align-self:flex-start;background:#fff;box-shadow:0 0 0 1px var(--lx-line);border-bottom-left-radius:4px}
+.lx-msg--bot .lx-ar{font-size:1.35rem;line-height:1.6}
+.lx-msg table{width:100%;border-collapse:collapse;margin:6px 0;font-size:12.5px}
+.lx-msg td{padding:5px 4px;border-top:1px solid var(--lx-line);vertical-align:middle}
+.lx-msg td.lx-ar{font-size:1.2rem;text-align:right;white-space:nowrap}
+.lx-msg a{color:var(--lx-em7);font-weight:600}
+.lx-typing{display:inline-flex;gap:4px}
+.lx-typing i{width:6px;height:6px;border-radius:50%;background:var(--lx-muted);animation:lxDot 1s infinite}
+.lx-typing i:nth-child(2){animation-delay:.15s}.lx-typing i:nth-child(3){animation-delay:.3s}
+@keyframes lxDot{50%{transform:translateY(-4px);opacity:.4}}
+.lx-chips{display:flex;flex-direction:column;gap:6px}
+.lx-chip{min-height:48px;border:1px solid rgba(6,78,59,.2);background:#fff;color:var(--lx-em9);border-radius:14px;padding:8px 12px;font:600 13.5px var(--lx-sans);text-align:left;cursor:pointer;display:flex;align-items:center;gap:8px}
+.lx-chip:hover{background:rgba(6,78,59,.05)}
+.lx-chip[disabled]{opacity:.45;cursor:default}
+/* Roots game */
+.lx-game__head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.lx-root{display:flex;gap:6px;direction:rtl}
+.lx-root span{width:44px;height:44px;border-radius:12px;background:var(--lx-em9);color:#fff;display:grid;place-items:center;font-family:var(--lx-ar);font-size:1.5rem}
+.lx-timer{position:relative;width:52px;height:52px;flex:none}
+.lx-timer svg{transform:rotate(-90deg)}
+.lx-timer b{position:absolute;inset:0;display:grid;place-items:center;font:800 15px var(--lx-sans)}
+.lx-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-cols>div{display:flex;flex-direction:column;gap:8px}
+.lx-tile{min-height:52px;border:0;border-radius:14px;background:#fff;box-shadow:0 0 0 1.5px var(--lx-line);font:600 13.5px var(--lx-sans);color:var(--lx-navy);cursor:pointer;padding:6px 8px;transition:transform .12s,background .2s,box-shadow .2s}
+.lx-tile.lx-ar{font-family:var(--lx-ar);font-size:1.4rem;font-weight:700}
+.lx-tile[aria-pressed="true"]{box-shadow:0 0 0 2.5px var(--lx-gold4);background:#FFFBEB}
+.lx-tile.is-done{background:rgba(16,185,129,.14);box-shadow:0 0 0 1.5px rgba(16,185,129,.5);color:var(--lx-em9);cursor:default}
+.lx-tile.is-bad{animation:lxShake .35s;box-shadow:0 0 0 2px var(--lx-coral)}
+@keyframes lxShake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.lx-result{text-align:center;padding:8px 0}
+.lx-result strong{display:block;font:800 1.4rem var(--lx-sans);color:var(--lx-em9)}
+/* Sections */
+.lx-sec{padding:72px 0}
+.lx-sec--tint{background:var(--lx-cream2)}
+.lx-sec--dark{background:var(--lx-em9);color:#ECFDF5}
+.lx-h2{font:800 clamp(1.75rem,5.6vw,2.7rem)/1.1 var(--lx-sans);letter-spacing:-.03em;margin:10px 0 12px}
+.lx-sub{color:var(--lx-muted);font-size:1.05rem;line-height:1.55;max-width:40em;margin:0}
+.lx-sec--dark .lx-sub{color:rgba(236,253,245,.75)}
+.lx-head{margin-bottom:32px}
+@media(min-width:900px){.lx-sec{padding:104px 0}.lx-head{margin-bottom:48px}}
+/* Bento */
+.lx-bento{display:grid;gap:14px}
+.lx-b{position:relative;background:#fff;border-radius:24px;padding:22px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 0 0 1px var(--lx-line);display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.lx-b h3{font:700 1.2rem/1.25 var(--lx-sans);letter-spacing:-.01em;margin:0}
+.lx-b p{margin:0;color:var(--lx-muted);font-size:.97rem;line-height:1.55}
+.lx-b a.lx-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:48px;font-weight:700;color:var(--lx-em7);text-decoration:none}
+.lx-b a.lx-more:hover{text-decoration:underline}
+.lx-tlogo{display:block;width:48px;height:48px;border-radius:12px;margin-bottom:14px;box-shadow:0 2px 6px rgba(6,78,59,.25)}
+.lx-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(6,78,59,.08);color:var(--lx-em9)}
+.lx-tag{position:absolute;top:18px;right:18px;font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:rgba(245,158,11,.18);color:#92400E}
+.lx-b--hero{background:var(--lx-navy);color:#fff}
+.lx-b--hero p{color:rgba(255,255,255,.72)}
+.lx-b--hero .lx-ic{background:rgba(255,255,255,.08);color:var(--lx-gold4)}
+.lx-cmp{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px 10px;font-size:13px;align-items:center;background:rgba(255,255,255,.05);border-radius:16px;padding:12px}
+.lx-cmp .h{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.lx-cmp .lx-ar{font-size:1.5rem;color:#fff;text-align:center}
+.lx-cmp code{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;padding:3px 7px;border-radius:7px}
+.lx-cmp .ok{background:rgba(16,185,129,.2);color:#6EE7B7}
+.lx-cmp .near{background:rgba(245,158,11,.2);color:#FCD34D}
+.lx-cmp .miss{background:rgba(229,72,77,.22);color:#FCA5A5}
+.lx-days{display:flex;gap:8px}
+.lx-days div{flex:1;border-radius:14px;padding:10px;font-size:12px;line-height:1.3;background:var(--lx-cream2)}
+.lx-days b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:3px}
+.lx-days .d1{background:rgba(229,72,77,.1)}.lx-days .d2{background:rgba(245,158,11,.14)}.lx-days .d3{background:rgba(16,185,129,.14)}
+.lx-rootpick{display:flex;gap:6px;flex-wrap:wrap}
+.lx-rootpick button{min-height:48px;min-width:64px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font:700 1.15rem var(--lx-ar);cursor:pointer;color:var(--lx-navy)}
+.lx-rootpick button[aria-pressed="true"]{background:var(--lx-em9);color:#fff;border-color:var(--lx-em9)}
+.lx-derived{display:flex;flex-wrap:wrap;gap:6px;min-height:84px;align-content:flex-start}
+.lx-derived span{display:inline-flex;align-items:baseline;gap:6px;padding:6px 10px;border-radius:10px;background:var(--lx-cream2);font-size:12.5px;color:var(--lx-muted)}
+.lx-derived span b{font:700 1.15rem var(--lx-ar);color:var(--lx-em9)}
+.lx-games{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-games a{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;border-radius:14px;background:var(--lx-cream2);text-decoration:none;color:var(--lx-navy);font-weight:600;font-size:14px;transition:background .15s}
+.lx-games a:hover{background:rgba(6,78,59,.08)}
+.lx-games i{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font:700 1rem var(--lx-ar);font-style:normal;background:#fff;color:var(--lx-em9)}
+@media(min-width:720px){.lx-bento{grid-template-columns:repeat(6,1fr)}.lx-b{grid-column:span 3}.lx-b--hero{grid-column:span 6}.lx-b--sm{grid-column:span 3}}
+@media(min-width:1040px){.lx-b--hero{grid-column:span 4;grid-row:span 2}.lx-b--side{grid-column:span 2}.lx-b--wide{grid-column:span 3}.lx-b--sm{grid-column:span 2}}
+/* How it works */
+.lx-steps{display:grid;gap:14px;counter-reset:s;list-style:none;margin:0;padding:0}
+.lx-step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px;position:relative}
+.lx-step::before{counter-increment:s;content:counter(s);position:absolute;top:18px;right:20px;font:800 2.6rem/1 var(--lx-sans);color:rgba(245,158,11,.35)}
+.lx-step h3{font:700 1.15rem var(--lx-sans);margin:14px 0 6px;color:#fff}
+.lx-step p{margin:0;color:rgba(236,253,245,.75);line-height:1.55;font-size:.97rem}
+.lx-step .lx-ic{background:rgba(245,158,11,.16);color:var(--lx-gold4)}
+@media(min-width:860px){.lx-steps{grid-template-columns:repeat(3,1fr)}}
+.lx-trust{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:40px;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden}
+.lx-trust div{background:var(--lx-em9);padding:18px 16px}
+.lx-trust b{display:block;font:800 1.35rem var(--lx-sans);color:#fff;letter-spacing:-.02em}
+.lx-trust span{font-size:13px;color:rgba(236,253,245,.7);line-height:1.4}
+@media(min-width:860px){.lx-trust{grid-template-columns:repeat(4,1fr)}.lx-trust div{padding:22px}}
+/* Final CTA */
+.lx-final{text-align:center;padding:80px 0 88px;background:var(--lx-navy);color:#fff;position:relative;overflow:hidden}
+.lx-final .lx-ar{font-size:clamp(1.5rem,6vw,2rem);color:var(--lx-gold4);margin-bottom:14px}
+.lx-final .lx-h2{color:#fff}
+.lx-final .lx-sub{margin:0 auto 26px;color:rgba(255,255,255,.7)}
+.lx-final .lx-ctas{justify-content:center}
+.lx-final .lx-ctas .lx-btn{flex:0 1 auto}
+.lx-final .lx-btn--ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+/* Beat the legacy ".qariai-page>section" transparent-background override */
+html .qariai-page>section#top#top.lx::before,html .qariai-page>section#whats-new#whats-new.lx::before,html .qariai-page>section#how#how.lx::before,html .qariai-page>section#final#final.lx::before{content:none!important}
+html .qariai-page>section#how#how.lx{background:var(--lx-em9)!important}
+html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
+@media(prefers-reduced-motion:reduce){.lx *{animation:none!important;transition:none!important}}
+/* ── Demo v2: mirrors real app screens ── */
+.lx-rc{position:relative;border-radius:22px;padding:14px 14px 12px;text-align:center;color:#ECFDF5;background:radial-gradient(120% 80% at 50% 0%,#1A7F5A 0%,#0B5A40 45%,#06402E 100%);overflow:hidden}
+.lx-rc__mode{display:inline-flex;padding:3px;border-radius:999px;background:rgba(0,0,0,.22);font:700 12px var(--lx-sans)}
+.lx-rc__mode span{padding:6px 14px;border-radius:999px;color:rgba(236,253,245,.85)}
+.lx-rc__mode .on{background:#fff;color:var(--lx-em9)}
+.lx-mic{display:grid;place-items:center;margin:12px auto 4px;width:84px;height:84px;border-radius:50%;border:0;cursor:pointer;color:#fff;background:radial-gradient(circle,#17A673 0%,#0E7A55 70%);box-shadow:0 0 0 8px rgba(255,255,255,.08),0 0 0 16px rgba(255,255,255,.05),inset 0 0 0 2px rgba(255,255,255,.35);transition:transform .15s}
+.lx-mic:active{transform:scale(.95)}
+.lx-mic[aria-pressed="true"]{background:radial-gradient(circle,#F59E0B 0%,#D97706 75%);animation:lxPulse 1.4s infinite}
+@keyframes lxPulse{50%{box-shadow:0 0 0 12px rgba(245,158,11,.18),0 0 0 22px rgba(245,158,11,.08),inset 0 0 0 2px rgba(255,255,255,.35)}}
+.lx-mic:focus-visible,.lx-w:focus-visible,.lx-key:focus-visible,.lx-rootsel:focus-visible,.lx-quiz button:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:3px}
+.lx-rc .lx-wave{height:36px;margin:0}
+.lx-rc .lx-wave span{background:rgba(236,253,245,.3)}
+.lx-rc .lx-wave.is-live span{background:#6EE7B7}
+.lx-rc .lx-wave.is-rec span{background:#FCD34D}
+.lx-rc__ref{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);font:700 12.5px var(--lx-sans)}
+.lx-rc__ayah{font-size:clamp(1.25rem,5.6vw,1.5rem);line-height:1.9;margin:8px 0 2px}
+.lx-rc__hint{margin:0;font-size:13px;color:rgba(236,253,245,.85);min-height:18px}
+.lx-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-row2 .lx-btn{padding:0 10px;font-size:13.5px;border-radius:14px;min-height:48px}
+.lx-row2 .is-hl{background:var(--lx-gold4);color:var(--lx-navy);box-shadow:none}
+.lx-res__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.lx-res__head b{font:800 15px var(--lx-sans);color:var(--lx-em9)}
+.lx-res__head span{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(245,158,11,.18);color:#92400E}
+.lx-words{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:6px}
+.lx-w{position:relative;min-height:48px;min-width:48px;padding:4px 12px 4px 22px;border-radius:14px;border:1.5px solid transparent;font:400 1.35rem/1.6 var(--lx-ar);cursor:pointer;color:var(--lx-em9);transition:transform .15s}
+.lx-w i{position:absolute;left:7px;top:50%;transform:translateY(-50%);font:700 12px var(--lx-sans);font-style:normal;opacity:.75}
+.lx-w[aria-pressed="true"]{border-color:currentColor;transform:translateY(-2px)}
+.lx-w.is-in{animation:lxPop .35s both}
+.lx-k-ok{background:#D1FAE5;color:#065F46}
+.lx-k-makh{background:#FEE2E2;color:#B91C1C}
+.lx-k-madd{background:#DBEAFE;color:#1D4ED8}
+.lx-k-sifa{background:#EDE9FE;color:#6D28D9}
+.lx-k-mem{background:#FEF3C7;color:#92400E}
+.lx-k-oth{background:#FFEDD5;color:#C2410C}
+.lx-legend{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px 12px;margin:12px 0 10px;padding:0;list-style:none;font-size:11.5px;color:var(--lx-muted)}
+.lx-legend li{display:flex;align-items:center;gap:5px}
+.lx-legend i{width:16px;height:16px;border-radius:5px;display:grid;place-items:center;font:700 10px var(--lx-sans);font-style:normal}
+.lx-legend [data-k=ok] i{background:#D1FAE5;color:#065F46}.lx-legend [data-k=makh] i{background:#FEE2E2;color:#B91C1C}.lx-legend [data-k=madd] i{background:#DBEAFE;color:#1D4ED8}
+.lx-legend [data-k=sifa] i{background:#EDE9FE;color:#6D28D9}.lx-legend [data-k=mem] i{background:#FEF3C7;color:#92400E}.lx-legend [data-k=oth] i{background:#FFEDD5;color:#C2410C}
+.lx-tip small{display:block;font:700 10.5px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted)}
+.lx-tip__ic.lx-k-ok,.lx-tip__ic.lx-k-makh,.lx-tip__ic.lx-k-madd,.lx-tip__ic.lx-k-sifa{font:700 15px var(--lx-sans)}
+.lx-diff{margin-top:12px;padding:10px;border-radius:16px;background:var(--lx-cream2)}
+.lx-diff>span{display:block;font:600 12.5px var(--lx-sans);color:var(--lx-muted);margin-bottom:8px}
+.lx-diff>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-diff .lx-btn{font-size:13px;padding:0 8px;border-radius:14px}
+.lx-btn--ref{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px #6EE7B7}
+.lx-btn[disabled]{opacity:.45;cursor:default}
+/* Idris */
+.lx-idris{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 2px 10px;border-bottom:1px solid var(--lx-line)}
+.lx-idris__id{display:flex;align-items:center;gap:10px;min-width:0}
+.lx-idris__id b{display:block;font:800 15px var(--lx-sans)}
+.lx-idris__id b span{font-family:var(--lx-ar);font-weight:700;color:var(--lx-em9);margin-left:4px}
+.lx-idris__id small{display:block;font-size:11.5px;color:var(--lx-muted);line-height:1.3}
+.lx-gem{flex:none;width:34px;height:34px;display:grid;place-items:center;transform:rotate(45deg);border-radius:8px;background:linear-gradient(135deg,#FCD34D,#F59E0B);box-shadow:0 2px 0 #D97706}
+.lx-gem i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--lx-em7)}
+.lx-rootsel{flex:none;min-height:48px;padding:0 14px;border-radius:999px;border:1.5px solid #A7D7C5;background:#ECFDF5;color:var(--lx-em9);font:700 1.05rem var(--lx-ar);cursor:pointer}
+.lx-chat{max-height:300px;min-height:150px}
+.lx-msg--bot{line-height:1.6}
+.lx-msg--sys{font-size:12.5px;background:var(--lx-cream2);box-shadow:none}
+.lx-msg--me .lx-ar,.lx-msg--me span[lang=ar]{font-family:var(--lx-ar)}
+.lx-pat{color:#1D4ED8}
+.lx-quiz{display:flex;gap:6px;margin-top:8px;direction:rtl}
+.lx-quiz button{flex:1;min-height:48px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font-size:1.15rem;cursor:pointer;color:var(--lx-navy)}
+.lx-quiz .ok{background:#D1FAE5;border-color:#34D399;color:#065F46}
+.lx-quiz .no{background:#FEE2E2;border-color:#F87171;color:#B91C1C}
+.lx-qchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.lx-qchips .lx-chip{min-height:48px;border-radius:999px;background:#E8F5EF;border:1.5px solid #B7E0CF;padding:0 14px;font-size:12.5px;gap:6px}
+.lx-qchips .lx-chip span{font:700 1rem var(--lx-ar)}
+.lx-ask{display:flex;gap:8px;align-items:center}
+.lx-ask input{flex:1;min-width:0;height:48px;border-radius:999px;border:1.5px solid #B7E0CF;background:#fff;padding:0 16px;font:500 14px var(--lx-sans);color:var(--lx-navy)}
+.lx-ask input:focus{outline:2px solid var(--lx-em7);outline-offset:1px}
+.lx-send{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#7FBFA6;color:#fff;display:grid;place-items:center;cursor:pointer}
+.lx-send:hover{background:var(--lx-em7)}
+/* Build the word (Tarakeeb) */
+.lx-rotd__lbl{font:600 11px var(--lx-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:10px}
+.lx-rotd__lbl span{font-family:var(--lx-ar);letter-spacing:0;text-transform:none}
+.lx-rotd__row{display:flex;align-items:center;gap:12px}
+.lx-rotd__row>div:nth-child(2){flex:1;min-width:0}
+.lx-rotd__row strong{display:block;font:800 1.3rem/1.1 var(--lx-sans)}
+.lx-rotd__row small{font-size:12px;color:var(--lx-muted)}
+.lx-ptile{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;padding:8px 14px;min-width:84px}
+.lx-ptile b{font:700 1.7rem/1.2 var(--lx-ar)}
+.lx-ptile small{font:700 10px var(--lx-sans);letter-spacing:.08em;margin-top:2px}
+.lx-ptile--root{background:#FED7AA;color:#7C2D12;box-shadow:0 4px 0 #F0A55B}
+.lx-ptile--pat{background:#BFDBFE;color:#1E3A8A;box-shadow:0 4px 0 #8DB8F0}
+.lx-ptile--q{background:#F1F5F9;color:var(--lx-muted);box-shadow:0 4px 0 #CBD5E1;border:2px dashed #CBD5E1}
+.lx-ptile--q.ok{background:#D1FAE5;color:#065F46;box-shadow:0 4px 0 #6EE7B7;border-style:solid;border-color:transparent}
+.lx-ptile.sm{min-width:0;flex:1;padding:6px 4px;border-radius:14px}
+.lx-ptile.sm b{font-size:1.3rem}
+.lx-ptile.sm small{font-size:8.5px;text-align:center;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.lx-eq{display:flex;align-items:center;gap:5px}
+.lx-eq>span{font:700 16px var(--lx-sans);color:var(--lx-muted)}
+.lx-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.lx-key{min-height:56px;border:0;border-radius:14px;font-size:1.35rem;font-weight:700;cursor:pointer;color:var(--lx-navy);transition:transform .12s}
+.lx-key:active{transform:translateY(2px)}
+.lx-key.p1{background:#E9D5FF;box-shadow:0 4px 0 #C4A5EE}.lx-key.p2{background:#FED7AA;box-shadow:0 4px 0 #F0A55B}.lx-key.p3{background:#BFDBFE;box-shadow:0 4px 0 #8DB8F0}
+.lx-key.p4{background:#FDE68A;box-shadow:0 4px 0 #E8C55A}.lx-key.p5{background:#BBF7D0;box-shadow:0 4px 0 #7FDCA3}.lx-key.p6{background:#A7F3D0;box-shadow:0 4px 0 #6BD3AA}
+.lx-key.ok{background:var(--lx-em9);color:#fff;box-shadow:0 4px 0 #022C22}
+.lx-key.no{animation:lxShake .35s;box-shadow:0 0 0 2px var(--lx-coral)}
+.lx-key[disabled]{cursor:default}
+.lx-prog{display:flex;gap:5px;justify-content:center;margin-top:12px}
+.lx-prog i{width:22px;height:6px;border-radius:3px;background:#E2E8F0}
+.lx-prog .done{background:var(--lx-em7)}.lx-prog .now{background:var(--lx-gold4)}
+/* Games bento chips in each game's real look */
+.lx-games i.g-crypto{background:#0F2A5C;color:#FCD34D;box-shadow:inset 0 0 0 1px #FCD34D}
+.lx-games i.g-connect{background:var(--lx-em9);color:#fff}
+.lx-games i.g-quest{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lx-games i.g-wasl{background:#FED7AA;color:#7C2D12}
+.lx-games i.g-harf{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-line)}
+.lx-games i.g-taj{background:#DBEAFE;color:#1D4ED8}
+.lx-hud{display:flex;align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:16px;background:rgba(255,255,255,.08)}
+.lx-hud img{width:40px;height:40px;border-radius:50%;background:#fff}
+.lx-hud span{font-size:13px;color:#ECFDF5;line-height:1.35}
+.lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.6)}
+.lx-rootmeta{font-size:12.5px;color:var(--lx-muted);margin-top:-4px}
+.lx-games img{flex:none;width:40px;height:40px;border-radius:11px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.12)}
+.lx-games img.wide{width:64px;height:38px;object-fit:contain;box-shadow:none;background:transparent;border-radius:0}
+.lx [hidden]{display:none!important}
+.lx-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:0;background:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lx-nav .qbrand{min-height:48px;min-width:48px}
+.lx-b a.lx-more{align-self:flex-start}
+.lx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* RTL adjustments for ar/ur */
+[dir=rtl] .lx-w{padding:4px 22px 4px 12px}
+[dir=rtl] .lx-w i{left:auto;right:7px}
+[dir=rtl] .lx-tag{right:auto;left:18px}
+[dir=rtl] .lx-step::before{right:auto;left:20px}
+[dir=rtl] .lx-chip{text-align:right}
+[dir=rtl] .lx-msg--me{border-bottom-right-radius:16px;border-bottom-left-radius:4px}
+[dir=rtl] .lx-msg--bot{border-bottom-left-radius:16px;border-bottom-right-radius:4px}
+[dir=rtl] .lx-more{direction:rtl}
+[dir=rtl] .lx-cmp code{direction:ltr}
+[dir=rtl] .qbrand{direction:ltr}
+[dir=rtl] .lx-h1,[dir=rtl] .lx-h2{letter-spacing:0}
+</style>
 </head>
 <body>
 
@@ -774,90 +1104,277 @@
        3. Demo modal open/close — plain vanilla JS at the bottom of this file
           (#qdemo-open/#qdemo-overlay/#qdemo-close). No framework runtime.
   ═══════════════════════════════════════════════════════════════════ -->
-  <!-- ══ NAV ══ -->
-  <nav style="position:fixed; top:0; left:0; right:0; z-index:120; display:flex; align-items:center; justify-content:space-between; height:70px; padding:0 max(24px,4vw); background:#ffffff; border-bottom:1px solid rgba(18,56,41,0.09); box-shadow:0 1px 14px rgba(18,56,41,0.05);">
-    <a href="#top" class="qbrand" aria-label="Laman utama QariAI"><img class="qbrand__mark" src="/images/qariai-logo-mark.webp" alt="" width="100" height="84"><span class="qbrand__wordmark" dir="ltr"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span></a>
-    <div style="display:flex; align-items:center; gap:14px;">
-      <input type="checkbox" id="qnav-toggle" class="qnav-check"/>
-      <div class="qnav-links">
-        <a href="#features" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Ciri-ciri</a>
-        <a href="/quran-games" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Permainan</a>
-        <a href="https://qariai.app/academy" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Belajar</a>
-        <a href="https://qariai.app/ms/about" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Tentang</a><a href="/faq" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Soalan Lazim</a>
-        <a href="https://qariai.app/partners" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">Rakan Kongsi</a>
-      </div>
-      <select aria-label="Pilih bahasa" onchange="if(this.value)location.href=this.value" style="border:1px solid rgba(18,56,41,.14);border-radius:999px;background:#fff;color:#123829;padding:9px 10px;font:600 12px Inter,sans-serif;max-width:72px"><option value="/">EN</option><option value="/ar">AR</option><option value="/fr">FR</option><option value="/ms" selected>MS</option><option value="/tr">TR</option><option value="/ur">UR</option></select>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="nav_play_store_click" style="display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#fffdf8; text-decoration:none; padding:11px 22px; background:#0c6b48; border-radius:40px; box-shadow:0 6px 18px rgba(12,107,72,.28); white-space:nowrap;" style-hover="background:#12925e; transform:translateY(-1px); box-shadow:0 10px 22px rgba(12,107,72,.36);"><svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg><span class="qnav-playtext">Dapatkan di Google Play</span></a>
-      <label for="qnav-toggle" class="qnav-burger" aria-label="Buka menu" role="button" tabindex="0">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#123829" stroke-width="2" stroke-linecap="round"/></svg>
-      </label>
+  <!-- ══ NAV (2026-12 revamp) ══ -->
+  <header class="lx lx-nav">
+    <div class="lx-wrap lx-nav__in">
+      <a href="#top" class="qbrand" aria-label="Laman utama QariAI"><img class="qbrand__mark" src="/images/qariai-logo-mark.webp" alt="" width="100" height="84"><span class="qbrand__wordmark"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span></a>
+      <nav class="lx-navlinks" aria-label="Navigasi utama">
+        <a href="#whats-new">Ciri-ciri</a>
+        <a href="#demo">Demo</a>
+        <a href="/ms/quran-games">Permainan</a>
+        <a href="/ms/arabic-roots">Akar Arab</a>
+      </nav>
+      <select class="lx-lang" aria-label="Pilih bahasa" onchange="if(this.value)location.href=this.value"><option value="/">EN</option><option value="/ar">AR</option><option value="/fr">FR</option><option value="/ms" selected>MS</option><option value="/tr">TR</option><option value="/ur">UR</option></select>
+      <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="nav_play_store_click">Mula percuma</a>
     </div>
-  </nav>
+  </header>
 
-  <!-- ══ HERO ══ -->
-  <section id="top" class="seo-hero" aria-labelledby="hero-title">
-    <div class="seo-hero-copy">
-      <div class="seo-hero-label">Platform pembelajaran al-Quran berkuasa AI</div>
-      <h1 id="hero-title" class="seo-hero-title"><span class="hero-line">Berhubung dengan</span><span class="hero-line">al-Quran yang Mulia.</span></h1>
-      <p>Jurulatih AI yang mendengar bacaan anda dan memberitahu dengan tepat apa yang perlu dibetulkan. Tajwid, Hifz dan permainan untuk kekal tajam.</p>
-      <div class="seo-hero-actions">
-        <a class="seo-hero-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
-          <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
-          Dapatkan di Google Play
-        </a>
-      </div>
-      <div class="voice-wave" aria-hidden="true">
-        <svg viewBox="0 0 220 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <g fill="currentColor">
-            <rect x="0"   y="10" width="3" height="4"  rx="1.5" style="animation-delay:-0.05s"/>
-            <rect x="6"   y="8"  width="3" height="8"  rx="1.5" style="animation-delay:-0.15s"/>
-            <rect x="12"  y="6"  width="3" height="12" rx="1.5" style="animation-delay:-0.25s"/>
-            <rect x="18"  y="3"  width="3" height="18" rx="1.5" style="animation-delay:-0.35s"/>
-            <rect x="24"  y="1"  width="3" height="22" rx="1.5" style="animation-delay:-0.45s"/>
-            <rect x="30"  y="4"  width="3" height="16" rx="1.5" style="animation-delay:-0.55s"/>
-            <rect x="36"  y="7"  width="3" height="10" rx="1.5" style="animation-delay:-0.65s"/>
-            <rect x="42"  y="2"  width="3" height="20" rx="1.5" style="animation-delay:-0.75s"/>
-            <rect x="48"  y="5"  width="3" height="14" rx="1.5" style="animation-delay:-0.85s"/>
-            <rect x="54"  y="8"  width="3" height="8"  rx="1.5" style="animation-delay:-0.95s"/>
-            <rect x="60"  y="3"  width="3" height="18" rx="1.5" style="animation-delay:-1.05s"/>
-            <rect x="66"  y="6"  width="3" height="12" rx="1.5" style="animation-delay:-1.15s"/>
-            <rect x="72"  y="2"  width="3" height="20" rx="1.5" style="animation-delay:-1.25s"/>
-            <rect x="78"  y="5"  width="3" height="14" rx="1.5" style="animation-delay:-1.35s"/>
-          </g>
-        </svg>
-      </div>
-    </div>
-    <div class="seo-hero-visual">
-      <div class="hero-art-stage">
-        <div class="hm-glow" aria-hidden="true"></div><div class="hm" dir="ltr" role="img" aria-label="Keputusan analisis QariAI untuk Surah Al-Fatihah 1:5: setiap perkataan ditanda betul atau perlu diperbaiki, dengan ringkasan sesi dan butang Betulkan">
-          <div class="hm-phone">
-            <div class="hm-top"><b>QariAI</b><small>TAJWID &amp; HIFZ</small><i>Log masuk</i></div>
-            <div class="hm-title">Keputusan Analisis</div>
-            <div class="hm-card">
-              <div class="hm-meta"><span>Surah 1:5</span><em>✓ Disahkan</em></div>
-              <div class="hm-words" dir="rtl" lang="ar"><u>إِيَّاكَ</u><u class="bad">نَعْبُدُ</u><u>وَإِيَّاكَ</u><u>نَسْتَعِينُ</u></div>
-              <div class="hm-legend"><span class="ok">Betul</span><span class="no">Kedudukan mulut</span></div>
+  <!-- ══ HERO + LIVE DEMO ══ -->
+  <section id="top" class="lx lx-hero" aria-labelledby="hero-title">
+    <div class="lx-wrap">
+      <nav class="lx-sublinks" aria-label="Bahagian">
+        <a href="#demo">Demo</a><a href="#whats-new">Ciri-ciri</a><a href="/ms/quran-games">Permainan</a><a href="/ms/arabic-roots">Akar Arab</a>
+      </nav>
+      <div class="lx-hero__grid">
+        <div class="lx-hero__copy">
+          <span class="lx-eyebrow">Jurulatih bacaan al-Quran AI</span>
+          <h1 id="hero-title" class="lx-h1">Baca al-Quran dengan yakin, <em>huruf demi huruf.</em></h1>
+          <p class="lx-lede">QariAI mendengar bacaan anda dan menunjukkan huruf serta baris yang perlu dibetulkan, dengan tip makhraj, pelajaran tajwid, latihan hafazan, Idris pemandu akar kata Arab anda, dan permainan kata harian yang tenang. Cuba di sini, tanpa daftar.</p>
+          <div class="lx-ctas">
+            <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
+              <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
+              Dapatkan di Google Play
+            </a>
+            <button type="button" id="qdemo-open" class="lx-btn lx-btn--ghost" aria-haspopup="dialog">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>
+              Tonton demo 30 saat
+            </button>
+          </div>
+          <ul class="lx-micro">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Percuma untuk bermula</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Penilaian 4.3 di Google Play</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mesra pemula</li>
+          </ul>
+        </div>
+
+        <div id="demo" class="lx-device" aria-label="Pratonton interaktif QariAI">
+          <div class="lx-screen">
+            <div class="lx-screen__top"><span class="lx-pill"><i></i>Cuba sekarang</span><span>Pratonton interaktif</span></div>
+            <div class="lx-tabs" role="tablist" aria-label="Demo">
+              <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>Baca</button>
+              <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Tanya Idris</button>
+              <button class="lx-tab" role="tab" id="lx-t3" aria-controls="lx-p3" aria-selected="false" tabindex="-1">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Bina perkataan</button>
             </div>
-            <div class="hm-done"><small>● SESI SELESAI</small><p>Inilah yang kami perhatikan dalam bacaan anda.</p><div><span>Baca semula</span><b>Betulkan →</b></div></div>
-            <div class="hm-drill"><span>Papar ◂</span><b>Latihan hari ini ⚡</b></div>
+
+            <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
+              <div class="lx-rc">
+                <div class="lx-rc__mode" aria-hidden="true"><span class="on">Tajwid</span><span>Hafazan</span></div>
+                <button type="button" class="lx-mic" id="lx-rec" aria-pressed="false" aria-label="Rakam bacaan anda">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>
+                </button>
+                <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
+                <div class="lx-rc__ref">Bacaan Al-Fātiḥah 1:5–6</div>
+                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
+                <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">Tekan mikrofon dan baca dua ayat ini</p>
+              </div>
+              <div class="lx-row2">
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-listen" aria-pressed="false">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 010 7"/></svg><span>Dengar dahulu</span></button>
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-sim">Lihat contoh keputusan</button>
+              </div>
+              <div class="lx-card lx-res" id="lx-fb" hidden>
+                <div class="lx-res__head"><b>Keputusan analisis</b><span>Contoh</span></div>
+                <div class="lx-words" id="lx-phones" lang="ar" aria-label="Keputusan perkataan demi perkataan. Tekan perkataan untuk melihat tip."></div>
+                <ul class="lx-legend" aria-label="Petunjuk">
+                  <li data-k="ok"><i>✓</i>Betul</li><li data-k="makh"><i>✗</i>Makhraj</li><li data-k="madd"><i>↔</i>Kadar mad</li>
+                  <li data-k="sifa"><i>♪</i>Sifat huruf</li><li data-k="mem"><i>?</i>Hafazan kata</li><li data-k="oth"><i>!</i>Lain-lain</li>
+                </ul>
+                <div class="lx-tip" id="lx-tip" aria-live="polite"></div>
+                <div class="lx-diff">
+                  <span>Dengar perbezaannya</span>
+                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Rujukan</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ Bacaan anda</button></div>
+                </div>
+              </div>
+              <p class="lx-note">Suara anda kekal di peranti ini: pratonton memainkannya semula tetapi tidak menilainya. Keputusan yang ditunjukkan ialah contoh; <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">aplikasi</a> menganalisis bacaan sebenar anda.</p>
+            </div>
+
+            <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
+              <div class="lx-idris">
+                <div class="lx-idris__id">
+                  <span class="lx-gem" aria-hidden="true"><i></i></span>
+                  <div><b>Idris <span lang="ar">إدريس</span></b><small>Pemandu bahasa Arab &amp; akar kata</small></div>
+                </div>
+                <button type="button" class="lx-rootsel" id="lx-rootsel" aria-label="Tukar akar"><span lang="ar" id="lx-rootsel-t">ك ت ب</span> ▾</button>
+              </div>
+              <div class="lx-chat" id="lx-chat" aria-live="polite">
+                <div class="lx-msg lx-msg--bot">Ahlan! Saya Idris. Pilih akar kata, kemudian tekan butang: saya tunjukkan wazannya, berapa kerap ia muncul dalam al-Quran, atau saya uji anda.</div>
+              </div>
+              <div class="lx-qchips" id="lx-chips">
+                <button type="button" class="lx-chip" data-q="quiz"><span lang="ar">اختبرني</span> Uji saya</button>
+                <button type="button" class="lx-chip" data-q="pat"><span lang="ar">الأوزان</span> Wazan</button>
+                <button type="button" class="lx-chip" data-q="quran"><span lang="ar">أمثلة قرآنية</span> Dalam al-Quran</button>
+              </div>
+              <form class="lx-ask" id="lx-ask" autocomplete="off">
+                <label class="lx-sr" for="lx-askin">Tanya Idris</label>
+                <input id="lx-askin" type="text" maxlength="80" placeholder="Tanya Idris tentang akar atau wazan…">
+                <button type="submit" class="lx-send" aria-label="Hantar"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+              </form>
+              <p class="lx-note">Pratonton dengan jawapan daripada katalog akar kata QariAI. Sembang penuh dengan Idris ada dalam aplikasi.</p>
+            </div>
+
+            <!-- Tab 3: Build the word (mirrors Tarakeeb: root + pattern = word) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p3" aria-labelledby="lx-t3" hidden>
+              <div class="lx-card lx-rotd">
+                <div class="lx-rotd__lbl">Akar hari ini · <span lang="ar">جذر اليوم</span></div>
+                <div class="lx-rotd__row">
+                  <div class="lx-ptile lx-ptile--root"><b lang="ar">ع ل م</b><small>AKAR</small></div>
+                  <div><strong>ilmu</strong><small>al-Quran · 854× · 7 perkataan</small></div>
+                  <div class="lx-timer" aria-label="Masa berbaki"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="none" stroke="#E2E8F0" stroke-width="5"/><circle id="lx-ring" cx="26" cy="26" r="22" fill="none" stroke="#047857" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="0"/></svg><b id="lx-time">15</b></div>
+                </div>
+              </div>
+              <div class="lx-card lx-build" id="lx-board">
+                <div class="lx-eq">
+                  <div class="lx-ptile lx-ptile--root sm"><b lang="ar">علم</b><small>AKAR</small></div>
+                  <span>+</span>
+                  <div class="lx-ptile lx-ptile--pat sm"><b lang="ar" id="lx-pat">فَعِيل</b><small id="lx-patn">WAZAN</small></div>
+                  <span>=</span>
+                  <div class="lx-ptile lx-ptile--q sm" id="lx-ans"><b>?</b><small id="lx-gl">&nbsp;</small></div>
+                </div>
+                <div class="lx-opts" id="lx-words"></div>
+                <div class="lx-prog" id="lx-means" aria-hidden="true"></div>
+              </div>
+              <div class="lx-card lx-result" id="lx-result" hidden></div>
+              <button type="button" class="lx-btn lx-btn--primary" id="lx-start" style="width:100%">Mula pusingan 15 saat</button>
+              <p class="lx-note">Akar + wazan = perkataan, begitulah cara <a href="/ms/arabic-roots">akar kata Arab</a> berfungsi.</p>
+            </div>
           </div>
-          <div class="hm-float">
-            <div class="hm-meta"><span>Surah 1:5</span><em>✓ Disahkan</em></div>
-            <div class="hm-words" dir="rtl" lang="ar"><u>إِيَّاكَ</u><u class="bad">نَعْبُدُ</u><u>وَإِيَّاكَ</u><u>نَسْتَعِينُ</u></div>
-          </div>
-        </div>
-        <div class="hero-chip hero-chip--feedback" aria-hidden="true">
-          <div class="hero-chip__icon">AI</div>
-          <div class="hero-chip__text"><span class="hero-chip__label">Maklum balas langsung</span><span class="hero-chip__value">Peringkat fonem</span></div>
-        </div>
-        <div class="hero-chip hero-chip--rule" aria-hidden="true">
-          <div class="hero-chip__icon">ق</div>
-          <div class="hero-chip__text"><span class="hero-chip__label">Hukum tajwid</span><span class="hero-chip__value">Qalqalah ✓</span></div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ══ WHAT'S NEW ══ -->
+  <section id="whats-new" class="lx lx-sec lx-pattern" aria-labelledby="new-title">
+    <div class="lx-wrap">
+      <div class="lx-head">
+        <span class="lx-eyebrow">Baharu dalam QariAI</span>
+        <h2 id="new-title" class="lx-h2">Lebih daripada lulus atau gagal.</h2>
+        <p class="lx-sub">Maklum balas tentang bunyi tepat yang anda sebut, jurulatih yang ingat kesukaran anda, dan latihan harian ringkas yang membina kosa kata al-Quran sebenar.</p>
+      </div>
+      <div class="lx-bento" id="features">
+        <article class="lx-b lx-b--hero">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
+          <h3>Maklum balas tahap fonem</h3>
+          <p>QariAI membandingkan bunyi yang sepatutnya dengan bunyi yang anda sebut, bagi setiap huruf dan baris. Anda nampak apa yang perlu dibetulkan, bukan sekadar markah.</p>
+          <div class="lx-cmp" aria-label="Contoh bunyi yang sepatutnya berbanding yang didengar">
+            <span class="h">Huruf</span><span class="h">Sepatutnya</span><span class="h">Didengar</span>
+            <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
+            <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
+            <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
+          </div>
+          <p style="font-size:.85rem">Serta panduan makhraj tentang kedudukan lidah dan bibir bagi setiap huruf.</p>
+          <a class="lx-more" href="/academy/how-ai-detects-tajweed-mistakes" style="color:#FCD34D">Cara analisis berfungsi →</a>
+        </article>
+
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Jurulatih yang ingat anda</h3>
+          <p>Kesilapan berulang dibawa ke latihan seterusnya sehingga anda mahir.</p>
+          <div class="lx-days" aria-hidden="true"><div class="d1"><b>Isn</b>Dengung tertinggal</div><div class="d2"><b>Rab</b>Hampir</div><div class="d3"><b>Jum</b>Mahir</div></div>
+        </article>
+
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
+          <h3>Pelajaran tajwid &amp; hafazan</h3>
+          <p>Asas tajwid tersusun, daripada <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">Qalqalah</a> hingga mad, dan latihan hafazan yang menjejak perkataan yang sering anda tersilap.</p>
+          <a class="lx-more" href="/hifz">Latihan hafazan →</a>
+        </article>
+
+        <article class="lx-b lx-b--wide">
+          <span class="lx-tag">Baharu</span>
+          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
+          <h3>Tarakeeb: akar kata &amp; wazan Arab</h3>
+          <p>Kebanyakan perkataan al-Quran berasal daripada akar tiga huruf. Pelajari akarnya, tambah wazan, dan seluruh keluarga perkataan terbuka. Bersama <b>Idris</b>, pemandu bahasa Arab &amp; akar kata anda.</p>
+          <div class="lx-rootpick" role="group" aria-label="Pilih akar">
+            <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
+            <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
+            <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
+            <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
+          </div>
+          <p class="lx-rootmeta" id="lx-rootmeta"></p>
+          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
+          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Buka akar ini →</a>
+        </article>
+
+        <article class="lx-b lx-b--wide">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <h3>Enam permainan al-Quran yang tenang</h3>
+          <p>Beberapa minit sehari latihan bermakna: cabaran harian Qur’an Quest, silang kata Connect, ayat Cryptogram, menulis huruf dan banyak lagi.</p>
+          <div class="lx-games">
+            <a href="/ms/quran-games"><img src="/images/games/quran-quest.webp" alt="" width="40" height="40" loading="lazy">Qur’an Quest</a>
+            <a href="/ms/quran-games"><img src="/images/games/tajweed-quest.webp" alt="" width="40" height="40" loading="lazy">Tajweed Quest</a>
+            <a href="/ms/quran-games"><img src="/images/games/harf-writer.webp" alt="" width="40" height="40" loading="lazy">Harf Writer</a>
+            <a href="/ms/quran-games"><img class="wide" src="/images/games/connect-logo.webp" alt="" width="64" height="38" loading="lazy">Qur’an Connect</a>
+            <a href="/ms/quran-games"><img src="/images/games/wasl.webp" alt="" width="40" height="40" loading="lazy">Wasl</a>
+            <a href="/ms/quran-games"><img src="/images/games/cryptogram.webp" alt="" width="40" height="40" loading="lazy">Cryptogram</a>
+          </div>
+        </article>
+
+        <article class="lx-b lx-b--sm">
+          <span class="lx-tag">Baharu</span>
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
+          <h3>Khat Khatti</h3>
+          <p>Belajar khat Arab sebagaimana ia ditulis: dengan tangan, sapuan demi sapuan.</p>
+          <a class="lx-more" href="/khatti/">Cuba Khatti →</a>
+        </article>
+        <article class="lx-b lx-b--sm">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
+          <h3>Kumpulan masjid</h3>
+          <p>Kedudukan bacaan mingguan untuk masjid atau kelas anda, supaya anda berlatih bersama.</p>
+          <a class="lx-more" href="mailto:salam@qariai.app?subject=Mosque%20groups%20pilot">Tanya tentang perintis →</a>
+        </article>
+        <article class="lx-b lx-b--sm">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+          <h3>Penyemak tajwid percuma</h3>
+          <p>Semak kesilapan tajwid paling biasa dalam pelayar sebelum memasang apa-apa.</p>
+          <a class="lx-more" href="/tajweed-mistakes-checker">Buka penyemak →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ══ -->
+  <section id="how" class="lx lx-sec lx-sec--dark" aria-labelledby="how-title">
+    <div class="lx-wrap">
+      <div class="lx-head">
+        <span class="lx-eyebrow" style="color:#FCD34D">Cara ia berfungsi</span>
+        <h2 id="how-title" class="lx-h2" style="color:#fff">Kitaran pembelajaran harian yang mudah.</h2>
+        <p class="lx-sub">Sesi ringkas dan fokus yang menjadikan setiap kesilapan latihan anda yang seterusnya.</p>
+      </div>
+      <ol class="lx-steps">
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></div>
+          <h3>Baca atau main</h3>
+          <p>Baca satu ayat, atau main pusingan dua minit permainan kata al-Quran.</p>
+        </li>
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+          <h3>Kenal pasti puncanya</h3>
+          <p>Lihat huruf, baris atau hukum tajwid yang tersilap, di mana ia disebut dalam mulut, dan dari akar mana sesuatu perkataan.</p>
+        </li>
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
+          <h3>Mahir setiap hari</h3>
+          <p>Jurulatih anda membawa semula apa yang sukar sehingga anda mahir, satu sesi ringkas sehari.</p>
+          <div class="lx-hud"><img src="/uploads/hudhud-avatar.webp" alt="" width="40" height="40" loading="lazy"><span><small>HudHud</small>5 hari berturut-turut! Teruskan, satu ayat demi satu ayat.</span></div>
+        </li>
+      </ol>
+      <div class="lx-trust">
+        <div><b>4.3 ★</b><span>Penilaian Google Play</span></div>
+        <div><b>Tahap huruf</b><span>maklum balas bagi setiap bacaan</span></div>
+        <div><b>Android + web</b><span>aplikasi di Google Play, alat percuma dalam pelayar</span></div>
+        <div><b>6 bahasa</b><span>panduan dalam bahasa Inggeris, Arab, Perancis, Melayu, Turki dan Urdu</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ TESTIMONIALS ══ -->
   <section id="reviews" style="background:#efe8d9; padding:96px max(24px,4vw);">
     <style>
         .rv-stat{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:10px 20px;background:#fffdf8;border:1px solid rgba(18,56,41,.1);border-radius:999px;box-shadow:0 8px 22px rgba(18,56,41,.07);}
@@ -910,321 +1427,6 @@
     </div>
   </section>
 
-  <section id="quest" class="qq" aria-labelledby="quest-title">
-    <div class="qq-in">
-      <div class="qq-copy">
-        <span class="qq-eyebrow">Baharu · Sudah tersedia</span>
-        <h2 id="quest-title">Qur’an Quest: kuiz dan maze, <em>bersumberkan surah dan ayat.</em></h2>
-        <p class="qq-p">Permainan kuiz dan maze. Setiap soalan menyatakan surah dan ayatnya.</p>
-        <ul class="qq-badges"><li>Kuiz</li><li>Maze</li><li>Setiap soalan menyatakan surah dan ayat</li></ul>
-        <div class="qq-ctas"><a class="qq-btn" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="quest_play_store_click"><svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>Dapatkan di Google Play</a><a class="qq-link" href="/quran-games" data-ga-event="quest_games_click">Lihat semua permainan al-Quran</a></div>
-      </div>
-      <div class="qq-stage">
-        <div class="qq-card" id="qq-demo" role="group" aria-labelledby="qq-demo-label">
-          <div class="qq-top"><span class="qq-label" id="qq-demo-label">Soalan contoh</span><span class="qq-count" id="qq-count"></span></div>
-          <p class="qq-q" id="qq-q" tabindex="-1"></p>
-          <div class="qq-opts" id="qq-opts"></div>
-          <div class="qq-result" id="qq-result" aria-live="polite"></div>
-          <div class="qq-actions" id="qq-actions"></div>
-          <noscript><a class="qq-play" href="https://play.google.com/store/apps/details?id=app.qari.ai">Dapatkan di Google Play</a> <a class="qq-link" href="/quran-games">Lihat semua permainan al-Quran</a></noscript>
-          <p class="qq-note">Contoh ringkas, bukan permainan itu sendiri.</p>
-        </div>
-      </div>
-    </div>
-    <script>
-(function(){
-  var D={"count": "Soalan {n} daripada {t}", "right": "Betul", "wrong": "Belum tepat", "cite": "Rujukan", "nxt": "Seterusnya", "play": "Dapatkan di Google Play", "again": "Cuba semula", "qs": [{"q": "Dalam surah Al-Fatihah, kita memohon Allah memberi petunjuk ke jalan yang…", "o": ["Panjang", "Lurus", "Sempit"], "a": 1, "c": "Surah Al-Fatihah, 1:6"}, {"q": "Surah Asy-Syarh menyatakan bahawa bersama kesulitan ada…", "o": ["Kekayaan", "Ketakutan", "Kemudahan"], "a": 2, "c": "Surah Asy-Syarh, 94:6"}, {"q": "Ayat al-Kursi terdapat dalam surah yang mana?", "o": ["Al-Fatihah", "Al-Baqarah", "Yasin"], "a": 1, "c": "Surah Al-Baqarah, 2:255"}], "playUrl": "https://play.google.com/store/apps/details?id=app.qari.ai", "all": "Lihat semua permainan al-Quran"};
-  var root=document.getElementById('qq-demo'); if(!root) return;
-  var qEl=document.getElementById('qq-q'), optsEl=document.getElementById('qq-opts'),
-      resEl=document.getElementById('qq-result'), actEl=document.getElementById('qq-actions'),
-      cntEl=document.getElementById('qq-count');
-  var i=0, answered=false;
-  function el(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e;}
-  function render(focusQ){
-    answered=false; var q=D.qs[i];
-    cntEl.textContent=D.count.replace('{n}',i+1).replace('{t}',D.qs.length);
-    qEl.textContent=q.q; optsEl.textContent=''; resEl.textContent=''; actEl.textContent='';
-    q.o.forEach(function(t,k){
-      var b=el('button','qq-opt',t); b.type='button'; b.setAttribute('data-k',k);
-      b.addEventListener('click',function(){answer(k,b);}); optsEl.appendChild(b);
-    });
-    if(focusQ) qEl.focus();
-  }
-  function answer(k,btn){
-    if(answered) return; answered=true; var q=D.qs[i], ok=(k===q.a), btns=optsEl.children;
-    for(var n=0;n<btns.length;n++){
-      btns[n].setAttribute('aria-disabled','true');
-      if(btns[n]!==btn) btns[n].tabIndex=-1;
-    }
-    btn.classList.add(ok?'is-right':'is-wrong');
-    if(!ok) btns[q.a].classList.add('is-right');
-    resEl.textContent='';
-    var s=el('strong',ok?'ok':'no',ok?D.right:D.wrong);
-    resEl.appendChild(s); resEl.appendChild(el('span','',D.cite+': '+q.c));
-    if(i<D.qs.length-1){
-      var nx=el('button','qq-next',D.nxt); nx.type='button';
-      nx.addEventListener('click',function(){i++; render(true);}); actEl.appendChild(nx);
-    } else {
-      if(D.playUrl){
-        var pl=el('a','qq-play',D.play); pl.href=D.playUrl; pl.rel='noopener'; actEl.appendChild(pl);
-        var al=el('a','qq-link',D.all); al.href='/quran-games'; actEl.appendChild(al);
-      } else { var pl2=el('a','qq-play',D.play); pl2.href='/quran-games'; actEl.appendChild(pl2); }
-      var ag=el('button','qq-again',D.again); ag.type='button';
-      ag.addEventListener('click',function(){i=0; render(true);}); actEl.appendChild(ag);
-    }
-  }
-  render(false);
-})();
-</script>
-  </section>
-
-  <!-- ══ WHY LEARNERS TRUST QARIAI ══ -->
-  <section class="unified-proof" aria-label="Direka untuk latihan yang bermakna">
-    <div class="unified-proof__head">
-      <div>
-        <span class="unified-kicker">Maklum balas Tajwid teknikal</span>
-        <h2>Melangkaui pembetulan peringkat perkataan.</h2>
-      </div>
-      <p class="unified-proof__intro">QariAI menggunakan analisis peringkat fonem untuk mengenal pasti kesilapan dalam setiap bunyi dan hukum Tajwid — bukan sekadar menandakan perkataan yang salah sebutan.</p>
-    </div>
-    <div class="unified-proof__grid">
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">ص</div>
-        <div class="unified-proof__label">Bunyi demi bunyi</div>
-        <h3>Analisis peringkat fonem</h3>
-        <p>Meneliti setiap bunyi Arab dan mengaitkan kesilapan yang dikesan dengan hukum Tajwid tertentu.</p>
-        <p style="margin-top:10px">Merangkumi Madd, Ikhfa, Idgham, Qalqalah, Ghunnah dan <a href="/tajweed-rules">banyak lagi</a>.</p>
-      </article>
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">ق</div>
-        <div class="unified-proof__label">Panduan makharij</div>
-        <h3>Ketahui cara membetulkannya</h3>
-        <p>Dapatkan panduan kedudukan mulut dan lidah untuk sebutan yang lebih jelas — bukan sekadar penanda kesilapan.</p>
-      </article>
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">↗</div>
-        <div class="unified-proof__label">Selaras dengan guru</div>
-        <h3>Berlatih antara pelajaran</h3>
-        <p>Direka untuk latihan antara pelajaran dan melengkapi guru bertauliah — bukan menggantikan mereka.</p>
-      </article>
-    </div>
-  </section>
-
-
-  <!-- ══ FEATURES GRID ══ -->
-  <section id="features" style="background:#efe8d9; padding:96px max(24px,4vw); border-top:1px solid rgba(18,56,41,0.06); border-bottom:1px solid rgba(18,56,41,0.06);">
-    <div style="text-align:center; margin-bottom:52px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Ciri-ciri</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Semua yang anda perlukan untuk terus belajar.</h2>
-    </div>
-    <div style="max-width:1120px; margin:0 auto; display:grid; grid-template-columns:repeat(5,1fr); gap:18px;" class="qgrid5">
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h12a2 2 0 012 2v14l-8-4-8 4V5z" stroke="#0c6b48" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">Tajwid</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">16 hukum dikesan & diterangkan — peringkat fonem, dengan panduan kedudukan mulut & lidah</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h6v16H6a2 2 0 00-2 2V5zM20 5a2 2 0 00-2-2h-6v16h6a2 2 0 012 2V5z" stroke="#c9973f" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">Hifz</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">Lindungi hafazan anda</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2a4 4 0 014 4v5a4 4 0 01-8 0V6a4 4 0 014-4z" stroke="#0c6b48" stroke-width="1.8"/><path d="M5 11a7 7 0 0014 0M12 18v3" stroke="#0c6b48" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">Jurulatih Peribadi</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">Mendengar setiap perkataan</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7" fill="rgba(201,151,63,0.35)"/><rect x="3" y="14" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7" fill="rgba(201,151,63,0.2)"/><rect x="14" y="14" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">Peta Haba Kesilapan</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">Lihat dengan tepat di mana perlu fokus</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0c6b48" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="#0c6b48" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="#0c6b48"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">Latihan Diperibadikan</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">Berlatih hanya perkara yang penting</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="mosque-groups" class="mg" aria-labelledby="mosque-groups-title">
-    <div class="mg-in">
-      <div class="mg-head">
-        <div class="mg-logo" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- minaret left -->
-            <path d="M9 42V22c0-1 .7-1.5 1.5-1.5s1.5.5 1.5 1.5v20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="10.5" cy="18.5" r="1.6" fill="currentColor"/>
-            <path d="M10.5 15V12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- minaret right -->
-            <path d="M36 42V22c0-1 .7-1.5 1.5-1.5s1.5.5 1.5 1.5v20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="37.5" cy="18.5" r="1.6" fill="currentColor"/>
-            <path d="M37.5 15V12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- main dome -->
-            <path d="M14 42V26c0-5.5 4.5-10 10-10s10 4.5 10 10v16" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-            <!-- crescent on dome -->
-            <path d="M22 10a3 3 0 103 3 2.3 2.3 0 01-3-3z" fill="currentColor"/>
-            <path d="M24 6v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- door arch -->
-            <path d="M21 42v-6a3 3 0 016 0v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-            <!-- base -->
-            <path d="M6 42h36" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <span class="mg-badge"><span class="mg-dot" aria-hidden="true"></span>Akan datang, belum tersedia dalam aplikasi</span>
-        <span class="mg-eyebrow">Kumpulan masjid</span>
-        <h2 id="mosque-groups-title">Kedudukan bacaan mingguan untuk <em>masjid anda.</em></h2>
-        <p class="mg-p">Kedudukan mingguan secara persendirian untuk masjid dan halaqah. Nama samaran sahaja, sertai dengan kod.</p>
-      </div>
-      <div class="mg-grid">
-        <ol class="mg-steps"><li class="mg-step"><span class="mg-num" aria-hidden="true">1</span><div><h3>Cipta kumpulan</h3><p>Untuk masjid atau halaqah.</p></div></li><li class="mg-step"><span class="mg-num" aria-hidden="true">2</span><div><h3>Kongsi kod penyertaan</h3><p>Ahli menyertai menggunakan kod.</p></div></li><li class="mg-step"><span class="mg-num" aria-hidden="true">3</span><div><h3>Baca dan lihat kedudukan setiap minggu</h3><p>Kedudukan bacaan mingguan secara persendirian, nama samaran sahaja.</p></div></li></ol>
-        <div class="mg-board">
-          <p class="mg-board-label">Pratonton contoh, akan datang</p>
-          <ol class="mg-rows" aria-label="Contoh papan kedudukan dengan nama samaran rekaan"><li class="mg-row"><span class="mg-rank" aria-hidden="true">1</span><div><div class="mg-name">Pembaca 1</div><div class="mg-bar" aria-hidden="true"><i style="width:94%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">2</span><div><div class="mg-name">Pembaca 2</div><div class="mg-bar" aria-hidden="true"><i style="width:82%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">3</span><div><div class="mg-name">Pembaca 3</div><div class="mg-bar" aria-hidden="true"><i style="width:71%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">4</span><div><div class="mg-name">Pembaca 4</div><div class="mg-bar" aria-hidden="true"><i style="width:60%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">5</span><div><div class="mg-name">Pembaca 5</div><div class="mg-bar" aria-hidden="true"><i style="width:48%"></i></div></div></li></ol>
-        </div>
-      </div>
-      <div class="mg-cta">
-        <a class="mg-btn" href="mailto:salam@qariai.app?subject=Mosque%20groups%20pilot" data-ga-event="mosque_pilot_click">Sertai program perintis</a>
-        <p class="mg-line">Masjid atau halaqah? E-mel kami untuk menyertai program perintis.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ QARIAI WORD TREE ══ -->
-  
-
-  <!-- ══ PROGRESS (emotional) ══ -->
-  <section style="background:#efe8d9; padding:100px max(24px,4vw);">
-    <div style="max-width:900px; margin:0 auto; text-align:center;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#c9973f; margin-bottom:16px;">Kemajuan anda</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.6vw,3rem); line-height:1.1; letter-spacing:-.02em; color:#12251b; margin-bottom:14px;">Ini adalah <em style="font-style:italic; color:#0c6b48;">perjalanan rohani.</em></h2>
-      <p style="font-size:1.08rem; color:#5c665c; line-height:1.6; max-width:520px; margin:0 auto 52px;">Setiap sesi latihan membawa anda maju — dan anda boleh melihatnya berlaku.</p>
-
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.09); border-radius:24px; padding:38px 34px 30px; box-shadow:0 24px 54px rgba(18,56,41,0.08);">
-        <div style="display:flex; align-items:flex-end; justify-content:center; gap:clamp(20px,6vw,64px); height:230px; padding:0 10px;">
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#94a08f;">72</span>
-            <div style="width:100%; height:96px; border-radius:12px 12px 4px 4px; background:#cfd6cc;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">Minggu 1</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#7f9a86;">78</span>
-            <div style="width:100%; height:126px; border-radius:12px 12px 4px 4px; background:#9dbca7;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">Minggu 2</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#3f8560;">84</span>
-            <div style="width:100%; height:160px; border-radius:12px 12px 4px 4px; background:#40966b;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">Minggu 3</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.7rem; font-weight:800; color:#0c6b48;">91</span>
-            <div style="width:100%; height:206px; border-radius:12px 12px 4px 4px; background:linear-gradient(180deg,#12925e,#0c6b48); box-shadow:0 10px 24px rgba(12,107,72,0.28);"></div>
-            <span style="font-size:12.5px; font-weight:700; color:#0c6b48;">Minggu 4</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  
-
-
-  
-
-  
-
-  
-
-  <!-- ══ COACH REMEMBERS YOU ══ -->
-  <section id="coach" style="background:#123829; padding:100px max(24px,4vw); position:relative; overflow:hidden;">
-    <div style="position:absolute; top:-160px; right:-120px; width:560px; height:560px; background:radial-gradient(circle, rgba(18,146,94,0.22), transparent 62%); border-radius:50%; pointer-events:none;"></div>
-    <div style="max-width:1080px; margin:0 auto; position:relative; z-index:2; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;" class="qsplit">
-      <div>
-        <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#c9973f; margin-bottom:16px;">Kelebihan terbesar anda</span>
-        <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.1; letter-spacing:-.02em; color:#fdf8ee; margin-bottom:20px;">Jurulatih anda mengingati <em style="font-style:italic; color:#c9973f;">anda.</em></h2>
-        <p style="font-size:1.08rem; line-height:1.65; color:rgba(253,248,238,0.74); margin-bottom:20px; max-width:440px;">Bukan AI yang mengubah segalanya. Ia adalah ingatan. QariAI mengingati setiap kesilapan berulang dan membina latihan akan datang berdasarkan kelemahan anda.</p>
-        <p style="font-size:1.08rem; line-height:1.65; color:rgba(253,248,238,0.74); max-width:440px;">Penyemak menilai satu bacaan. Jurulatih membawa apa yang anda sukar minggu lalu ke dalam latihan anda hari ini.</p>
-      </div>
-
-      <div style="background:rgba(253,248,238,0.05); border:1px solid rgba(253,248,238,0.12); border-radius:24px; padding:30px 30px 26px;">
-        <div style="display:flex; flex-direction:column; gap:0;">
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:rgba(201,151,63,0.2); border:1.5px solid #c9973f; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="#e6b662" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-            <div style="flex:1; display:flex; align-items:center; justify-content:space-between;"><div><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">Isnin</div><div style="font-size:1.05rem; font-weight:700; color:#fdf8ee;">Ghunnah — tersasar</div></div></div>
-          </div>
-          <div style="width:2px; height:26px; background:linear-gradient(#c9973f,#12925e); margin-left:12px;"></div>
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:rgba(18,146,94,0.18); border:1.5px solid #12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12h14" stroke="#3fd39a" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-            <div style="flex:1;"><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">Rabu</div><div style="font-size:1.05rem; font-weight:700; color:#fdf8ee;">Semakin hampir</div></div>
-          </div>
-          <div style="width:2px; height:26px; background:linear-gradient(#12925e,#3fd39a); margin-left:12px;"></div>
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:#12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <div style="flex:1; display:flex; align-items:center; justify-content:space-between;"><div><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">Jumaat</div><div style="font-size:1.05rem; font-weight:800; color:#fdf8ee;">Ghunnah — dikuasai</div></div><span style="font-size:11px; font-weight:700; color:#0f1512; background:#3fd39a; padding:5px 11px; border-radius:20px;">✓ Selesai</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ DAILY PLANS ══ -->
-  <section style="background:#f4efe4; padding:100px max(24px,4vw);">
-    <div style="max-width:1080px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;" class="qsplit">
-      <div>
-        <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:16px;">Pelan harian</span>
-        <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.1; letter-spacing:-.02em; color:#12251b; margin-bottom:20px;">Bina tabiat al-Quran,<br/>satu hari pada satu masa.</h2>
-        <p style="font-size:1.08rem; line-height:1.65; color:#4c564d; max-width:440px;">Pelan berstruktur 7 hari menggabungkan pembetulan Tajwid, ulang kaji Hifz dan bacaan berpandu — supaya setiap hari mempunyai matlamat yang jelas dan boleh dicapai.</p>
-      </div>
-
-      <div style="background:#0f1512; border-radius:26px; padding:28px 26px; box-shadow:0 30px 64px rgba(18,40,29,0.28);">
-        <a href="/learn/qalqalah-explained" style="display:inline-block;font-family:'Spectral',serif; font-size:1.15rem; font-weight:700; color:#fdf8ee; margin-bottom:18px; text-decoration:none;">Keyakinan dalam Qalqalah</a>
-
-        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:22px;">
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:#3fd39a;">1</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.4); margin-top:2px;">13 JUL</div>
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" style="margin-top:4px;"><path d="M20 6L9 17l-5-5" stroke="#3fd39a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:#12925e;">
-            <div style="font-size:13px; font-weight:800; color:#fff;">2</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.85); margin-top:2px;">14 JUL</div>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:rgba(253,248,238,0.5);">3</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.3); margin-top:2px;">15 JUL</div>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:rgba(253,248,238,0.5);">4</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.3); margin-top:2px;">16 JUL</div>
-          </div>
-        </div>
-
-        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;">
-          <span style="font-size:13.5px; font-weight:700; color:#fdf8ee;">Hari 2 daripada 7</span>
-          <span style="font-size:11.5px; font-weight:700; color:#3fd39a; background:rgba(63,211,154,0.12); padding:4px 11px; border-radius:20px;">Mengikut jadual</span>
-        </div>
-
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; background:#12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span style="font-size:13.5px; font-weight:600; color:rgba(253,248,238,0.4); text-decoration:line-through;">Latihan Tajwid — Qalqalah</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; border:1.5px solid rgba(253,248,238,0.25); flex-shrink:0;"></span>
-            <span style="font-size:13.5px; font-weight:600; color:#fdf8ee;">Baca Surah Al-Mulk 1–10</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; border:1.5px solid rgba(253,248,238,0.25); flex-shrink:0;"></span>
-            <span style="font-size:13.5px; font-weight:600; color:#fdf8ee;">Ulang kaji Hifz — Juzuk Amma</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ TESTIMONIALS ══ -->
-  
-
   <!-- ══ PRICING ══ -->
   <section id="pricing" class="pricing-section" aria-labelledby="pricing-title">
     <div class="pricing-head">
@@ -1254,46 +1456,6 @@
       </article>
     </div>
     <p class="pricing-note">Pembelian diselesaikan dengan selamat melalui Google Play. Harga UK ditunjukkan; harga tempatan mungkin berbeza. Langganan boleh dibatalkan melalui Google Play.</p>
-  </section>
-
-  <!-- ══ COMPARISON TABLE ══ -->
-  <section style="max-width:820px; margin:0 auto; padding:96px max(24px,4vw);">
-    <div style="text-align:center; margin-bottom:48px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Kenapa QariAI</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Lihat perbezaannya.</h2>
-    </div>
-    <div style="background:#fffdf8; border-radius:22px; overflow-x:auto; box-shadow:0 20px 48px rgba(18,56,41,0.08); border:1px solid rgba(18,56,41,0.08);">
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; min-width:520px;">
-        <div style="padding:18px 20px; font-size:12px; font-weight:700; letter-spacing:.05em; color:#7a8378; text-transform:uppercase;"></div>
-        <div style="padding:18px 12px; text-align:center; font-size:14px; font-weight:800; color:#0c6b48; background:rgba(12,107,72,0.07);">QariAI</div>
-        <div style="padding:18px 12px; text-align:center; font-size:13px; font-weight:700; color:#7a8378;">AI Generik</div>
-        <div style="padding:18px 12px; text-align:center; font-size:13px; font-weight:700; color:#7a8378;">Belajar Bersendirian</div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">Maklum balas Tajwid</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">Mod Hifz</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">Latihan diperibadikan</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">Penjejakan kemajuan</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05); border-radius:0 0 0 22px;"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center; border-radius:0 0 22px 0;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-    </div>
   </section>
 
   <!-- ══ TOPIC HUB ══ -->
@@ -1333,43 +1495,22 @@
     </div>
   </section>
 
-  <!-- ══ WHO IT'S FOR ══ -->
-  <section style="max-width:1120px; margin:0 auto; padding:96px max(24px,4vw);">
-    <div style="text-align:center; margin-bottom:52px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Untuk siapa</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Di mana sahaja anda berada dalam perjalanan ini.</h2>
-    </div>
-    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid3">
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 5-9 5-9-5 9-5z" stroke="#0c6b48" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 10v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" stroke="#0c6b48" stroke-width="1.7"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">Pemula</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">Belajar membaca dengan yakin, dengan panduan lembut bagi setiap hukum sejak ayat pertama.</p>
-      </div>
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#c9973f" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="#c9973f" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">Pembaca Harian</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">Bertambah baik secara konsisten dengan sesi harian ringkas yang menyasarkan kelemahan anda dan membina tabiat berkekalan.</p>
-      </div>
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3z" stroke="#0c6b48" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">Huffaz</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">Lindungi hafazan anda — baca dari ingatan dan biarkan jurulatih mengesan perkataan yang mula tersasar.</p>
+  <!-- ══ FINAL CTA ══ -->
+  <section id="final" class="lx lx-final lx-pattern" aria-labelledby="final-title">
+    <div class="lx-wrap">
+      <div class="lx-ar" lang="ar">وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا</div>
+      <h2 id="final-title" class="lx-h2">Bacaan anda yang seterusnya boleh menjadi yang terbaik.</h2>
+      <p class="lx-sub">Mula percuma di Android dan naik taraf hanya apabila anda bersedia.</p>
+      <div class="lx-ctas">
+        <a class="lx-btn lx-btn--gold" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="final_cta_play_store_click">
+          <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
+          Dapatkan di Google Play
+        </a>
+        <a class="lx-btn lx-btn--ghost" href="#demo">Cuba demo sekali lagi</a>
       </div>
     </div>
   </section>
 
-  <!-- ══ FINAL CTA ══ -->
-  <section class="final-cta-section" style="background:#0f1512; padding:120px max(24px,4vw); text-align:center; position:relative; overflow:hidden;">
-    <div style="position:absolute; top:-200px; left:50%; transform:translateX(-50%); width:640px; height:640px; background:radial-gradient(circle, rgba(18,146,94,0.2), transparent 64%); border-radius:50%; pointer-events:none;"></div>
-    <div style="position:relative; z-index:2; max-width:680px; margin:0 auto;">
-      <div lang="ar" dir="rtl" style="font-family:'Amiri',serif; font-size:1.7rem; color:rgba(201,151,63,0.9); margin-bottom:24px;">لَا تُحَرِّكْ بِهِۦ لِسَانَكَ لِتَعْجَلَ بِهِۦٓ</div>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2.2rem,4.2vw,3.4rem); line-height:1.08; letter-spacing:-.02em; color:#fdf8ee; margin-bottom:32px;">Jadilah pembaca<br/>yang anda sentiasa <em style="font-style:italic; color:#c9973f;">ingin menjadi.</em></h2>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="final_cta_play_store_click" style="display:inline-flex; align-items:center; gap:10px; font-size:1.05rem; font-weight:600; color:#0f1512; text-decoration:none; padding:17px 38px; background:#fdf8ee; border-radius:44px; white-space:nowrap;" style-hover="transform:translateY(-2px); background:#fff;">
-        <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
-        Dapatkan di Google Play
-      </a>
-    </div>
-  </section>
 
   <!-- ══ FOOTER ══ -->
   <footer style="background:#0f1512; padding:72px max(24px,4vw) 34px; border-top:1px solid rgba(253,248,238,0.08);">
@@ -1566,7 +1707,7 @@
     var page = document.querySelector('.qariai-page');
     if (!page) return;
     var sections = Array.prototype.slice.call(page.querySelectorAll(':scope > section')).filter(function (section) {
-      return section.id !== 'top';
+      return section.id !== 'top' && !section.classList.contains('lx');
     });
     sections.forEach(function (section) { section.classList.add('scroll-illuminate'); });
     page.classList.add('scroll-effects');
@@ -1621,5 +1762,225 @@ el.querySelector('.kt-x').addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&el.classList.contains('is-open'))close()});
 if(window.IntersectionObserver)new IntersectionObserver(function(e){el.style.setProperty('--kt-state',e[0].isIntersecting?'running':'paused')},{threshold:.05}).observe(el);
 setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('is-open')})})},60000)})();</script>
+<script>window.LX_T={"Features": "Ciri-ciri", "Live Demo": "Demo", "Games": "Permainan", "Arabic Roots": "Akar Arab", "Start free": "Mula percuma", "AI Quran recitation coach": "Jurulatih bacaan al-Quran AI", "Recite the Qur’an with confidence,": "Baca al-Quran dengan yakin,", "letter by letter.": "huruf demi huruf.", "QariAI listens as you recite and pinpoints the exact letter and vowel to fix, with Makharij tips, Tajweed lessons, Hifz practice, Idris your Arabic roots guide, and calm daily word games. Try it right here, no sign-up.": "QariAI mendengar bacaan anda dan menunjukkan huruf serta baris yang perlu dibetulkan, dengan tip makhraj, pelajaran tajwid, latihan hafazan, Idris pemandu akar kata Arab anda, dan permainan kata harian yang tenang. Cuba di sini, tanpa daftar.", "Get it on Google Play": "Dapatkan di Google Play", "Watch the 30-sec demo": "Tonton demo 30 saat", "Free to start": "Percuma untuk bermula", "Rated 4.3 on Google Play": "Penilaian 4.3 di Google Play", "Beginner friendly": "Mesra pemula", "Try it live": "Cuba sekarang", "Interactive preview": "Pratonton interaktif", "Recite": "Baca", "Ask Idris": "Tanya Idris", "Build a word": "Bina perkataan", "Recitation of Al-Fātiḥah 1:5–6": "Bacaan Al-Fātiḥah 1:5–6", "Tap the mic and recite these two verses": "Tekan mikrofon dan baca dua ayat ini", "Listen first": "Dengar dahulu", "See a sample result": "Lihat contoh keputusan", "Analysis result": "Keputusan analisis", "Example": "Contoh", "Correct": "Betul", "Articulation": "Makhraj", "Madd length": "Kadar mad", "Letter quality": "Sifat huruf", "Word memory": "Hafazan kata", "Other": "Lain-lain", "Listen to the difference": "Dengar perbezaannya", "▶ Reference": "▶ Rujukan", "▶ Your recitation": "▶ Bacaan anda", "Your voice stays on this device: the preview plays it back but doesn’t score it. Results shown are an example;": "Suara anda kekal di peranti ini: pratonton memainkannya semula tetapi tidak menilainya. Keputusan yang ditunjukkan ialah contoh;", "the app": "aplikasi", "analyses your real recitation.": "menganalisis bacaan sebenar anda.", "Arabic &amp; roots guide": "Pemandu bahasa Arab &amp; akar kata", "Ahlan! I’m Idris. Pick a root, then tap a chip: I’ll show its patterns, how often it appears in the Qur’an, or quiz you.": "Ahlan! Saya Idris. Pilih akar kata, kemudian tekan butang: saya tunjukkan wazannya, berapa kerap ia muncul dalam al-Quran, atau saya uji anda.", "Quiz me": "Uji saya", "Patterns": "Wazan", "In the Qur’an": "Dalam al-Quran", "Preview with answers from the QariAI roots catalogue. The full Idris chat is in the app.": "Pratonton dengan jawapan daripada katalog akar kata QariAI. Sembang penuh dengan Idris ada dalam aplikasi.", "Root of the day ·": "Akar hari ini ·", "ROOT": "AKAR", "knowledge": "ilmu", "Qur’an · 854× · 7 words": "al-Quran · 854× · 7 perkataan", "PATTERN": "WAZAN", "Start a 15-second round": "Mula pusingan 15 saat", "Root + pattern = word, the way": "Akar + wazan = perkataan, begitulah cara", "work.": "berfungsi.", "What’s new in QariAI": "Baharu dalam QariAI", "Beyond pass or fail.": "Lebih daripada lulus atau gagal.", "Feedback on the exact sound you made, a coach that remembers what you struggle with, and short daily practice that builds real Qur’anic vocabulary.": "Maklum balas tentang bunyi tepat yang anda sebut, jurulatih yang ingat kesukaran anda, dan latihan harian ringkas yang membina kosa kata al-Quran sebenar.", "Phoneme-level feedback": "Maklum balas tahap fonem", "QariAI compares the sound you were meant to make with the sound you actually made, for every letter and vowel. You see what to fix, not just a score.": "QariAI membandingkan bunyi yang sepatutnya dengan bunyi yang anda sebut, bagi setiap huruf dan baris. Anda nampak apa yang perlu dibetulkan, bukan sekadar markah.", "Letter": "Huruf", "Expected": "Sepatutnya", "Heard": "Didengar", "Plus Makharij guidance on where the tongue and lips should be for each letter.": "Serta panduan makhraj tentang kedudukan lidah dan bibir bagi setiap huruf.", "How the analysis works →": "Cara analisis berfungsi →", "A coach that remembers you": "Jurulatih yang ingat anda", "Recurring mistakes are carried into your next practice until they stick.": "Kesilapan berulang dibawa ke latihan seterusnya sehingga anda mahir.", "Mon": "Isn", "Ghunnah missed": "Dengung tertinggal", "Wed": "Rab", "Closer": "Hampir", "Fri": "Jum", "Mastered": "Mahir", "Tajweed lessons &amp; Hifz": "Pelajaran tajwid &amp; hafazan", "Structured Tajweed foundations, from": "Asas tajwid tersusun, daripada", "to Madd, and memorisation practice that tracks the words you keep slipping on.": "hingga mad, dan latihan hafazan yang menjejak perkataan yang sering anda tersilap.", "Hifz practice →": "Latihan hafazan →", "New": "Baharu", "Tarakeeb: Arabic roots &amp; patterns": "Tarakeeb: akar kata &amp; wazan Arab", "Most Qur’anic words grow from a three-letter root. Learn the root, add a pattern, and a whole family of words opens up. With": "Kebanyakan perkataan al-Quran berasal daripada akar tiga huruf. Pelajari akarnya, tambah wazan, dan seluruh keluarga perkataan terbuka. Bersama", ", your Arabic &amp; roots guide.": ", pemandu bahasa Arab &amp; akar kata anda.", "Open this root →": "Buka akar ini →", "Six calm Qur’an games": "Enam permainan al-Quran yang tenang", "A few minutes a day of purposeful practice: a daily Qur’an Quest challenge, Connect crosswords, Cryptogram verses, letter tracing and more.": "Beberapa minit sehari latihan bermakna: cabaran harian Qur’an Quest, silang kata Connect, ayat Cryptogram, menulis huruf dan banyak lagi.", "Qur’an Quest": "Qur’an Quest", "Tajweed Quest": "Tajweed Quest", "Harf Writer": "Harf Writer", "Qur’an Connect": "Qur’an Connect", "Cryptogram": "Cryptogram", "Khatti calligraphy": "Khat Khatti", "Learn Arabic calligraphy the way it’s written: by hand, stroke by stroke.": "Belajar khat Arab sebagaimana ia ditulis: dengan tangan, sapuan demi sapuan.", "Try Khatti →": "Cuba Khatti →", "Mosque groups": "Kumpulan masjid", "A weekly recitation ranking for your mosque or class, so you practise together.": "Kedudukan bacaan mingguan untuk masjid atau kelas anda, supaya anda berlatih bersama.", "Ask about a pilot →": "Tanya tentang perintis →", "Free Tajweed checker": "Penyemak tajwid percuma", "Check the most common Tajweed mistakes in your browser before you install anything.": "Semak kesilapan tajwid paling biasa dalam pelayar sebelum memasang apa-apa.", "Open the checker →": "Buka penyemak →", "How it works": "Cara ia berfungsi", "A simple daily learning loop.": "Kitaran pembelajaran harian yang mudah.", "Short, focused sessions that turn each mistake into the next thing you practise.": "Sesi ringkas dan fokus yang menjadikan setiap kesilapan latihan anda yang seterusnya.", "Speak or play": "Baca atau main", "Recite an ayah, or play a two-minute round of a Qur’an word game.": "Baca satu ayat, atau main pusingan dua minit permainan kata al-Quran.", "Pinpoint the mechanics": "Kenal pasti puncanya", "See which letter, vowel or Tajweed rule slipped, where it’s made in the mouth, and which root a word comes from.": "Lihat huruf, baris atau hukum tajwid yang tersilap, di mana ia disebut dalam mulut, dan dari akar mana sesuatu perkataan.", "Build daily mastery": "Mahir setiap hari", "Your coach brings back what you struggled with until it sticks, one short session a day.": "Jurulatih anda membawa semula apa yang sukar sehingga anda mahir, satu sesi ringkas sehari.", "5-day streak! Keep going, one ayah at a time.": "5 hari berturut-turut! Teruskan, satu ayat demi satu ayat.", "Google Play rating": "Penilaian Google Play", "Letter-level": "Tahap huruf", "feedback on every recitation": "maklum balas bagi setiap bacaan", "Android + web": "Android + web", "app on Google Play, free tools in your browser": "aplikasi di Google Play, alat percuma dalam pelayar", "6 languages": "6 bahasa", "guides in English, Arabic, French, Malay, Turkish and Urdu": "panduan dalam bahasa Inggeris, Arab, Perancis, Melayu, Turki dan Urdu", "Your next recitation can be your best yet.": "Bacaan anda yang seterusnya boleh menjadi yang terbaik.", "Start free on Android and upgrade only when you’re ready.": "Mula percuma di Android dan naik taraf hanya apabila anda bersedia.", "Try the live demo again": "Cuba demo sekali lagi", "QariAI home": "Laman utama QariAI", "Main": "Navigasi utama", "Choose language": "Pilih bahasa", "Sections": "Bahagian", "Interactive QariAI preview": "Pratonton interaktif QariAI", "Demo": "Demo", "Record yourself reciting": "Rakam bacaan anda", "Word by word result. Tap a word for its tip.": "Keputusan perkataan demi perkataan. Tekan perkataan untuk melihat tip.", "Legend": "Petunjuk", "Change root": "Tukar akar", "Ask Idris about roots or patterns…": "Tanya Idris tentang akar atau wazan…", "Send": "Hantar", "Time left": "Masa berbaki", "Example of expected versus heard sounds": "Contoh bunyi yang sepatutnya berbanding yang didengar", "Pick a root": "Pilih akar", "Idris": "Idris", "Stop": "Henti", "Playing the reference recitation…": "Memainkan bacaan rujukan…", "Now tap the mic and recite it yourself": "Sekarang tekan mikrofon dan baca sendiri", "Reference audio is unavailable right now. The app has full recitations.": "Audio rujukan tidak tersedia sekarang. Aplikasi mempunyai bacaan penuh.", "Allow the microphone, then recite…": "Benarkan mikrofon, kemudian baca…", "Stop recording": "Henti rakaman", "Listening… tap the mic again when you finish": "Mendengar… tekan mikrofon sekali lagi apabila selesai", "No microphone access. Tap “See a sample result” instead.": "Tiada akses mikrofon. Tekan “Lihat contoh keputusan”.", "Articulation (makhraj)": "Makhraj huruf", "Letter quality (ṣifah)": "Sifat huruf", "ع came out like a glottal stop (ء)": "ع terkeluar seperti hamzah (ء)", "ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.": "ع keluar dari tengah halkum. Sempitkan sedikit halkum supaya bunyinya bersuara dan tertekan, bukan hentian ringan seperti ء.", "The madd on ī was cut short": "Mad pada ī dipendekkan", "Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.": "Berhenti pada نَسْتَعِينُ menjadikannya mad ʿāriḍ: panjangkan ī 2, 4 atau 6 harakat, dan kekalkan kadar yang sama setiap kali berhenti.", "ص sounded light, like س": "ص berbunyi nipis seperti س", "ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.": "ص ialah huruf tebal (tafkhīm). Angkat pangkal lidah ke arah lelangit supaya baris selepasnya penuh dan dalam.", "ق came out like ك": "ق terkeluar seperti ك", "ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.": "ق disebut di pangkal lidah paling dalam bertemu lelangit lembut, lebih ke belakang daripada ك. Kekalkan ia dalam dan penuh.", "{w}: correct": "{w}: betul", "Clear articulation and the right vowel lengths.": "Sebutan jelas dan kadar baris yang betul.", "Done. Here’s the kind of result the app gives (example)": "Selesai. Beginilah keputusan yang diberi aplikasi (contoh)", "Example result: tap any word for its tip": "Contoh keputusan: tekan mana-mana perkataan untuk tip", "Idris is typing": "Idris sedang menaip", "Patterns of {r} ({tr}, “{m}”):": "Wazan bagi {r} ({tr}, “{m}”):", "Same root, different pattern, new meaning.": "Akar sama, wazan berbeza, makna baharu.", "All {n} words →": "Kesemua {n} perkataan →", "The root {r} appears {n}× in the Qur’an, in {ay} verses across {su} surahs. It’s most frequent in {top}.": "Akar {r} muncul {n}× dalam al-Quran, dalam {ay} ayat merentasi {su} surah. Paling kerap dalam {top}.", "Words you’ll meet:": "Perkataan yang akan anda temui:", "See where it appears →": "Lihat di mana ia muncul →", "Quick recall (10 seconds): what is the pattern of {w}?": "Ingatan pantas (10 saat): apakah wazan bagi {w}?", "Correct! {a} it is. Want another root? Tap the root chip at the top.": "Betul! Jawapannya {a}. Mahu akar lain? Tekan butang akar di atas.", "Not quite: it’s {a}. Tap “Patterns” to see the whole family.": "Belum tepat: jawapannya {a}. Tekan “Wazan” untuk melihat seluruh keluarga.", "Root switched to {r} (“{m}”).": "Akar ditukar kepada {r} (“{m}”).", "In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.": "Dalam pratonton ini saya boleh menghuraikan empat akar (ك ت ب, ع ل م, ر ح م, ص ب ر): wazannya, di mana ia muncul dalam al-Quran, atau kuiz pantas. Dalam aplikasi anda boleh bertanya Idris apa sahaja tentang bahasa Arab.", "5 words in {s}s": "5 perkataan dalam {s} saat", "One root, five patterns, five meanings.": "Satu akar, lima wazan, lima makna.", "{n} of 5 built": "{n} daripada 5 dibina", "Each pattern gives the root a new role. Try again?": "Setiap wazan memberi akar peranan baharu. Cuba lagi?", "Play again": "Main lagi", "“{m}” · Qur’an {n}× · {w} words": "“{m}” · al-Quran {n}× · {w} perkataan", "writing": "tulisan", "mercy; womb": "rahmat; rahim", "patience": "sabar", "Al-Baqarah (48×)": "Al-Baqarah (48×)", "Al-Baqarah (102×)": "Al-Baqarah (102×)", "Al-Baqarah and Maryam (20× each)": "Al-Baqarah dan Maryam (20× setiap satu)", "Al-Baqarah (9×)": "Al-Baqarah (9×)", "book, scripture": "kitab", "he wrote": "dia menulis", "writer": "penulis", "written": "tertulis", "library, bookshop": "perpustakaan, kedai buku", "he knew": "dia mengetahui", "all-knowing": "Maha Mengetahui", "known": "diketahui", "teacher": "guru", "teaching": "pengajaran", "mercy": "rahmat", "merciful": "penyayang", "he showed mercy": "dia merahmati", "wombs, kinship ties": "rahim, pertalian keluarga", "shown mercy": "yang dirahmati", "he was patient": "dia bersabar", "patient one": "orang yang sabar", "very patient": "sangat sabar", "Qalqalah": "Qalqalah", "Wasl": "Wasl", "Tajweed": "Tajwid", "Hifz": "Hafazan", "HudHud": "HudHud", "VERB": "KATA KERJA", "ADJECTIVE": "SIFAT", "PASSIVE": "PASIF", "DOER": "PELAKU", "MASDAR": "MASDAR"};</script>
+<script>
+/* ══ 2026-12 homepage revamp: live demo sandbox (vanilla JS, no deps) ══
+   Honesty rules: this preview never uploads or scores audio. The analysis
+   result is a fixed example and is labelled as such. Root data comes from the
+   QariAI roots catalogue + data/arabic-roots-corpus.json (Qur'an counts). */
+(function(){
+  "use strict";
+  var $=function(id){return document.getElementById(id);};
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function track(n,p){try{if(window.gtag)window.gtag('event',n,p||{});}catch(e){}}
+  function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+  var T=window.LX_T||{};
+  function t(k,a){var v=T[k]||k;if(a)v=v.replace(/\{(\w+)\}/g,function(_,n){return a[n]!=null?a[n]:'';});return v;}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  /* ---- Tabs (WAI-ARIA tabs pattern) ---- */
+  var tabs=[].slice.call(document.querySelectorAll('.lx-tab'));
+  function select(t,focus){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});
+    if(focus)t.focus(); track('demo_tab',{tab:t.id});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t);});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true);});
+  });
+
+  /* ---- Tab 1: recite + analysis result ---- */
+  var wave=$('lx-wave'),N=24,bars=[];
+  for(var i=0;i<N;i++){var s=document.createElement('span');wave.appendChild(s);bars.push(s);}
+  var raf=0,mode='';
+  function idle(){cancelAnimationFrame(raf);wave.className='lx-wave';bars.forEach(function(b){b.style.height='6px';});mode='';}
+  function animate(getLevel,cls){
+    cancelAnimationFrame(raf);wave.className='lx-wave '+cls;var t0=performance.now();
+    (function loop(t){var lv=getLevel(t-t0);
+      bars.forEach(function(b,k){var h=6+Math.abs(Math.sin((t-t0)/170+k*0.55))*lv*30*(0.55+0.45*Math.sin(k*1.7+t/400));b.style.height=Math.max(6,Math.min(36,h))+'px';});
+      raf=requestAnimationFrame(loop);})(t0);
+  }
+  var status=$('lx-status'),listen=$('lx-listen'),rec=$('lx-rec'),sim=$('lx-sim'),refBtn=$('lx-ref'),mine=$('lx-mine');
+  function say(t){status.textContent=t;}
+
+  // Reference recitation of 1:5 then 1:6 (Mishary Alafasy via EveryAyah).
+  var REF=['https://everyayah.com/data/Alafasy_128kbps/001005.mp3','https://everyayah.com/data/Alafasy_128kbps/001006.mp3'];
+  var audio=null,refIdx=0,playing=null;
+  function stopAudio(){if(audio){audio.pause();}if(playing){playing.setAttribute('aria-pressed','false');}
+    listen.querySelector('span').textContent=t('Listen first');playing=null;if(mode==='listen')idle();}
+  function playRef(btn){
+    stopRec(true); stopAudio(); refIdx=0; playing=btn; btn.setAttribute('aria-pressed','true');
+    if(btn===listen)listen.querySelector('span').textContent=t('Stop');
+    mode='listen'; animate(function(){return 0.85;},'is-live'); say(t('Playing the reference recitation…'));
+    next();
+    function next(){
+      audio=new Audio(REF[refIdx]);
+      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing===btn)next();else{stopAudio();say(t('Now tap the mic and recite it yourself'));}});
+      audio.addEventListener('error',function(){stopAudio();say(t('Reference audio is unavailable right now. The app has full recitations.'));});
+      var p=audio.play();if(p&&p.catch)p.catch(function(){stopAudio();});
+    }
+    track('demo_listen');
+  }
+  listen.addEventListener('click',function(){if(playing===listen){stopAudio();return;}playRef(listen);});
+  refBtn.addEventListener('click',function(){if(playing===refBtn){stopAudio();return;}playRef(refBtn);});
+
+  // Mic: live waveform + local recording for "Your recitation" playback. Nothing is uploaded.
+  var stream=null,ctx=null,an=null,data=null,recTimer=0,mr=null,chunks=[],myUrl=null,myAudio=null;
+  function stopRec(silent){
+    clearTimeout(recTimer);
+    if(mr&&mr.state!=='inactive'){try{mr.stop();}catch(e){}}
+    if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}
+    if(ctx){try{ctx.close();}catch(e){}ctx=null;}
+    if(rec.getAttribute('aria-pressed')==='true'){rec.setAttribute('aria-pressed','false');rec.setAttribute('aria-label',t('Record yourself reciting'));if(!silent)showResult('rec');}
+    if(mode==='rec')idle();
+  }
+  rec.addEventListener('click',function(){
+    if(rec.getAttribute('aria-pressed')==='true'){stopRec(false);return;}
+    stopAudio();
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){noMic();return;}
+    say(t('Allow the microphone, then recite…'));
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+      stream=s;var AC=window.AudioContext||window.webkitAudioContext;
+      if(AC){ctx=new AC();an=ctx.createAnalyser();an.fftSize=256;data=new Uint8Array(an.fftSize);ctx.createMediaStreamSource(s).connect(an);}
+      if(window.MediaRecorder){try{chunks=[];mr=new MediaRecorder(s);mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
+        mr.onstop=function(){if(chunks.length){if(myUrl)URL.revokeObjectURL(myUrl);myUrl=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));mine.disabled=false;}};mr.start();}catch(e){mr=null;}}
+      mode='rec';rec.setAttribute('aria-pressed','true');rec.setAttribute('aria-label',t('Stop recording'));
+      say(t('Listening… tap the mic again when you finish'));
+      animate(function(){if(!an)return .6;an.getByteTimeDomainData(data);var m=0;for(var j=0;j<data.length;j++){var v=Math.abs(data[j]-128);if(v>m)m=v;}return Math.min(1,m/48);},'is-rec');
+      recTimer=setTimeout(function(){stopRec(false);},15000);
+      track('demo_mic_start');
+    }).catch(function(){noMic();});
+  });
+  function noMic(){say(t('No microphone access. Tap “See a sample result” instead.'));sim.classList.add('is-hl');sim.focus();}
+  sim.addEventListener('click',function(){stopRec(true);stopAudio();showResult('sim');});
+  mine.addEventListener('click',function(){if(!myUrl)return;stopAudio();if(myAudio)myAudio.pause();myAudio=new Audio(myUrl);myAudio.play();});
+
+  // Example result for 1:5–6, using the app's six result categories.
+  var CAT={ok:t('Correct'),makh:t('Articulation (makhraj)'),madd:t('Madd length'),sifa:t('Letter quality (ṣifah)'),mem:t('Word memory'),oth:t('Other')};
+  var W=[
+    ['إِيَّاكَ','iyyāka','ok'],
+    ['نَعْبُدُ','naʿbudu','makh',t('ع came out like a glottal stop (ء)'),t('ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.')],
+    ['وَإِيَّاكَ','wa-iyyāka','ok'],
+    ['نَسْتَعِينُ','nastaʿīn','madd',t('The madd on ī was cut short'),t('Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.')],
+    ['ٱهْدِنَا','ihdinā','ok'],
+    ['ٱلصِّرَٰطَ','aṣ-ṣirāṭa','sifa',t('ص sounded light, like س'),t('ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.')],
+    ['ٱلْمُسْتَقِيمَ','al-mustaqīm','makh',t('ق came out like ك'),t('ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.')]
+  ];
+  var words=$('lx-phones'),tip=$('lx-tip');
+  function setTip(w){
+    if(w[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic lx-k-ok">✓</span><div><b>'+t('{w}: correct',{w:w[1]})+'</b>'+t('Clear articulation and the right vowel lengths.')+'</div>';return;}
+    var ic={makh:'✗',madd:'↔',sifa:'♪'}[w[2]];
+    tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
+  }
+  function showResult(src){
+    var fb=$('lx-fb');fb.hidden=false;words.innerHTML='';
+    W.forEach(function(w,k){
+      var b=document.createElement('button');b.type='button';b.className='lx-w lx-k-'+w[2];b.setAttribute('aria-pressed','false');
+      b.setAttribute('aria-label',w[1]+': '+CAT[w[2]]);
+      b.innerHTML=w[0]+'<i aria-hidden="true">'+({ok:'✓',makh:'✗',madd:'↔',sifa:'♪'}[w[2]])+'</i>';
+      if(!reduce){b.classList.add('is-in');b.style.animationDelay=(k*70)+'ms';}
+      b.addEventListener('click',function(){[].forEach.call(words.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');setTip(w);});
+      words.appendChild(b);
+    });
+    words.children[6].setAttribute('aria-pressed','true');setTip(W[6]);
+    say(src==='rec'?t('Done. Here’s the kind of result the app gives (example)'):t('Example result: tap any word for its tip'));
+    if(fb.getBoundingClientRect().bottom>innerHeight&&fb.scrollIntoView)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
+    track('demo_feedback',{source:src});
+  }
+
+  /* ---- Roots catalogue (QariAI catalogue + Quranic Arabic Corpus counts) ---- */
+  var ROOTS={
+    ktb:{ar:'ك ت ب',tr:'k-t-b',slug:'k-t-b',mean:'writing',n:319,ay:279,su:61,top:'Al-Baqarah (48×)',
+      w:[['كِتَاب','kitāb','فِعَال','book, scripture'],['كَتَبَ','kataba','فَعَلَ','he wrote'],['كَاتِب','kātib','فَاعِل','writer'],['مَكْتُوب','maktūb','مَفْعُول','written'],['مَكْتَبَة','maktaba','مَفْعَلَة','library, bookshop']],
+      quiz:['مَكْتُوب','مَفْعُول',['فَاعِل','فِعَال']],total:8},
+    elm:{ar:'ع ل م',tr:'ʿ-l-m',slug:'e-l-m',mean:'knowledge',n:854,ay:728,su:85,top:'Al-Baqarah (102×)',
+      w:[['عَلِمَ','ʿalima','فَعَلَ','he knew'],['عَلِيم','ʿalīm','فَعِيل','all-knowing'],['مَعْلُوم','maʿlūm','مَفْعُول','known'],['مُعَلِّم','muʿallim','مُفَعِّل','teacher'],['تَعْلِيم','taʿlīm','تَفْعِيل','teaching']],
+      quiz:['مُعَلِّم','مُفَعِّل',['مَفْعُول','فَعِيل']],total:7},
+    rhm:{ar:'ر ح م',tr:'r-ḥ-m',slug:'r-h-m',mean:'mercy; womb',n:339,ay:313,su:62,top:'Al-Baqarah and Maryam (20× each)',
+      w:[['رَحْمَة','raḥma','فَعْلَة','mercy'],['رَحِيم','raḥīm','فَعِيل','merciful'],['رَحِمَ','raḥima','فَعَلَ','he showed mercy'],['أَرْحَام','arḥām','أَفْعَال','wombs, kinship ties'],['مَرْحُوم','marḥūm','مَفْعُول','shown mercy']],
+      quiz:['رَحِيم','فَعِيل',['فَعْلَة','مَفْعُول']],total:7},
+    sbr:{ar:'ص ب ر',tr:'ṣ-b-r',slug:'s-b-r',mean:'patience',n:103,ay:93,su:45,top:'Al-Baqarah (9×)',
+      w:[['صَبْر','ṣabr','فَعْل','patience'],['صَبَرَ','ṣabara','فَعَلَ','he was patient'],['صَابِر','ṣābir','فَاعِل','patient one'],['صَبَّار','ṣabbār','فَعَّال','very patient'],['صَبُور','ṣabūr','فَعُول','very patient']],
+      quiz:['صَبَّار','فَعَّال',['فَاعِل','فَعُول']],total:6}
+  };
+  var ORDER=['ktb','elm','rhm','sbr'];
+
+  /* ---- Tab 2: Idris ---- */
+  var chat=$('lx-chat'),cur='ktb';
+  function bubble(cls,html){var d=document.createElement('div');d.className='lx-msg '+cls;d.innerHTML=html;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;return d;}
+  function reply(html){var b=bubble('lx-msg--bot','<span class="lx-typing" aria-label="'+t('Idris is typing')+'"><i></i><i></i><i></i></span>');setTimeout(function(){b.innerHTML=html;chat.scrollTop=chat.scrollHeight;wireQuiz(b);},reduce?0:600);}
+  function ans(kind){
+    var r=ROOTS[cur];
+    if(kind==='pat'){
+      return t('Patterns of {r} ({tr}, “{m}”):',{r:'<b class="lx-ar" lang="ar">'+r.ar+'</b>',tr:r.tr,m:t(r.mean)})+'<table>'+r.w.map(function(w){return '<tr><td class="lx-ar" lang="ar">'+w[0]+'</td><td class="lx-ar lx-pat" lang="ar">'+w[2]+'</td><td>'+t(w[3])+'</td></tr>';}).join('')+'</table>'+t('Same root, different pattern, new meaning.')+' <a href="/arabic-roots/root/'+r.slug+'">'+t('All {n} words →',{n:r.total})+'</a>';
+    }
+    if(kind==='quran'){
+      return t('The root {r} appears {n}× in the Qur’an, in {ay} verses across {su} surahs. It’s most frequent in {top}.',{r:'<b class="lx-ar" lang="ar">'+r.ar+'</b>',n:'<b>'+r.n+'</b>',ay:r.ay,su:r.su,top:t(r.top)})+'<div style="margin-top:6px">'+t('Words you’ll meet:')+' '+r.w.slice(0,3).map(function(w){return '<span class="lx-ar" lang="ar">'+w[0]+'</span> ('+w[1]+')';}).join(', ')+'.</div><a href="/arabic-roots/root/'+r.slug+'">'+t('See where it appears →')+'</a>';
+    }
+    var q=r.quiz,opts=[q[1]].concat(q[2]).sort(function(){return Math.random()-.5;});
+    return t('Quick recall (10 seconds): what is the pattern of {w}?',{w:'<b class="lx-ar" lang="ar">'+q[0]+'</b>'})+'<div class="lx-quiz" data-a="'+esc(q[1])+'">'+opts.map(function(o){return '<button type="button" class="lx-ar" lang="ar">'+o+'</button>';}).join('')+'</div>';
+  }
+  function wireQuiz(b){var qz=b.querySelector('.lx-quiz');if(!qz)return;
+    [].forEach.call(qz.children,function(o){o.addEventListener('click',function(){if(qz.dataset.done)return;qz.dataset.done=1;var ok=o.textContent===qz.dataset.a;o.classList.add(ok?'ok':'no');buzz(ok?15:[30,40,30]);
+      if(!ok)[].forEach.call(qz.children,function(x){if(x.textContent===qz.dataset.a)x.classList.add('ok');});
+      var A='<span class="lx-ar" lang="ar">'+qz.dataset.a+'</span>';reply(ok?t('Correct! {a} it is. Want another root? Tap the root chip at the top.',{a:A}):t('Not quite: it’s {a}. Tap “Patterns” to see the whole family.',{a:A}));});});}
+  [].forEach.call(document.querySelectorAll('.lx-chip'),function(c){
+    c.addEventListener('click',function(){var k=c.getAttribute('data-q');bubble('lx-msg--me',c.innerHTML);reply(ans(k));track('demo_ask',{q:k,root:cur});});
+  });
+  $('lx-rootsel').addEventListener('click',function(){cur=ORDER[(ORDER.indexOf(cur)+1)%ORDER.length];$('lx-rootsel-t').textContent=ROOTS[cur].ar;
+    bubble('lx-msg--bot lx-msg--sys',t('Root switched to {r} (“{m}”).',{r:'<b class="lx-ar" lang="ar">'+ROOTS[cur].ar+'</b>',m:t(ROOTS[cur].mean)}));});
+  $('lx-ask').addEventListener('submit',function(e){e.preventDefault();var inp=$('lx-askin'),v=inp.value.trim();if(!v)return;inp.value='';
+    bubble('lx-msg--me',esc(v));var l=v.toLowerCase();
+    var hit=ORDER.filter(function(k){var r=ROOTS[k];return v.replace(/[\s\-ـ]/g,'').indexOf(r.ar.replace(/ /g,''))>-1||l.indexOf(r.tr)>-1;})[0];
+    if(hit){cur=hit;$('lx-rootsel-t').textContent=ROOTS[cur].ar;}
+    var kind=/quiz|test|اختبر/.test(l)?'quiz':/qur|ayah|verse|قرآن/.test(l)?'quran':(hit||/pattern|wazn|وزن|أوزان/.test(l))?'pat':null;
+    reply(kind?ans(kind):t('In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.'));
+    track('demo_ask_typed');});
+
+  /* ---- Tab 3: Build the word (15 s) ---- */
+  var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعِّل','DOER','مُعَلِّم','teacher'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
+  var FAMILY=ROUNDS.map(function(r){return r[2];});
+  var opts=$('lx-words'),prog=$('lx-means'),start=$('lx-start'),res=$('lx-result'),ring=$('lx-ring'),timeEl=$('lx-time'),ansT=$('lx-ans');
+  var order=[],ri=0,score=0,tick=0,t0=0,LEN=15000,C=138.2,lock=false;
+  var PASTEL=['p1','p2','p3','p4','p5','p6'];
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function drawProg(){prog.innerHTML=order.map(function(_,k){return '<i class="'+(k<ri?'done':k===ri?'now':'')+'"></i>';}).join('');}
+  function round(){
+    var r=ROUNDS[order[ri]];$('lx-pat').textContent=r[0];$('lx-patn').textContent=t(r[1]);
+    ansT.className='lx-ptile lx-ptile--q sm';ansT.querySelector('b').textContent='?';$('lx-gl').innerHTML='&nbsp;';
+    var o=shuffle([r[2]].concat(shuffle(FAMILY.filter(function(w){return w!==r[2];})).slice(0,2)));
+    opts.innerHTML='';
+    o.forEach(function(w,k){var b=document.createElement('button');b.type='button';b.className='lx-key lx-ar '+PASTEL[(ri+k)%6];b.lang='ar';b.textContent=w;b.disabled=!tick;
+      b.addEventListener('click',function(){pick(b,w===r[2],r);});opts.appendChild(b);});
+    drawProg();lock=false;
+  }
+  function pick(b,ok,r){
+    if(!tick||lock)return;
+    if(ok){lock=true;score++;buzz(15);b.classList.add('ok');ansT.classList.add('ok');ansT.querySelector('b').textContent=r[2];$('lx-gl').textContent=t(r[3]);
+      setTimeout(function(){ri++;if(ri>=order.length)end(true);else round();},reduce?150:650);}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');setTimeout(function(){b.classList.remove('no');},600);buzz([30,40,30]);}
+  }
+  function end(win){
+    clearInterval(tick);tick=0;[].forEach.call(opts.children,function(x){x.disabled=true;});
+    var secs=((performance.now()-t0)/1000).toFixed(1);res.hidden=false;
+    res.innerHTML=win?'<strong>'+t('5 words in {s}s',{s:secs})+'</strong>'+t('One root, five patterns, five meanings.'):'<strong>'+t('{n} of 5 built',{n:score})+'</strong>'+t('Each pattern gives the root a new role. Try again?');
+    start.hidden=false;start.textContent=t('Play again');ri=Math.min(ri,order.length);drawProg();track('demo_game_end',{score:score});
+  }
+  start.addEventListener('click',function(){
+    order=shuffle(ROUNDS.map(function(_,k){return k;}));ri=0;score=0;res.hidden=true;start.hidden=true;t0=performance.now();ring.style.stroke='#047857';
+    tick=setInterval(function(){var left=Math.max(0,LEN-(performance.now()-t0));timeEl.textContent=Math.ceil(left/1000);ring.setAttribute('stroke-dashoffset',(C*(1-left/LEN)).toFixed(1));if(left<5000)ring.style.stroke='#D97706';if(left<=0)end(false);},100);
+    round();var f=opts.querySelector('button');if(f)f.focus();track('demo_game_start');
+  });
+  order=[0,1,2,3,4];round();
+
+  /* ---- Bento: roots explorer micro-preview ---- */
+  var der=$('lx-derived'),rl=$('lx-rootlink'),rm=$('lx-rootmeta');
+  function showRoot(k){var r=ROOTS[k];der.innerHTML=r.w.slice(0,4).map(function(w){return '<span><b lang="ar">'+w[0]+'</b>'+t(w[3])+'</span>';}).join('');rl.href='/arabic-roots/root/'+r.slug;if(rm)rm.textContent=t('“{m}” · Qur’an {n}× · {w} words',{m:t(r.mean),n:r.n,w:r.total});}
+  [].forEach.call(document.querySelectorAll('.lx-rootpick button'),function(b){
+    b.addEventListener('click',function(){[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');showRoot(b.dataset.root);});
+  });
+  showRoot('ktb');
+})();
+</script>
 </body>
 </html>

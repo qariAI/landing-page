@@ -743,6 +743,336 @@
     @media(max-width:520px){.kt{right:12px;left:12px;bottom:12px;width:auto;padding:8px 14px 10px}.kt-art{width:30%;margin-bottom:-6px}.kt-copy h2{font-size:1.4rem;margin-bottom:2px}.kt-copy p{font-size:.88rem;line-height:1.4}.kt-eyebrow{margin-bottom:2px}.kt-beta{margin-top:8px;padding-top:8px;font-size:.85rem}.kt-beta ol{line-height:1.55}.kt-beta strong{margin-bottom:3px}}
     @media(prefers-reduced-motion:reduce){.kt{transition:none;transform:none}.kw-text,.kw-swash{animation:none}}
 </style>
+<style id="lx-css">
+/* ══ 2026-12 homepage revamp: navbar, live demo hero, what's new, how it works ══ */
+:root{--lx-em9:#064E3B;--lx-em7:#047857;--lx-em5:#10B981;--lx-gold6:#D97706;--lx-gold4:#F59E0B;--lx-cream:#FAF8F5;--lx-cream2:#F5F2EB;--lx-navy:#0F172A;--lx-navy2:#1E293B;--lx-muted:#475569;--lx-line:rgba(15,23,42,.09);--lx-coral:#E5484D;--lx-ar:'Amiri','Noto Naskh Arabic',serif;--lx-sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+.qariai-page{background:var(--lx-cream)!important;overflow:clip!important}
+html{scroll-padding-top:76px}
+.lx *,.lx *::before,.lx *::after{box-sizing:border-box}
+.lx{font-family:var(--lx-sans);color:var(--lx-navy)}
+.lx-wrap{max-width:1200px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+.lx-pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23064E3B' stroke-width='1' opacity='.07'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Cpath d='M13.6 13.6h36.8v36.8H13.6z' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+.lx-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;min-width:48px;padding:0 22px;border-radius:999px;font:600 15px/1 var(--lx-sans);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.lx-btn:active{transform:scale(.97)}
+.lx-btn:focus-visible,.lx-tab:focus-visible,.lx-chip:focus-visible,.lx-navlinks a:focus-visible,.lx-tile:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lx-btn--primary{background:var(--lx-em9);color:#fff;box-shadow:0 8px 22px rgba(6,78,59,.25)}
+.lx-btn--primary:hover{background:var(--lx-em7)}
+.lx-btn--ghost{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px rgba(6,78,59,.22)}
+.lx-btn--ghost:hover{box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lx-btn--gold{background:var(--lx-gold4);color:var(--lx-navy)}
+.lx-btn svg{flex:none}
+/* Navbar */
+.lx-nav{position:sticky;top:0;z-index:120;background:rgba(250,248,245,.92);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--lx-line);padding-top:env(safe-area-inset-top)}
+.lx-nav__in{display:flex;align-items:center;gap:12px;height:64px}
+.lx-nav .qbrand{margin-right:auto}
+.lx-navlinks{display:none;gap:2px}
+.lx-navlinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;border-radius:999px;font:500 14.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
+.lx-navlinks a:hover{background:rgba(6,78,59,.07);color:var(--lx-em9)}
+.lx-lang{height:48px;min-width:48px;border:1px solid rgba(15,23,42,.14);border-radius:999px;background:#fff;color:var(--lx-navy);padding:0 10px;font:600 13px var(--lx-sans)}
+.lx-nav .lx-btn{padding:0 18px;font-size:14px}
+.lx-sublinks{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 0}
+.lx-sublinks::-webkit-scrollbar{display:none}
+.lx-sublinks a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:999px;background:#fff;border:1px solid var(--lx-line);font:600 13.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
+@media(min-width:900px){.lx-navlinks{display:flex}.lx-sublinks{display:none}.lx-nav__in{height:72px}}
+@media(max-width:380px){.lx-nav .qbrand__wordmark{display:none}}
+/* Hero */
+.lx-hero{position:relative;padding:18px 0 56px}
+.lx-hero__grid{display:grid;gap:32px;align-items:center}
+.lx-eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--lx-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lx-em7)}
+.lx-eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lx-gold4);box-shadow:0 0 0 4px rgba(245,158,11,.18)}
+.lx-h1{font:800 clamp(2.05rem,7.4vw,3.7rem)/1.04 var(--lx-sans);letter-spacing:-.035em;margin:14px 0 14px;color:var(--lx-navy)}
+.lx-h1 em{font-style:normal;color:var(--lx-em7);background:linear-gradient(transparent 68%,rgba(245,158,11,.32) 68%)}
+.lx-lede{font-size:clamp(1rem,3.8vw,1.15rem);line-height:1.55;color:var(--lx-muted);max-width:34em;margin:0 0 22px}
+.lx-ctas{display:flex;flex-wrap:wrap;gap:10px}
+.lx-ctas .lx-btn{flex:1 1 auto}
+.lx-micro{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--lx-muted)}
+.lx-micro li{display:flex;align-items:center;gap:6px}
+.lx-micro svg{color:var(--lx-em7)}
+@media(min-width:980px){.lx-hero{padding:56px 0 88px}.lx-hero__grid{grid-template-columns:1.02fr .98fr;gap:56px}.lx-ctas .lx-btn{flex:0 0 auto}}
+/* Demo device */
+.lx-device{position:relative;margin:0 auto;width:100%;max-width:440px;background:var(--lx-navy);border-radius:34px;padding:10px;box-shadow:0 30px 70px rgba(15,23,42,.25),0 0 0 1px rgba(255,255,255,.06) inset}
+.lx-device::after{content:"";position:absolute;inset:-40px -30px auto auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.28),transparent 70%);z-index:-1}
+.lx-screen{background:var(--lx-cream);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;min-height:540px}
+.lx-screen__top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 8px;font:600 12px var(--lx-sans);color:var(--lx-muted)}
+.lx-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(6,78,59,.08);color:var(--lx-em9);font:700 11px var(--lx-sans);letter-spacing:.04em;text-transform:uppercase}
+.lx-pill i{width:6px;height:6px;border-radius:50%;background:var(--lx-em5);animation:lxBlink 1.6s infinite}
+@keyframes lxBlink{50%{opacity:.25}}
+.lx-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 10px;padding:4px;background:#fff;border-radius:16px;box-shadow:0 1px 0 var(--lx-line)}
+.lx-tab{min-height:52px;border:0;border-radius:12px;background:transparent;font:600 12.5px/1.15 var(--lx-sans);color:var(--lx-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;padding:4px}
+.lx-tab[aria-selected="true"]{background:var(--lx-em9);color:#fff}
+.lx-panel{flex:1;padding:14px 14px 16px;display:flex;flex-direction:column;gap:12px}
+.lx-panel[hidden]{display:none}
+.lx-card{background:#fff;border-radius:18px;padding:14px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 0 0 1px var(--lx-line)}
+.lx-ar{font-family:var(--lx-ar);direction:rtl}
+.lx-phrase{font-size:clamp(1.7rem,8vw,2.2rem);line-height:1.7;text-align:center;color:var(--lx-navy)}
+.lx-translit{text-align:center;font-size:13.5px;color:var(--lx-muted);margin-top:-2px}
+.lx-translit b{color:var(--lx-navy2);font-weight:600}
+.lx-wave{display:flex;align-items:center;justify-content:center;gap:3px;height:44px;margin:4px 0}
+.lx-wave span{width:4px;border-radius:4px;background:rgba(6,78,59,.22);height:8px;transition:height .08s}
+.lx-wave.is-live span{background:var(--lx-em7)}
+.lx-wave.is-rec span{background:var(--lx-gold6)}
+.lx-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-actions .lx-btn{padding:0 10px;font-size:13.5px;border-radius:14px;min-height:52px}
+.lx-status{font-size:12.5px;color:var(--lx-muted);text-align:center;min-height:18px}
+.lx-legend{display:flex;justify-content:center;gap:12px;font-size:11.5px;color:var(--lx-muted)}
+.lx-legend span{display:inline-flex;align-items:center;gap:5px}
+.lx-legend i{width:9px;height:9px;border-radius:3px}
+.lx-phones{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:6px}
+.lx-ph{min-width:48px;min-height:56px;border:0;border-radius:12px;padding:4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font-family:var(--lx-ar);font-size:1.35rem;line-height:1.2;background:#F1F5F9;color:var(--lx-navy);transition:transform .15s}
+.lx-ph small{font:600 10.5px var(--lx-sans);direction:ltr;opacity:.75}
+.lx-ph[data-s="ok"]{background:rgba(16,185,129,.14);color:var(--lx-em9)}
+.lx-ph[data-s="near"]{background:rgba(245,158,11,.2);color:#92400E}
+.lx-ph[data-s="miss"]{background:rgba(229,72,77,.15);color:#B42318}
+.lx-ph[aria-pressed="true"]{box-shadow:0 0 0 2px currentColor;transform:translateY(-2px)}
+.lx-ph.is-in{animation:lxPop .35s both}
+@keyframes lxPop{from{opacity:0;transform:scale(.7)}}
+.lx-tip{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--lx-navy2)}
+.lx-tip__ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(245,158,11,.16);color:var(--lx-gold6)}
+.lx-tip b{display:block;font-size:13.5px;color:var(--lx-navy)}
+.lx-note{font-size:11.5px;color:var(--lx-muted);text-align:center;line-height:1.4}
+.lx-note a{color:var(--lx-em7);font-weight:600}
+/* Tutor chat */
+.lx-chat{flex:1;display:flex;flex-direction:column;gap:10px;overflow-y:auto;max-height:360px;padding:2px}
+.lx-msg{max-width:92%;padding:10px 12px;border-radius:16px;font-size:13.5px;line-height:1.5}
+.lx-msg--me{align-self:flex-end;background:var(--lx-em9);color:#fff;border-bottom-right-radius:4px}
+.lx-msg--bot{align-self:flex-start;background:#fff;box-shadow:0 0 0 1px var(--lx-line);border-bottom-left-radius:4px}
+.lx-msg--bot .lx-ar{font-size:1.35rem;line-height:1.6}
+.lx-msg table{width:100%;border-collapse:collapse;margin:6px 0;font-size:12.5px}
+.lx-msg td{padding:5px 4px;border-top:1px solid var(--lx-line);vertical-align:middle}
+.lx-msg td.lx-ar{font-size:1.2rem;text-align:right;white-space:nowrap}
+.lx-msg a{color:var(--lx-em7);font-weight:600}
+.lx-typing{display:inline-flex;gap:4px}
+.lx-typing i{width:6px;height:6px;border-radius:50%;background:var(--lx-muted);animation:lxDot 1s infinite}
+.lx-typing i:nth-child(2){animation-delay:.15s}.lx-typing i:nth-child(3){animation-delay:.3s}
+@keyframes lxDot{50%{transform:translateY(-4px);opacity:.4}}
+.lx-chips{display:flex;flex-direction:column;gap:6px}
+.lx-chip{min-height:48px;border:1px solid rgba(6,78,59,.2);background:#fff;color:var(--lx-em9);border-radius:14px;padding:8px 12px;font:600 13.5px var(--lx-sans);text-align:left;cursor:pointer;display:flex;align-items:center;gap:8px}
+.lx-chip:hover{background:rgba(6,78,59,.05)}
+.lx-chip[disabled]{opacity:.45;cursor:default}
+/* Roots game */
+.lx-game__head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.lx-root{display:flex;gap:6px;direction:rtl}
+.lx-root span{width:44px;height:44px;border-radius:12px;background:var(--lx-em9);color:#fff;display:grid;place-items:center;font-family:var(--lx-ar);font-size:1.5rem}
+.lx-timer{position:relative;width:52px;height:52px;flex:none}
+.lx-timer svg{transform:rotate(-90deg)}
+.lx-timer b{position:absolute;inset:0;display:grid;place-items:center;font:800 15px var(--lx-sans)}
+.lx-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-cols>div{display:flex;flex-direction:column;gap:8px}
+.lx-tile{min-height:52px;border:0;border-radius:14px;background:#fff;box-shadow:0 0 0 1.5px var(--lx-line);font:600 13.5px var(--lx-sans);color:var(--lx-navy);cursor:pointer;padding:6px 8px;transition:transform .12s,background .2s,box-shadow .2s}
+.lx-tile.lx-ar{font-family:var(--lx-ar);font-size:1.4rem;font-weight:700}
+.lx-tile[aria-pressed="true"]{box-shadow:0 0 0 2.5px var(--lx-gold4);background:#FFFBEB}
+.lx-tile.is-done{background:rgba(16,185,129,.14);box-shadow:0 0 0 1.5px rgba(16,185,129,.5);color:var(--lx-em9);cursor:default}
+.lx-tile.is-bad{animation:lxShake .35s;box-shadow:0 0 0 2px var(--lx-coral)}
+@keyframes lxShake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.lx-result{text-align:center;padding:8px 0}
+.lx-result strong{display:block;font:800 1.4rem var(--lx-sans);color:var(--lx-em9)}
+/* Sections */
+.lx-sec{padding:72px 0}
+.lx-sec--tint{background:var(--lx-cream2)}
+.lx-sec--dark{background:var(--lx-em9);color:#ECFDF5}
+.lx-h2{font:800 clamp(1.75rem,5.6vw,2.7rem)/1.1 var(--lx-sans);letter-spacing:-.03em;margin:10px 0 12px}
+.lx-sub{color:var(--lx-muted);font-size:1.05rem;line-height:1.55;max-width:40em;margin:0}
+.lx-sec--dark .lx-sub{color:rgba(236,253,245,.75)}
+.lx-head{margin-bottom:32px}
+@media(min-width:900px){.lx-sec{padding:104px 0}.lx-head{margin-bottom:48px}}
+/* Bento */
+.lx-bento{display:grid;gap:14px}
+.lx-b{position:relative;background:#fff;border-radius:24px;padding:22px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 0 0 1px var(--lx-line);display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.lx-b h3{font:700 1.2rem/1.25 var(--lx-sans);letter-spacing:-.01em;margin:0}
+.lx-b p{margin:0;color:var(--lx-muted);font-size:.97rem;line-height:1.55}
+.lx-b a.lx-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:48px;font-weight:700;color:var(--lx-em7);text-decoration:none}
+.lx-b a.lx-more:hover{text-decoration:underline}
+.lx-tlogo{display:block;width:48px;height:48px;border-radius:12px;margin-bottom:14px;box-shadow:0 2px 6px rgba(6,78,59,.25)}
+.lx-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(6,78,59,.08);color:var(--lx-em9)}
+.lx-tag{position:absolute;top:18px;right:18px;font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:rgba(245,158,11,.18);color:#92400E}
+.lx-b--hero{background:var(--lx-navy);color:#fff}
+.lx-b--hero p{color:rgba(255,255,255,.72)}
+.lx-b--hero .lx-ic{background:rgba(255,255,255,.08);color:var(--lx-gold4)}
+.lx-cmp{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px 10px;font-size:13px;align-items:center;background:rgba(255,255,255,.05);border-radius:16px;padding:12px}
+.lx-cmp .h{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.lx-cmp .lx-ar{font-size:1.5rem;color:#fff;text-align:center}
+.lx-cmp code{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;padding:3px 7px;border-radius:7px}
+.lx-cmp .ok{background:rgba(16,185,129,.2);color:#6EE7B7}
+.lx-cmp .near{background:rgba(245,158,11,.2);color:#FCD34D}
+.lx-cmp .miss{background:rgba(229,72,77,.22);color:#FCA5A5}
+.lx-days{display:flex;gap:8px}
+.lx-days div{flex:1;border-radius:14px;padding:10px;font-size:12px;line-height:1.3;background:var(--lx-cream2)}
+.lx-days b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:3px}
+.lx-days .d1{background:rgba(229,72,77,.1)}.lx-days .d2{background:rgba(245,158,11,.14)}.lx-days .d3{background:rgba(16,185,129,.14)}
+.lx-rootpick{display:flex;gap:6px;flex-wrap:wrap}
+.lx-rootpick button{min-height:48px;min-width:64px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font:700 1.15rem var(--lx-ar);cursor:pointer;color:var(--lx-navy)}
+.lx-rootpick button[aria-pressed="true"]{background:var(--lx-em9);color:#fff;border-color:var(--lx-em9)}
+.lx-derived{display:flex;flex-wrap:wrap;gap:6px;min-height:84px;align-content:flex-start}
+.lx-derived span{display:inline-flex;align-items:baseline;gap:6px;padding:6px 10px;border-radius:10px;background:var(--lx-cream2);font-size:12.5px;color:var(--lx-muted)}
+.lx-derived span b{font:700 1.15rem var(--lx-ar);color:var(--lx-em9)}
+.lx-games{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-games a{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;border-radius:14px;background:var(--lx-cream2);text-decoration:none;color:var(--lx-navy);font-weight:600;font-size:14px;transition:background .15s}
+.lx-games a:hover{background:rgba(6,78,59,.08)}
+.lx-games i{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font:700 1rem var(--lx-ar);font-style:normal;background:#fff;color:var(--lx-em9)}
+@media(min-width:720px){.lx-bento{grid-template-columns:repeat(6,1fr)}.lx-b{grid-column:span 3}.lx-b--hero{grid-column:span 6}.lx-b--sm{grid-column:span 3}}
+@media(min-width:1040px){.lx-b--hero{grid-column:span 4;grid-row:span 2}.lx-b--side{grid-column:span 2}.lx-b--wide{grid-column:span 3}.lx-b--sm{grid-column:span 2}}
+/* How it works */
+.lx-steps{display:grid;gap:14px;counter-reset:s;list-style:none;margin:0;padding:0}
+.lx-step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px;position:relative}
+.lx-step::before{counter-increment:s;content:counter(s);position:absolute;top:18px;right:20px;font:800 2.6rem/1 var(--lx-sans);color:rgba(245,158,11,.35)}
+.lx-step h3{font:700 1.15rem var(--lx-sans);margin:14px 0 6px;color:#fff}
+.lx-step p{margin:0;color:rgba(236,253,245,.75);line-height:1.55;font-size:.97rem}
+.lx-step .lx-ic{background:rgba(245,158,11,.16);color:var(--lx-gold4)}
+@media(min-width:860px){.lx-steps{grid-template-columns:repeat(3,1fr)}}
+.lx-trust{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:40px;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden}
+.lx-trust div{background:var(--lx-em9);padding:18px 16px}
+.lx-trust b{display:block;font:800 1.35rem var(--lx-sans);color:#fff;letter-spacing:-.02em}
+.lx-trust span{font-size:13px;color:rgba(236,253,245,.7);line-height:1.4}
+@media(min-width:860px){.lx-trust{grid-template-columns:repeat(4,1fr)}.lx-trust div{padding:22px}}
+/* Final CTA */
+.lx-final{text-align:center;padding:80px 0 88px;background:var(--lx-navy);color:#fff;position:relative;overflow:hidden}
+.lx-final .lx-ar{font-size:clamp(1.5rem,6vw,2rem);color:var(--lx-gold4);margin-bottom:14px}
+.lx-final .lx-h2{color:#fff}
+.lx-final .lx-sub{margin:0 auto 26px;color:rgba(255,255,255,.7)}
+.lx-final .lx-ctas{justify-content:center}
+.lx-final .lx-ctas .lx-btn{flex:0 1 auto}
+.lx-final .lx-btn--ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+/* Beat the legacy ".qariai-page>section" transparent-background override */
+html .qariai-page>section#top#top.lx::before,html .qariai-page>section#whats-new#whats-new.lx::before,html .qariai-page>section#how#how.lx::before,html .qariai-page>section#final#final.lx::before{content:none!important}
+html .qariai-page>section#how#how.lx{background:var(--lx-em9)!important}
+html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
+@media(prefers-reduced-motion:reduce){.lx *{animation:none!important;transition:none!important}}
+/* ── Demo v2: mirrors real app screens ── */
+.lx-rc{position:relative;border-radius:22px;padding:14px 14px 12px;text-align:center;color:#ECFDF5;background:radial-gradient(120% 80% at 50% 0%,#1A7F5A 0%,#0B5A40 45%,#06402E 100%);overflow:hidden}
+.lx-rc__mode{display:inline-flex;padding:3px;border-radius:999px;background:rgba(0,0,0,.22);font:700 12px var(--lx-sans)}
+.lx-rc__mode span{padding:6px 14px;border-radius:999px;color:rgba(236,253,245,.85)}
+.lx-rc__mode .on{background:#fff;color:var(--lx-em9)}
+.lx-mic{display:grid;place-items:center;margin:12px auto 4px;width:84px;height:84px;border-radius:50%;border:0;cursor:pointer;color:#fff;background:radial-gradient(circle,#17A673 0%,#0E7A55 70%);box-shadow:0 0 0 8px rgba(255,255,255,.08),0 0 0 16px rgba(255,255,255,.05),inset 0 0 0 2px rgba(255,255,255,.35);transition:transform .15s}
+.lx-mic:active{transform:scale(.95)}
+.lx-mic[aria-pressed="true"]{background:radial-gradient(circle,#F59E0B 0%,#D97706 75%);animation:lxPulse 1.4s infinite}
+@keyframes lxPulse{50%{box-shadow:0 0 0 12px rgba(245,158,11,.18),0 0 0 22px rgba(245,158,11,.08),inset 0 0 0 2px rgba(255,255,255,.35)}}
+.lx-mic:focus-visible,.lx-w:focus-visible,.lx-key:focus-visible,.lx-rootsel:focus-visible,.lx-quiz button:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:3px}
+.lx-rc .lx-wave{height:36px;margin:0}
+.lx-rc .lx-wave span{background:rgba(236,253,245,.3)}
+.lx-rc .lx-wave.is-live span{background:#6EE7B7}
+.lx-rc .lx-wave.is-rec span{background:#FCD34D}
+.lx-rc__ref{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);font:700 12.5px var(--lx-sans)}
+.lx-rc__ayah{font-size:clamp(1.25rem,5.6vw,1.5rem);line-height:1.9;margin:8px 0 2px}
+.lx-rc__hint{margin:0;font-size:13px;color:rgba(236,253,245,.85);min-height:18px}
+.lx-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-row2 .lx-btn{padding:0 10px;font-size:13.5px;border-radius:14px;min-height:48px}
+.lx-row2 .is-hl{background:var(--lx-gold4);color:var(--lx-navy);box-shadow:none}
+.lx-res__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.lx-res__head b{font:800 15px var(--lx-sans);color:var(--lx-em9)}
+.lx-res__head span{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(245,158,11,.18);color:#92400E}
+.lx-words{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;gap:6px}
+.lx-w{position:relative;min-height:48px;min-width:48px;padding:4px 12px 4px 22px;border-radius:14px;border:1.5px solid transparent;font:400 1.35rem/1.6 var(--lx-ar);cursor:pointer;color:var(--lx-em9);transition:transform .15s}
+.lx-w i{position:absolute;left:7px;top:50%;transform:translateY(-50%);font:700 12px var(--lx-sans);font-style:normal;opacity:.75}
+.lx-w[aria-pressed="true"]{border-color:currentColor;transform:translateY(-2px)}
+.lx-w.is-in{animation:lxPop .35s both}
+.lx-k-ok{background:#D1FAE5;color:#065F46}
+.lx-k-makh{background:#FEE2E2;color:#B91C1C}
+.lx-k-madd{background:#DBEAFE;color:#1D4ED8}
+.lx-k-sifa{background:#EDE9FE;color:#6D28D9}
+.lx-k-mem{background:#FEF3C7;color:#92400E}
+.lx-k-oth{background:#FFEDD5;color:#C2410C}
+.lx-legend{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:6px 12px;margin:12px 0 10px;padding:0;list-style:none;font-size:11.5px;color:var(--lx-muted)}
+.lx-legend li{display:flex;align-items:center;gap:5px}
+.lx-legend i{width:16px;height:16px;border-radius:5px;display:grid;place-items:center;font:700 10px var(--lx-sans);font-style:normal}
+.lx-legend [data-k=ok] i{background:#D1FAE5;color:#065F46}.lx-legend [data-k=makh] i{background:#FEE2E2;color:#B91C1C}.lx-legend [data-k=madd] i{background:#DBEAFE;color:#1D4ED8}
+.lx-legend [data-k=sifa] i{background:#EDE9FE;color:#6D28D9}.lx-legend [data-k=mem] i{background:#FEF3C7;color:#92400E}.lx-legend [data-k=oth] i{background:#FFEDD5;color:#C2410C}
+.lx-tip small{display:block;font:700 10.5px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted)}
+.lx-tip__ic.lx-k-ok,.lx-tip__ic.lx-k-makh,.lx-tip__ic.lx-k-madd,.lx-tip__ic.lx-k-sifa{font:700 15px var(--lx-sans)}
+.lx-diff{margin-top:12px;padding:10px;border-radius:16px;background:var(--lx-cream2)}
+.lx-diff>span{display:block;font:600 12.5px var(--lx-sans);color:var(--lx-muted);margin-bottom:8px}
+.lx-diff>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lx-diff .lx-btn{font-size:13px;padding:0 8px;border-radius:14px}
+.lx-btn--ref{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px #6EE7B7}
+.lx-btn[disabled]{opacity:.45;cursor:default}
+/* Idris */
+.lx-idris{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 2px 10px;border-bottom:1px solid var(--lx-line)}
+.lx-idris__id{display:flex;align-items:center;gap:10px;min-width:0}
+.lx-idris__id b{display:block;font:800 15px var(--lx-sans)}
+.lx-idris__id b span{font-family:var(--lx-ar);font-weight:700;color:var(--lx-em9);margin-left:4px}
+.lx-idris__id small{display:block;font-size:11.5px;color:var(--lx-muted);line-height:1.3}
+.lx-gem{flex:none;width:34px;height:34px;display:grid;place-items:center;transform:rotate(45deg);border-radius:8px;background:linear-gradient(135deg,#FCD34D,#F59E0B);box-shadow:0 2px 0 #D97706}
+.lx-gem i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--lx-em7)}
+.lx-rootsel{flex:none;min-height:48px;padding:0 14px;border-radius:999px;border:1.5px solid #A7D7C5;background:#ECFDF5;color:var(--lx-em9);font:700 1.05rem var(--lx-ar);cursor:pointer}
+.lx-chat{max-height:300px;min-height:150px}
+.lx-msg--bot{line-height:1.6}
+.lx-msg--sys{font-size:12.5px;background:var(--lx-cream2);box-shadow:none}
+.lx-msg--me .lx-ar,.lx-msg--me span[lang=ar]{font-family:var(--lx-ar)}
+.lx-pat{color:#1D4ED8}
+.lx-quiz{display:flex;gap:6px;margin-top:8px;direction:rtl}
+.lx-quiz button{flex:1;min-height:48px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font-size:1.15rem;cursor:pointer;color:var(--lx-navy)}
+.lx-quiz .ok{background:#D1FAE5;border-color:#34D399;color:#065F46}
+.lx-quiz .no{background:#FEE2E2;border-color:#F87171;color:#B91C1C}
+.lx-qchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.lx-qchips .lx-chip{min-height:48px;border-radius:999px;background:#E8F5EF;border:1.5px solid #B7E0CF;padding:0 14px;font-size:12.5px;gap:6px}
+.lx-qchips .lx-chip span{font:700 1rem var(--lx-ar)}
+.lx-ask{display:flex;gap:8px;align-items:center}
+.lx-ask input{flex:1;min-width:0;height:48px;border-radius:999px;border:1.5px solid #B7E0CF;background:#fff;padding:0 16px;font:500 14px var(--lx-sans);color:var(--lx-navy)}
+.lx-ask input:focus{outline:2px solid var(--lx-em7);outline-offset:1px}
+.lx-send{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#7FBFA6;color:#fff;display:grid;place-items:center;cursor:pointer}
+.lx-send:hover{background:var(--lx-em7)}
+/* Build the word (Tarakeeb) */
+.lx-rotd__lbl{font:600 11px var(--lx-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:10px}
+.lx-rotd__lbl span{font-family:var(--lx-ar);letter-spacing:0;text-transform:none}
+.lx-rotd__row{display:flex;align-items:center;gap:12px}
+.lx-rotd__row>div:nth-child(2){flex:1;min-width:0}
+.lx-rotd__row strong{display:block;font:800 1.3rem/1.1 var(--lx-sans)}
+.lx-rotd__row small{font-size:12px;color:var(--lx-muted)}
+.lx-ptile{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;padding:8px 14px;min-width:84px}
+.lx-ptile b{font:700 1.7rem/1.2 var(--lx-ar)}
+.lx-ptile small{font:700 10px var(--lx-sans);letter-spacing:.08em;margin-top:2px}
+.lx-ptile--root{background:#FED7AA;color:#7C2D12;box-shadow:0 4px 0 #F0A55B}
+.lx-ptile--pat{background:#BFDBFE;color:#1E3A8A;box-shadow:0 4px 0 #8DB8F0}
+.lx-ptile--q{background:#F1F5F9;color:var(--lx-muted);box-shadow:0 4px 0 #CBD5E1;border:2px dashed #CBD5E1}
+.lx-ptile--q.ok{background:#D1FAE5;color:#065F46;box-shadow:0 4px 0 #6EE7B7;border-style:solid;border-color:transparent}
+.lx-ptile.sm{min-width:0;flex:1;padding:6px 4px;border-radius:14px}
+.lx-ptile.sm b{font-size:1.3rem}
+.lx-ptile.sm small{font-size:8.5px;text-align:center;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.lx-eq{display:flex;align-items:center;gap:5px}
+.lx-eq>span{font:700 16px var(--lx-sans);color:var(--lx-muted)}
+.lx-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.lx-key{min-height:56px;border:0;border-radius:14px;font-size:1.35rem;font-weight:700;cursor:pointer;color:var(--lx-navy);transition:transform .12s}
+.lx-key:active{transform:translateY(2px)}
+.lx-key.p1{background:#E9D5FF;box-shadow:0 4px 0 #C4A5EE}.lx-key.p2{background:#FED7AA;box-shadow:0 4px 0 #F0A55B}.lx-key.p3{background:#BFDBFE;box-shadow:0 4px 0 #8DB8F0}
+.lx-key.p4{background:#FDE68A;box-shadow:0 4px 0 #E8C55A}.lx-key.p5{background:#BBF7D0;box-shadow:0 4px 0 #7FDCA3}.lx-key.p6{background:#A7F3D0;box-shadow:0 4px 0 #6BD3AA}
+.lx-key.ok{background:var(--lx-em9);color:#fff;box-shadow:0 4px 0 #022C22}
+.lx-key.no{animation:lxShake .35s;box-shadow:0 0 0 2px var(--lx-coral)}
+.lx-key[disabled]{cursor:default}
+.lx-prog{display:flex;gap:5px;justify-content:center;margin-top:12px}
+.lx-prog i{width:22px;height:6px;border-radius:3px;background:#E2E8F0}
+.lx-prog .done{background:var(--lx-em7)}.lx-prog .now{background:var(--lx-gold4)}
+/* Games bento chips in each game's real look */
+.lx-games i.g-crypto{background:#0F2A5C;color:#FCD34D;box-shadow:inset 0 0 0 1px #FCD34D}
+.lx-games i.g-connect{background:var(--lx-em9);color:#fff}
+.lx-games i.g-quest{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lx-games i.g-wasl{background:#FED7AA;color:#7C2D12}
+.lx-games i.g-harf{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-line)}
+.lx-games i.g-taj{background:#DBEAFE;color:#1D4ED8}
+.lx-hud{display:flex;align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:16px;background:rgba(255,255,255,.08)}
+.lx-hud img{width:40px;height:40px;border-radius:50%;background:#fff}
+.lx-hud span{font-size:13px;color:#ECFDF5;line-height:1.35}
+.lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.6)}
+.lx-rootmeta{font-size:12.5px;color:var(--lx-muted);margin-top:-4px}
+.lx-games img{flex:none;width:40px;height:40px;border-radius:11px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.12)}
+.lx-games img.wide{width:64px;height:38px;object-fit:contain;box-shadow:none;background:transparent;border-radius:0}
+.lx [hidden]{display:none!important}
+.lx-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:0;background:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lx-nav .qbrand{min-height:48px;min-width:48px}
+.lx-b a.lx-more{align-self:flex-start}
+.lx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* RTL adjustments for ar/ur */
+[dir=rtl] .lx-w{padding:4px 22px 4px 12px}
+[dir=rtl] .lx-w i{left:auto;right:7px}
+[dir=rtl] .lx-tag{right:auto;left:18px}
+[dir=rtl] .lx-step::before{right:auto;left:20px}
+[dir=rtl] .lx-chip{text-align:right}
+[dir=rtl] .lx-msg--me{border-bottom-right-radius:16px;border-bottom-left-radius:4px}
+[dir=rtl] .lx-msg--bot{border-bottom-left-radius:16px;border-bottom-right-radius:4px}
+[dir=rtl] .lx-more{direction:rtl}
+[dir=rtl] .lx-cmp code{direction:ltr}
+[dir=rtl] .qbrand{direction:ltr}
+[dir=rtl] .lx-h1,[dir=rtl] .lx-h2{letter-spacing:0}
+</style>
 </head>
 <body>
 
@@ -774,90 +1104,277 @@
        3. Demo modal open/close — plain vanilla JS at the bottom of this file
           (#qdemo-open/#qdemo-overlay/#qdemo-close). No framework runtime.
   ═══════════════════════════════════════════════════════════════════ -->
-  <!-- ══ NAV ══ -->
-  <nav style="position:fixed; top:0; left:0; right:0; z-index:120; display:flex; align-items:center; justify-content:space-between; height:70px; padding:0 max(24px,4vw); background:#ffffff; border-bottom:1px solid rgba(18,56,41,0.09); box-shadow:0 1px 14px rgba(18,56,41,0.05);">
-    <a href="#top" class="qbrand" aria-label="الصفحة الرئيسية لـ QariAI"><img class="qbrand__mark" src="/images/qariai-logo-mark.webp" alt="" width="100" height="84"><span class="qbrand__wordmark" dir="ltr"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span></a>
-    <div style="display:flex; align-items:center; gap:14px;">
-      <input type="checkbox" id="qnav-toggle" class="qnav-check"/>
-      <div class="qnav-links">
-        <a href="#features" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">المزايا</a>
-        <a href="/quran-games" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">الألعاب</a>
-        <a href="https://qariai.app/academy" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">تعلّم</a>
-        <a href="https://qariai.app/ar/about" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">عن QariAI</a><a href="/faq" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">الأسئلة الشائعة</a>
-        <a href="https://qariai.app/partners" style="font-size:14.5px; font-weight:500; color:#4a544c; text-decoration:none;" style-hover="color:#0c6b48;">الشراكات</a>
-      </div>
-      <select aria-label="اختر اللغة" onchange="if(this.value)location.href=this.value" style="border:1px solid rgba(18,56,41,.14);border-radius:999px;background:#fff;color:#123829;padding:9px 10px;font:600 12px Inter,sans-serif;max-width:72px"><option value="/">EN</option><option value="/ar" selected>AR</option><option value="/fr">FR</option><option value="/ms">MS</option><option value="/tr">TR</option><option value="/ur">UR</option></select>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="nav_play_store_click" style="display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#fffdf8; text-decoration:none; padding:11px 22px; background:#0c6b48; border-radius:40px; box-shadow:0 6px 18px rgba(12,107,72,.28); white-space:nowrap;" style-hover="background:#12925e; transform:translateY(-1px); box-shadow:0 10px 22px rgba(12,107,72,.36);"><svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg><span class="qnav-playtext">حمّل من Google Play</span></a>
-      <label for="qnav-toggle" class="qnav-burger" aria-label="فتح القائمة" role="button" tabindex="0">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#123829" stroke-width="2" stroke-linecap="round"/></svg>
-      </label>
+  <!-- ══ NAV (2026-12 revamp) ══ -->
+  <header class="lx lx-nav">
+    <div class="lx-wrap lx-nav__in">
+      <a href="#top" class="qbrand" aria-label="الصفحة الرئيسية للقارئ الذكي"><img class="qbrand__mark" src="/images/qariai-logo-mark.webp" alt="" width="100" height="84"><span class="qbrand__wordmark"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span></a>
+      <nav class="lx-navlinks" aria-label="القائمة الرئيسية">
+        <a href="#whats-new">المزايا</a>
+        <a href="#demo">جرّبه الآن</a>
+        <a href="/ar/quran-games">الألعاب</a>
+        <a href="/ar/arabic-roots">الجذور العربية</a>
+      </nav>
+      <select class="lx-lang" aria-label="اختر اللغة" onchange="if(this.value)location.href=this.value"><option value="/">EN</option><option value="/ar" selected>AR</option><option value="/fr">FR</option><option value="/ms">MS</option><option value="/tr">TR</option><option value="/ur">UR</option></select>
+      <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="nav_play_store_click">ابدأ مجانًا</a>
     </div>
-  </nav>
+  </header>
 
-  <!-- ══ HERO ══ -->
-  <section id="top" class="seo-hero" aria-labelledby="hero-title">
-    <div class="seo-hero-copy">
-      <div class="seo-hero-label">منصة تعلّم القرآن بالذكاء الاصطناعي</div>
-      <h1 id="hero-title" class="seo-hero-title"><span class="hero-line">تواصل مع</span><span class="hero-line">القرآن الكريم.</span></h1>
-      <p>المدرّب الذكي الذي يستمع إلى تلاوتك ويخبرك بما يجب تصحيحه بالضبط. التجويد والحفظ وألعاب تحافظ على مستواك.</p>
-      <div class="seo-hero-actions">
-        <a class="seo-hero-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
-          <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
-          حمّل من Google Play
-        </a>
-      </div>
-      <div class="voice-wave" aria-hidden="true">
-        <svg viewBox="0 0 220 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <g fill="currentColor">
-            <rect x="0"   y="10" width="3" height="4"  rx="1.5" style="animation-delay:-0.05s"/>
-            <rect x="6"   y="8"  width="3" height="8"  rx="1.5" style="animation-delay:-0.15s"/>
-            <rect x="12"  y="6"  width="3" height="12" rx="1.5" style="animation-delay:-0.25s"/>
-            <rect x="18"  y="3"  width="3" height="18" rx="1.5" style="animation-delay:-0.35s"/>
-            <rect x="24"  y="1"  width="3" height="22" rx="1.5" style="animation-delay:-0.45s"/>
-            <rect x="30"  y="4"  width="3" height="16" rx="1.5" style="animation-delay:-0.55s"/>
-            <rect x="36"  y="7"  width="3" height="10" rx="1.5" style="animation-delay:-0.65s"/>
-            <rect x="42"  y="2"  width="3" height="20" rx="1.5" style="animation-delay:-0.75s"/>
-            <rect x="48"  y="5"  width="3" height="14" rx="1.5" style="animation-delay:-0.85s"/>
-            <rect x="54"  y="8"  width="3" height="8"  rx="1.5" style="animation-delay:-0.95s"/>
-            <rect x="60"  y="3"  width="3" height="18" rx="1.5" style="animation-delay:-1.05s"/>
-            <rect x="66"  y="6"  width="3" height="12" rx="1.5" style="animation-delay:-1.15s"/>
-            <rect x="72"  y="2"  width="3" height="20" rx="1.5" style="animation-delay:-1.25s"/>
-            <rect x="78"  y="5"  width="3" height="14" rx="1.5" style="animation-delay:-1.35s"/>
-          </g>
-        </svg>
-      </div>
-    </div>
-    <div class="seo-hero-visual">
-      <div class="hero-art-stage">
-        <div class="hm-glow" aria-hidden="true"></div><div class="hm" dir="ltr" role="img" aria-label="نتيجة تحليل QariAI لسورة الفاتحة 1:5: كل كلمة معلَّمة بأنها صحيحة أو تحتاج إلى تحسين، مع ملخص الجلسة وزر تصحيح الأخطاء">
-          <div class="hm-phone">
-            <div class="hm-top"><b>QariAI</b><small>التجويد والحفظ</small><i>تسجيل الدخول</i></div>
-            <div class="hm-title">نتيجة التحليل</div>
-            <div class="hm-card">
-              <div class="hm-meta"><span>سورة 1:5</span><em>✓ تم التحقق</em></div>
-              <div class="hm-words" dir="rtl" lang="ar"><u>إِيَّاكَ</u><u class="bad">نَعْبُدُ</u><u>وَإِيَّاكَ</u><u>نَسْتَعِينُ</u></div>
-              <div class="hm-legend"><span class="ok">صحيح</span><span class="no">موضع الفم</span></div>
+  <!-- ══ HERO + LIVE DEMO ══ -->
+  <section id="top" class="lx lx-hero" aria-labelledby="hero-title">
+    <div class="lx-wrap">
+      <nav class="lx-sublinks" aria-label="الأقسام">
+        <a href="#demo">جرّبه الآن</a><a href="#whats-new">المزايا</a><a href="/ar/quran-games">الألعاب</a><a href="/ar/arabic-roots">الجذور العربية</a>
+      </nav>
+      <div class="lx-hero__grid">
+        <div class="lx-hero__copy">
+          <span class="lx-eyebrow">مدرّب تلاوة القرآن بالذكاء الاصطناعي</span>
+          <h1 id="hero-title" class="lx-h1">اقرأ القرآن بثقة، <em>حرفًا حرفًا.</em></h1>
+          <p class="lx-lede">يستمع القارئ الذكي إلى تلاوتك ويحدّد الحرف والحركة اللذين يحتاجان إلى تصحيح، مع إرشادات المخارج ودروس التجويد وتمارين الحفظ، وإدريس مرشدك في الجذور العربية، وألعاب كلمات يومية هادئة. جرّبه هنا دون تسجيل.</p>
+          <div class="lx-ctas">
+            <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
+              <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
+              حمّله من Google Play
+            </a>
+            <button type="button" id="qdemo-open" class="lx-btn lx-btn--ghost" aria-haspopup="dialog">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>
+              شاهد العرض (30 ثانية)
+            </button>
+          </div>
+          <ul class="lx-micro">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>البداية مجانية</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم 4.3 على Google Play</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>مناسب للمبتدئين</li>
+          </ul>
+        </div>
+
+        <div id="demo" class="lx-device" aria-label="معاينة تفاعلية للقارئ الذكي">
+          <div class="lx-screen">
+            <div class="lx-screen__top"><span class="lx-pill"><i></i>جرّبه مباشرة</span><span>معاينة تفاعلية</span></div>
+            <div class="lx-tabs" role="tablist" aria-label="العرض">
+              <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>تلاوة</button>
+              <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>اسأل إدريس</button>
+              <button class="lx-tab" role="tab" id="lx-t3" aria-controls="lx-p3" aria-selected="false" tabindex="-1">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>ابنِ كلمة</button>
             </div>
-            <div class="hm-done"><small>● اكتملت الجلسة</small><p>إليك ما لاحظناه في تلاوتك.</p><div><span>أعد التلاوة</span><b>← صحّح الأخطاء</b></div></div>
-            <div class="hm-drill"><span>عرض ▸</span><b>تدريب اليوم ⚡</b></div>
+
+            <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
+              <div class="lx-rc">
+                <div class="lx-rc__mode" aria-hidden="true"><span class="on">تجويد</span><span>حفظ</span></div>
+                <button type="button" class="lx-mic" id="lx-rec" aria-pressed="false" aria-label="سجّل تلاوتك">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>
+                </button>
+                <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
+                <div class="lx-rc__ref">تلاوة الفاتحة ١:٥–٦</div>
+                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
+                <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">اضغط على الميكروفون واقرأ هاتين الآيتين</p>
+              </div>
+              <div class="lx-row2">
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-listen" aria-pressed="false">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 010 7"/></svg><span>استمع أولًا</span></button>
+                <button type="button" class="lx-btn lx-btn--ghost" id="lx-sim">اعرض نتيجة نموذجية</button>
+              </div>
+              <div class="lx-card lx-res" id="lx-fb" hidden>
+                <div class="lx-res__head"><b>نتيجة التحليل</b><span>مثال</span></div>
+                <div class="lx-words" id="lx-phones" lang="ar" aria-label="النتيجة كلمةً كلمة. اضغط على كلمة لترى الإرشاد."></div>
+                <ul class="lx-legend" aria-label="دليل الألوان">
+                  <li data-k="ok"><i>✓</i>صحيح</li><li data-k="makh"><i>✗</i>مخرج الحرف</li><li data-k="madd"><i>↔</i>مقدار المدّ</li>
+                  <li data-k="sifa"><i>♪</i>صفة الحرف</li><li data-k="mem"><i>?</i>حفظ الكلمة</li><li data-k="oth"><i>!</i>أخرى</li>
+                </ul>
+                <div class="lx-tip" id="lx-tip" aria-live="polite"></div>
+                <div class="lx-diff">
+                  <span>استمع للفرق</span>
+                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ المرجع</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ تلاوتك</button></div>
+                </div>
+              </div>
+              <p class="lx-note">يبقى صوتك على جهازك: تعيد المعاينة تشغيله ولا تقيّمه. النتيجة المعروضة مثال؛ <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">التطبيق</a> يحلّل تلاوتك الحقيقية.</p>
+            </div>
+
+            <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
+              <div class="lx-idris">
+                <div class="lx-idris__id">
+                  <span class="lx-gem" aria-hidden="true"><i></i></span>
+                  <div><b>إدريس</b><small>مرشد العربية والجذور</small></div>
+                </div>
+                <button type="button" class="lx-rootsel" id="lx-rootsel" aria-label="غيّر الجذر"><span lang="ar" id="lx-rootsel-t">ك ت ب</span> ▾</button>
+              </div>
+              <div class="lx-chat" id="lx-chat" aria-live="polite">
+                <div class="lx-msg lx-msg--bot">أهلًا! أنا إدريس. اختر جذرًا ثم اضغط على أحد الأزرار: أعرض لك أوزانه، وعدد مرات وروده في القرآن، أو أختبرك.</div>
+              </div>
+              <div class="lx-qchips" id="lx-chips">
+                <button type="button" class="lx-chip" data-q="quiz">اختبرني</button>
+                <button type="button" class="lx-chip" data-q="pat">الأوزان</button>
+                <button type="button" class="lx-chip" data-q="quran">في القرآن</button>
+              </div>
+              <form class="lx-ask" id="lx-ask" autocomplete="off">
+                <label class="lx-sr" for="lx-askin">اسأل إدريس</label>
+                <input id="lx-askin" type="text" maxlength="80" placeholder="اسأل إدريس عن الجذور أو الأوزان…">
+                <button type="submit" class="lx-send" aria-label="إرسال"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+              </form>
+              <p class="lx-note">معاينة بإجابات من فهرس الجذور في القارئ الذكي. المحادثة الكاملة مع إدريس داخل التطبيق.</p>
+            </div>
+
+            <!-- Tab 3: Build the word (mirrors Tarakeeb: root + pattern = word) -->
+            <div class="lx-panel" role="tabpanel" id="lx-p3" aria-labelledby="lx-t3" hidden>
+              <div class="lx-card lx-rotd">
+                <div class="lx-rotd__lbl">جذر اليوم · <span lang="ar">جذر اليوم</span></div>
+                <div class="lx-rotd__row">
+                  <div class="lx-ptile lx-ptile--root"><b lang="ar">ع ل م</b><small>جذر</small></div>
+                  <div><strong>العلم</strong><small>القرآن · ٨٥٤ مرة · ٧ كلمات</small></div>
+                  <div class="lx-timer" aria-label="الوقت المتبقي"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="none" stroke="#E2E8F0" stroke-width="5"/><circle id="lx-ring" cx="26" cy="26" r="22" fill="none" stroke="#047857" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="0"/></svg><b id="lx-time">15</b></div>
+                </div>
+              </div>
+              <div class="lx-card lx-build" id="lx-board">
+                <div class="lx-eq">
+                  <div class="lx-ptile lx-ptile--root sm"><b lang="ar">علم</b><small>جذر</small></div>
+                  <span>+</span>
+                  <div class="lx-ptile lx-ptile--pat sm"><b lang="ar" id="lx-pat">فَعِيل</b><small id="lx-patn">وزن</small></div>
+                  <span>=</span>
+                  <div class="lx-ptile lx-ptile--q sm" id="lx-ans"><b>?</b><small id="lx-gl">&nbsp;</small></div>
+                </div>
+                <div class="lx-opts" id="lx-words"></div>
+                <div class="lx-prog" id="lx-means" aria-hidden="true"></div>
+              </div>
+              <div class="lx-card lx-result" id="lx-result" hidden></div>
+              <button type="button" class="lx-btn lx-btn--primary" id="lx-start" style="width:100%">ابدأ جولة من 15 ثانية</button>
+              <p class="lx-note">جذر + وزن = كلمة، هكذا تعمل <a href="/ar/arabic-roots">الجذور العربية</a> .</p>
+            </div>
           </div>
-          <div class="hm-float">
-            <div class="hm-meta"><span>سورة 1:5</span><em>✓ تم التحقق</em></div>
-            <div class="hm-words" dir="rtl" lang="ar"><u>إِيَّاكَ</u><u class="bad">نَعْبُدُ</u><u>وَإِيَّاكَ</u><u>نَسْتَعِينُ</u></div>
-          </div>
-        </div>
-        <div class="hero-chip hero-chip--feedback" aria-hidden="true">
-          <div class="hero-chip__icon">AI</div>
-          <div class="hero-chip__text"><span class="hero-chip__label">ملاحظات فورية</span><span class="hero-chip__value">على مستوى الصوت</span></div>
-        </div>
-        <div class="hero-chip hero-chip--rule" aria-hidden="true">
-          <div class="hero-chip__icon">ق</div>
-          <div class="hero-chip__text"><span class="hero-chip__label">قاعدة التجويد</span><span class="hero-chip__value">القلقلة ✓</span></div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ══ WHAT'S NEW ══ -->
+  <section id="whats-new" class="lx lx-sec lx-pattern" aria-labelledby="new-title">
+    <div class="lx-wrap">
+      <div class="lx-head">
+        <span class="lx-eyebrow">الجديد في القارئ الذكي</span>
+        <h2 id="new-title" class="lx-h2">أبعد من صحّ أو خطأ.</h2>
+        <p class="lx-sub">ملاحظات على الصوت الذي نطقته بالضبط، ومدرّب يتذكّر ما يصعب عليك، وتمارين يومية قصيرة تبني مفردات قرآنية حقيقية.</p>
+      </div>
+      <div class="lx-bento" id="features">
+        <article class="lx-b lx-b--hero">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
+          <h3>تصحيح على مستوى الصوت</h3>
+          <p>يقارن القارئ الذكي بين الصوت المطلوب والصوت الذي نطقته فعلًا، لكل حرف وحركة. ترى ما يجب تصحيحه، لا مجرد درجة.</p>
+          <div class="lx-cmp" aria-label="مثال على الصوت المطلوب والصوت المسموع">
+            <span class="h">الحرف</span><span class="h">المطلوب</span><span class="h">المسموع</span>
+            <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
+            <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
+            <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
+          </div>
+          <p style="font-size:.85rem">مع إرشادات المخارج: أين يكون اللسان والشفتان لكل حرف.</p>
+          <a class="lx-more" href="/academy/how-ai-detects-tajweed-mistakes" style="color:#FCD34D">كيف يعمل التحليل ←</a>
+        </article>
+
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>مدرّب يتذكّرك</h3>
+          <p>تعود الأخطاء المتكرّرة في تمارينك القادمة حتى تتقنها.</p>
+          <div class="lx-days" aria-hidden="true"><div class="d1"><b>الإثنين</b>فاتتك الغنّة</div><div class="d2"><b>الأربعاء</b>اقتربت</div><div class="d3"><b>الجمعة</b>أتقنتها</div></div>
+        </article>
+
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
+          <h3>دروس التجويد والحفظ</h3>
+          <p>أسس التجويد بترتيب واضح، من <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">القلقلة</a> إلى المدّ، وتمارين حفظ تتابع الكلمات التي تتعثّر فيها.</p>
+          <a class="lx-more" href="/hifz">تمارين الحفظ ←</a>
+        </article>
+
+        <article class="lx-b lx-b--wide">
+          <span class="lx-tag">جديد</span>
+          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
+          <h3>تراكيب: الجذور والأوزان العربية</h3>
+          <p>تنبع معظم كلمات القرآن من جذر ثلاثي. تعلّم الجذر وأضف الوزن، فتنفتح لك عائلة كاملة من الكلمات. مع <b>إدريس</b>، مرشدك في العربية والجذور.</p>
+          <div class="lx-rootpick" role="group" aria-label="اختر جذرًا">
+            <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
+            <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
+            <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
+            <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
+          </div>
+          <p class="lx-rootmeta" id="lx-rootmeta"></p>
+          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
+          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">افتح هذا الجذر ←</a>
+        </article>
+
+        <article class="lx-b lx-b--wide">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <h3>ست ألعاب قرآنية هادئة</h3>
+          <p>دقائق يومية من التدريب الهادف: تحدّي رحلة القرآن اليومي، وكلمات روابط المتقاطعة، وآيات شفرة القرآن، وكتابة الحروف وغير ذلك.</p>
+          <div class="lx-games">
+            <a href="/ar/quran-games"><img src="/images/games/quran-quest.webp" alt="" width="40" height="40" loading="lazy">رحلة القرآن</a>
+            <a href="/ar/quran-games"><img src="/images/games/tajweed-quest.webp" alt="" width="40" height="40" loading="lazy">مغامرة التجويد</a>
+            <a href="/ar/quran-games"><img src="/images/games/harf-writer.webp" alt="" width="40" height="40" loading="lazy">كاتب الحروف</a>
+            <a href="/ar/quran-games"><img class="wide" src="/images/games/connect-logo.webp" alt="" width="64" height="38" loading="lazy">روابط القرآن</a>
+            <a href="/ar/quran-games"><img src="/images/games/wasl.webp" alt="" width="40" height="40" loading="lazy">وصل</a>
+            <a href="/ar/quran-games"><img src="/images/games/cryptogram.webp" alt="" width="40" height="40" loading="lazy">شفرة القرآن</a>
+          </div>
+        </article>
+
+        <article class="lx-b lx-b--sm">
+          <span class="lx-tag">جديد</span>
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
+          <h3>خطّي للخط العربي</h3>
+          <p>تعلّم الخط العربي كما يُكتب: باليد، ضربةً ضربة.</p>
+          <a class="lx-more" href="/khatti/">جرّب خطّي ←</a>
+        </article>
+        <article class="lx-b lx-b--sm">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
+          <h3>مجموعات المساجد</h3>
+          <p>ترتيب أسبوعي للتلاوة لمسجدك أو صفّك، لتتدرّبوا معًا.</p>
+          <a class="lx-more" href="mailto:salam@qariai.app?subject=Mosque%20groups%20pilot">اطلب تجربة ←</a>
+        </article>
+        <article class="lx-b lx-b--sm">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+          <h3>فاحص التجويد المجاني</h3>
+          <p>اكتشف أشهر أخطاء التجويد من متصفحك قبل تثبيت أي شيء.</p>
+          <a class="lx-more" href="/tajweed-mistakes-checker">افتح الفاحص ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ══ -->
+  <section id="how" class="lx lx-sec lx-sec--dark" aria-labelledby="how-title">
+    <div class="lx-wrap">
+      <div class="lx-head">
+        <span class="lx-eyebrow" style="color:#FCD34D">كيف يعمل</span>
+        <h2 id="how-title" class="lx-h2" style="color:#fff">حلقة تعلّم يومية بسيطة.</h2>
+        <p class="lx-sub">جلسات قصيرة مركّزة تحوّل كل خطأ إلى تمرينك التالي.</p>
+      </div>
+      <ol class="lx-steps">
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></div>
+          <h3>اقرأ أو العب</h3>
+          <p>اقرأ آية، أو العب جولة من دقيقتين في لعبة كلمات قرآنية.</p>
+        </li>
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+          <h3>حدّد موضع الخلل</h3>
+          <p>اعرف أيّ حرف أو حركة أو حكم تجويد أخطأت فيه، ومخرجه من الفم، ومن أيّ جذر جاءت الكلمة.</p>
+        </li>
+        <li class="lx-step">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
+          <h3>أتقن يومًا بعد يوم</h3>
+          <p>يعيد إليك مدرّبك ما صعب عليك حتى تتقنه، بجلسة قصيرة كل يوم.</p>
+          <div class="lx-hud"><img src="/uploads/hudhud-avatar.webp" alt="" width="40" height="40" loading="lazy"><span><small>الهدهد</small>5 أيام متتالية! واصل، آيةً بعد آية.</span></div>
+        </li>
+      </ol>
+      <div class="lx-trust">
+        <div><b>4.3 ★</b><span>تقييم Google Play</span></div>
+        <div><b>على مستوى الحرف</b><span>ملاحظات على كل تلاوة</span></div>
+        <div><b>أندرويد + الويب</b><span>تطبيق على Google Play وأدوات مجانية في المتصفح</span></div>
+        <div><b>6 لغات</b><span>أدلّة بالإنجليزية والعربية والفرنسية والملايوية والتركية والأردية</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ TESTIMONIALS ══ -->
   <section id="reviews" style="background:#efe8d9; padding:96px max(24px,4vw);">
     <style>
         .rv-stat{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:10px 20px;background:#fffdf8;border:1px solid rgba(18,56,41,.1);border-radius:999px;box-shadow:0 8px 22px rgba(18,56,41,.07);}
@@ -910,321 +1427,6 @@
     </div>
   </section>
 
-<section id="quest" class="qq" aria-labelledby="quest-title">
-    <div class="qq-in">
-      <div class="qq-copy">
-        <span class="qq-eyebrow">جديد · متاحة الآن</span>
-        <h2 id="quest-title">Qur’an Quest: أسئلة ومتاهة، <em>مع ذكر السورة والآية.</em></h2>
-        <p class="qq-p">لعبة أسئلة ومتاهة. كل سؤال يذكر السورة والآية.</p>
-        <ul class="qq-badges"><li>أسئلة</li><li>متاهة</li><li>كل سؤال يذكر السورة والآية</li></ul>
-        <div class="qq-ctas"><a class="qq-btn" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="quest_play_store_click"><svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>حمّل من Google Play</a><a class="qq-link" href="/quran-games" data-ga-event="quest_games_click">شاهد جميع الألعاب القرآنية</a></div>
-      </div>
-      <div class="qq-stage">
-        <div class="qq-card" id="qq-demo" role="group" aria-labelledby="qq-demo-label">
-          <div class="qq-top"><span class="qq-label" id="qq-demo-label">أسئلة تجريبية</span><span class="qq-count" id="qq-count"></span></div>
-          <p class="qq-q" id="qq-q" tabindex="-1"></p>
-          <div class="qq-opts" id="qq-opts"></div>
-          <div class="qq-result" id="qq-result" aria-live="polite"></div>
-          <div class="qq-actions" id="qq-actions"></div>
-          <noscript><a class="qq-play" href="https://play.google.com/store/apps/details?id=app.qari.ai">حمّل من Google Play</a> <a class="qq-link" href="/quran-games">شاهد جميع الألعاب القرآنية</a></noscript>
-          <p class="qq-note">نموذج قصير، وليس اللعبة نفسها.</p>
-        </div>
-      </div>
-    </div>
-    <script>
-(function(){
-  var D={"count": "السؤال {n} من {t}", "right": "إجابة صحيحة", "wrong": "ليست صحيحة", "cite": "المرجع", "nxt": "التالي", "play": "حمّل من Google Play", "again": "أعد المحاولة", "qs": [{"q": "في سورة الفاتحة نسأل الله أن يهدينا إلى…", "o": ["باب", "طريق مستقيم", "بستان"], "a": 1, "c": "سورة الفاتحة، 1:6"}, {"q": "تذكر سورة الشرح أن مع العسر…", "o": ["مالًا", "خوفًا", "يسرًا"], "a": 2, "c": "سورة الشرح، 94:6"}, {"q": "في أي سورة تقع آية الكرسي؟", "o": ["الفاتحة", "البقرة", "يس"], "a": 1, "c": "سورة البقرة، 2:255"}], "playUrl": "https://play.google.com/store/apps/details?id=app.qari.ai", "all": "شاهد جميع الألعاب القرآنية"};
-  var root=document.getElementById('qq-demo'); if(!root) return;
-  var qEl=document.getElementById('qq-q'), optsEl=document.getElementById('qq-opts'),
-      resEl=document.getElementById('qq-result'), actEl=document.getElementById('qq-actions'),
-      cntEl=document.getElementById('qq-count');
-  var i=0, answered=false;
-  function el(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e;}
-  function render(focusQ){
-    answered=false; var q=D.qs[i];
-    cntEl.textContent=D.count.replace('{n}',i+1).replace('{t}',D.qs.length);
-    qEl.textContent=q.q; optsEl.textContent=''; resEl.textContent=''; actEl.textContent='';
-    q.o.forEach(function(t,k){
-      var b=el('button','qq-opt',t); b.type='button'; b.setAttribute('data-k',k);
-      b.addEventListener('click',function(){answer(k,b);}); optsEl.appendChild(b);
-    });
-    if(focusQ) qEl.focus();
-  }
-  function answer(k,btn){
-    if(answered) return; answered=true; var q=D.qs[i], ok=(k===q.a), btns=optsEl.children;
-    for(var n=0;n<btns.length;n++){
-      btns[n].setAttribute('aria-disabled','true');
-      if(btns[n]!==btn) btns[n].tabIndex=-1;
-    }
-    btn.classList.add(ok?'is-right':'is-wrong');
-    if(!ok) btns[q.a].classList.add('is-right');
-    resEl.textContent='';
-    var s=el('strong',ok?'ok':'no',ok?D.right:D.wrong);
-    resEl.appendChild(s); resEl.appendChild(el('span','',D.cite+': '+q.c));
-    if(i<D.qs.length-1){
-      var nx=el('button','qq-next',D.nxt); nx.type='button';
-      nx.addEventListener('click',function(){i++; render(true);}); actEl.appendChild(nx);
-    } else {
-      if(D.playUrl){
-        var pl=el('a','qq-play',D.play); pl.href=D.playUrl; pl.rel='noopener'; actEl.appendChild(pl);
-        var al=el('a','qq-link',D.all); al.href='/quran-games'; actEl.appendChild(al);
-      } else { var pl2=el('a','qq-play',D.play); pl2.href='/quran-games'; actEl.appendChild(pl2); }
-      var ag=el('button','qq-again',D.again); ag.type='button';
-      ag.addEventListener('click',function(){i=0; render(true);}); actEl.appendChild(ag);
-    }
-  }
-  render(false);
-})();
-</script>
-  </section>
-
-  <!-- ══ WHY LEARNERS TRUST QARIAI ══ -->
-  <section class="unified-proof" aria-label="مصمم لتدريب ذي معنى">
-    <div class="unified-proof__head">
-      <div>
-        <span class="unified-kicker">تغذية راجعة تقنية للتجويد</span>
-        <h2>تجاوز التصحيح على مستوى الكلمة.</h2>
-      </div>
-      <p class="unified-proof__intro">يستخدم QariAI تحليلًا على مستوى الصوت (الفونيم) لتحديد الأخطاء في الأصوات الفردية وأحكام التجويد — وليس مجرد الإشارة إلى كلمة نُطقت خطأ.</p>
-    </div>
-    <div class="unified-proof__grid">
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">ص</div>
-        <div class="unified-proof__label">صوتًا بصوت</div>
-        <h3>تحليل على مستوى الصوت</h3>
-        <p>يفحص الأصوات العربية الفردية ويربط الأخطاء المكتشفة بأحكام تجويد محددة.</p>
-        <p style="margin-top:10px">يشمل المدّ والإخفاء والإدغام والقلقلة والغنّة <a href="/ar/tajweed-rules">وغيرها</a>. <a href="/ar/anwa-al-tajweed">أنواع التجويد وأقسامه</a>.</p>
-      </article>
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">ق</div>
-        <div class="unified-proof__label">إرشاد المخارج</div>
-        <h3>اعرف كيف تصححه</h3>
-        <p>احصل على إرشادات وضع الفم واللسان لنطق أوضح — وليس مجرد إشارة خطأ.</p>
-      </article>
-      <article class="unified-proof__item">
-        <div class="unified-proof__icon" aria-hidden="true">↗</div>
-        <div class="unified-proof__label">متوافق مع المعلّمين</div>
-        <h3>تدرّب بين الدروس</h3>
-        <p>مصمم للتدرّب بين الدروس وليكمّل المعلّمين المؤهلين — لا ليحل محلّهم.</p>
-      </article>
-    </div>
-  </section>
-
-
-  <!-- ══ FEATURES GRID ══ -->
-  <section id="features" style="background:#efe8d9; padding:96px max(24px,4vw); border-top:1px solid rgba(18,56,41,0.06); border-bottom:1px solid rgba(18,56,41,0.06);">
-    <div style="text-align:center; margin-bottom:52px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">المزايا</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">كل ما تحتاجه لمواصلة التعلّم.</h2>
-    </div>
-    <div style="max-width:1120px; margin:0 auto; display:grid; grid-template-columns:repeat(5,1fr); gap:18px;" class="qgrid5">
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h12a2 2 0 012 2v14l-8-4-8 4V5z" stroke="#0c6b48" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">التجويد</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">١٦ حكمًا يُكتشف ويُشرح — على مستوى الصوت، مع إرشاد وضع الفم واللسان</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h6v16H6a2 2 0 00-2 2V5zM20 5a2 2 0 00-2-2h-6v16h6a2 2 0 012 2V5z" stroke="#c9973f" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">الحفظ</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">احمِ حفظك</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2a4 4 0 014 4v5a4 4 0 01-8 0V6a4 4 0 014-4z" stroke="#0c6b48" stroke-width="1.8"/><path d="M5 11a7 7 0 0014 0M12 18v3" stroke="#0c6b48" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">مدرّب شخصي</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">يستمع لكل كلمة</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7" fill="rgba(201,151,63,0.35)"/><rect x="3" y="14" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7" fill="rgba(201,151,63,0.2)"/><rect x="14" y="14" width="7" height="7" rx="1.5" stroke="#c9973f" stroke-width="1.7"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">خريطة الأخطاء الحرارية</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">اعرف بالضبط أين تركّز</div>
-      </div>
-      <div style="background:#fffdf8; border-radius:20px; padding:26px 20px; text-align:center;">
-        <div style="width:48px; height:48px; border-radius:14px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin:0 auto 16px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0c6b48" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="#0c6b48" stroke-width="1.8"/><circle cx="12" cy="12" r="1.2" fill="#0c6b48"/></svg></div>
-        <div style="font-size:14.5px; font-weight:700; color:#12251b; margin-bottom:5px;">تدريبات مخصّصة</div>
-        <div style="font-size:12px; color:#7a8378; line-height:1.4;">تدرّب على ما يهم فقط</div>
-      </div>
-    </div>
-  </section>
-
-<section id="mosque-groups" class="mg" aria-labelledby="mosque-groups-title">
-    <div class="mg-in">
-      <div class="mg-head">
-        <div class="mg-logo" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- minaret left -->
-            <path d="M9 42V22c0-1 .7-1.5 1.5-1.5s1.5.5 1.5 1.5v20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="10.5" cy="18.5" r="1.6" fill="currentColor"/>
-            <path d="M10.5 15V12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- minaret right -->
-            <path d="M36 42V22c0-1 .7-1.5 1.5-1.5s1.5.5 1.5 1.5v20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="37.5" cy="18.5" r="1.6" fill="currentColor"/>
-            <path d="M37.5 15V12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- main dome -->
-            <path d="M14 42V26c0-5.5 4.5-10 10-10s10 4.5 10 10v16" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-            <!-- crescent on dome -->
-            <path d="M22 10a3 3 0 103 3 2.3 2.3 0 01-3-3z" fill="currentColor"/>
-            <path d="M24 6v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            <!-- door arch -->
-            <path d="M21 42v-6a3 3 0 016 0v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-            <!-- base -->
-            <path d="M6 42h36" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <span class="mg-badge"><span class="mg-dot" aria-hidden="true"></span>قريبًا، غير متاحة بعد في التطبيق</span>
-        <span class="mg-eyebrow">مجموعات المساجد</span>
-        <h2 id="mosque-groups-title">ترتيب أسبوعي للتلاوة <em>لمسجدك.</em></h2>
-        <p class="mg-p">ترتيب أسبوعي خاص للمساجد وحلقات الدراسة. أسماء مستعارة فقط، والانضمام برمز.</p>
-      </div>
-      <div class="mg-grid">
-        <ol class="mg-steps"><li class="mg-step"><span class="mg-num" aria-hidden="true">1</span><div><h3>أنشئ مجموعة</h3><p>لمسجد أو حلقة دراسة.</p></div></li><li class="mg-step"><span class="mg-num" aria-hidden="true">2</span><div><h3>شارك رمز الانضمام</h3><p>ينضم الأعضاء برمز.</p></div></li><li class="mg-step"><span class="mg-num" aria-hidden="true">3</span><div><h3>اتلُ وتابع الترتيب أسبوعيًا</h3><p>ترتيب أسبوعي خاص للتلاوة، بأسماء مستعارة فقط.</p></div></li></ol>
-        <div class="mg-board">
-          <p class="mg-board-label">معاينة توضيحية، قريبًا</p>
-          <ol class="mg-rows" aria-label="مثال على لوحة الترتيب بأسماء مستعارة وهمية"><li class="mg-row"><span class="mg-rank" aria-hidden="true">1</span><div><div class="mg-name">قارئ 1</div><div class="mg-bar" aria-hidden="true"><i style="width:94%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">2</span><div><div class="mg-name">قارئ 2</div><div class="mg-bar" aria-hidden="true"><i style="width:82%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">3</span><div><div class="mg-name">قارئ 3</div><div class="mg-bar" aria-hidden="true"><i style="width:71%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">4</span><div><div class="mg-name">قارئ 4</div><div class="mg-bar" aria-hidden="true"><i style="width:60%"></i></div></div></li><li class="mg-row"><span class="mg-rank" aria-hidden="true">5</span><div><div class="mg-name">قارئ 5</div><div class="mg-bar" aria-hidden="true"><i style="width:48%"></i></div></div></li></ol>
-        </div>
-      </div>
-      <div class="mg-cta">
-        <a class="mg-btn" href="mailto:salam@qariai.app?subject=Mosque%20groups%20pilot" data-ga-event="mosque_pilot_click">انضم إلى البرنامج التجريبي</a>
-        <p class="mg-line">مسجد أو حلقة دراسة؟ راسلنا للانضمام إلى البرنامج التجريبي.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ QARIAI WORD TREE ══ -->
-  
-
-  <!-- ══ PROGRESS (emotional) ══ -->
-  <section style="background:#efe8d9; padding:100px max(24px,4vw);">
-    <div style="max-width:900px; margin:0 auto; text-align:center;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#c9973f; margin-bottom:16px;">تقدّمك</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.6vw,3rem); line-height:1.1; letter-spacing:-.02em; color:#12251b; margin-bottom:14px;">إنها <em style="font-style:italic; color:#0c6b48;">رحلة روحية.</em></h2>
-      <p style="font-size:1.08rem; color:#5c665c; line-height:1.6; max-width:520px; margin:0 auto 52px;">كل جلسة تدريب تدفعك للأمام — ويمكنك رؤية ذلك يحدث.</p>
-
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.09); border-radius:24px; padding:38px 34px 30px; box-shadow:0 24px 54px rgba(18,56,41,0.08);">
-        <div style="display:flex; align-items:flex-end; justify-content:center; gap:clamp(20px,6vw,64px); height:230px; padding:0 10px;">
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#94a08f;">72</span>
-            <div style="width:100%; height:96px; border-radius:12px 12px 4px 4px; background:#cfd6cc;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">الأسبوع ١</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#7f9a86;">78</span>
-            <div style="width:100%; height:126px; border-radius:12px 12px 4px 4px; background:#9dbca7;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">الأسبوع ٢</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:800; color:#3f8560;">84</span>
-            <div style="width:100%; height:160px; border-radius:12px 12px 4px 4px; background:#40966b;"></div>
-            <span style="font-size:12.5px; font-weight:600; color:#7a8378;">الأسبوع ٣</span>
-          </div>
-          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; flex:1; max-width:120px;">
-            <span style="font-family:'Spectral',serif; font-size:1.7rem; font-weight:800; color:#0c6b48;">91</span>
-            <div style="width:100%; height:206px; border-radius:12px 12px 4px 4px; background:linear-gradient(180deg,#12925e,#0c6b48); box-shadow:0 10px 24px rgba(12,107,72,0.28);"></div>
-            <span style="font-size:12.5px; font-weight:700; color:#0c6b48;">الأسبوع ٤</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  
-
-
-  
-
-  
-
-  
-
-  <!-- ══ COACH REMEMBERS YOU ══ -->
-  <section id="coach" style="background:#123829; padding:100px max(24px,4vw); position:relative; overflow:hidden;">
-    <div style="position:absolute; top:-160px; right:-120px; width:560px; height:560px; background:radial-gradient(circle, rgba(18,146,94,0.22), transparent 62%); border-radius:50%; pointer-events:none;"></div>
-    <div style="max-width:1080px; margin:0 auto; position:relative; z-index:2; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;" class="qsplit">
-      <div>
-        <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#c9973f; margin-bottom:16px;">ميزتك الكبرى</span>
-        <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.1; letter-spacing:-.02em; color:#fdf8ee; margin-bottom:20px;">مدرّبك يتذكّر <em style="font-style:italic; color:#c9973f;">ك.</em></h2>
-        <p style="font-size:1.08rem; line-height:1.65; color:rgba(253,248,238,0.74); margin-bottom:20px; max-width:440px;">ليس الذكاء الاصطناعي هو ما يغيّر كل شيء، بل الذاكرة. يتذكّر QariAI كل خطأ متكرر ويبني التدريبات القادمة حول نقاط ضعفك.</p>
-        <p style="font-size:1.08rem; line-height:1.65; color:rgba(253,248,238,0.74); max-width:440px;">المدقق يقيّم تلاوة واحدة. أما المدرّب فينقل ما واجهت صعوبة فيه الأسبوع الماضي إلى ما تتدرّب عليه اليوم.</p>
-      </div>
-
-      <div style="background:rgba(253,248,238,0.05); border:1px solid rgba(253,248,238,0.12); border-radius:24px; padding:30px 30px 26px;">
-        <div style="display:flex; flex-direction:column; gap:0;">
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:rgba(201,151,63,0.2); border:1.5px solid #c9973f; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="#e6b662" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-            <div style="flex:1; display:flex; align-items:center; justify-content:space-between;"><div><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">الاثنين</div><div style="font-size:1.05rem; font-weight:700; color:#fdf8ee;">الغُنّة — أُخطئت</div></div></div>
-          </div>
-          <div style="width:2px; height:26px; background:linear-gradient(#c9973f,#12925e); margin-left:12px;"></div>
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:rgba(18,146,94,0.18); border:1.5px solid #12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12h14" stroke="#3fd39a" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-            <div style="flex:1;"><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">الأربعاء</div><div style="font-size:1.05rem; font-weight:700; color:#fdf8ee;">تقترب من الإتقان</div></div>
-          </div>
-          <div style="width:2px; height:26px; background:linear-gradient(#12925e,#3fd39a); margin-left:12px;"></div>
-          <div style="display:flex; align-items:center; gap:16px;">
-            <span style="width:26px; height:26px; border-radius:50%; background:#12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <div style="flex:1; display:flex; align-items:center; justify-content:space-between;"><div><div style="font-size:11px; font-weight:700; letter-spacing:.05em; color:rgba(253,248,238,0.5); text-transform:uppercase;">الجمعة</div><div style="font-size:1.05rem; font-weight:800; color:#fdf8ee;">الغُنّة — أُتقنت</div></div><span style="font-size:11px; font-weight:700; color:#0f1512; background:#3fd39a; padding:5px 11px; border-radius:20px;">✓ تمّ</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ DAILY PLANS ══ -->
-  <section style="background:#f4efe4; padding:100px max(24px,4vw);">
-    <div style="max-width:1080px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;" class="qsplit">
-      <div>
-        <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:16px;">خطط يومية</span>
-        <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.1; letter-spacing:-.02em; color:#12251b; margin-bottom:20px;">ابنِ عادة قرآنية،<br/>يومًا بعد يوم.</h2>
-        <p style="font-size:1.08rem; line-height:1.65; color:#4c564d; max-width:440px;">خطط منظمة لمدة ٧ أيام تجمع بين تصحيح التجويد ومراجعة الحفظ والتلاوة الموجّهة — بحيث يكون لكل يوم هدف واضح وقابل للتحقيق.</p>
-      </div>
-
-      <div style="background:#0f1512; border-radius:26px; padding:28px 26px; box-shadow:0 30px 64px rgba(18,40,29,0.28);">
-        <a href="/learn/qalqalah-explained" style="display:inline-block;font-family:'Spectral',serif; font-size:1.15rem; font-weight:700; color:#fdf8ee; margin-bottom:18px; text-decoration:none;">الثقة في القلقلة</a>
-
-        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:22px;">
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:#3fd39a;">1</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.4); margin-top:2px;">١٣ يوليو</div>
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" style="margin-top:4px;"><path d="M20 6L9 17l-5-5" stroke="#3fd39a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:#12925e;">
-            <div style="font-size:13px; font-weight:800; color:#fff;">2</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.85); margin-top:2px;">١٤ يوليو</div>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:rgba(253,248,238,0.5);">3</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.3); margin-top:2px;">١٥ يوليو</div>
-          </div>
-          <div style="text-align:center; padding:9px 4px; border-radius:12px; background:rgba(253,248,238,0.06);">
-            <div style="font-size:13px; font-weight:700; color:rgba(253,248,238,0.5);">4</div>
-            <div style="font-size:9px; color:rgba(253,248,238,0.3); margin-top:2px;">١٦ يوليو</div>
-          </div>
-        </div>
-
-        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;">
-          <span style="font-size:13.5px; font-weight:700; color:#fdf8ee;">اليوم ٢ من ٧</span>
-          <span style="font-size:11.5px; font-weight:700; color:#3fd39a; background:rgba(63,211,154,0.12); padding:4px 11px; border-radius:20px;">على المسار الصحيح</span>
-        </div>
-
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; background:#12925e; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span style="font-size:13.5px; font-weight:600; color:rgba(253,248,238,0.4); text-decoration:line-through;">تدريب تجويد — القلقلة</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; border:1.5px solid rgba(253,248,238,0.25); flex-shrink:0;"></span>
-            <span style="font-size:13.5px; font-weight:600; color:#fdf8ee;">تلاوة سورة الملك ١–١٠</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; background:rgba(253,248,238,0.05); border-radius:12px;">
-            <span style="width:22px; height:22px; border-radius:50%; border:1.5px solid rgba(253,248,238,0.25); flex-shrink:0;"></span>
-            <span style="font-size:13.5px; font-weight:600; color:#fdf8ee;">مراجعة حفظ — جزء عمّ</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ TESTIMONIALS ══ -->
-  
-
   <!-- ══ PRICING ══ -->
   <section id="pricing" class="pricing-section" aria-labelledby="pricing-title">
     <div class="pricing-head">
@@ -1254,46 +1456,6 @@
       </article>
     </div>
     <p class="pricing-note">تتم عمليات الشراء بأمان عبر Google Play. الأسعار المعروضة بالجنيه الإسترليني؛ قد يختلف السعر المحلي. يمكن إلغاء الاشتراكات عبر Google Play.</p>
-  </section>
-
-  <!-- ══ COMPARISON TABLE ══ -->
-  <section style="max-width:820px; margin:0 auto; padding:96px max(24px,4vw);">
-    <div style="text-align:center; margin-bottom:48px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">لماذا QariAI</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">اكتشف الفرق.</h2>
-    </div>
-    <div style="background:#fffdf8; border-radius:22px; overflow-x:auto; box-shadow:0 20px 48px rgba(18,56,41,0.08); border:1px solid rgba(18,56,41,0.08);">
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; min-width:520px;">
-        <div style="padding:18px 20px; font-size:12px; font-weight:700; letter-spacing:.05em; color:#7a8378; text-transform:uppercase;"></div>
-        <div style="padding:18px 12px; text-align:center; font-size:14px; font-weight:800; color:#0c6b48; background:rgba(12,107,72,0.07);">QariAI</div>
-        <div style="padding:18px 12px; text-align:center; font-size:13px; font-weight:700; color:#7a8378;">ذكاء اصطناعي عام</div>
-        <div style="padding:18px 12px; text-align:center; font-size:13px; font-weight:700; color:#7a8378;">التعلّم بمفردك</div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">تغذية راجعة للتجويد</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">وضع الحفظ</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">تدريبات مخصّصة</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05);"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-      <div style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; align-items:center; border-top:1px solid rgba(18,56,41,0.08);">
-        <div style="padding:16px 20px; font-size:14.5px; font-weight:600; color:#22302a;">تتبّع التقدّم</div>
-        <div style="padding:16px 12px; text-align:center; background:rgba(12,107,72,0.05); border-radius:0 0 0 22px;"><span style="color:#0c6b48; font-size:17px;">✅</span></div>
-        <div style="padding:16px 12px; text-align:center;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-        <div style="padding:16px 12px; text-align:center; border-radius:0 0 22px 0;"><span style="color:#c2453d; font-size:17px;">❌</span></div>
-      </div>
-    </div>
   </section>
 
   <!-- ══ TOPIC HUB ══ -->
@@ -1333,43 +1495,22 @@
     </div>
   </section>
 
-  <!-- ══ WHO IT'S FOR ══ -->
-  <section style="max-width:1120px; margin:0 auto; padding:96px max(24px,4vw);">
-    <div style="text-align:center; margin-bottom:52px;">
-      <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">لمن هذا التطبيق</span>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">أينما كنت في الرحلة.</h2>
-    </div>
-    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid3">
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 5-9 5-9-5 9-5z" stroke="#0c6b48" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 10v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" stroke="#0c6b48" stroke-width="1.7"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">مبتدئ</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">تعلّم التلاوة بثقة، بإرشاد لطيف لكل حكم منذ الآية الأولى.</p>
-      </div>
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(201,151,63,0.14); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#c9973f" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="#c9973f" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">القارئ اليومي</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">تحسّن باستمرار من خلال جلسات يومية قصيرة تستهدف نقاط ضعفك وتبني عادة راسخة.</p>
-      </div>
-      <div style="background:#fffdf8; border:1px solid rgba(18,56,41,0.08); border-radius:22px; padding:32px 28px;" style-hover="transform:translateY(-3px); box-shadow:0 16px 36px rgba(18,56,41,0.08);">
-        <div style="width:52px; height:52px; border-radius:15px; background:rgba(12,107,72,0.1); display:flex; align-items:center; justify-content:center; margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3z" stroke="#0c6b48" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3 style="font-family:'Spectral',serif; font-size:1.4rem; font-weight:700; color:#12251b; margin-bottom:8px;">الحفّاظ</h3>
-        <p style="font-size:14.5px; color:#5c665c; line-height:1.6;">احمِ حفظك — تلاوة من الذاكرة ودع المدرّب يلتقط الكلمات التي بدأت تفلت.</p>
+  <!-- ══ FINAL CTA ══ -->
+  <section id="final" class="lx lx-final lx-pattern" aria-labelledby="final-title">
+    <div class="lx-wrap">
+      <div class="lx-ar" lang="ar">وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا</div>
+      <h2 id="final-title" class="lx-h2">قد تكون تلاوتك القادمة أفضل تلاواتك.</h2>
+      <p class="lx-sub">ابدأ مجانًا على أندرويد، وارتقِ بالاشتراك حين تكون مستعدًا.</p>
+      <div class="lx-ctas">
+        <a class="lx-btn lx-btn--gold" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="final_cta_play_store_click">
+          <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
+          حمّله من Google Play
+        </a>
+        <a class="lx-btn lx-btn--ghost" href="#demo">جرّب العرض مرة أخرى</a>
       </div>
     </div>
   </section>
 
-  <!-- ══ FINAL CTA ══ -->
-  <section class="final-cta-section" style="background:#0f1512; padding:120px max(24px,4vw); text-align:center; position:relative; overflow:hidden;">
-    <div style="position:absolute; top:-200px; left:50%; transform:translateX(-50%); width:640px; height:640px; background:radial-gradient(circle, rgba(18,146,94,0.2), transparent 64%); border-radius:50%; pointer-events:none;"></div>
-    <div style="position:relative; z-index:2; max-width:680px; margin:0 auto;">
-      <div lang="ar" dir="rtl" style="font-family:'Amiri',serif; font-size:1.7rem; color:rgba(201,151,63,0.9); margin-bottom:24px;">لَا تُحَرِّكْ بِهِۦ لِسَانَكَ لِتَعْجَلَ بِهِۦٓ</div>
-      <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2.2rem,4.2vw,3.4rem); line-height:1.08; letter-spacing:-.02em; color:#fdf8ee; margin-bottom:32px;">كن القارئ<br/>الذي <em style="font-style:italic; color:#c9973f;">طمحت أن تكونه.</em></h2>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="final_cta_play_store_click" style="display:inline-flex; align-items:center; gap:10px; font-size:1.05rem; font-weight:600; color:#0f1512; text-decoration:none; padding:17px 38px; background:#fdf8ee; border-radius:44px; white-space:nowrap;" style-hover="transform:translateY(-2px); background:#fff;">
-        <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
-        حمّل من Google Play
-      </a>
-    </div>
-  </section>
 
   <!-- ══ FOOTER ══ -->
   <footer style="background:#0f1512; padding:72px max(24px,4vw) 34px; border-top:1px solid rgba(253,248,238,0.08);">
@@ -1566,7 +1707,7 @@
     var page = document.querySelector('.qariai-page');
     if (!page) return;
     var sections = Array.prototype.slice.call(page.querySelectorAll(':scope > section')).filter(function (section) {
-      return section.id !== 'top';
+      return section.id !== 'top' && !section.classList.contains('lx');
     });
     sections.forEach(function (section) { section.classList.add('scroll-illuminate'); });
     page.classList.add('scroll-effects');
@@ -1621,5 +1762,225 @@ el.querySelector('.kt-x').addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&el.classList.contains('is-open'))close()});
 if(window.IntersectionObserver)new IntersectionObserver(function(e){el.style.setProperty('--kt-state',e[0].isIntersecting?'running':'paused')},{threshold:.05}).observe(el);
 setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('is-open')})})},60000)})();</script>
+<script>window.LX_T={"Features": "المزايا", "Live Demo": "جرّبه الآن", "Games": "الألعاب", "Arabic Roots": "الجذور العربية", "Start free": "ابدأ مجانًا", "AI Quran recitation coach": "مدرّب تلاوة القرآن بالذكاء الاصطناعي", "Recite the Qur’an with confidence,": "اقرأ القرآن بثقة،", "letter by letter.": "حرفًا حرفًا.", "QariAI listens as you recite and pinpoints the exact letter and vowel to fix, with Makharij tips, Tajweed lessons, Hifz practice, Idris your Arabic roots guide, and calm daily word games. Try it right here, no sign-up.": "يستمع القارئ الذكي إلى تلاوتك ويحدّد الحرف والحركة اللذين يحتاجان إلى تصحيح، مع إرشادات المخارج ودروس التجويد وتمارين الحفظ، وإدريس مرشدك في الجذور العربية، وألعاب كلمات يومية هادئة. جرّبه هنا دون تسجيل.", "Get it on Google Play": "حمّله من Google Play", "Watch the 30-sec demo": "شاهد العرض (30 ثانية)", "Free to start": "البداية مجانية", "Rated 4.3 on Google Play": "تقييم 4.3 على Google Play", "Beginner friendly": "مناسب للمبتدئين", "Try it live": "جرّبه مباشرة", "Interactive preview": "معاينة تفاعلية", "Recite": "تلاوة", "Ask Idris": "اسأل إدريس", "Build a word": "ابنِ كلمة", "Recitation of Al-Fātiḥah 1:5–6": "تلاوة الفاتحة ١:٥–٦", "Tap the mic and recite these two verses": "اضغط على الميكروفون واقرأ هاتين الآيتين", "Listen first": "استمع أولًا", "See a sample result": "اعرض نتيجة نموذجية", "Analysis result": "نتيجة التحليل", "Example": "مثال", "Correct": "صحيح", "Articulation": "مخرج الحرف", "Madd length": "مقدار المدّ", "Letter quality": "صفة الحرف", "Word memory": "حفظ الكلمة", "Other": "أخرى", "Listen to the difference": "استمع للفرق", "▶ Reference": "▶ المرجع", "▶ Your recitation": "▶ تلاوتك", "Your voice stays on this device: the preview plays it back but doesn’t score it. Results shown are an example;": "يبقى صوتك على جهازك: تعيد المعاينة تشغيله ولا تقيّمه. النتيجة المعروضة مثال؛", "the app": "التطبيق", "analyses your real recitation.": "يحلّل تلاوتك الحقيقية.", "Arabic &amp; roots guide": "مرشد العربية والجذور", "Ahlan! I’m Idris. Pick a root, then tap a chip: I’ll show its patterns, how often it appears in the Qur’an, or quiz you.": "أهلًا! أنا إدريس. اختر جذرًا ثم اضغط على أحد الأزرار: أعرض لك أوزانه، وعدد مرات وروده في القرآن، أو أختبرك.", "Quiz me": "اختبرني", "Patterns": "الأوزان", "In the Qur’an": "في القرآن", "Preview with answers from the QariAI roots catalogue. The full Idris chat is in the app.": "معاينة بإجابات من فهرس الجذور في القارئ الذكي. المحادثة الكاملة مع إدريس داخل التطبيق.", "Root of the day ·": "جذر اليوم ·", "ROOT": "جذر", "knowledge": "العلم", "Qur’an · 854× · 7 words": "القرآن · ٨٥٤ مرة · ٧ كلمات", "PATTERN": "وزن", "Start a 15-second round": "ابدأ جولة من 15 ثانية", "Root + pattern = word, the way": "جذر + وزن = كلمة، هكذا تعمل", "work.": ".", "What’s new in QariAI": "الجديد في القارئ الذكي", "Beyond pass or fail.": "أبعد من صحّ أو خطأ.", "Feedback on the exact sound you made, a coach that remembers what you struggle with, and short daily practice that builds real Qur’anic vocabulary.": "ملاحظات على الصوت الذي نطقته بالضبط، ومدرّب يتذكّر ما يصعب عليك، وتمارين يومية قصيرة تبني مفردات قرآنية حقيقية.", "Phoneme-level feedback": "تصحيح على مستوى الصوت", "QariAI compares the sound you were meant to make with the sound you actually made, for every letter and vowel. You see what to fix, not just a score.": "يقارن القارئ الذكي بين الصوت المطلوب والصوت الذي نطقته فعلًا، لكل حرف وحركة. ترى ما يجب تصحيحه، لا مجرد درجة.", "Letter": "الحرف", "Expected": "المطلوب", "Heard": "المسموع", "Plus Makharij guidance on where the tongue and lips should be for each letter.": "مع إرشادات المخارج: أين يكون اللسان والشفتان لكل حرف.", "How the analysis works →": "كيف يعمل التحليل ←", "A coach that remembers you": "مدرّب يتذكّرك", "Recurring mistakes are carried into your next practice until they stick.": "تعود الأخطاء المتكرّرة في تمارينك القادمة حتى تتقنها.", "Mon": "الإثنين", "Ghunnah missed": "فاتتك الغنّة", "Wed": "الأربعاء", "Closer": "اقتربت", "Fri": "الجمعة", "Mastered": "أتقنتها", "Tajweed lessons &amp; Hifz": "دروس التجويد والحفظ", "Structured Tajweed foundations, from": "أسس التجويد بترتيب واضح، من", "to Madd, and memorisation practice that tracks the words you keep slipping on.": "إلى المدّ، وتمارين حفظ تتابع الكلمات التي تتعثّر فيها.", "Hifz practice →": "تمارين الحفظ ←", "New": "جديد", "Tarakeeb: Arabic roots &amp; patterns": "تراكيب: الجذور والأوزان العربية", "Most Qur’anic words grow from a three-letter root. Learn the root, add a pattern, and a whole family of words opens up. With": "تنبع معظم كلمات القرآن من جذر ثلاثي. تعلّم الجذر وأضف الوزن، فتنفتح لك عائلة كاملة من الكلمات. مع", ", your Arabic &amp; roots guide.": "، مرشدك في العربية والجذور.", "Open this root →": "افتح هذا الجذر ←", "Six calm Qur’an games": "ست ألعاب قرآنية هادئة", "A few minutes a day of purposeful practice: a daily Qur’an Quest challenge, Connect crosswords, Cryptogram verses, letter tracing and more.": "دقائق يومية من التدريب الهادف: تحدّي رحلة القرآن اليومي، وكلمات روابط المتقاطعة، وآيات شفرة القرآن، وكتابة الحروف وغير ذلك.", "Qur’an Quest": "رحلة القرآن", "Tajweed Quest": "مغامرة التجويد", "Harf Writer": "كاتب الحروف", "Qur’an Connect": "روابط القرآن", "Cryptogram": "شفرة القرآن", "Khatti calligraphy": "خطّي للخط العربي", "Learn Arabic calligraphy the way it’s written: by hand, stroke by stroke.": "تعلّم الخط العربي كما يُكتب: باليد، ضربةً ضربة.", "Try Khatti →": "جرّب خطّي ←", "Mosque groups": "مجموعات المساجد", "A weekly recitation ranking for your mosque or class, so you practise together.": "ترتيب أسبوعي للتلاوة لمسجدك أو صفّك، لتتدرّبوا معًا.", "Ask about a pilot →": "اطلب تجربة ←", "Free Tajweed checker": "فاحص التجويد المجاني", "Check the most common Tajweed mistakes in your browser before you install anything.": "اكتشف أشهر أخطاء التجويد من متصفحك قبل تثبيت أي شيء.", "Open the checker →": "افتح الفاحص ←", "How it works": "كيف يعمل", "A simple daily learning loop.": "حلقة تعلّم يومية بسيطة.", "Short, focused sessions that turn each mistake into the next thing you practise.": "جلسات قصيرة مركّزة تحوّل كل خطأ إلى تمرينك التالي.", "Speak or play": "اقرأ أو العب", "Recite an ayah, or play a two-minute round of a Qur’an word game.": "اقرأ آية، أو العب جولة من دقيقتين في لعبة كلمات قرآنية.", "Pinpoint the mechanics": "حدّد موضع الخلل", "See which letter, vowel or Tajweed rule slipped, where it’s made in the mouth, and which root a word comes from.": "اعرف أيّ حرف أو حركة أو حكم تجويد أخطأت فيه، ومخرجه من الفم، ومن أيّ جذر جاءت الكلمة.", "Build daily mastery": "أتقن يومًا بعد يوم", "Your coach brings back what you struggled with until it sticks, one short session a day.": "يعيد إليك مدرّبك ما صعب عليك حتى تتقنه، بجلسة قصيرة كل يوم.", "5-day streak! Keep going, one ayah at a time.": "5 أيام متتالية! واصل، آيةً بعد آية.", "Google Play rating": "تقييم Google Play", "Letter-level": "على مستوى الحرف", "feedback on every recitation": "ملاحظات على كل تلاوة", "Android + web": "أندرويد + الويب", "app on Google Play, free tools in your browser": "تطبيق على Google Play وأدوات مجانية في المتصفح", "6 languages": "6 لغات", "guides in English, Arabic, French, Malay, Turkish and Urdu": "أدلّة بالإنجليزية والعربية والفرنسية والملايوية والتركية والأردية", "Your next recitation can be your best yet.": "قد تكون تلاوتك القادمة أفضل تلاواتك.", "Start free on Android and upgrade only when you’re ready.": "ابدأ مجانًا على أندرويد، وارتقِ بالاشتراك حين تكون مستعدًا.", "Try the live demo again": "جرّب العرض مرة أخرى", "QariAI home": "الصفحة الرئيسية للقارئ الذكي", "Main": "القائمة الرئيسية", "Choose language": "اختر اللغة", "Sections": "الأقسام", "Interactive QariAI preview": "معاينة تفاعلية للقارئ الذكي", "Demo": "العرض", "Record yourself reciting": "سجّل تلاوتك", "Word by word result. Tap a word for its tip.": "النتيجة كلمةً كلمة. اضغط على كلمة لترى الإرشاد.", "Legend": "دليل الألوان", "Change root": "غيّر الجذر", "Ask Idris about roots or patterns…": "اسأل إدريس عن الجذور أو الأوزان…", "Send": "إرسال", "Time left": "الوقت المتبقي", "Example of expected versus heard sounds": "مثال على الصوت المطلوب والصوت المسموع", "Pick a root": "اختر جذرًا", "Idris": "إدريس", "Stop": "إيقاف", "Playing the reference recitation…": "تشغيل التلاوة المرجعية…", "Now tap the mic and recite it yourself": "اضغط الآن على الميكروفون واقرأ بنفسك", "Reference audio is unavailable right now. The app has full recitations.": "الصوت المرجعي غير متاح الآن. في التطبيق تلاوات كاملة.", "Allow the microphone, then recite…": "اسمح باستخدام الميكروفون ثم اقرأ…", "Stop recording": "أوقف التسجيل", "Listening… tap the mic again when you finish": "أستمع… اضغط على الميكروفون مرة أخرى عند الانتهاء", "No microphone access. Tap “See a sample result” instead.": "لا يمكن الوصول إلى الميكروفون. اضغط «اعرض نتيجة نموذجية».", "Articulation (makhraj)": "مخرج الحرف", "Letter quality (ṣifah)": "صفة الحرف", "ع came out like a glottal stop (ء)": "خرجت العين قريبة من الهمزة (ء)", "ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.": "تخرج العين من وسط الحلق. ضيّق الحلق قليلًا ليخرج الصوت مجهورًا مضغوطًا، لا وقفة خفيفة كالهمزة.", "The madd on ī was cut short": "قصّرت المدّ على الياء", "Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.": "الوقف على نَسْتَعِينُ يجعله مدًّا عارضًا للسكون: مدّه حركتين أو أربعًا أو ستًّا، والتزم المقدار نفسه في كل وقف.", "ص sounded light, like س": "خرجت الصاد مرقّقة كالسين", "ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.": "الصاد حرف مفخّم. ارفع أقصى اللسان نحو الحنك الأعلى لتخرج الحركة بعدها ممتلئة عميقة.", "ق came out like ك": "خرجت القاف قريبة من الكاف", "ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.": "مخرج القاف أقصى اللسان مع ما يحاذيه من الحنك الأعلى، وهو أبعد من مخرج الكاف. اجعلها عميقة ممتلئة.", "{w}: correct": "{w}: صحيح", "Clear articulation and the right vowel lengths.": "مخارج واضحة ومقادير حركات صحيحة.", "Done. Here’s the kind of result the app gives (example)": "انتهى. هذا نوع النتيجة التي يقدّمها التطبيق (مثال)", "Example result: tap any word for its tip": "نتيجة نموذجية: اضغط على أي كلمة لترى الإرشاد", "Idris is typing": "إدريس يكتب", "Patterns of {r} ({tr}, “{m}”):": "أوزان {r} («{m}»):", "Same root, different pattern, new meaning.": "الجذر نفسه، وزن مختلف، معنى جديد.", "All {n} words →": "الكلمات كلها ({n}) ←", "The root {r} appears {n}× in the Qur’an, in {ay} verses across {su} surahs. It’s most frequent in {top}.": "ورد الجذر {r} في القرآن {n} مرة، في {ay} آية من {su} سورة، وأكثر وروده في {top}.", "Words you’ll meet:": "كلمات ستلقاها:", "See where it appears →": "اعرف أين ورد ←", "Quick recall (10 seconds): what is the pattern of {w}?": "سؤال التذكّر السريع (١٠ ثوانٍ): ما وزن {w}؟", "Correct! {a} it is. Want another root? Tap the root chip at the top.": "أحسنت! إنه {a}. تريد جذرًا آخر؟ اضغط على زر الجذر في الأعلى.", "Not quite: it’s {a}. Tap “Patterns” to see the whole family.": "ليس تمامًا: الجواب {a}. اضغط «الأوزان» لترى العائلة كاملة.", "Root switched to {r} (“{m}”).": "تمّ التبديل إلى الجذر {r} («{m}»).", "In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.": "في هذه المعاينة أشرح أربعة جذور (ك ت ب، ع ل م، ر ح م، ص ب ر): أوزانها، ومواضعها في القرآن، أو اختبارًا سريعًا. وفي التطبيق تسأل إدريس عن أي شيء في العربية.", "5 words in {s}s": "5 كلمات في {s} ثانية", "One root, five patterns, five meanings.": "جذر واحد، خمسة أوزان، خمسة معانٍ.", "{n} of 5 built": "بنيت {n} من 5", "Each pattern gives the root a new role. Try again?": "كل وزن يعطي الجذر دورًا جديدًا. تحاول مرة أخرى؟", "Play again": "العب مرة أخرى", "“{m}” · Qur’an {n}× · {w} words": "«{m}» · القرآن {n} مرة · {w} كلمات", "writing": "الكتابة", "mercy; womb": "الرحمة؛ الرَّحِم", "patience": "الصبر", "Al-Baqarah (48×)": "البقرة (٤٨ مرة)", "Al-Baqarah (102×)": "البقرة (١٠٢ مرة)", "Al-Baqarah and Maryam (20× each)": "البقرة ومريم (٢٠ مرة لكلٍّ منهما)", "Al-Baqarah (9×)": "البقرة (٩ مرات)", "book, scripture": "كتاب", "he wrote": "كتب", "writer": "من يكتب", "written": "مكتوب", "library, bookshop": "مكتبة", "he knew": "علِم", "all-knowing": "كثير العلم", "known": "معروف", "teacher": "معلّم", "teaching": "تعليم", "mercy": "رحمة", "merciful": "كثير الرحمة", "he showed mercy": "رحِم", "wombs, kinship ties": "الأرحام، القرابة", "shown mercy": "من نال الرحمة", "he was patient": "صبر", "patient one": "الصابر", "very patient": "كثير الصبر", "Qalqalah": "القلقلة", "Wasl": "وصل", "Tajweed": "تجويد", "Hifz": "حفظ", "HudHud": "الهدهد", "VERB": "فعل", "ADJECTIVE": "صفة", "PASSIVE": "اسم مفعول", "DOER": "اسم فاعل", "MASDAR": "مصدر"};</script>
+<script>
+/* ══ 2026-12 homepage revamp: live demo sandbox (vanilla JS, no deps) ══
+   Honesty rules: this preview never uploads or scores audio. The analysis
+   result is a fixed example and is labelled as such. Root data comes from the
+   QariAI roots catalogue + data/arabic-roots-corpus.json (Qur'an counts). */
+(function(){
+  "use strict";
+  var $=function(id){return document.getElementById(id);};
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function track(n,p){try{if(window.gtag)window.gtag('event',n,p||{});}catch(e){}}
+  function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+  var T=window.LX_T||{};
+  function t(k,a){var v=T[k]||k;if(a)v=v.replace(/\{(\w+)\}/g,function(_,n){return a[n]!=null?a[n]:'';});return v;}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  /* ---- Tabs (WAI-ARIA tabs pattern) ---- */
+  var tabs=[].slice.call(document.querySelectorAll('.lx-tab'));
+  function select(t,focus){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});
+    if(focus)t.focus(); track('demo_tab',{tab:t.id});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t);});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true);});
+  });
+
+  /* ---- Tab 1: recite + analysis result ---- */
+  var wave=$('lx-wave'),N=24,bars=[];
+  for(var i=0;i<N;i++){var s=document.createElement('span');wave.appendChild(s);bars.push(s);}
+  var raf=0,mode='';
+  function idle(){cancelAnimationFrame(raf);wave.className='lx-wave';bars.forEach(function(b){b.style.height='6px';});mode='';}
+  function animate(getLevel,cls){
+    cancelAnimationFrame(raf);wave.className='lx-wave '+cls;var t0=performance.now();
+    (function loop(t){var lv=getLevel(t-t0);
+      bars.forEach(function(b,k){var h=6+Math.abs(Math.sin((t-t0)/170+k*0.55))*lv*30*(0.55+0.45*Math.sin(k*1.7+t/400));b.style.height=Math.max(6,Math.min(36,h))+'px';});
+      raf=requestAnimationFrame(loop);})(t0);
+  }
+  var status=$('lx-status'),listen=$('lx-listen'),rec=$('lx-rec'),sim=$('lx-sim'),refBtn=$('lx-ref'),mine=$('lx-mine');
+  function say(t){status.textContent=t;}
+
+  // Reference recitation of 1:5 then 1:6 (Mishary Alafasy via EveryAyah).
+  var REF=['https://everyayah.com/data/Alafasy_128kbps/001005.mp3','https://everyayah.com/data/Alafasy_128kbps/001006.mp3'];
+  var audio=null,refIdx=0,playing=null;
+  function stopAudio(){if(audio){audio.pause();}if(playing){playing.setAttribute('aria-pressed','false');}
+    listen.querySelector('span').textContent=t('Listen first');playing=null;if(mode==='listen')idle();}
+  function playRef(btn){
+    stopRec(true); stopAudio(); refIdx=0; playing=btn; btn.setAttribute('aria-pressed','true');
+    if(btn===listen)listen.querySelector('span').textContent=t('Stop');
+    mode='listen'; animate(function(){return 0.85;},'is-live'); say(t('Playing the reference recitation…'));
+    next();
+    function next(){
+      audio=new Audio(REF[refIdx]);
+      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing===btn)next();else{stopAudio();say(t('Now tap the mic and recite it yourself'));}});
+      audio.addEventListener('error',function(){stopAudio();say(t('Reference audio is unavailable right now. The app has full recitations.'));});
+      var p=audio.play();if(p&&p.catch)p.catch(function(){stopAudio();});
+    }
+    track('demo_listen');
+  }
+  listen.addEventListener('click',function(){if(playing===listen){stopAudio();return;}playRef(listen);});
+  refBtn.addEventListener('click',function(){if(playing===refBtn){stopAudio();return;}playRef(refBtn);});
+
+  // Mic: live waveform + local recording for "Your recitation" playback. Nothing is uploaded.
+  var stream=null,ctx=null,an=null,data=null,recTimer=0,mr=null,chunks=[],myUrl=null,myAudio=null;
+  function stopRec(silent){
+    clearTimeout(recTimer);
+    if(mr&&mr.state!=='inactive'){try{mr.stop();}catch(e){}}
+    if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}
+    if(ctx){try{ctx.close();}catch(e){}ctx=null;}
+    if(rec.getAttribute('aria-pressed')==='true'){rec.setAttribute('aria-pressed','false');rec.setAttribute('aria-label',t('Record yourself reciting'));if(!silent)showResult('rec');}
+    if(mode==='rec')idle();
+  }
+  rec.addEventListener('click',function(){
+    if(rec.getAttribute('aria-pressed')==='true'){stopRec(false);return;}
+    stopAudio();
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){noMic();return;}
+    say(t('Allow the microphone, then recite…'));
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+      stream=s;var AC=window.AudioContext||window.webkitAudioContext;
+      if(AC){ctx=new AC();an=ctx.createAnalyser();an.fftSize=256;data=new Uint8Array(an.fftSize);ctx.createMediaStreamSource(s).connect(an);}
+      if(window.MediaRecorder){try{chunks=[];mr=new MediaRecorder(s);mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
+        mr.onstop=function(){if(chunks.length){if(myUrl)URL.revokeObjectURL(myUrl);myUrl=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));mine.disabled=false;}};mr.start();}catch(e){mr=null;}}
+      mode='rec';rec.setAttribute('aria-pressed','true');rec.setAttribute('aria-label',t('Stop recording'));
+      say(t('Listening… tap the mic again when you finish'));
+      animate(function(){if(!an)return .6;an.getByteTimeDomainData(data);var m=0;for(var j=0;j<data.length;j++){var v=Math.abs(data[j]-128);if(v>m)m=v;}return Math.min(1,m/48);},'is-rec');
+      recTimer=setTimeout(function(){stopRec(false);},15000);
+      track('demo_mic_start');
+    }).catch(function(){noMic();});
+  });
+  function noMic(){say(t('No microphone access. Tap “See a sample result” instead.'));sim.classList.add('is-hl');sim.focus();}
+  sim.addEventListener('click',function(){stopRec(true);stopAudio();showResult('sim');});
+  mine.addEventListener('click',function(){if(!myUrl)return;stopAudio();if(myAudio)myAudio.pause();myAudio=new Audio(myUrl);myAudio.play();});
+
+  // Example result for 1:5–6, using the app's six result categories.
+  var CAT={ok:t('Correct'),makh:t('Articulation (makhraj)'),madd:t('Madd length'),sifa:t('Letter quality (ṣifah)'),mem:t('Word memory'),oth:t('Other')};
+  var W=[
+    ['إِيَّاكَ','iyyāka','ok'],
+    ['نَعْبُدُ','naʿbudu','makh',t('ع came out like a glottal stop (ء)'),t('ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.')],
+    ['وَإِيَّاكَ','wa-iyyāka','ok'],
+    ['نَسْتَعِينُ','nastaʿīn','madd',t('The madd on ī was cut short'),t('Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.')],
+    ['ٱهْدِنَا','ihdinā','ok'],
+    ['ٱلصِّرَٰطَ','aṣ-ṣirāṭa','sifa',t('ص sounded light, like س'),t('ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.')],
+    ['ٱلْمُسْتَقِيمَ','al-mustaqīm','makh',t('ق came out like ك'),t('ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.')]
+  ];
+  var words=$('lx-phones'),tip=$('lx-tip');
+  function setTip(w){
+    if(w[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic lx-k-ok">✓</span><div><b>'+t('{w}: correct',{w:w[1]})+'</b>'+t('Clear articulation and the right vowel lengths.')+'</div>';return;}
+    var ic={makh:'✗',madd:'↔',sifa:'♪'}[w[2]];
+    tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
+  }
+  function showResult(src){
+    var fb=$('lx-fb');fb.hidden=false;words.innerHTML='';
+    W.forEach(function(w,k){
+      var b=document.createElement('button');b.type='button';b.className='lx-w lx-k-'+w[2];b.setAttribute('aria-pressed','false');
+      b.setAttribute('aria-label',w[1]+': '+CAT[w[2]]);
+      b.innerHTML=w[0]+'<i aria-hidden="true">'+({ok:'✓',makh:'✗',madd:'↔',sifa:'♪'}[w[2]])+'</i>';
+      if(!reduce){b.classList.add('is-in');b.style.animationDelay=(k*70)+'ms';}
+      b.addEventListener('click',function(){[].forEach.call(words.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');setTip(w);});
+      words.appendChild(b);
+    });
+    words.children[6].setAttribute('aria-pressed','true');setTip(W[6]);
+    say(src==='rec'?t('Done. Here’s the kind of result the app gives (example)'):t('Example result: tap any word for its tip'));
+    if(fb.getBoundingClientRect().bottom>innerHeight&&fb.scrollIntoView)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
+    track('demo_feedback',{source:src});
+  }
+
+  /* ---- Roots catalogue (QariAI catalogue + Quranic Arabic Corpus counts) ---- */
+  var ROOTS={
+    ktb:{ar:'ك ت ب',tr:'k-t-b',slug:'k-t-b',mean:'writing',n:319,ay:279,su:61,top:'Al-Baqarah (48×)',
+      w:[['كِتَاب','kitāb','فِعَال','book, scripture'],['كَتَبَ','kataba','فَعَلَ','he wrote'],['كَاتِب','kātib','فَاعِل','writer'],['مَكْتُوب','maktūb','مَفْعُول','written'],['مَكْتَبَة','maktaba','مَفْعَلَة','library, bookshop']],
+      quiz:['مَكْتُوب','مَفْعُول',['فَاعِل','فِعَال']],total:8},
+    elm:{ar:'ع ل م',tr:'ʿ-l-m',slug:'e-l-m',mean:'knowledge',n:854,ay:728,su:85,top:'Al-Baqarah (102×)',
+      w:[['عَلِمَ','ʿalima','فَعَلَ','he knew'],['عَلِيم','ʿalīm','فَعِيل','all-knowing'],['مَعْلُوم','maʿlūm','مَفْعُول','known'],['مُعَلِّم','muʿallim','مُفَعِّل','teacher'],['تَعْلِيم','taʿlīm','تَفْعِيل','teaching']],
+      quiz:['مُعَلِّم','مُفَعِّل',['مَفْعُول','فَعِيل']],total:7},
+    rhm:{ar:'ر ح م',tr:'r-ḥ-m',slug:'r-h-m',mean:'mercy; womb',n:339,ay:313,su:62,top:'Al-Baqarah and Maryam (20× each)',
+      w:[['رَحْمَة','raḥma','فَعْلَة','mercy'],['رَحِيم','raḥīm','فَعِيل','merciful'],['رَحِمَ','raḥima','فَعَلَ','he showed mercy'],['أَرْحَام','arḥām','أَفْعَال','wombs, kinship ties'],['مَرْحُوم','marḥūm','مَفْعُول','shown mercy']],
+      quiz:['رَحِيم','فَعِيل',['فَعْلَة','مَفْعُول']],total:7},
+    sbr:{ar:'ص ب ر',tr:'ṣ-b-r',slug:'s-b-r',mean:'patience',n:103,ay:93,su:45,top:'Al-Baqarah (9×)',
+      w:[['صَبْر','ṣabr','فَعْل','patience'],['صَبَرَ','ṣabara','فَعَلَ','he was patient'],['صَابِر','ṣābir','فَاعِل','patient one'],['صَبَّار','ṣabbār','فَعَّال','very patient'],['صَبُور','ṣabūr','فَعُول','very patient']],
+      quiz:['صَبَّار','فَعَّال',['فَاعِل','فَعُول']],total:6}
+  };
+  var ORDER=['ktb','elm','rhm','sbr'];
+
+  /* ---- Tab 2: Idris ---- */
+  var chat=$('lx-chat'),cur='ktb';
+  function bubble(cls,html){var d=document.createElement('div');d.className='lx-msg '+cls;d.innerHTML=html;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;return d;}
+  function reply(html){var b=bubble('lx-msg--bot','<span class="lx-typing" aria-label="'+t('Idris is typing')+'"><i></i><i></i><i></i></span>');setTimeout(function(){b.innerHTML=html;chat.scrollTop=chat.scrollHeight;wireQuiz(b);},reduce?0:600);}
+  function ans(kind){
+    var r=ROOTS[cur];
+    if(kind==='pat'){
+      return t('Patterns of {r} ({tr}, “{m}”):',{r:'<b class="lx-ar" lang="ar">'+r.ar+'</b>',tr:r.tr,m:t(r.mean)})+'<table>'+r.w.map(function(w){return '<tr><td class="lx-ar" lang="ar">'+w[0]+'</td><td class="lx-ar lx-pat" lang="ar">'+w[2]+'</td><td>'+t(w[3])+'</td></tr>';}).join('')+'</table>'+t('Same root, different pattern, new meaning.')+' <a href="/arabic-roots/root/'+r.slug+'">'+t('All {n} words →',{n:r.total})+'</a>';
+    }
+    if(kind==='quran'){
+      return t('The root {r} appears {n}× in the Qur’an, in {ay} verses across {su} surahs. It’s most frequent in {top}.',{r:'<b class="lx-ar" lang="ar">'+r.ar+'</b>',n:'<b>'+r.n+'</b>',ay:r.ay,su:r.su,top:t(r.top)})+'<div style="margin-top:6px">'+t('Words you’ll meet:')+' '+r.w.slice(0,3).map(function(w){return '<span class="lx-ar" lang="ar">'+w[0]+'</span> ('+w[1]+')';}).join(', ')+'.</div><a href="/arabic-roots/root/'+r.slug+'">'+t('See where it appears →')+'</a>';
+    }
+    var q=r.quiz,opts=[q[1]].concat(q[2]).sort(function(){return Math.random()-.5;});
+    return t('Quick recall (10 seconds): what is the pattern of {w}?',{w:'<b class="lx-ar" lang="ar">'+q[0]+'</b>'})+'<div class="lx-quiz" data-a="'+esc(q[1])+'">'+opts.map(function(o){return '<button type="button" class="lx-ar" lang="ar">'+o+'</button>';}).join('')+'</div>';
+  }
+  function wireQuiz(b){var qz=b.querySelector('.lx-quiz');if(!qz)return;
+    [].forEach.call(qz.children,function(o){o.addEventListener('click',function(){if(qz.dataset.done)return;qz.dataset.done=1;var ok=o.textContent===qz.dataset.a;o.classList.add(ok?'ok':'no');buzz(ok?15:[30,40,30]);
+      if(!ok)[].forEach.call(qz.children,function(x){if(x.textContent===qz.dataset.a)x.classList.add('ok');});
+      var A='<span class="lx-ar" lang="ar">'+qz.dataset.a+'</span>';reply(ok?t('Correct! {a} it is. Want another root? Tap the root chip at the top.',{a:A}):t('Not quite: it’s {a}. Tap “Patterns” to see the whole family.',{a:A}));});});}
+  [].forEach.call(document.querySelectorAll('.lx-chip'),function(c){
+    c.addEventListener('click',function(){var k=c.getAttribute('data-q');bubble('lx-msg--me',c.innerHTML);reply(ans(k));track('demo_ask',{q:k,root:cur});});
+  });
+  $('lx-rootsel').addEventListener('click',function(){cur=ORDER[(ORDER.indexOf(cur)+1)%ORDER.length];$('lx-rootsel-t').textContent=ROOTS[cur].ar;
+    bubble('lx-msg--bot lx-msg--sys',t('Root switched to {r} (“{m}”).',{r:'<b class="lx-ar" lang="ar">'+ROOTS[cur].ar+'</b>',m:t(ROOTS[cur].mean)}));});
+  $('lx-ask').addEventListener('submit',function(e){e.preventDefault();var inp=$('lx-askin'),v=inp.value.trim();if(!v)return;inp.value='';
+    bubble('lx-msg--me',esc(v));var l=v.toLowerCase();
+    var hit=ORDER.filter(function(k){var r=ROOTS[k];return v.replace(/[\s\-ـ]/g,'').indexOf(r.ar.replace(/ /g,''))>-1||l.indexOf(r.tr)>-1;})[0];
+    if(hit){cur=hit;$('lx-rootsel-t').textContent=ROOTS[cur].ar;}
+    var kind=/quiz|test|اختبر/.test(l)?'quiz':/qur|ayah|verse|قرآن/.test(l)?'quran':(hit||/pattern|wazn|وزن|أوزان/.test(l))?'pat':null;
+    reply(kind?ans(kind):t('In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.'));
+    track('demo_ask_typed');});
+
+  /* ---- Tab 3: Build the word (15 s) ---- */
+  var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعِّل','DOER','مُعَلِّم','teacher'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
+  var FAMILY=ROUNDS.map(function(r){return r[2];});
+  var opts=$('lx-words'),prog=$('lx-means'),start=$('lx-start'),res=$('lx-result'),ring=$('lx-ring'),timeEl=$('lx-time'),ansT=$('lx-ans');
+  var order=[],ri=0,score=0,tick=0,t0=0,LEN=15000,C=138.2,lock=false;
+  var PASTEL=['p1','p2','p3','p4','p5','p6'];
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function drawProg(){prog.innerHTML=order.map(function(_,k){return '<i class="'+(k<ri?'done':k===ri?'now':'')+'"></i>';}).join('');}
+  function round(){
+    var r=ROUNDS[order[ri]];$('lx-pat').textContent=r[0];$('lx-patn').textContent=t(r[1]);
+    ansT.className='lx-ptile lx-ptile--q sm';ansT.querySelector('b').textContent='?';$('lx-gl').innerHTML='&nbsp;';
+    var o=shuffle([r[2]].concat(shuffle(FAMILY.filter(function(w){return w!==r[2];})).slice(0,2)));
+    opts.innerHTML='';
+    o.forEach(function(w,k){var b=document.createElement('button');b.type='button';b.className='lx-key lx-ar '+PASTEL[(ri+k)%6];b.lang='ar';b.textContent=w;b.disabled=!tick;
+      b.addEventListener('click',function(){pick(b,w===r[2],r);});opts.appendChild(b);});
+    drawProg();lock=false;
+  }
+  function pick(b,ok,r){
+    if(!tick||lock)return;
+    if(ok){lock=true;score++;buzz(15);b.classList.add('ok');ansT.classList.add('ok');ansT.querySelector('b').textContent=r[2];$('lx-gl').textContent=t(r[3]);
+      setTimeout(function(){ri++;if(ri>=order.length)end(true);else round();},reduce?150:650);}
+    else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');setTimeout(function(){b.classList.remove('no');},600);buzz([30,40,30]);}
+  }
+  function end(win){
+    clearInterval(tick);tick=0;[].forEach.call(opts.children,function(x){x.disabled=true;});
+    var secs=((performance.now()-t0)/1000).toFixed(1);res.hidden=false;
+    res.innerHTML=win?'<strong>'+t('5 words in {s}s',{s:secs})+'</strong>'+t('One root, five patterns, five meanings.'):'<strong>'+t('{n} of 5 built',{n:score})+'</strong>'+t('Each pattern gives the root a new role. Try again?');
+    start.hidden=false;start.textContent=t('Play again');ri=Math.min(ri,order.length);drawProg();track('demo_game_end',{score:score});
+  }
+  start.addEventListener('click',function(){
+    order=shuffle(ROUNDS.map(function(_,k){return k;}));ri=0;score=0;res.hidden=true;start.hidden=true;t0=performance.now();ring.style.stroke='#047857';
+    tick=setInterval(function(){var left=Math.max(0,LEN-(performance.now()-t0));timeEl.textContent=Math.ceil(left/1000);ring.setAttribute('stroke-dashoffset',(C*(1-left/LEN)).toFixed(1));if(left<5000)ring.style.stroke='#D97706';if(left<=0)end(false);},100);
+    round();var f=opts.querySelector('button');if(f)f.focus();track('demo_game_start');
+  });
+  order=[0,1,2,3,4];round();
+
+  /* ---- Bento: roots explorer micro-preview ---- */
+  var der=$('lx-derived'),rl=$('lx-rootlink'),rm=$('lx-rootmeta');
+  function showRoot(k){var r=ROOTS[k];der.innerHTML=r.w.slice(0,4).map(function(w){return '<span><b lang="ar">'+w[0]+'</b>'+t(w[3])+'</span>';}).join('');rl.href='/arabic-roots/root/'+r.slug;if(rm)rm.textContent=t('“{m}” · Qur’an {n}× · {w} words',{m:t(r.mean),n:r.n,w:r.total});}
+  [].forEach.call(document.querySelectorAll('.lx-rootpick button'),function(b){
+    b.addEventListener('click',function(){[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');showRoot(b.dataset.root);});
+  });
+  showRoot('ktb');
+})();
+</script>
 </body>
 </html>
