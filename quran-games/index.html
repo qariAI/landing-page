@@ -195,9 +195,29 @@ h1 em{color:var(--gold2);font-style:italic}
 }
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<style id="gn-css">
+.lang-switcher{display:flex;align-items:center;gap:3px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.lang-switcher a{padding:7px 9px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:12px;font-weight:800}
+.lang-switcher a:hover{background:rgba(18,56,41,.06)}
+.lang-switcher a[aria-current="page"]{background:var(--green);color:#fff}
+.lang-switcher a:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+/* Games page header: site links (2026-12) */
+.nav{height:auto!important;min-height:68px}
+.nav .wrap{gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.nav .qa-brand{margin-inline-end:auto}
+.gn-links{display:flex;gap:2px;order:3;width:100%;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
+.gn-links::-webkit-scrollbar{display:none}
+.gn-links a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-weight:600;font-size:14px;color:#334155;text-decoration:none;white-space:nowrap}
+.gn-links a:hover{background:rgba(18,56,41,.07);color:#0c3b2e}
+.gn-links a[aria-current="page"]{background:rgba(12,59,46,.1);color:#0c3b2e}
+.gn-links a:focus-visible{outline:3px solid #c9973f;outline-offset:2px}
+.nav .button.primary{min-height:44px!important}
+@media(min-width:900px){.gn-links{order:0;width:auto;margin:0;overflow:visible}.nav .wrap{flex-wrap:nowrap;padding-top:0;padding-bottom:0}.nav{min-height:74px}}
+@media(max-width:420px){.nav .lang-switcher a{padding:7px 7px}}
+</style>
 </head>
 <body>
-  <nav class="nav"><div class="wrap"><a class="qa-brand" href="/" aria-label="QariAI home"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><a class="button primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dweb%26utm_campaign%3Dquran_games_static%26utm_content%3Dnav">Get it on Google Play</a></div></nav>
+  <nav class="nav"><div class="wrap"><a class="qa-brand" href="/" aria-label="QariAI home"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><div class="gn-links" role="navigation" aria-label="Main"><a href="/">Home</a><a href="/quran-games" aria-current="page">Games</a><a href="/arabic-roots">Arabic Roots</a><a href="/academy">Academy</a><a href="/faq">FAQ</a></div><div class="lang-switcher" aria-label="Language"><a data-lang="en" href="/quran-games" aria-current="page">EN</a><a data-lang="ar" href="/ar/quran-games">العربية</a><a data-lang="fr" href="/fr/quran-games">FR</a><a data-lang="ms" href="/ms/quran-games">MS</a></div><a class="button primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dweb%26utm_campaign%3Dquran_games_static%26utm_content%3Dnav">Get QariAI</a></div></nav>
   <main>
     <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Qur’an learning for every level</span><h1>Build every skill. <em>Keep progressing.</em></h1><p class="lead">Start with Arabic letters, practise Tajweed, strengthen Hifz and improve your recitation with AI-guided feedback—all in one Qur’an learning platform.</p><div class="actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dweb%26utm_campaign%3Dquran_games_static%26utm_content%3Dhero">Get it on Google Play</a></div><div class="game-chips" aria-label="Games in QariAI"><span>Qur’an Quest</span><span>Tajweed Quest</span><span>Harf Writer</span><span>Connect</span><span>Wasl</span><span>Cryptogram</span></div><div class="trust"><span>All learning levels</span><span>Teacher-aligned</span><span>Sacred text respected</span></div></div><div class="hero-video"><div class="video-frame"><video autoplay muted loop controls playsinline preload="auto" poster="/marketing/qariai-games-video-poster.jpg" aria-label="An animated video introducing all six QariAI Qur’an learning games"><source src="/marketing/qariai-games-vertical-24s.mp4" type="video/mp4">Your browser does not support embedded video.</video></div><p class="hero-video-cap">Watch the games in action</p></div></div></section>
     <section class="section wasl-feature" id="wasl"><div class="wrap wasl-grid"><div><span class="kicker">Featured game</span><h2>Wasl</h2><p>Find Qur’anic words by joining Arabic letters across scenic worlds, with new puzzles that grow more challenging as you progress.</p><a class="text-link" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dweb%26utm_campaign%3Dquran_games_static%26utm_content%3Dwasl">Play in QariAI →</a></div><div class="hero-art" aria-label="Wasl Sunrise Oasis game preview"><div class="wasl-scene-label"><strong lang="ar" dir="rtl">وَصْل</strong><span>Available now</span></div><div class="wasl-board" aria-hidden="true"><div class="word-slots"><i>ن</i><i>و</i><i>ر</i></div><div class="letter-wheel" dir="rtl"><b>ن</b><b>و</b><b>ر</b><b>ب</b></div></div></div></div></section>
