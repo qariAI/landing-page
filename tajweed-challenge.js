@@ -21,7 +21,8 @@
   const confirmed = current.get('confirmed') === '1';
   const thankYou = location.pathname === thanksPath && Boolean(read('tajweed-signup'));
   history.replaceState(null, '', cleanUrl(thankYou ? thanksPath : landing));
-  let analyticsConsent = read('tajweed-analytics') === 'yes';
+  let analyticsChoice = read('tajweed-analytics');
+  let analyticsConsent = analyticsChoice === 'yes';
   let tag;
   let viewSent = false;
 
@@ -57,10 +58,20 @@
     $('analytics').hidden = !show;
     $('settings').setAttribute('aria-expanded', String(show));
   }
+  function showAnalyticsChoice() {
+    const saved = analyticsChoice === 'yes' || analyticsChoice === 'no';
+    const status = $('analytics-status');
+    status.hidden = !saved;
+    status.textContent = saved ? 'Analytics: ' + (analyticsConsent ? 'On' : 'Off') : '';
+    $('settings').textContent = saved ? 'Change' : 'Analytics settings';
+    $('settings').setAttribute('aria-label', saved ? 'Change analytics settings' : 'Analytics settings');
+  }
   function setAnalytics(allowed) {
     const revoke = analyticsConsent && !allowed;
     analyticsConsent = allowed;
-    write('tajweed-analytics', allowed ? 'yes' : 'no');
+    analyticsChoice = allowed ? 'yes' : 'no';
+    write('tajweed-analytics', analyticsChoice);
+    showAnalyticsChoice();
     toggleSettings(false);
     if (revoke && tag) {
       window['ga-disable-G-D55KK2YBKH'] = true;
@@ -74,11 +85,12 @@
   $('settings').addEventListener('click', () => toggleSettings($('analytics').hidden));
   $('allow').addEventListener('click', () => setAnalytics(true));
   $('decline').addEventListener('click', () => setAnalytics(false));
-  if (read('tajweed-analytics') === null) toggleSettings(true);
+  showAnalyticsChoice();
+  if (analyticsChoice === null) toggleSettings(true);
 
   const language = $('pdf-language');
   const requestedLanguages = new Set();
-  const plannedLanguages = new Set(['ar', 'fr', 'ur', 'ms']);
+  const plannedLanguages = new Set([...language.querySelectorAll('optgroup[label="Planned translations"] option')].map(option => option.value));
   language.addEventListener('change', () => {
     $('language-request-area').hidden = !plannedLanguages.has(language.value);
     $('language-status').textContent = '';
@@ -148,7 +160,7 @@
       $('signup-error').textContent = 'We couldn’t start the challenge. Please try again shortly.';
     } finally {
       button.disabled = false;
-      button.textContent = 'Start the challenge';
+      button.textContent = 'Get my free PDFs';
     }
   });
 

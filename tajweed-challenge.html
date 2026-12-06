@@ -31,11 +31,51 @@
       <figure class="verse-strip">
         <figcaption>Practise with Al-Fātiḥah</figcaption>
         <ul>
-          <li class="rule-doubling"><bdi lang="ar" dir="rtl">إِيَّاكَ</bdi><span>Doubled yāʾ</span></li>
-          <li class="rule-heavy"><bdi lang="ar" dir="rtl">الصِّرَاطَ</bdi><span>Heavy ṣād</span></li>
-          <li class="rule-throat"><bdi lang="ar" dir="rtl">الْحَمْدُ</bdi><span>Middle-throat ḥāʾ</span></li>
-          <li class="rule-madd"><bdi lang="ar" dir="rtl">مَالِكِ</bdi><span>Two-count madd</span></li>
-          <li class="rule-madd"><bdi lang="ar" dir="rtl">الضَّالِّينَ</bdi><span>Six-count madd</span></li>
+          <li class="rule-doubling">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">إِيَّاكَ</bdi><span>Doubled yāʾ</span></summary>
+              <div class="rule-info">
+                <p>The shaddah doubles the yāʾ. Find the doubled yāʾ both times in Al-Fātiḥah 1:5.</p>
+                <a href="https://quran.com/al-fatihah/5">Listen to Al-Fātiḥah 1:5</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-heavy">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الصِّرَاطَ</bdi><span>Heavy ṣād</span></summary>
+              <div class="rule-info">
+                <p>In the Ḥafṣ reading, the ṣād is heavy.</p>
+                <a href="https://quran.com/al-fatihah/6">Listen to Al-Fātiḥah 1:6</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-throat">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الْحَمْدُ</bdi><span>Middle-throat ḥāʾ</span></summary>
+              <div class="rule-info">
+                <p>Ḥāʾ comes from the middle of the throat.</p>
+                <a href="https://quran.com/al-fatihah/2">Listen to Al-Fātiḥah 1:2</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-madd">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">مَالِكِ</bdi><span>Two-count madd</span></summary>
+              <div class="rule-info">
+                <p>Hold ā for two counts. This is madd ṭabīʿī.</p>
+                <a href="https://quran.com/al-fatihah/4">Listen to Al-Fātiḥah 1:4</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-madd">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الضَّالِّينَ</bdi><span>Six-count madd</span></summary>
+              <div class="rule-info">
+                <p>Hold the first ā for six counts before the doubled lām. This is madd lāzim.</p>
+                <a href="https://quran.com/al-fatihah/7">Listen to Al-Fātiḥah 1:7</a>
+              </div>
+            </details>
+          </li>
         </ul>
       </figure>
       <ol class="steps">
@@ -56,6 +96,7 @@
             <option value="fr" lang="fr">Français</option>
             <option value="ur" lang="ur" dir="rtl">اردو</option>
             <option value="ms" lang="ms">Bahasa Melayu</option>
+            <option value="tr" lang="tr">Türkçe</option>
           </optgroup>
         </select>
         <div id="language-request-area" hidden>
@@ -68,7 +109,7 @@
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
         <div hidden><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-        <button class="primary" type="submit">Start the challenge</button>
+        <button class="primary" type="submit">Get my free PDFs</button>
         <p class="error" role="alert" id="signup-error"></p>
         <p class="small">Your email unlocks the downloads. This challenge does not send email. Read our <a href="/privacy">privacy notice</a>.</p>
       </form>
@@ -103,11 +144,16 @@
   </main>
   <footer class="footer"><div class="wrap footer-links">
     <a href="/privacy">Privacy</a>
-    <button type="button" class="settings" id="settings" aria-controls="analytics" aria-expanded="false">Analytics settings</button>
+    <div class="analytics-control">
+      <span id="analytics-status" hidden></span>
+      <button type="button" class="settings" id="settings" aria-controls="analytics" aria-expanded="false" aria-label="Analytics settings">Analytics settings</button>
+    </div>
     <section id="analytics" hidden aria-label="Analytics preferences">
       <p class="small">Allow optional analytics to help QariAI measure visits, downloads and Google Play clicks.</p>
-      <button class="settings" id="allow" type="button">Allow analytics</button>
-      <button class="settings" id="decline" type="button">Keep analytics off</button>
+      <div class="consent-choices">
+        <button id="allow" type="button">Allow analytics</button>
+        <button id="decline" type="button">Keep analytics off</button>
+      </div>
     </section>
   </div></footer>
 </body>
