@@ -1,0 +1,35 @@
+/* Shared QariAI header lockup — keeps the logo and header bar consistent across pages. */
+.qa-brand {
+  display: inline-flex !important; align-items: center; gap: 10px;
+  text-decoration: none !important; color: #0c3b2e !important;
+  font: 800 1.18rem/1 'Inter', system-ui, -apple-system, sans-serif !important;
+  letter-spacing: -0.01em !important; white-space: nowrap; direction: ltr;
+}
+.qa-brand img {
+  width: 40px !important; height: 40px !important; max-width: none !important;
+  display: block; object-fit: contain; mix-blend-mode: normal !important;
+  background: #fff; border: 1px solid #d8c6a6; border-radius: 9px; padding: 4px;
+}
+nav:has(.qa-brand) {
+  background: rgba(255, 252, 246, 0.96) !important;
+  border-bottom: 1px solid #d8c6a6 !important;
+  box-shadow: none !important;
+  min-height: 68px; height: auto !important;
+}
+nav:has(.qa-brand) a[href*="play.google.com"],
+nav:has(.qa-brand) .nav-cta:not(div),
+nav:has(.qa-brand) a.btn-primary,
+nav:has(.qa-brand) a.cta {
+  background: #0c3b2e !important; color: #fff !important; border-color: #0c3b2e !important;
+}
+/* Breadcrumbs that are <nav> elements must not inherit the fixed header styles. */
+nav.breadcrumb {
+  position: static !important; height: auto !important; min-height: 0 !important;
+  padding: 0 !important; background: none !important; border: 0 !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  justify-content: flex-start !important;
+}
+/* On phones, keep the header compact: icon only. */
+@media (max-width: 600px) {
+  .qa-brand__word { display: none; }
+}
