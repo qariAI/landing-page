@@ -1072,6 +1072,16 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 [dir=rtl] .lx-cmp code{direction:ltr}
 [dir=rtl] .qbrand{direction:ltr}
 [dir=rtl] .lx-h1,[dir=rtl] .lx-h2{letter-spacing:0}
+
+/* polish round 2 */
+.lx{--lx-cream:#FBF8F1;--lx-cream2:#F4EEDF;--lx-hair:rgba(167,130,70,.42)}
+.qariai-page{--lx-cream:#FBF8F1;--lx-cream2:#F4EEDF}
+.lx-device{box-shadow:0 30px 70px rgba(15,23,42,.22),0 0 0 1px var(--lx-hair,rgba(167,130,70,.42)),0 0 0 6px rgba(251,248,241,.9),0 0 0 7px rgba(167,130,70,.28)}
+.lx-b{border-color:rgba(167,130,70,.22)}
+.lx-rc__ayah{line-height:2.25;margin:10px 0 4px}
+.lx-rc__ayah .lx-vm{font-size:.85em;color:#a78246;padding:0 .15em}
+.lx-note a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
+.lx-note a:hover,.lx-note a:focus-visible{border-bottom-color:currentColor}
 </style>
 </head>
 <body>
@@ -1110,7 +1120,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       <a href="#top" class="qbrand" aria-label="Accueil QariAI"><img class="qbrand__mark" src="/images/qariai-logo-mark.webp" alt="" width="100" height="84"><span class="qbrand__wordmark"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span></a>
       <nav class="lx-navlinks" aria-label="Navigation principale">
         <a href="#whats-new">Fonctionnalités</a>
-        <a href="#demo">Démo</a>
+        <a href="/fr/academy">Académie</a>
         <a href="/fr/quran-games">Jeux</a>
         <a href="/fr/arabic-roots">Racines arabes</a>
       </nav>
@@ -1123,13 +1133,13 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
   <section id="top" class="lx lx-hero" aria-labelledby="hero-title">
     <div class="lx-wrap">
       <nav class="lx-sublinks" aria-label="Sections">
-        <a href="#demo">Démo</a><a href="#whats-new">Fonctionnalités</a><a href="/fr/quran-games">Jeux</a><a href="/fr/arabic-roots">Racines arabes</a>
+        <a href="/fr/academy">Académie</a><a href="#whats-new">Fonctionnalités</a><a href="/fr/quran-games">Jeux</a><a href="/fr/arabic-roots">Racines arabes</a>
       </nav>
       <div class="lx-hero__grid">
         <div class="lx-hero__copy">
           <span class="lx-eyebrow">Coach IA de récitation du Coran</span>
           <h1 id="hero-title" class="lx-h1">Récitez le Coran avec assurance, <em>lettre par lettre.</em></h1>
-          <p class="lx-lede">QariAI écoute votre récitation et indique la lettre et la voyelle exactes à corriger, avec des conseils de makharij, des leçons de tajwid, la pratique du hifz, Idris votre guide des racines arabes et des jeux de mots quotidiens apaisants. Essayez ici, sans inscription.</p>
+          <p class="lx-lede">QariAI écoute votre récitation et vous montre la lettre et la voyelle précises à corriger. Continuez ensuite avec des leçons de tajwid, la révision du hifz et de petits jeux de mots quotidiens.</p>
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1154,7 +1164,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>Réciter</button>
               <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Demander à Idris</button>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5h6a4 4 0 014 4V20a3 3 0 00-3-3H2z"/><path d="M22 4.5h-6a4 4 0 00-4 4V20a3 3 0 013-3h7z"/></svg>Demander à Idris</button>
               <button class="lx-tab" role="tab" id="lx-t3" aria-controls="lx-p3" aria-selected="false" tabindex="-1">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Former un mot</button>
             </div>
@@ -1168,7 +1178,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
                 </button>
                 <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
                 <div class="lx-rc__ref">Récitation d’Al-Fātiḥah 1:5–6</div>
-                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
+                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ <span class="lx-vm">﴿٥﴾</span><br>ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
                 <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">Touchez le micro et récitez ces deux versets</p>
               </div>
               <div class="lx-row2">
