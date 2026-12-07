@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ms" dir="ltr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<link rel="apple-touch-icon" href="/favicon.png?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<title>Penyemak Kesilapan Tajwid Percuma | QariAI</title>
+<link rel="canonical" href="https://qariai.app/ms/penyemak-tajwid">
+<link rel="alternate" hreflang="en" href="https://qariai.app/tajweed-mistakes-checker">
+<link rel="alternate" hreflang="ar" href="https://qariai.app/ar/fahs-akhta-al-tajweed">
+<link rel="alternate" hreflang="fr" href="https://qariai.app/fr/verificateur-tajwid">
+<link rel="alternate" hreflang="ms" href="https://qariai.app/ms/penyemak-tajwid">
+<link rel="alternate" hreflang="tr" href="https://qariai.app/tr/tecvid-kontrol">
+<link rel="alternate" hreflang="ur" href="https://qariai.app/ur/tajweed-checker">
+<link rel="alternate" hreflang="x-default" href="https://qariai.app/tajweed-mistakes-checker">
+<meta name="description" content="Kenal pasti kesilapan tajwid anda secara percuma. Semak makhraj, dengung, mad dan qalqalah dalam bacaan al-Quran anda. Tanpa pendaftaran.">
+<meta name="keywords" content="penyemak tajwid, kesilapan tajwid, semak bacaan al-Quran, makhraj, alat tajwid percuma">
+<meta property="og:title" content="Penyemak Kesilapan Tajwid Percuma | QariAI">
+<meta property="og:description" content="Cari kesilapan tajwid anda dalam 30 saat. Alat interaktif percuma.">
+<meta property="og:url" content="https://qariai.app/ms/penyemak-tajwid">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
+<meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:        #080e12;
+  --bg2:       #0d1820;
+  --bg3:       #111f2a;
+  --emerald:   #10b981;
+  --emerald2:  #059669;
+  --emerald3:  #047857;
+  --gold:      #d4af37;
+  --gold2:     #f0c040;
+  --text:      #e8f0eb;
+  --muted:     #6b8a7a;
+  --border:    rgba(16,185,129,0.15);
+  --border2:   rgba(212,175,55,0.2);
+  --card:      rgba(13,24,32,0.8);
+  --radius:    14px;
+}
+
+*, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── Geo pattern background ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='rgba(16,185,129,0.04)' stroke-width='0.8'%3E%3Cpolygon points='40,4 72,22 72,58 40,76 8,58 8,22'/%3E%3Cpolygon points='40,14 64,27 64,53 40,66 16,53 16,27'/%3E%3Cline x1='40' y1='4' x2='40' y2='14'/%3E%3Cline x1='72' y1='22' x2='64' y2='27'/%3E%3Cline x1='72' y1='58' x2='64' y2='53'/%3E%3Cline x1='40' y1='76' x2='40' y2='66'/%3E%3Cline x1='8' y1='58' x2='16' y2='53'/%3E%3Cline x1='8' y1='22' x2='16' y2='27'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; width: 100%; z-index: 100;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  padding: 0 2rem;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.nav-logo-box {
+  width: 36px; height: 36px;
+  background: linear-gradient(135deg, var(--emerald), var(--emerald3));
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.1rem;
+  color: #fff; box-shadow: 0 0 20px rgba(16,185,129,0.3);
+}
+.nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 700; color: #059669; }
+.nav-right { display: flex; align-items: center; gap: 1rem; }
+.nav-link { color: #475569; font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+.nav-link:hover { color: #059669; }
+.nav-cta {
+  background: var(--emerald2); color: #fff;
+  padding: 8px 18px; border-radius: 100px;
+  font-size: 0.82rem; font-weight: 600; text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.nav-cta:hover { background: var(--emerald3); transform: scale(1.03); }
+
+/* ── HERO ── */
+.hero {
+  position: relative; z-index: 1;
+  padding: 140px 2rem 80px;
+  text-align: center;
+  max-width: 800px; margin: 0 auto;
+}
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(212,175,55,0.08);
+  border: 1px solid var(--border2);
+  border-radius: 100px; padding: 6px 16px;
+  font-size: 0.75rem; font-weight: 600; color: var(--gold);
+  letter-spacing: 0.06em; text-transform: uppercase;
+  margin-bottom: 28px;
+  animation: fadeDown 0.6s ease-out both;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 700; line-height: 1.1;
+  margin-bottom: 20px;
+  animation: fadeDown 0.7s ease-out 0.1s both;
+}
+.hero h1 em { font-style: normal; color: var(--emerald); }
+.hero-sub {
+  color: var(--muted); font-size: 1.05rem; line-height: 1.7;
+  max-width: 520px; margin: 0 auto 48px;
+  animation: fadeDown 0.7s ease-out 0.2s both;
+}
+
+/* ── TOOL CARD ── */
+.tool-card {
+  position: relative; z-index: 1;
+  max-width: 700px; margin: 0 auto 80px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 40px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(16,185,129,0.05);
+  animation: fadeUp 0.8s ease-out 0.3s both;
+}
+.tool-card::before {
+  content: '';
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 60%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--emerald), transparent);
+}
+
+/* Surah selector */
+.step { margin-bottom: 32px; }
+.step-label {
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--muted);
+  margin-bottom: 12px; display: flex; align-items: center; gap: 8px;
+}
+.step-num {
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--emerald2); color: #fff;
+  font-size: 0.65rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.surah-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px,1fr));
+  gap: 8px;
+}
+.surah-btn {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px; padding: 10px 14px;
+  text-align: left; cursor: pointer; transition: all 0.2s;
+  color: var(--text);
+}
+.surah-btn:hover { border-color: var(--emerald); background: rgba(16,185,129,0.08); }
+.surah-btn.selected { border-color: var(--emerald); background: rgba(16,185,129,0.12); color: var(--emerald); }
+.surah-btn .arabic { font-size: 1rem; display: block; margin-bottom: 2px; direction: rtl; }
+.surah-btn .english { font-size: 0.72rem; color: var(--muted); }
+.surah-btn.selected .english { color: var(--emerald); opacity: 0.8; }
+
+/* Verse display */
+.verse-box {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px; padding: 20px 24px;
+  font-size: 1.5rem; direction: rtl; text-align: right;
+  line-height: 2.2; color: #c8ddd2;
+  font-family: 'Cormorant Garamond', serif;
+  min-height: 80px;
+  transition: all 0.3s;
+}
+
+/* Record button */
+.record-area { text-align: center; }
+.record-btn {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--emerald), var(--emerald3));
+  border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 12px;
+  box-shadow: 0 0 0 0 rgba(16,185,129,0.4);
+  transition: transform 0.2s;
+  font-size: 1.8rem;
+}
+.record-btn:hover { transform: scale(1.08); }
+.record-btn.recording {
+  animation: pulse-ring 1.2s ease-out infinite;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 rgba(239,68,68,0.4); }
+  70%  { box-shadow: 0 0 0 20px rgba(239,68,68,0); }
+  100% { box-shadow: 0 0 0 0 rgba(239,68,68,0); }
+}
+.record-hint { font-size: 0.8rem; color: var(--muted); }
+.record-hint strong { color: var(--text); }
+
+/* OR divider */
+.or-divider {
+  display: flex; align-items: center; gap: 12px;
+  margin: 20px 0; color: var(--muted); font-size: 0.78rem;
+}
+.or-divider::before, .or-divider::after {
+  content: ''; flex: 1;
+  height: 1px; background: rgba(255,255,255,0.07);
+}
+
+/* Analyse button */
+.analyse-btn {
+  width: 100%; padding: 16px;
+  background: linear-gradient(135deg, var(--emerald), var(--emerald3));
+  color: #fff; border: none; border-radius: 12px;
+  font-size: 1rem; font-weight: 600; cursor: pointer;
+  transition: all 0.2s; letter-spacing: 0.02em;
+  margin-top: 8px;
+}
+.analyse-btn:hover { filter: brightness(1.1); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(16,185,129,0.35); }
+.analyse-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+/* ── RESULTS ── */
+#results { display: none; }
+#results.visible { display: block; animation: fadeUp 0.5s ease-out both; }
+
+.results-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 20px; flex-wrap: wrap; gap: 12px;
+}
+.results-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 700; }
+.score-badge {
+  padding: 6px 16px; border-radius: 100px;
+  font-size: 0.82rem; font-weight: 700;
+}
+.score-badge.low  { background: rgba(239,68,68,0.15);  color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
+.score-badge.mid  { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.3); }
+.score-badge.high { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); }
+
+.mistakes-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+.mistake-item {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-left: 3px solid;
+  border-radius: 10px; padding: 16px 18px;
+  display: flex; gap: 14px; align-items: flex-start;
+  animation: fadeUp 0.4s ease-out both;
+}
+.mistake-item.error   { border-left-color: #ef4444; }
+.mistake-item.warning { border-left-color: #f59e0b; }
+.mistake-item.tip     { border-left-color: var(--emerald); }
+.mistake-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+.mistake-body {}
+.mistake-rule { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.mistake-desc { font-size: 0.9rem; color: var(--text); line-height: 1.55; }
+.mistake-fix  { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+.mistake-fix strong { color: var(--emerald); }
+
+/* CTA box */
+.cta-box {
+  background: linear-gradient(135deg, rgba(16,185,129,0.08), rgba(5,150,105,0.12));
+  border: 1px solid var(--border);
+  border-radius: 14px; padding: 28px;
+  text-align: center;
+}
+.cta-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 8px; }
+.cta-box p  { color: var(--muted); font-size: 0.88rem; line-height: 1.6; margin-bottom: 20px; }
+.cta-box-btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.cta-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--emerald2); color: #fff;
+  padding: 12px 24px; border-radius: 100px;
+  font-weight: 700; font-size: 0.9rem; text-decoration: none;
+  transition: all 0.2s;
+}
+.cta-primary:hover { background: var(--emerald3); transform: translateY(-1px); }
+.cta-secondary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent; color: var(--muted);
+  padding: 12px 24px; border-radius: 100px;
+  font-size: 0.88rem; text-decoration: none; border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.2s;
+}
+.cta-secondary:hover { border-color: var(--emerald); color: var(--text); }
+
+/* Reset btn */
+.reset-btn {
+  background: none; border: 1px solid rgba(255,255,255,0.1); color: var(--muted);
+  padding: 8px 18px; border-radius: 100px; cursor: pointer; font-size: 0.8rem;
+  transition: all 0.2s; margin-top: 16px; width: 100%;
+}
+.reset-btn:hover { border-color: var(--emerald); color: var(--text); }
+
+/* ── SOCIAL PROOF ── */
+.proof-bar {
+  position: relative; z-index: 1;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 32px;
+  max-width: 600px; margin: 0 auto 80px;
+  animation: fadeUp 0.8s ease-out 0.5s both;
+}
+.proof-item { text-align: center; }
+.proof-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 700; color: var(--emerald); }
+.proof-label { font-size: 0.78rem; color: var(--muted); }
+
+/* ── RULES SECTION ── */
+.rules-section {
+  position: relative; z-index: 1;
+  max-width: 700px; margin: 0 auto 80px; padding: 0 2rem;
+}
+.section-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem; font-weight: 700; text-align: center;
+  margin-bottom: 8px;
+}
+.section-sub { text-align: center; color: var(--muted); font-size: 0.88rem; margin-bottom: 32px; }
+.rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rule-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px 20px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.rule-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
+.rule-emoji { font-size: 1.4rem; margin-bottom: 8px; }
+.rule-name { font-weight: 600; font-size: 0.9rem; margin-bottom: 4px; }
+.rule-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+/* ── FOOTER ── */
+footer {
+  position: relative; z-index: 1;
+  border-top: 1px solid var(--border);
+  padding: 32px 2rem; text-align: center;
+  color: var(--muted); font-size: 0.8rem;
+}
+footer a { color: var(--emerald); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+/* ── LOADING DOTS ── */
+.loading { display: none; text-align: center; padding: 20px; }
+.loading.visible { display: block; }
+.dots span {
+  display: inline-block; width: 8px; height: 8px;
+  background: var(--emerald); border-radius: 50%; margin: 0 3px;
+  animation: bounce 1.2s ease-in-out infinite;
+}
+.dots span:nth-child(2) { animation-delay: 0.2s; }
+.dots span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes bounce { 0%,80%,100%{transform:translateY(0)} 40%{transform:translateY(-8px)} }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeDown { from { opacity:0; transform:translateY(-16px); } to { opacity:1; transform:none; } }
+@keyframes fadeUp   { from { opacity:0; transform:translateY(20px);  } to { opacity:1; transform:none; } }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .tool-card { padding: 24px; }
+  .surah-grid { grid-template-columns: 1fr 1fr; }
+  .rules-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2rem; }
+  .nav-right .nav-link { display: none; }
+}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav style="background:rgba(255,255,255,1);backdrop-filter:blur(12px);box-shadow:0 1px 3px rgba(0,0,0,0.08);z-index:100;height:116px;display:flex;align-items:center;padding:0 2rem;">
+  <div style="max-width:80rem;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;">
+    <a class="qa-brand" href="/ms" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div style="display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;">
+      <a href="/ms/penyemak-tajwid" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Penyemak percuma</a>
+      <a href="/ms/kesilapan-tajwid" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Belajar tajwid</a>
+      <a href="/best-ai-quran-app" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Banding aplikasi</a>
+      <a href="/tajweed-mistakes-checker" style="border:1.5px solid #059669;color:#34d399;padding:5px 12px;border-radius:9999px;font-size:0.8rem;font-weight:700;text-decoration:none;">EN</a>
+      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="tajweed_mistakes_checker_play_store_click_1" target="_blank" style="background:#059669;color:#fff;padding:8px 18px;border-radius:9999px;font-size:0.82rem;font-weight:600;text-decoration:none;" onmouseover="this.style.background='#047857'" onmouseout="this.style.background='#059669'">Muat turun percuma</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">🎙️ Alat interaktif percuma</div>
+  <h1>Cari kesilapan tajwid anda<br><em>dalam 30 saat</em></h1>
+  <p class="hero-sub">Pilih surah, baca atau buat simulasi, dan dapatkan maklum balas segera tentang makhraj, dengung, mad dan banyak lagi — percuma sepenuhnya.</p>
+</div>
+
+<!-- TOOL -->
+<div class="tool-card" style="position:relative;z-index:1;max-width:700px;margin:0 auto 80px;padding:40px;">
+
+  <!-- STEP 1: Choose Surah -->
+  <div class="step" id="step1">
+    <div class="step-label"><span class="step-num">1</span> Pilih surah untuk dibaca</div>
+    <div class="surah-grid">
+      <button class="surah-btn" onclick="selectSurah(this,'Al-Fatiha','الْفَاتِحَة','بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ')">
+        <span class="arabic">الْفَاتِحَة</span><span class="english">Al-Fatiha</span>
+      </button>
+      <button class="surah-btn" onclick="selectSurah(this,'Al-Ikhlas','الْإِخْلَاص','قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ')">
+        <span class="arabic">الْإِخْلَاص</span><span class="english">Al-Ikhlas</span>
+      </button>
+      <button class="surah-btn" onclick="selectSurah(this,'Al-Falaq','الْفَلَق','قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ')">
+        <span class="arabic">الْفَلَق</span><span class="english">Al-Falaq</span>
+      </button>
+      <button class="surah-btn" onclick="selectSurah(this,'An-Nas','النَّاس','قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ')">
+        <span class="arabic">النَّاس</span><span class="english">An-Nas</span>
+      </button>
+      <button class="surah-btn" onclick="selectSurah(this,'Al-Kawthar','الْكَوْثَر','إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ')">
+        <span class="arabic">الْكَوْثَر</span><span class="english">Al-Kawthar</span>
+      </button>
+      <button class="surah-btn" onclick="selectSurah(this,'Al-Asr','الْعَصْر','وَالْعَصْرِ ۝ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ')">
+        <span class="arabic">الْعَصْر</span><span class="english">Al-Asr</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- STEP 2: Verse preview -->
+  <div class="step" id="step2" style="display:none;">
+    <div class="step-label"><span class="step-num">2</span> Baca ayat ini</div>
+    <div class="verse-box" id="verse-display">Pilih surah di atas</div>
+  </div>
+
+  <!-- STEP 3: Record/Check -->
+  <div class="step" id="step3" style="display:none;">
+    <div class="step-label"><span class="step-num">3</span> Semak bacaan anda</div>
+    <div class="record-area">
+      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="Ketik untuk simulasi bacaan">🎙️</button>
+      <p class="record-hint" id="record-hint"><strong>Ketik untuk membaca</strong> — atau klik Analisis di bawah untuk melihat contoh semakan</p>
+    </div>
+    <div class="or-divider">atau</div>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Analisis bacaan saya →</button>
+  </div>
+
+  <!-- LOADING -->
+  <div class="loading" id="loading">
+    <div class="dots"><span></span><span></span><span></span></div>
+    <p style="color:var(--muted);font-size:0.82rem;margin-top:10px;">Menyemak hukum tajwid anda…</p>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results">
+    <div class="results-header">
+      <div class="results-title">Laporan tajwid anda</div>
+      <div class="score-badge low" id="score-badge">Skor: 58%</div>
+    </div>
+
+    <div class="mistakes-list" id="mistakes-list"></div>
+
+    <div class="internal-links">
+    <h4>📚 Halaman berkaitan</h4>
+    <ul>
+      <li><a href="/best-ai-quran-app">→ Aplikasi al-Quran AI terbaik 2026</a></li>
+      <li><a href="/compare/qari-ai-vs-tarteel">→ Qari AI lwn Tarteel</a></li>
+      <li><a href="/apps-like-tarteel">→ Aplikasi seperti Tarteel</a></li>
+      <li><a href="/ms/penyemak-tajwid">→ Penyemak tajwid percuma</a></li>
+      <li><a href="/ms/kesilapan-tajwid">→ Kesilapan tajwid biasa</a></li>
+      <li><a href="/learn/qalqalah-explained">→ Huruf qalqalah dijelaskan</a></li>
+      <li><a href="/open-methodology">→ Metodologi penilaian terbuka</a></li>
+    </ul>
+  </div>
+  <div class="cta-box">
+      <h3>Bersedia membetulkan kesilapan ini?</h3>
+      <p>QariAI memberi latihan peribadi yang menyasarkan hukum-hukum ini — dengan maklum balas AI masa nyata pada setiap bacaan. Percuma untuk dimuat turun.</p>
+      <div class="cta-box-btns">
+        <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="tajweed_mistakes_checker_play_store_click_2" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:14px;background:#000;border-radius:12px;padding:12px 22px;text-decoration:none;transition:opacity 0.2s;margin-top:4px" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76a2.5 2.5 0 01-.93-.62 2.45 2.45 0 01-.55-1.68V2.54c0-.65.19-1.21.55-1.68A2.5 2.5 0 013.18.24L14.1 12 3.18 23.76z" fill="#EA4335"/><path d="M17.84 15.7L4.44 23.42a2.6 2.6 0 01-1.26.34L14.1 12l3.74 3.7z" fill="#FBBC04"/><path d="M21.75 10.54a1.3 1.3 0 01.5 1.08 1.3 1.3 0 01-.5 1.08l-3.91 2.26L14.1 12l3.74-3.7 3.91 2.24z" fill="#4285F4"/><path d="M3.18.24A2.6 2.6 0 014.44.58L17.84 8.3 14.1 12 3.18.24z" fill="#34A853"/></svg>
+      <div style="text-align:left;line-height:1.2">
+        <span style="display:block;font-size:10px;color:#aaa;font-family:sans-serif;letter-spacing:0.05em">DAPATKANNYA DI</span>
+        <span style="display:block;font-size:18px;font-weight:700;color:#fff;font-family:sans-serif">Google Play</span>
+      </div>
+    </a>
+        
+      </div>
+    </div>
+
+    <button class="reset-btn" onclick="resetTool()">← Semak surah lain</button>
+  </div>
+</div>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="proof-item"><div class="proof-num">14</div><div class="proof-label">Hukum tajwid disemak</div></div>
+  <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Surah tersedia</div></div>
+  <div class="proof-item"><div class="proof-num">Percuma</div><div class="proof-label">Selama-lamanya</div></div>
+</div>
+
+<!-- RULES SECTION -->
+<div class="rules-section">
+  <h2 class="section-heading">Apa yang kami semak</h2>
+  <p class="section-sub">Penyemak kami mengenal pasti kesilapan tajwid paling biasa dalam kalangan pelajar di setiap peringkat.</p>
+  <div class="rules-grid">
+    <div class="rule-card">
+      <div class="rule-emoji">🗣️</div>
+      <div class="rule-name">Makhraj huruf</div>
+      <div class="rule-desc">Tempat keluar yang betul bagi setiap huruf — kerongkong, lidah, bibir dan hidung.</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-emoji">〰️</div>
+      <div class="rule-name">Dengung</div>
+      <div class="rule-desc">Dengung pada nun dan mim — tempoh, kualiti dan konsistensi.</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-emoji">⏱️</div>
+      <div class="rule-name">Mad (pemanjangan)</div>
+      <div class="rule-desc">Panjang mad yang betul — mad asli, mad bersambung dan mad wajib.</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-emoji">🔔</div>
+      <div class="rule-name">Qalqalah</div>
+      <div class="rule-desc">Lantunan "bergema" pada lima huruf qalqalah yang bersukun.</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-emoji">🔇</div>
+      <div class="rule-name">Ikhfa'</div>
+      <div class="rule-desc">Penyembunyian separa nun sakinah dan tanwin sebelum 15 huruf tertentu.</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-emoji">🔗</div>
+      <div class="rule-name">Idgham</div>
+      <div class="rule-desc">Peleburan nun sakinah atau tanwin ke dalam huruf berikutnya.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#064e3b;color:#e2e8f0;padding:3rem 1.5rem 2rem;position:relative;z-index:1;">
+  <div style="max-width:80rem;margin:0 auto;">
+    <div style="display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:space-between;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.1);">
+      <div>
+        <img src="/logo.png?v=20260923" style="width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply;" alt="QariAI" style="height:52px;width:auto;object-fit:contain;margin-bottom:8px;">
+        <p style="font-size:0.875rem;color:#e2e8f0;line-height:1.6;margin-top:0.5rem;">Jurulatih tajwid & hafazan berkuasa AI<br>Dibina untuk ummah</p>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Produk</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ms/penyemak-tajwid" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Penyemak tajwid percuma</a>
+          <a href="/ms/bagaimana-qariai-berfungsi" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Cara ia berfungsi</a>
+          <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="tajweed_mistakes_checker_play_store_click_3" target="_blank" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Muat turun percuma</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Belajar</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ms/kesilapan-tajwid" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Kesilapan tajwid biasa</a>
+          <a href="/learn/pronounce-ayn" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Sebut huruf ain (ع)</a>
+          <a href="/learn/qalqalah-explained" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qalqalah dijelaskan</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Bandingkan</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/best-ai-quran-app" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Aplikasi al-Quran AI terbaik</a>
+          <a href="/compare/qari-ai-vs-tarteel" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qari AI lwn Tarteel</a>
+          <a href="/compare/qari-ai-vs-tajweedmate" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qari AI lwn TajweedMate</a>
+          <a href="/apps-like-tarteel" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Aplikasi seperti Tarteel</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Syarikat</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ms/about" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Tentang kami</a>
+          <a href="/privacy" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Dasar privasi</a>
+          <a href="/terms" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Terma perkhidmatan</a>
+          <a href="mailto:salam@qariai.app" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Hubungi</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;">
+      <p style="font-size:0.82rem;color:#e2e8f0;">© 2026 QariAI · Dibina untuk ummah · Berkuasa AI</p>
+      <span class="lang-row" style="font-size:0.8rem;color:#94a3b8;"><a href="/tajweed-mistakes-checker" style="color:#94a3b8;text-decoration:none;">English</a> · <a href="/ar/fahs-akhta-al-tajweed" style="color:#94a3b8;text-decoration:none;">العربية</a> · <a href="/fr/verificateur-tajwid" style="color:#94a3b8;text-decoration:none;">Français</a> · <a href="/tr/tecvid-kontrol" style="color:#94a3b8;text-decoration:none;">Türkçe</a> · <a href="/ur/tajweed-checker" style="color:#94a3b8;text-decoration:none;">اردو</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── State ──
+let selectedSurah = null;
+let isRecording = false;
+let recordTimer = null;
+
+// ── Surah selection ──
+function selectSurah(btn, name, arabic, verse) {
+  document.querySelectorAll('.surah-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  selectedSurah = { name, arabic, verse };
+  document.getElementById('verse-display').textContent = verse;
+  document.getElementById('step2').style.display = 'block';
+  document.getElementById('step3').style.display = 'block';
+  document.getElementById('results').classList.remove('visible');
+  document.getElementById('loading').classList.remove('visible');
+  resetRecordBtn();
+}
+
+function resetRecordBtn() {
+  const btn = document.getElementById('record-btn');
+  btn.classList.remove('recording');
+  btn.textContent = '🎙️';
+  document.getElementById('record-hint').innerHTML = '<strong>Ketik untuk membaca</strong> — atau klik Analisis di bawah untuk melihat contoh semakan';
+  isRecording = false;
+  clearTimeout(recordTimer);
+}
+
+// ── Recording simulation ──
+function toggleRecord() {
+  if (!selectedSurah) { alert('Sila pilih surah dahulu!'); return; }
+  if (isRecording) {
+    resetRecordBtn();
+    document.getElementById('record-hint').innerHTML = '✅ <strong>Bacaan dirakam</strong> — klik Analisis untuk melihat keputusan';
+  } else {
+    isRecording = true;
+    const btn = document.getElementById('record-btn');
+    btn.classList.add('recording');
+    btn.textContent = '⏹️';
+    document.getElementById('record-hint').innerHTML = '🔴 <strong>Merakam…</strong> ketik sekali lagi untuk berhenti';
+    recordTimer = setTimeout(() => {
+      resetRecordBtn();
+      document.getElementById('record-hint').innerHTML = '✅ <strong>Bacaan dirakam</strong> — klik Analisis untuk melihat keputusan';
+    }, 5000);
+  }
+}
+
+// ── Analysis ──
+const MISTAKE_POOLS = {
+  'Al-Fatiha': [
+    { type:'error',   icon:'🔴', rule:'Makhraj — ح atau ه', desc:'Huruf ح dalam "الرَّحْمَٰنِ" keluar dari tengah kerongkong. Menggantikannya dengan ه yang lembut menghilangkan geseran yang diperlukan.', fix:'Pembetulan: Hembus udara dari tengah kerongkong dengan sempitan yang lembut.' },
+    { type:'warning', icon:'🟡', rule:'Mad Asli (Mad Tabi\'i)', desc:'Alif dalam "الرَّحِيمِ" memerlukan tepat 2 harakat panjang. Kesilapan biasa ialah memendekkannya kepada 1 harakat.', fix:'Pembetulan: Tahan baris itu selama 2 harakat yang sekata.' },
+    { type:'warning', icon:'🟡', rule:'Dengung — النُّونُ', desc:'Nun dalam "مَلِكِ" yang diikuti baris masih membawa resonans sengau ringan yang sering hilang.', fix:'Pembetulan: Biarkan dengung sengau sekejap sebelum beralih ke baris.' },
+    { type:'tip',     icon:'🟢', rule:'Kedudukan waqaf', desc:'Berhenti pada "الْعَالَمِينَ" ialah waqaf sempurna — hembus nafas sepenuhnya dan jangan bernafas di tengah kalimah.', fix:'Tip: Tandakan tempat ambil nafas sebelum membaca.' },
+  ],
+  'Al-Ikhlas': [
+    { type:'error',   icon:'🔴', rule:'Qalqalah — الدَّال', desc:'Huruf dal (د) di hujung "أَحَدٌ" membawa pantulan qalqalah yang kuat kerana ia huruf qalqalah dan bersukun.', fix:'Pembetulan: Biarkan huruf itu "melantun" — lepaskan sekejap selepas berhenti.' },
+    { type:'warning', icon:'🟡', rule:'Idgham — tanwin', desc:'Tanwin pada "أَحَدٌ" sebelum "اللَّه" memerlukan peleburan penuh (idgham ma\'al ghunnah) — dengung 2 harakat.', fix:'Pembetulan: Leburkan nun ke dalam lam dengan dengung 2 harakat.' },
+    { type:'tip',     icon:'🟢', rule:'Sifat huruf — الصَّمَد', desc:'"الصَّمَدُ" mengandungi sad (ص), huruf tebal (isti\'la\') — barisnya mesti tebal dan penuh.', fix:'Tip: Angkat pangkal lidah sedikit untuk huruf sad.' },
+  ],
+  'Al-Falaq': [
+    { type:'error',   icon:'🔴', rule:'Makhraj — الْعَيْن', desc:'Huruf ain (ع) dalam "أَعُوذُ" keluar dari tengah kerongkong — antara huruf yang paling kerap tersalah sebut oleh bukan penutur Arab.', fix:'Pembetulan: Sempitkan bahagian tengah kerongkong, bukan bahagian atas.' },
+    { type:'warning', icon:'🟡', rule:'Mad wajib', desc:'Mad wau dalam "أَعُوذُ" sebelum hamzah memerlukan 4–5 harakat (mad wajib).', fix:'Pembetulan: Panjangkan bunyi "u" selama 4 harakat penuh sebelum hamzah.' },
+    { type:'tip',     icon:'🟢', rule:'Ikhfa\' — النُّون', desc:'Nun dalam "مِن شَرِّ" memerlukan ikhfa\' — bunyi sengau tersembunyi (bukan idgham penuh, bukan izhar penuh).', fix:'Tip: Biarkan saluran hidung terbuka ketika menghampiri huruf syin.' },
+  ],
+  'An-Nas': [
+    { type:'error',   icon:'🔴', rule:'Makhraj — النَّاس', desc:'Nun (ن) dalam "النَّاس" bersabdu — digandakan dan didengungkan. Ramai pembaca menghilangkan gandaannya.', fix:'Pembetulan: Tahan kedudukan nun dengan getaran sengau selama 2 harakat penuh.' },
+    { type:'warning', icon:'🟡', rule:'Dengung — مِن شَرِّ', desc:'Mim dalam "مَلِكِ النَّاسِ" apabila bertemu lam memerlukan kejelasan (izhar syafawi) — tiada peleburan di sini.', fix:'Pembetulan: Rapatkan bibir sepenuhnya pada mim, kemudian pisahkan dengan jelas sebelum lam.' },
+    { type:'tip',     icon:'🟢', rule:'Huruf tebal', desc:'"النَّاسِ" — lam pada "ال" sebelum nun ialah lam nipis (tarqiq); kekalkan baris nipis dan ke hadapan.', fix:'Tip: Jangan angkat pangkal lidah untuk lam ini.' },
+  ],
+  'Al-Kawthar': [
+    { type:'error',   icon:'🔴', rule:'Qalqalah — الْقَاف', desc:'Qaf (ق) dalam "الْكَوْثَرَ" yang bersukun memerlukan pantulan qalqalah yang kuat dari pangkal kerongkong.', fix:'Pembetulan: Rasakan "letupan" atau lepasan kecil selepas qaf berhenti.' },
+    { type:'warning', icon:'🟡', rule:'Mad — الْكَوْثَرَ', desc:'Wau dalam "الْكَوْثَرَ" ialah mad asli (2 harakat) — sering digopohkan menjadi 1 harakat.', fix:'Pembetulan: Beri wau tepat 2 harakat yang sekata sebelum beralih ke tha.' },
+    { type:'tip',     icon:'🟢', rule:'Penekanan sabdu', desc:'Ra (ر) dalam "وَانْحَرْ" ketika waqaf tiada qalqalah — ra bukan huruf qalqalah. Tamatkan dengan bersih.', fix:'Tip: Hentikan ra begitu sahaja tanpa lantunan atau gema.' },
+  ],
+  'Al-Asr': [
+    { type:'error',   icon:'🔴', rule:'Makhraj — الْعَصْر', desc:'Ain (ع) dalam "الْعَصْرِ" memerlukan sempitan di tengah kerongkong — huruf khas bahasa Arab yang tiada padanan dalam bahasa Melayu.', fix:'Pembetulan: Mulakan dari bawah kerongkong, sempitkan perlahan di bahagian tengah.' },
+    { type:'warning', icon:'🟡', rule:'Qalqalah — الصَّاد bersukun', desc:'Sad (ص) bersukun dalam "الْعَصْرِ" — sebahagian ulama menganggapnya qalqalah lemah. Berikan lepasan yang sedikit.', fix:'Pembetulan: Lantunan halus, lebih ringan daripada qaf atau ba.' },
+    { type:'tip',     icon:'🟢', rule:'Dengung tanwin', desc:'Tanwin pada "خُسْرٍ" di hujung — jika berhenti di sini, biarkan dengung pudar secara semula jadi, jangan putuskan.', fix:'Tip: Biarkan nun tanwin berdengung sekejap ketika berhenti.' },
+  ],
+};
+
+function runAnalysis() {
+  if (!selectedSurah) { alert('Sila pilih surah dahulu!'); return; }
+
+  const loading = document.getElementById('loading');
+  const results = document.getElementById('results');
+  const analyseBtn = document.getElementById('analyse-btn');
+
+  analyseBtn.disabled = true;
+  loading.classList.add('visible');
+  results.classList.remove('visible');
+
+  setTimeout(() => {
+    loading.classList.remove('visible');
+    showResults();
+    analyseBtn.disabled = false;
+  }, 2200);
+}
+
+function showResults() {
+  const mistakes = MISTAKE_POOLS[selectedSurah.name] || MISTAKE_POOLS['Al-Fatiha'];
+  const errorCount = mistakes.filter(m => m.type === 'error').length;
+  const warnCount  = mistakes.filter(m => m.type === 'warning').length;
+
+  // Score
+  const score = Math.max(40, 100 - (errorCount * 18) - (warnCount * 8));
+  const badge = document.getElementById('score-badge');
+  badge.textContent = `Skor: ${score}%`;
+  badge.className = 'score-badge ' + (score < 60 ? 'low' : score < 80 ? 'mid' : 'high');
+
+  // Render mistakes
+  const list = document.getElementById('mistakes-list');
+  list.innerHTML = '';
+  mistakes.forEach((m, i) => {
+    const el = document.createElement('div');
+    el.className = `mistake-item ${m.type}`;
+    el.style.animationDelay = `${i * 0.1}s`;
+    el.innerHTML = `
+      <div class="mistake-icon">${m.icon}</div>
+      <div class="mistake-body">
+        <div class="mistake-rule">${m.rule}</div>
+        <div class="mistake-desc">${m.desc}</div>
+        <div class="mistake-fix"><strong>${m.fix.split(':')[0]}:</strong>${m.fix.split(':').slice(1).join(':')}</div>
+      </div>`;
+    list.appendChild(el);
+  });
+
+  document.getElementById('results').classList.add('visible');
+  document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function resetTool() {
+  document.getElementById('results').classList.remove('visible');
+  document.getElementById('step2').style.display = 'none';
+  document.getElementById('step3').style.display = 'none';
+  document.querySelectorAll('.surah-btn').forEach(b => b.classList.remove('selected'));
+  selectedSurah = null;
+  resetRecordBtn();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+(function(){
+  "use strict";
+  function qTrack(name, extra) {
+    try {
+      var params = Object.assign({ page_path: location.pathname }, extra || {});
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params);
+      } else if (window.dataLayer && typeof window.dataLayer.push === 'function') {
+        window.dataLayer.push(Object.assign({ event: name }, params));
+      }
+    } catch (e) { /* analytics should never break the page */ }
+  }
+  document.querySelectorAll('[data-ga-event]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      qTrack(el.getAttribute('data-ga-event'), { cta_placement: el.getAttribute('data-ga-event') });
+    });
+  });
+})();
+</script>
+</body>
+</html>

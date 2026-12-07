@@ -845,6 +845,82 @@
       "destination": "/tr/tecvid-hatalari.html"
     },
     {
+      "source": "/fr/comment-fonctionne-qariai",
+      "destination": "/fr/comment-fonctionne-qariai.html"
+    },
+    {
+      "source": "/ms/bagaimana-qariai-berfungsi",
+      "destination": "/ms/bagaimana-qariai-berfungsi.html"
+    },
+    {
+      "source": "/tr/qariai-nasil-calisir",
+      "destination": "/tr/qariai-nasil-calisir.html"
+    },
+    {
+      "source": "/ur/qariai-kaise-kaam-karta-hai",
+      "destination": "/ur/qariai-kaise-kaam-karta-hai.html"
+    },
+    {
+      "source": "/ar/hifz-al-quran",
+      "destination": "/ar/hifz-al-quran.html"
+    },
+    {
+      "source": "/fr/memoriser-le-coran",
+      "destination": "/fr/memoriser-le-coran.html"
+    },
+    {
+      "source": "/ms/hafazan-al-quran",
+      "destination": "/ms/hafazan-al-quran.html"
+    },
+    {
+      "source": "/tr/hafizlik",
+      "destination": "/tr/hafizlik.html"
+    },
+    {
+      "source": "/ur/hifz-e-quran",
+      "destination": "/ur/hifz-e-quran.html"
+    },
+    {
+      "source": "/ar/faq",
+      "destination": "/ar/faq.html"
+    },
+    {
+      "source": "/fr/faq",
+      "destination": "/fr/faq.html"
+    },
+    {
+      "source": "/ms/faq",
+      "destination": "/ms/faq.html"
+    },
+    {
+      "source": "/tr/faq",
+      "destination": "/tr/faq.html"
+    },
+    {
+      "source": "/ur/faq",
+      "destination": "/ur/faq.html"
+    },
+    {
+      "source": "/ar/fahs-akhta-al-tajweed",
+      "destination": "/ar/fahs-akhta-al-tajweed.html"
+    },
+    {
+      "source": "/fr/verificateur-tajwid",
+      "destination": "/fr/verificateur-tajwid.html"
+    },
+    {
+      "source": "/ms/penyemak-tajwid",
+      "destination": "/ms/penyemak-tajwid.html"
+    },
+    {
+      "source": "/tr/tecvid-kontrol",
+      "destination": "/tr/tecvid-kontrol.html"
+    },
+    {
+      "source": "/ur/tajweed-checker",
+      "destination": "/ur/tajweed-checker.html"
+    },
+    {
       "source": "/ur/tajweed-ki-ghaltiyan",
       "destination": "/ur/tajweed-ki-ghaltiyan.html"
     },
