@@ -7,7 +7,7 @@
 <url><loc>https://qariai.app/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://qariai.app/khatti/</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://qariai.app/how-qari-ai-works</loc><lastmod>2026-07-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://qariai.app/about</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ar/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/fr/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ms/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/about</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ar/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/fr/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ms/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/tr/about</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ur/about</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/faq</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://qariai.app/qaef</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://qariai.app/privacy</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
@@ -112,9 +112,9 @@
 <url><loc>https://qariai.app/ar/tajweed-rules</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ar/kashf-akhta-al-tajweed</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/fr/comment-ia-detecte-erreurs-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/fr/erreurs-de-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/ms/kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/tr/tecvid-hatalari</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/ur/tajweed-ki-ghaltiyan</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ms/jenis-jenis-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/fr/types-de-tajwid</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ar/anwa-al-tajweed</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -129,7 +129,7 @@
 
 <url><loc>https://qariai.app/fr/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
-<url><loc>https://qariai.app/ms/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://qariai.app/ms/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://qariai.app/tr/quran-games</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://qariai.app/ur/quran-games</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 <url><loc>https://qariai.app/ar/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/fr/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

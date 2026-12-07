@@ -717,6 +717,14 @@
       "destination": "/ms/quran-games/index.html"
     },
     {
+      "source": "/tr/quran-games",
+      "destination": "/tr/quran-games/index.html"
+    },
+    {
+      "source": "/ur/quran-games",
+      "destination": "/ur/quran-games/index.html"
+    },
+    {
       "source": "/academy/ai-quran",
       "destination": "/academy/ai-quran.html"
     },
@@ -817,12 +825,28 @@
       "destination": "/ms/bagaimana-ai-mengesan-kesilapan-tajwid.html"
     },
     {
+      "source": "/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur",
+      "destination": "/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur.html"
+    },
+    {
+      "source": "/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai",
+      "destination": "/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai.html"
+    },
+    {
       "source": "/fr/erreurs-de-tajwid",
       "destination": "/fr/erreurs-de-tajwid.html"
     },
     {
       "source": "/ms/kesilapan-tajwid",
       "destination": "/ms/kesilapan-tajwid.html"
+    },
+    {
+      "source": "/tr/tecvid-hatalari",
+      "destination": "/tr/tecvid-hatalari.html"
+    },
+    {
+      "source": "/ur/tajweed-ki-ghaltiyan",
+      "destination": "/ur/tajweed-ki-ghaltiyan.html"
     },
     {
       "source": "/ms/jenis-jenis-tajwid",
@@ -835,6 +859,14 @@
     {
       "source": "/ms/about",
       "destination": "/ms/about.html"
+    },
+    {
+      "source": "/tr/about",
+      "destination": "/tr/about.html"
+    },
+    {
+      "source": "/ur/about",
+      "destination": "/ur/about.html"
     },
     {
       "source": "/ar/academy",
