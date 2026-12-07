@@ -29,7 +29,7 @@ Built on an open evaluation framework published under CC BY 4.0 — the first st
 **Maker comment (post this as your first comment after launch):**
 "Assalamu alaikum! I built QariAI after struggling to find an app that would actually tell me *which* Tajweed rule I was getting wrong — not just that I made a mistake.
 
-The app uses Gemini AI to analyze recitations against a 16-rule Tajweed taxonomy. I've also published the evaluation methodology openly on GitHub (CC BY 4.0) so other developers and researchers can use the same benchmark: https://github.com/qariAI/open-eval-methodology
+The app uses Gemini AI to analyze recitations against a Tajweed rule taxonomy. I've also published the evaluation methodology openly on GitHub (CC BY 4.0) so other developers and researchers can use the same benchmark: https://github.com/qariAI/open-eval-methodology
 
 Happy to answer any questions about how the AI analysis works, the methodology, or the app. Jazakum Allahu khayran."
 

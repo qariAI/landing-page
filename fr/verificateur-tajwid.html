@@ -457,7 +457,7 @@ footer a:hover { text-decoration: underline; }
   <div id="results">
     <div class="results-header">
       <div class="results-title">Votre rapport de tajwid</div>
-      <div class="score-badge low" id="score-badge">Score : 58 %</div>
+      <div class="score-badge mid" id="score-badge">Exemple de retour</div>
     </div>
 
     <div class="mistakes-list" id="mistakes-list"></div>
@@ -495,7 +495,7 @@ footer a:hover { text-decoration: underline; }
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item"><div class="proof-num">14</div><div class="proof-label">Règles de tajwid vérifiées</div></div>
+  <div class="proof-item"><div class="proof-num">30 s</div><div class="proof-label">Pour trouver vos erreurs</div></div>
   <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Sourates disponibles</div></div>
   <div class="proof-item"><div class="proof-num">Gratuit</div><div class="proof-label">Pour toujours</div></div>
 </div>
@@ -638,35 +638,35 @@ function toggleRecord() {
 // ── Analysis ──
 const MISTAKE_POOLS = {
   'Al-Fatiha': [
-    { type:'error',   icon:'🔴', rule:'Makharij — ح ou ه', desc:'Le ح de « الرَّحْمَٰنِ » sort du milieu de la gorge. Le remplacer par un ه doux fait perdre la friction nécessaire.', fix:'Correction : poussez l\'air depuis le milieu de la gorge avec une légère constriction.' },
-    { type:'warning', icon:'🟡', rule:'Madd Tabi\'i (madd naturel)', desc:'L\'alif de « الرَّحِيمِ » demande exactement 2 temps d\'allongement. L\'erreur courante est de le raccourcir à 1 temps.', fix:'Correction : tenez la voyelle sur 2 temps réguliers.' },
-    { type:'warning', icon:'🟡', rule:'Ghunna — النُّونُ', desc:'Le noun de « مَلِكِ » suivi d\'une voyelle garde une légère résonance nasale souvent omise.', fix:'Correction : laissez une brève résonance nasale avant de passer à la voyelle.' },
-    { type:'tip',     icon:'🟢', rule:'Position du waqf', desc:'S\'arrêter sur « الْعَالَمِينَ » est un arrêt complet : expirez entièrement et ne respirez pas au milieu d\'un mot.', fix:'Astuce : repérez vos points de respiration avant de réciter.' },
+    { type:'error', icon:'🔴', rule:'Makharij — ح ou ه', desc:'Le ح de « الرَّحْمَٰنِ » sort du milieu de la gorge. Le remplacer par un ه doux fait perdre la friction nécessaire.', fix:'Correction : poussez l\'air depuis le milieu de la gorge avec une légère constriction.' },
+    { type:'warning', icon:'🟡', rule:'Madd naturel — الرَّحْمَٰنِ', desc:'L\'alif après le mim de « الرَّحْمَٰنِ » est un madd naturel d\'exactement 2 temps. L\'erreur courante est de le raccourcir à 1 temps.', fix:'Correction : tenez la voyelle sur 2 temps réguliers.' },
+    { type:'warning', icon:'🟡', rule:'Izhar — أَنْعَمْتَ', desc:'Le noun sakin de « أَنْعَمْتَ » précède le ع, une lettre de la gorge : il se prononce donc clairement (izhar halqi), sans ghunna. L\'erreur courante est de le nasaliser ou de le cacher.', fix:'Correction : prononcez pleinement le noun, puis passez directement au ʿayn.' },
+    { type:'tip', icon:'🟢', rule:'Position du waqf', desc:'« الْعَالَمِينَ » termine un verset : c\'est un bon endroit pour s\'arrêter. Respirez là, jamais au milieu d\'un mot.', fix:'Astuce : repérez vos points de respiration avant de réciter.' },
   ],
   'Al-Ikhlas': [
-    { type:'error',   icon:'🔴', rule:'Qalqala — الدَّال', desc:'Le dal (د) final de « أَحَدٌ » porte un fort écho de qalqala, car c\'est une lettre de qalqala en soukoun.', fix:'Correction : laissez la lettre « rebondir », un bref relâchement après l\'arrêt.' },
-    { type:'warning', icon:'🟡', rule:'Idgham — tanwin', desc:'Le tanwin de « أَحَدٌ » devant « اللَّه » demande une fusion complète (idgham avec ghunna), une fusion nasale de 2 temps.', fix:'Correction : fondez le noun dans le lam avec une résonance nasale de 2 temps.' },
-    { type:'tip',     icon:'🟢', rule:'Sifat — الصَّمَد', desc:'« الصَّمَدُ » contient le sad (ص), une lettre lourde (isti\'la) : les voyelles doivent être pleines et emphatiques.', fix:'Astuce : relevez légèrement l\'arrière de la langue pour le sad.' },
+    { type:'error', icon:'🔴', rule:'Qalqala — الدَّال', desc:'Quand vous vous arrêtez sur « أَحَدٌ », le dal (د) prend un soukoun. C\'est une lettre de qalqala : il lui faut un écho net.', fix:'Correction : laissez la lettre « rebondir », un bref relâchement après l\'arrêt.' },
+    { type:'warning', icon:'🟡', rule:'Tanwin devant une hamzat al-wasl', desc:'Si vous liez « أَحَدٌ » à « اللَّهُ الصَّمَدُ », le tanwin rencontre une hamzat al-wasl : le noun prend alors une courte kasra, « aḥadunil-lāh ».', fix:'Correction : arrêtez-vous sur أَحَدْ, ou liez avec une courte kasra sur le noun.' },
+    { type:'tip', icon:'🟢', rule:'Sifat — الصَّمَد', desc:'« الصَّمَدُ » contient le sad (ص), une lettre lourde (isti\'la) : les voyelles doivent être pleines et emphatiques.', fix:'Astuce : relevez légèrement l\'arrière de la langue pour le sad.' },
   ],
   'Al-Falaq': [
-    { type:'error',   icon:'🔴', rule:'Makharij — الْعَيْن', desc:'Le \'ayn (ع) de « أَعُوذُ » sort du milieu de la gorge, l\'une des lettres les plus mal prononcées par les non-arabophones.', fix:'Correction : resserrez le milieu de la gorge, pas le haut.' },
-    { type:'warning', icon:'🟡', rule:'Madd obligatoire', desc:'Le madd du waw dans « أَعُوذُ » avant la hamza demande 4 à 5 temps d\'allongement (madd wajib).', fix:'Correction : prolongez le son « ou » sur 4 temps complets avant la hamza.' },
-    { type:'tip',     icon:'🟢', rule:'Ikhfa — النُّون', desc:'Le noun de « مِن شَرِّ » demande l\'ikhfa, un son nasal caché (ni idgham complet, ni izhar complet).', fix:'Astuce : gardez le passage nasal ouvert en approchant le shin.' },
+    { type:'error', icon:'🔴', rule:'Makharij — الْعَيْن', desc:'Le \'ayn (ع) de « أَعُوذُ » sort du milieu de la gorge, l\'une des lettres les plus mal prononcées par les non-arabophones.', fix:'Correction : resserrez le milieu de la gorge, pas le haut.' },
+    { type:'warning', icon:'🟡', rule:'Madd naturel — أَعُوذُ', desc:'Le waw de « أَعُوذُ » est un madd naturel de 2 temps. Il précède un ذ, pas une hamza : il ne faut donc pas l\'allonger davantage.', fix:'Correction : tenez le « ou » sur 2 temps réguliers, pas plus.' },
+    { type:'tip', icon:'🟢', rule:'Ikhfa — النُّون', desc:'Le noun de « مِن شَرِّ » demande l\'ikhfa, un son nasal caché (ni idgham complet, ni izhar complet).', fix:'Astuce : gardez le passage nasal ouvert en approchant le shin.' },
   ],
   'An-Nas': [
-    { type:'error',   icon:'🔴', rule:'Makharij — النَّاس', desc:'Le noun (ن) de « النَّاس » porte une chadda : il est doublé et nasalisé. Beaucoup de récitants oublient le doublement.', fix:'Correction : tenez la position du noun avec une vibration nasale pendant 2 temps complets.' },
-    { type:'warning', icon:'🟡', rule:'Ghunna — مِن شَرِّ', desc:'Le mim de « مَلِكِ النَّاسِ » devant un lam demande de la clarté (izhar chafawi), sans fusion ici.', fix:'Correction : fermez bien les lèvres sur le mim, puis séparez nettement avant le lam.' },
-    { type:'tip',     icon:'🟢', rule:'Lettres lourdes', desc:'« النَّاسِ » : le lam de « ال » devant le noun est un lam léger (tarqiq), gardez la voyelle légère et vers l\'avant.', fix:'Astuce : ne relevez pas l\'arrière de la langue pour ce lam.' },
+    { type:'error', icon:'🔴', rule:'Ghunna — النَّاس', desc:'Le noun (ن) de « النَّاس » porte une chadda : il est doublé et nasalisé. Beaucoup de récitants oublient le doublement.', fix:'Correction : tenez la position du noun avec une vibration nasale pendant 2 temps complets.' },
+    { type:'warning', icon:'🟡', rule:'Lettre solaire — النَّاس', desc:'Le lam de « النَّاسِ » ne se prononce pas : il se fond dans le noun, une lettre solaire. L\'erreur courante est de dire « al-nās ».', fix:'Correction : passez directement de l\'alif à un noun doublé : « an-nās ».' },
+    { type:'tip', icon:'🟢', rule:'Ra emphatique — بِرَبِّ', desc:'Le ra de « بِرَبِّ » porte une fatha : il est donc emphatique (tafkhim), même si le ba qui le précède porte une kasra.', fix:'Astuce : relevez légèrement l\'arrière de la langue sur le ra.' },
   ],
   'Al-Kawthar': [
-    { type:'error',   icon:'🔴', rule:'Qalqala — الْقَاف', desc:'Le qaf (ق) de « الْكَوْثَرَ » suivi d\'un soukoun demande un fort écho de qalqala depuis le fond de la gorge.', fix:'Correction : sentez un léger « pop » ou relâchement après l\'arrêt du qaf.' },
-    { type:'warning', icon:'🟡', rule:'Madd — الْكَوْثَرَ', desc:'Le waw de « الْكَوْثَرَ » est un madd naturel (2 temps), souvent écourté à 1 temps.', fix:'Correction : donnez au waw exactement 2 temps réguliers avant de passer au tha.' },
-    { type:'tip',     icon:'🟢', rule:'Insistance de la chadda', desc:'Le ra (ر) de « وَانْحَرْ » à l\'arrêt n\'a pas de qalqala : le ra n\'est pas une lettre de qalqala. Terminez proprement.', fix:'Astuce : arrêtez simplement le ra, sans rebond ni écho.' },
+    { type:'error', icon:'🔴', rule:'Ghunna — إِنَّا', desc:'Le noun de « إِنَّا » porte une chadda : il lui faut une ghunna complète de 2 temps. L\'erreur courante est de passer trop vite.', fix:'Correction : tenez la résonance nasale du noun pendant 2 temps réguliers.' },
+    { type:'warning', icon:'🟡', rule:'Lin — الْكَوْثَرَ', desc:'Le waw de « الْكَوْثَرَ » porte un soukoun après une fatha. C\'est une lettre douce (lin), pas un madd : ne l\'allongez pas.', fix:'Correction : dites « kaw » brièvement et en douceur, puis passez au tha.' },
+    { type:'tip', icon:'🟢', rule:'S\'arrêter sur le ra', desc:'Le ra (ر) de « وَانْحَرْ » à l\'arrêt n\'a pas de qalqala : le ra n\'est pas une lettre de qalqala. Terminez proprement.', fix:'Astuce : arrêtez simplement le ra, sans rebond ni écho.' },
   ],
   'Al-Asr': [
-    { type:'error',   icon:'🔴', rule:'Makharij — الْعَصْر', desc:'Le \'ayn (ع) de « الْعَصْرِ » demande une constriction au milieu de la gorge, une lettre propre à l\'arabe sans équivalent en français.', fix:'Correction : partez du bas de la gorge et resserrez doucement à mi-hauteur.' },
-    { type:'warning', icon:'🟡', rule:'Qalqala — الصَّاد en soukoun', desc:'Le sad (ص) en soukoun dans « الْعَصْرِ » : certains savants le considèrent comme une qalqala faible. Donnez-lui un léger relâchement.', fix:'Correction : un rebond subtil, plus léger que pour le qaf ou le ba.' },
-    { type:'tip',     icon:'🟢', rule:'Nasalisation du tanwin', desc:'Le tanwin final de « خُسْرٍ » : si vous vous arrêtez ici, laissez la nasale s\'éteindre naturellement, ne la coupez pas.', fix:'Astuce : laissez le noun du tanwin résonner brièvement à l\'arrêt.' },
+    { type:'error', icon:'🔴', rule:'Makharij — الْعَصْر', desc:'Le \'ayn (ع) de « الْعَصْرِ » demande une constriction au milieu de la gorge, une lettre propre à l\'arabe sans équivalent en français.', fix:'Correction : partez du bas de la gorge et resserrez doucement à mi-hauteur.' },
+    { type:'warning', icon:'🟡', rule:'Sifat — الصَّاد', desc:'Le sad (ص) de « الْعَصْرِ » est emphatique et sifflant (safir). L\'erreur courante est de dire un sin (س) léger à la place.', fix:'Correction : gardez le sad plein et emphatique, sans le laisser devenir un sin.' },
+    { type:'tip', icon:'🟢', rule:'S\'arrêter sur un tanwin — خُسْرٍ', desc:'Quand vous vous arrêtez sur « خُسْرٍ », le tanwin tombe et le ra prend un soukoun : « khusr ».', fix:'Astuce : n\'ajoutez pas de son noun quand vous vous arrêtez ici.' },
   ],
 };
 
@@ -693,11 +693,10 @@ function showResults() {
   const errorCount = mistakes.filter(m => m.type === 'error').length;
   const warnCount  = mistakes.filter(m => m.type === 'warning').length;
 
-  // Score
-  const score = Math.max(40, 100 - (errorCount * 18) - (warnCount * 8));
+  // Label (example feedback, not a score)
   const badge = document.getElementById('score-badge');
-  badge.textContent = `Score : ${score} %`;
-  badge.className = 'score-badge ' + (score < 60 ? 'low' : score < 80 ? 'mid' : 'high');
+  badge.textContent = 'Exemple de retour';
+  badge.className = 'score-badge mid';
 
   // Render mistakes
   const list = document.getElementById('mistakes-list');
