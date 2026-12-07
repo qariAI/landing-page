@@ -457,7 +457,7 @@ footer a:hover { text-decoration: underline; }
   <div id="results">
     <div class="results-header">
       <div class="results-title">Tecvid raporunuz</div>
-      <div class="score-badge low" id="score-badge">Puan: %58</div>
+      <div class="score-badge mid" id="score-badge">Örnek geri bildirim</div>
     </div>
 
     <div class="mistakes-list" id="mistakes-list"></div>
@@ -495,7 +495,7 @@ footer a:hover { text-decoration: underline; }
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item"><div class="proof-num">14</div><div class="proof-label">Kontrol edilen tecvid kuralı</div></div>
+  <div class="proof-item"><div class="proof-num">30 sn</div><div class="proof-label">Hatalarınızı bulmak için</div></div>
   <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Mevcut sure</div></div>
   <div class="proof-item"><div class="proof-num">Ücretsiz</div><div class="proof-label">Her zaman</div></div>
 </div>
@@ -638,35 +638,35 @@ function toggleRecord() {
 // ── Analysis ──
 const MISTAKE_POOLS = {
   'Al-Fatiha': [
-    { type:'error',   icon:'🔴', rule:'Mahreç — ح ve ه', desc:'"الرَّحْمَٰنِ" kelimesindeki ح boğazın ortasından çıkar. Onu yumuşak bir ه ile değiştirmek gereken sürtünmeyi kaybettirir.', fix:'Düzeltme: Havayı hafif bir daralmayla boğazın ortasından itin.' },
-    { type:'warning', icon:'🟡', rule:'Medd-i Tabii (doğal med)', desc:'"الرَّحِيمِ" kelimesindeki elif tam 2 elif miktarı uzatma ister. Sık yapılan hata onu 1 elife kısaltmaktır.', fix:'Düzeltme: Harekeyi düzenli 2 vuruş boyunca tutun.' },
-    { type:'warning', icon:'🟡', rule:'Gunne — النُّونُ', desc:'"مَلِكِ" kelimesinde harekeli harften önceki nun, çoğu zaman düşürülen hafif bir genizden ses taşır.', fix:'Düzeltme: Harekeye geçmeden önce kısa bir genizden ses bırakın.' },
-    { type:'tip',     icon:'🟢', rule:'Vakıf yeri', desc:'"الْعَالَمِينَ" üzerinde durmak tam bir vakıftır; nefesinizi tamamen verin ve kelimenin ortasında nefes almayın.', fix:'İpucu: Okumadan önce nefes alacağınız yerleri işaretleyin.' },
+    { type:'error', icon:'🔴', rule:'Mahreç — ح ve ه', desc:'"الرَّحْمَٰنِ" kelimesindeki ح boğazın ortasından çıkar. Onu yumuşak bir ه ile değiştirmek gereken sürtünmeyi kaybettirir.', fix:'Düzeltme: Havayı hafif bir daralmayla boğazın ortasından itin.' },
+    { type:'warning', icon:'🟡', rule:'Tabii med — الرَّحْمَٰنِ', desc:'"الرَّحْمَٰنِ" kelimesinde mimden sonraki elif tam 2 elif miktarı tabii meddir. Sık yapılan hata onu 1 elife kısaltmaktır.', fix:'Düzeltme: Harekeyi düzenli 2 vuruş boyunca tutun.' },
+    { type:'warning', icon:'🟡', rule:'İzhar — أَنْعَمْتَ', desc:'"أَنْعَمْتَ" kelimesindeki sakin nun bir boğaz harfi olan ع harfinden önce gelir; bu yüzden gunnesiz ve açıkça okunur (izhar-ı halki). Sık yapılan hata onu genizden okumak ya da gizlemektir.', fix:'Düzeltme: Nunu tam okuyun, sonra doğrudan ayn harfine geçin.' },
+    { type:'tip', icon:'🟢', rule:'Vakıf yeri', desc:'"الْعَالَمِينَ" bir ayetin sonudur, durmak için uygun bir yerdir. Nefesinizi orada alın, asla kelimenin ortasında değil.', fix:'İpucu: Okumadan önce nefes alacağınız yerleri işaretleyin.' },
   ],
   'Al-Ikhlas': [
-    { type:'error',   icon:'🔴', rule:'Kalkale — الدَّال', desc:'"أَحَدٌ" sonundaki dal (د), hem kalkale harfi hem sakin olduğu için güçlü bir kalkale yankısı taşır.', fix:'Düzeltme: Harfin "sekmesine" izin verin; duruştan sonra kısa bir bırakış.' },
-    { type:'warning', icon:'🟡', rule:'İdgam — tenvin', desc:'"أَحَدٌ" üzerindeki tenvin, "اللَّه" öncesinde tam kaynaştırma (gunneli idgam) ister; 2 vuruşluk genizden kaynaştırma.', fix:'Düzeltme: Nunu 2 vuruşluk genizden sesle lama katın.' },
-    { type:'tip',     icon:'🟢', rule:'Sıfatlar — الصَّمَد', desc:'"الصَّمَدُ" kelimesinde kalın (isti\'la) bir harf olan sad (ص) vardır; harekeler dolgun ve kalın okunmalıdır.', fix:'İpucu: Sad için dilin arkasını hafifçe kaldırın.' },
+    { type:'error', icon:'🔴', rule:'Kalkale — الدَّال', desc:'"أَحَدٌ" üzerinde durduğunuzda dal (د) sakin olur. Kalkale harfi olduğu için net bir yankı ister.', fix:'Düzeltme: Harfin "sekmesine" izin verin; duruştan sonra kısa bir bırakış.' },
+    { type:'warning', icon:'🟡', rule:'Vasıl hemzesinden önce tenvin', desc:'"أَحَدٌ" kelimesini "اللَّهُ الصَّمَدُ" ile birleştirirseniz tenvin bir vasıl hemzesiyle karşılaşır; nun kısa bir esre alır: "ehadünillâh".', fix:'Düzeltme: Ya أَحَدْ üzerinde durun ya da nuna kısa bir esre vererek birleştirin.' },
+    { type:'tip', icon:'🟢', rule:'Sıfatlar — الصَّمَد', desc:'"الصَّمَدُ" kelimesinde kalın (isti\'la) bir harf olan sad (ص) vardır; harekeler dolgun ve kalın okunmalıdır.', fix:'İpucu: Sad için dilin arkasını hafifçe kaldırın.' },
   ],
   'Al-Falaq': [
-    { type:'error',   icon:'🔴', rule:'Mahreç — الْعَيْن', desc:'"أَعُوذُ" kelimesindeki ayn (ع) boğazın ortasından çıkar; Arap olmayanların en çok yanlış okuduğu harflerden biridir.', fix:'Düzeltme: Boğazı üst kısımdan değil, ortasından daraltın.' },
-    { type:'warning', icon:'🟡', rule:'Med — vacip', desc:'"أَعُوذُ" kelimesinde hemzeden önceki vav meddi 4–5 elif uzatma ister (medd-i muttasıl).', fix:'Düzeltme: Hemzeden önce "u" sesini tam 4 vuruş uzatın.' },
-    { type:'tip',     icon:'🟢', rule:'İhfa — النُّون', desc:'"مِن شَرِّ" ifadesindeki nun ihfa ister; gizli bir genizden ses (ne tam idgam ne tam izhar).', fix:'İpucu: Şın harfine yaklaşırken genizden geçişi açık tutun.' },
+    { type:'error', icon:'🔴', rule:'Mahreç — الْعَيْن', desc:'"أَعُوذُ" kelimesindeki ayn (ع) boğazın ortasından çıkar; Arap olmayanların en çok yanlış okuduğu harflerden biridir.', fix:'Düzeltme: Boğazı üst kısımdan değil, ortasından daraltın.' },
+    { type:'warning', icon:'🟡', rule:'Tabii med — أَعُوذُ', desc:'"أَعُوذُ" kelimesindeki vav 2 elif miktarı tabii meddir. Hemzeden değil ذ harfinden önce geldiği için daha fazla uzatılmaz.', fix:'Düzeltme: "u" sesini düzenli 2 vuruş tutun, daha fazla değil.' },
+    { type:'tip', icon:'🟢', rule:'İhfa — النُّون', desc:'"مِن شَرِّ" ifadesindeki nun ihfa ister; gizli bir genizden ses (ne tam idgam ne tam izhar).', fix:'İpucu: Şın harfine yaklaşırken genizden geçişi açık tutun.' },
   ],
   'An-Nas': [
-    { type:'error',   icon:'🔴', rule:'Mahreç — النَّاس', desc:'"النَّاس" kelimesindeki nun (ن) şeddelidir; çift ve genizden okunur. Pek çok okuyucu şeddeyi düşürür.', fix:'Düzeltme: Nun konumunu genizden titreşimle tam 2 vuruş tutun.' },
-    { type:'warning', icon:'🟡', rule:'Gunne — مِن شَرِّ', desc:'"مَلِكِ النَّاسِ" ifadesinde lamla karşılaşan mim açıklık ister (izhar-ı şefevi); burada kaynaştırma yoktur.', fix:'Düzeltme: Mimde dudakları tam kapatın, sonra lamdan önce açıkça ayırın.' },
-    { type:'tip',     icon:'🟢', rule:'Kalın harfler', desc:'"النَّاسِ" — nundan önceki "ال" lamı ince bir lamdır (terkik); harekeyi ince ve önde tutun.', fix:'İpucu: Bu lam için dilin arkasını kaldırmayın.' },
+    { type:'error', icon:'🔴', rule:'Gunne — النَّاس', desc:'"النَّاس" kelimesindeki nun (ن) şeddelidir; çift ve genizden okunur. Pek çok okuyucu şeddeyi düşürür.', fix:'Düzeltme: Nun konumunu genizden titreşimle tam 2 vuruş tutun.' },
+    { type:'warning', icon:'🟡', rule:'Şemsî harf — النَّاس', desc:'"النَّاسِ" kelimesindeki lam okunmaz; şemsî bir harf olan nuna katılır. Sık yapılan hata onu "el-nâs" diye okumaktır.', fix:'Düzeltme: Eliften doğrudan şeddeli nuna geçin: "en-nâs".' },
+    { type:'tip', icon:'🟢', rule:'Kalın ra — بِرَبِّ', desc:'"بِرَبِّ" kelimesindeki ra üstünlüdür; bu yüzden önündeki be esreli olsa da kalın okunur (tefhim).', fix:'İpucu: Ra harfinde dilin arkasını hafifçe kaldırın.' },
   ],
   'Al-Kawthar': [
-    { type:'error',   icon:'🔴', rule:'Kalkale — الْقَاف', desc:'"الْكَوْثَرَ" kelimesinde sakin olan kaf (ق), boğazın gerisinden güçlü bir kalkale yankısı ister.', fix:'Düzeltme: Kaf durduktan sonra hafif bir "patlama" ya da bırakış hissedin.' },
-    { type:'warning', icon:'🟡', rule:'Med — الْكَوْثَرَ', desc:'"الْكَوْثَرَ" kelimesindeki vav doğal bir meddir (2 elif); çoğu zaman 1 elife aceleyle kısaltılır.', fix:'Düzeltme: Se harfine geçmeden önce vava tam 2 düzenli vuruş verin.' },
-    { type:'tip',     icon:'🟢', rule:'Şedde vurgusu', desc:'Vakıfta "وَانْحَرْ" kelimesindeki ra (ر) kalkale taşımaz; ra kalkale harfi değildir. Temiz bitirin.', fix:'İpucu: Ra\'yı sekme ya da yankı olmadan durdurun.' },
+    { type:'error', icon:'🔴', rule:'Gunne — إِنَّا', desc:'"إِنَّا" kelimesindeki nun şeddelidir; tam 2 vuruşluk gunne ister. Sık yapılan hata üzerinden hızla geçmektir.', fix:'Düzeltme: Nundaki genizden sesi düzenli 2 vuruş tutun.' },
+    { type:'warning', icon:'🟡', rule:'Lîn — الْكَوْثَرَ', desc:'"الْكَوْثَرَ" kelimesindeki vav üstünden sonra sakindir. Bu bir med değil, lîn harfidir; uzatmayın.', fix:'Düzeltme: "kev" hecesini kısa ve yumuşak okuyun, sonra se harfine geçin.' },
+    { type:'tip', icon:'🟢', rule:'Ra üzerinde durmak', desc:'Vakıfta "وَانْحَرْ" kelimesindeki ra (ر) kalkale taşımaz; ra kalkale harfi değildir. Temiz bitirin.', fix:'İpucu: Ra\'yı sekme ya da yankı olmadan durdurun.' },
   ],
   'Al-Asr': [
-    { type:'error',   icon:'🔴', rule:'Mahreç — الْعَصْر', desc:'"الْعَصْرِ" kelimesindeki ayn (ع) boğazın ortasında daralma ister; Türkçede karşılığı olmayan, Arapçaya özgü bir harftir.', fix:'Düzeltme: Boğazın alt kısmından başlayın, ortada yavaşça daraltın.' },
-    { type:'warning', icon:'🟡', rule:'Kalkale — sakin الصَّاد', desc:'"الْعَصْرِ" kelimesinde sakin sad (ص): bazı alimler bunu zayıf bir kalkale sayar. Hafif bir bırakış verin.', fix:'Düzeltme: Kaf ya da be harfinden daha hafif, ince bir sekme.' },
-    { type:'tip',     icon:'🟢', rule:'Tenvinde genizden ses', desc:'Sondaki "خُسْرٍ" tenvini: burada duruyorsanız genizden sesin doğal biçimde sönmesine izin verin, kesmeyin.', fix:'İpucu: Dururken tenvinin nununu kısa bir süre genizden titretin.' },
+    { type:'error', icon:'🔴', rule:'Mahreç — الْعَصْر', desc:'"الْعَصْرِ" kelimesindeki ayn (ع) boğazın ortasında daralma ister; Türkçede karşılığı olmayan, Arapçaya özgü bir harftir.', fix:'Düzeltme: Boğazın alt kısmından başlayın, ortada yavaşça daraltın.' },
+    { type:'warning', icon:'🟡', rule:'Sıfatlar — الصَّاد', desc:'"الْعَصْرِ" kelimesindeki sad (ص) kalındır ve ıslıklı bir sese (safîr) sahiptir. Sık yapılan hata onun yerine ince bir sin (س) okumaktır.', fix:'Düzeltme: Sadı dolgun ve kalın tutun, sine dönüşmesine izin vermeyin.' },
+    { type:'tip', icon:'🟢', rule:'Tenvinde vakıf — خُسْرٍ', desc:'"خُسْرٍ" üzerinde durduğunuzda tenvin düşer ve ra sakin olur: "husr".', fix:'İpucu: Burada dururken nun sesi eklemeyin.' },
   ],
 };
 
@@ -693,11 +693,10 @@ function showResults() {
   const errorCount = mistakes.filter(m => m.type === 'error').length;
   const warnCount  = mistakes.filter(m => m.type === 'warning').length;
 
-  // Score
-  const score = Math.max(40, 100 - (errorCount * 18) - (warnCount * 8));
+  // Label (example feedback, not a score)
   const badge = document.getElementById('score-badge');
-  badge.textContent = `Puan: %${score}`;
-  badge.className = 'score-badge ' + (score < 60 ? 'low' : score < 80 ? 'mid' : 'high');
+  badge.textContent = 'Örnek geri bildirim';
+  badge.className = 'score-badge mid';
 
   // Render mistakes
   const list = document.getElementById('mistakes-list');

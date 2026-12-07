@@ -457,7 +457,7 @@ footer a:hover { text-decoration: underline; }
   <div id="results">
     <div class="results-header">
       <div class="results-title">Laporan tajwid anda</div>
-      <div class="score-badge low" id="score-badge">Skor: 58%</div>
+      <div class="score-badge mid" id="score-badge">Contoh maklum balas</div>
     </div>
 
     <div class="mistakes-list" id="mistakes-list"></div>
@@ -495,7 +495,7 @@ footer a:hover { text-decoration: underline; }
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item"><div class="proof-num">14</div><div class="proof-label">Hukum tajwid disemak</div></div>
+  <div class="proof-item"><div class="proof-num">30 saat</div><div class="proof-label">Untuk mencari kesilapan</div></div>
   <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Surah tersedia</div></div>
   <div class="proof-item"><div class="proof-num">Percuma</div><div class="proof-label">Selama-lamanya</div></div>
 </div>
@@ -638,35 +638,35 @@ function toggleRecord() {
 // ── Analysis ──
 const MISTAKE_POOLS = {
   'Al-Fatiha': [
-    { type:'error',   icon:'🔴', rule:'Makhraj — ح atau ه', desc:'Huruf ح dalam "الرَّحْمَٰنِ" keluar dari tengah kerongkong. Menggantikannya dengan ه yang lembut menghilangkan geseran yang diperlukan.', fix:'Pembetulan: Hembus udara dari tengah kerongkong dengan sempitan yang lembut.' },
-    { type:'warning', icon:'🟡', rule:'Mad Asli (Mad Tabi\'i)', desc:'Alif dalam "الرَّحِيمِ" memerlukan tepat 2 harakat panjang. Kesilapan biasa ialah memendekkannya kepada 1 harakat.', fix:'Pembetulan: Tahan baris itu selama 2 harakat yang sekata.' },
-    { type:'warning', icon:'🟡', rule:'Dengung — النُّونُ', desc:'Nun dalam "مَلِكِ" yang diikuti baris masih membawa resonans sengau ringan yang sering hilang.', fix:'Pembetulan: Biarkan dengung sengau sekejap sebelum beralih ke baris.' },
-    { type:'tip',     icon:'🟢', rule:'Kedudukan waqaf', desc:'Berhenti pada "الْعَالَمِينَ" ialah waqaf sempurna — hembus nafas sepenuhnya dan jangan bernafas di tengah kalimah.', fix:'Tip: Tandakan tempat ambil nafas sebelum membaca.' },
+    { type:'error', icon:'🔴', rule:'Makhraj — ح atau ه', desc:'Huruf ح dalam "الرَّحْمَٰنِ" keluar dari tengah kerongkong. Menggantikannya dengan ه yang lembut menghilangkan geseran yang diperlukan.', fix:'Pembetulan: Hembus udara dari tengah kerongkong dengan sempitan yang lembut.' },
+    { type:'warning', icon:'🟡', rule:'Mad asli — الرَّحْمَٰنِ', desc:'Alif selepas mim dalam "الرَّحْمَٰنِ" ialah mad asli tepat 2 harakat. Kesilapan biasa ialah memendekkannya kepada 1 harakat.', fix:'Pembetulan: Tahan baris itu selama 2 harakat yang sekata.' },
+    { type:'warning', icon:'🟡', rule:'Izhar — أَنْعَمْتَ', desc:'Nun sakinah dalam "أَنْعَمْتَ" datang sebelum ع, huruf kerongkong, jadi ia dibaca dengan jelas (izhar halqi) tanpa dengung. Kesilapan biasa ialah mendengungkan atau menyembunyikannya.', fix:'Pembetulan: Sebut nun dengan penuh, kemudian terus ke huruf ain.' },
+    { type:'tip', icon:'🟢', rule:'Kedudukan waqaf', desc:'"الْعَالَمِينَ" ialah hujung ayat, jadi ia tempat yang baik untuk berhenti. Ambil nafas di situ, jangan di tengah kalimah.', fix:'Tip: Tandakan tempat ambil nafas sebelum membaca.' },
   ],
   'Al-Ikhlas': [
-    { type:'error',   icon:'🔴', rule:'Qalqalah — الدَّال', desc:'Huruf dal (د) di hujung "أَحَدٌ" membawa pantulan qalqalah yang kuat kerana ia huruf qalqalah dan bersukun.', fix:'Pembetulan: Biarkan huruf itu "melantun" — lepaskan sekejap selepas berhenti.' },
-    { type:'warning', icon:'🟡', rule:'Idgham — tanwin', desc:'Tanwin pada "أَحَدٌ" sebelum "اللَّه" memerlukan peleburan penuh (idgham ma\'al ghunnah) — dengung 2 harakat.', fix:'Pembetulan: Leburkan nun ke dalam lam dengan dengung 2 harakat.' },
-    { type:'tip',     icon:'🟢', rule:'Sifat huruf — الصَّمَد', desc:'"الصَّمَدُ" mengandungi sad (ص), huruf tebal (isti\'la\') — barisnya mesti tebal dan penuh.', fix:'Tip: Angkat pangkal lidah sedikit untuk huruf sad.' },
+    { type:'error', icon:'🔴', rule:'Qalqalah — الدَّال', desc:'Apabila berhenti pada "أَحَدٌ", huruf dal (د) menjadi sukun. Ia huruf qalqalah, jadi perlu pantulan yang jelas.', fix:'Pembetulan: Biarkan huruf itu "melantun" — lepaskan sekejap selepas berhenti.' },
+    { type:'warning', icon:'🟡', rule:'Tanwin sebelum hamzah wasal', desc:'Jika "أَحَدٌ" disambung dengan "اللَّهُ الصَّمَدُ", tanwin bertemu hamzah wasal, jadi nun diberi baris bawah yang pendek: "aḥadunil-lāh".', fix:'Pembetulan: Sama ada berhenti pada أَحَدْ, atau sambung dengan baris bawah pendek pada nun.' },
+    { type:'tip', icon:'🟢', rule:'Sifat huruf — الصَّمَد', desc:'"الصَّمَدُ" mengandungi sad (ص), huruf tebal (isti\'la\') — barisnya mesti tebal dan penuh.', fix:'Tip: Angkat pangkal lidah sedikit untuk huruf sad.' },
   ],
   'Al-Falaq': [
-    { type:'error',   icon:'🔴', rule:'Makhraj — الْعَيْن', desc:'Huruf ain (ع) dalam "أَعُوذُ" keluar dari tengah kerongkong — antara huruf yang paling kerap tersalah sebut oleh bukan penutur Arab.', fix:'Pembetulan: Sempitkan bahagian tengah kerongkong, bukan bahagian atas.' },
-    { type:'warning', icon:'🟡', rule:'Mad wajib', desc:'Mad wau dalam "أَعُوذُ" sebelum hamzah memerlukan 4–5 harakat (mad wajib).', fix:'Pembetulan: Panjangkan bunyi "u" selama 4 harakat penuh sebelum hamzah.' },
-    { type:'tip',     icon:'🟢', rule:'Ikhfa\' — النُّون', desc:'Nun dalam "مِن شَرِّ" memerlukan ikhfa\' — bunyi sengau tersembunyi (bukan idgham penuh, bukan izhar penuh).', fix:'Tip: Biarkan saluran hidung terbuka ketika menghampiri huruf syin.' },
+    { type:'error', icon:'🔴', rule:'Makhraj — الْعَيْن', desc:'Huruf ain (ع) dalam "أَعُوذُ" keluar dari tengah kerongkong — antara huruf yang paling kerap tersalah sebut oleh bukan penutur Arab.', fix:'Pembetulan: Sempitkan bahagian tengah kerongkong, bukan bahagian atas.' },
+    { type:'warning', icon:'🟡', rule:'Mad asli — أَعُوذُ', desc:'Wau dalam "أَعُوذُ" ialah mad asli 2 harakat. Ia datang sebelum ذ, bukan hamzah, jadi jangan dipanjangkan lagi.', fix:'Pembetulan: Tahan bunyi "u" selama 2 harakat yang sekata, tidak lebih.' },
+    { type:'tip', icon:'🟢', rule:'Ikhfa\' — النُّون', desc:'Nun dalam "مِن شَرِّ" memerlukan ikhfa\' — bunyi sengau tersembunyi (bukan idgham penuh, bukan izhar penuh).', fix:'Tip: Biarkan saluran hidung terbuka ketika menghampiri huruf syin.' },
   ],
   'An-Nas': [
-    { type:'error',   icon:'🔴', rule:'Makhraj — النَّاس', desc:'Nun (ن) dalam "النَّاس" bersabdu — digandakan dan didengungkan. Ramai pembaca menghilangkan gandaannya.', fix:'Pembetulan: Tahan kedudukan nun dengan getaran sengau selama 2 harakat penuh.' },
-    { type:'warning', icon:'🟡', rule:'Dengung — مِن شَرِّ', desc:'Mim dalam "مَلِكِ النَّاسِ" apabila bertemu lam memerlukan kejelasan (izhar syafawi) — tiada peleburan di sini.', fix:'Pembetulan: Rapatkan bibir sepenuhnya pada mim, kemudian pisahkan dengan jelas sebelum lam.' },
-    { type:'tip',     icon:'🟢', rule:'Huruf tebal', desc:'"النَّاسِ" — lam pada "ال" sebelum nun ialah lam nipis (tarqiq); kekalkan baris nipis dan ke hadapan.', fix:'Tip: Jangan angkat pangkal lidah untuk lam ini.' },
+    { type:'error', icon:'🔴', rule:'Dengung — النَّاس', desc:'Nun (ن) dalam "النَّاس" bersabdu — digandakan dan didengungkan. Ramai pembaca menghilangkan gandaannya.', fix:'Pembetulan: Tahan kedudukan nun dengan getaran sengau selama 2 harakat penuh.' },
+    { type:'warning', icon:'🟡', rule:'Huruf syamsiah — النَّاس', desc:'Lam dalam "النَّاسِ" tidak dibaca: ia lebur ke dalam nun, huruf syamsiah. Kesilapan biasa ialah menyebutnya "al-nās".', fix:'Pembetulan: Terus dari alif ke nun bersabdu: "an-nās".' },
+    { type:'tip', icon:'🟢', rule:'Ra tebal — بِرَبِّ', desc:'Ra dalam "بِرَبِّ" berbaris atas, jadi ia dibaca tebal (tafkhim) walaupun ba sebelumnya berbaris bawah.', fix:'Tip: Angkat pangkal lidah sedikit ketika menyebut ra.' },
   ],
   'Al-Kawthar': [
-    { type:'error',   icon:'🔴', rule:'Qalqalah — الْقَاف', desc:'Qaf (ق) dalam "الْكَوْثَرَ" yang bersukun memerlukan pantulan qalqalah yang kuat dari pangkal kerongkong.', fix:'Pembetulan: Rasakan "letupan" atau lepasan kecil selepas qaf berhenti.' },
-    { type:'warning', icon:'🟡', rule:'Mad — الْكَوْثَرَ', desc:'Wau dalam "الْكَوْثَرَ" ialah mad asli (2 harakat) — sering digopohkan menjadi 1 harakat.', fix:'Pembetulan: Beri wau tepat 2 harakat yang sekata sebelum beralih ke tha.' },
-    { type:'tip',     icon:'🟢', rule:'Penekanan sabdu', desc:'Ra (ر) dalam "وَانْحَرْ" ketika waqaf tiada qalqalah — ra bukan huruf qalqalah. Tamatkan dengan bersih.', fix:'Tip: Hentikan ra begitu sahaja tanpa lantunan atau gema.' },
+    { type:'error', icon:'🔴', rule:'Dengung — إِنَّا', desc:'Nun dalam "إِنَّا" bersabdu, jadi ia perlu dengung penuh 2 harakat. Kesilapan biasa ialah membacanya terlalu cepat.', fix:'Pembetulan: Tahan dengung pada nun selama 2 harakat yang sekata.' },
+    { type:'warning', icon:'🟡', rule:'Lin — الْكَوْثَرَ', desc:'Wau dalam "الْكَوْثَرَ" bersukun selepas baris atas. Ia huruf lin, bukan mad, jadi jangan dipanjangkan.', fix:'Pembetulan: Sebut "kaw" pendek dan lancar, kemudian terus ke tha.' },
+    { type:'tip', icon:'🟢', rule:'Berhenti pada ra', desc:'Ra (ر) dalam "وَانْحَرْ" ketika waqaf tiada qalqalah — ra bukan huruf qalqalah. Tamatkan dengan bersih.', fix:'Tip: Hentikan ra begitu sahaja tanpa lantunan atau gema.' },
   ],
   'Al-Asr': [
-    { type:'error',   icon:'🔴', rule:'Makhraj — الْعَصْر', desc:'Ain (ع) dalam "الْعَصْرِ" memerlukan sempitan di tengah kerongkong — huruf khas bahasa Arab yang tiada padanan dalam bahasa Melayu.', fix:'Pembetulan: Mulakan dari bawah kerongkong, sempitkan perlahan di bahagian tengah.' },
-    { type:'warning', icon:'🟡', rule:'Qalqalah — الصَّاد bersukun', desc:'Sad (ص) bersukun dalam "الْعَصْرِ" — sebahagian ulama menganggapnya qalqalah lemah. Berikan lepasan yang sedikit.', fix:'Pembetulan: Lantunan halus, lebih ringan daripada qaf atau ba.' },
-    { type:'tip',     icon:'🟢', rule:'Dengung tanwin', desc:'Tanwin pada "خُسْرٍ" di hujung — jika berhenti di sini, biarkan dengung pudar secara semula jadi, jangan putuskan.', fix:'Tip: Biarkan nun tanwin berdengung sekejap ketika berhenti.' },
+    { type:'error', icon:'🔴', rule:'Makhraj — الْعَصْر', desc:'Ain (ع) dalam "الْعَصْرِ" memerlukan sempitan di tengah kerongkong — huruf khas bahasa Arab yang tiada padanan dalam bahasa Melayu.', fix:'Pembetulan: Mulakan dari bawah kerongkong, sempitkan perlahan di bahagian tengah.' },
+    { type:'warning', icon:'🟡', rule:'Sifat huruf — الصَّاد', desc:'Sad (ص) dalam "الْعَصْرِ" tebal dan berdesir (safir). Kesilapan biasa ialah menyebutnya seperti sin (س) yang nipis.', fix:'Pembetulan: Kekalkan sad tebal dan penuh, jangan biar ia jadi sin.' },
+    { type:'tip', icon:'🟢', rule:'Waqaf pada tanwin — خُسْرٍ', desc:'Apabila berhenti pada "خُسْرٍ", tanwin digugurkan dan ra dimatikan: "khusr".', fix:'Tip: Jangan tambah bunyi nun ketika berhenti di sini.' },
   ],
 };
 
@@ -693,11 +693,10 @@ function showResults() {
   const errorCount = mistakes.filter(m => m.type === 'error').length;
   const warnCount  = mistakes.filter(m => m.type === 'warning').length;
 
-  // Score
-  const score = Math.max(40, 100 - (errorCount * 18) - (warnCount * 8));
+  // Label (example feedback, not a score)
   const badge = document.getElementById('score-badge');
-  badge.textContent = `Skor: ${score}%`;
-  badge.className = 'score-badge ' + (score < 60 ? 'low' : score < 80 ? 'mid' : 'high');
+  badge.textContent = 'Contoh maklum balas';
+  badge.className = 'score-badge mid';
 
   // Render mistakes
   const list = document.getElementById('mistakes-list');
