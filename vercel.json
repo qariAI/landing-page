@@ -921,6 +921,206 @@
       "destination": "/ur/tajweed-checker.html"
     },
     {
+      "source": "/ar/ahkam-an-noon-as-sakinah",
+      "destination": "/ar/ahkam-an-noon-as-sakinah.html"
+    },
+    {
+      "source": "/fr/noun-sakin-et-tanwin",
+      "destination": "/fr/noun-sakin-et-tanwin.html"
+    },
+    {
+      "source": "/ms/hukum-nun-sakinah-dan-tanwin",
+      "destination": "/ms/hukum-nun-sakinah-dan-tanwin.html"
+    },
+    {
+      "source": "/tr/sakin-nun-ve-tenvin",
+      "destination": "/tr/sakin-nun-ve-tenvin.html"
+    },
+    {
+      "source": "/ur/noon-sakin-aur-tanween",
+      "destination": "/ur/noon-sakin-aur-tanween.html"
+    },
+    {
+      "source": "/ar/al-ghunnah",
+      "destination": "/ar/al-ghunnah.html"
+    },
+    {
+      "source": "/fr/ghunna",
+      "destination": "/fr/ghunna.html"
+    },
+    {
+      "source": "/ms/dengung",
+      "destination": "/ms/dengung.html"
+    },
+    {
+      "source": "/tr/gunne",
+      "destination": "/tr/gunne.html"
+    },
+    {
+      "source": "/ur/ghunnah",
+      "destination": "/ur/ghunnah.html"
+    },
+    {
+      "source": "/ar/al-ikhfa",
+      "destination": "/ar/al-ikhfa.html"
+    },
+    {
+      "source": "/fr/ikhfa",
+      "destination": "/fr/ikhfa.html"
+    },
+    {
+      "source": "/ms/ikhfa",
+      "destination": "/ms/ikhfa.html"
+    },
+    {
+      "source": "/tr/ihfa",
+      "destination": "/tr/ihfa.html"
+    },
+    {
+      "source": "/ur/ikhfa",
+      "destination": "/ur/ikhfa.html"
+    },
+    {
+      "source": "/ar/al-idgham",
+      "destination": "/ar/al-idgham.html"
+    },
+    {
+      "source": "/fr/idgham",
+      "destination": "/fr/idgham.html"
+    },
+    {
+      "source": "/ms/idgham",
+      "destination": "/ms/idgham.html"
+    },
+    {
+      "source": "/tr/idgam",
+      "destination": "/tr/idgam.html"
+    },
+    {
+      "source": "/ur/idgham",
+      "destination": "/ur/idgham.html"
+    },
+    {
+      "source": "/ar/al-izhar",
+      "destination": "/ar/al-izhar.html"
+    },
+    {
+      "source": "/fr/izhar",
+      "destination": "/fr/izhar.html"
+    },
+    {
+      "source": "/ms/izhar",
+      "destination": "/ms/izhar.html"
+    },
+    {
+      "source": "/tr/izhar",
+      "destination": "/tr/izhar.html"
+    },
+    {
+      "source": "/ur/izhar",
+      "destination": "/ur/izhar.html"
+    },
+    {
+      "source": "/ar/al-iqlab",
+      "destination": "/ar/al-iqlab.html"
+    },
+    {
+      "source": "/fr/iqlab",
+      "destination": "/fr/iqlab.html"
+    },
+    {
+      "source": "/ms/iqlab",
+      "destination": "/ms/iqlab.html"
+    },
+    {
+      "source": "/tr/iklab",
+      "destination": "/tr/iklab.html"
+    },
+    {
+      "source": "/ur/iqlab",
+      "destination": "/ur/iqlab.html"
+    },
+    {
+      "source": "/ar/al-madd",
+      "destination": "/ar/al-madd.html"
+    },
+    {
+      "source": "/fr/madd",
+      "destination": "/fr/madd.html"
+    },
+    {
+      "source": "/ms/mad",
+      "destination": "/ms/mad.html"
+    },
+    {
+      "source": "/tr/med",
+      "destination": "/tr/med.html"
+    },
+    {
+      "source": "/ur/madd",
+      "destination": "/ur/madd.html"
+    },
+    {
+      "source": "/ar/al-huruf-ash-shamsiyya-wal-qamariyya",
+      "destination": "/ar/al-huruf-ash-shamsiyya-wal-qamariyya.html"
+    },
+    {
+      "source": "/fr/lettres-solaires-et-lunaires",
+      "destination": "/fr/lettres-solaires-et-lunaires.html"
+    },
+    {
+      "source": "/ms/huruf-syamsiah-dan-qamariah",
+      "destination": "/ms/huruf-syamsiah-dan-qamariah.html"
+    },
+    {
+      "source": "/tr/semsi-ve-kameri-harfler",
+      "destination": "/tr/semsi-ve-kameri-harfler.html"
+    },
+    {
+      "source": "/ur/huroof-e-shamsi-o-qamari",
+      "destination": "/ur/huroof-e-shamsi-o-qamari.html"
+    },
+    {
+      "source": "/ar/nutq-harf-al-ayn",
+      "destination": "/ar/nutq-harf-al-ayn.html"
+    },
+    {
+      "source": "/fr/prononcer-le-ayn",
+      "destination": "/fr/prononcer-le-ayn.html"
+    },
+    {
+      "source": "/ms/sebutan-huruf-ain",
+      "destination": "/ms/sebutan-huruf-ain.html"
+    },
+    {
+      "source": "/tr/ayn-harfi-telaffuzu",
+      "destination": "/tr/ayn-harfi-telaffuzu.html"
+    },
+    {
+      "source": "/ur/ain-ka-talaffuz",
+      "destination": "/ur/ain-ka-talaffuz.html"
+    },
+    {
+      "source": "/ar/makharij-al-huruf",
+      "destination": "/ar/makharij-al-huruf.html"
+    },
+    {
+      "source": "/fr/tableau-des-makharij",
+      "destination": "/fr/tableau-des-makharij.html"
+    },
+    {
+      "source": "/ms/carta-makhraj",
+      "destination": "/ms/carta-makhraj.html"
+    },
+    {
+      "source": "/tr/mahrec-tablosu",
+      "destination": "/tr/mahrec-tablosu.html"
+    },
+    {
+      "source": "/ur/makharij-chart",
+      "destination": "/ur/makharij-chart.html"
+    },
+    {
       "source": "/ur/tajweed-ki-ghaltiyan",
       "destination": "/ur/tajweed-ki-ghaltiyan.html"
     },
