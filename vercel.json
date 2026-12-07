@@ -1121,6 +1121,166 @@
       "destination": "/ur/makharij-chart.html"
     },
     {
+      "source": "/ar/al-quran-bil-dhakaa-al-istinai",
+      "destination": "/ar/al-quran-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/tashih-at-tajweed-bil-dhakaa-al-istinai",
+      "destination": "/ar/tashih-at-tajweed-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/al-hifz-bil-dhakaa-al-istinai",
+      "destination": "/ar/al-hifz-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/hifz-al-quran-fil-bayt",
+      "destination": "/ar/hifz-al-quran-fil-bayt.html"
+    },
+    {
+      "source": "/ar/khittat-al-hifz-adh-dhati",
+      "destination": "/ar/khittat-al-hifz-adh-dhati.html"
+    },
+    {
+      "source": "/ar/mukhattit-muraja-at-al-hifz",
+      "destination": "/ar/mukhattit-muraja-at-al-hifz.html"
+    },
+    {
+      "source": "/ar/at-tajweed-lil-atfal",
+      "destination": "/ar/at-tajweed-lil-atfal.html"
+    },
+    {
+      "source": "/ar/manhaj-taallum-al-quran",
+      "destination": "/ar/manhaj-taallum-al-quran.html"
+    },
+    {
+      "source": "/fr/coran-et-ia",
+      "destination": "/fr/coran-et-ia.html"
+    },
+    {
+      "source": "/fr/tajwid-et-ia",
+      "destination": "/fr/tajwid-et-ia.html"
+    },
+    {
+      "source": "/fr/hifz-et-ia",
+      "destination": "/fr/hifz-et-ia.html"
+    },
+    {
+      "source": "/fr/memoriser-le-coran-a-la-maison",
+      "destination": "/fr/memoriser-le-coran-a-la-maison.html"
+    },
+    {
+      "source": "/fr/feuille-de-route-hifz-autonome",
+      "destination": "/fr/feuille-de-route-hifz-autonome.html"
+    },
+    {
+      "source": "/fr/planificateur-de-revision-hifz",
+      "destination": "/fr/planificateur-de-revision-hifz.html"
+    },
+    {
+      "source": "/fr/tajwid-pour-enfants",
+      "destination": "/fr/tajwid-pour-enfants.html"
+    },
+    {
+      "source": "/fr/programme-coran",
+      "destination": "/fr/programme-coran.html"
+    },
+    {
+      "source": "/ms/al-quran-dan-ai",
+      "destination": "/ms/al-quran-dan-ai.html"
+    },
+    {
+      "source": "/ms/tajwid-dan-ai",
+      "destination": "/ms/tajwid-dan-ai.html"
+    },
+    {
+      "source": "/ms/hafazan-dan-ai",
+      "destination": "/ms/hafazan-dan-ai.html"
+    },
+    {
+      "source": "/ms/menghafal-al-quran-di-rumah",
+      "destination": "/ms/menghafal-al-quran-di-rumah.html"
+    },
+    {
+      "source": "/ms/pelan-hafazan-kendiri",
+      "destination": "/ms/pelan-hafazan-kendiri.html"
+    },
+    {
+      "source": "/ms/perancang-ulangkaji-hafazan",
+      "destination": "/ms/perancang-ulangkaji-hafazan.html"
+    },
+    {
+      "source": "/ms/tajwid-untuk-kanak-kanak",
+      "destination": "/ms/tajwid-untuk-kanak-kanak.html"
+    },
+    {
+      "source": "/ms/kurikulum-al-quran",
+      "destination": "/ms/kurikulum-al-quran.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-kuran",
+      "destination": "/tr/yapay-zeka-ile-kuran.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-tecvid",
+      "destination": "/tr/yapay-zeka-ile-tecvid.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-hafizlik",
+      "destination": "/tr/yapay-zeka-ile-hafizlik.html"
+    },
+    {
+      "source": "/tr/evde-kuran-ezberleme",
+      "destination": "/tr/evde-kuran-ezberleme.html"
+    },
+    {
+      "source": "/tr/kendi-kendine-hafizlik-yol-haritasi",
+      "destination": "/tr/kendi-kendine-hafizlik-yol-haritasi.html"
+    },
+    {
+      "source": "/tr/hafizlik-tekrar-planlayici",
+      "destination": "/tr/hafizlik-tekrar-planlayici.html"
+    },
+    {
+      "source": "/tr/cocuklar-icin-tecvid",
+      "destination": "/tr/cocuklar-icin-tecvid.html"
+    },
+    {
+      "source": "/tr/kuran-mufredati",
+      "destination": "/tr/kuran-mufredati.html"
+    },
+    {
+      "source": "/ur/ai-aur-quran",
+      "destination": "/ur/ai-aur-quran.html"
+    },
+    {
+      "source": "/ur/ai-se-tajweed",
+      "destination": "/ur/ai-se-tajweed.html"
+    },
+    {
+      "source": "/ur/ai-se-hifz",
+      "destination": "/ur/ai-se-hifz.html"
+    },
+    {
+      "source": "/ur/ghar-par-quran-hifz",
+      "destination": "/ur/ghar-par-quran-hifz.html"
+    },
+    {
+      "source": "/ur/khud-hifz-ka-roadmap",
+      "destination": "/ur/khud-hifz-ka-roadmap.html"
+    },
+    {
+      "source": "/ur/hifz-dohrai-planner",
+      "destination": "/ur/hifz-dohrai-planner.html"
+    },
+    {
+      "source": "/ur/bachon-ke-liye-tajweed",
+      "destination": "/ur/bachon-ke-liye-tajweed.html"
+    },
+    {
+      "source": "/ur/quran-nisab",
+      "destination": "/ur/quran-nisab.html"
+    },
+    {
       "source": "/ur/tajweed-ki-ghaltiyan",
       "destination": "/ur/tajweed-ki-ghaltiyan.html"
     },
