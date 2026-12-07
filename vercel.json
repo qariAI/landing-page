@@ -1280,6 +1280,16 @@
       "source": "/ur/quran-nisab",
       "destination": "/ur/quran-nisab.html"
     },
+    { "source": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai", "destination": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai.html" },
+    { "source": "/fr/meilleure-appli-coran-ia", "destination": "/fr/meilleure-appli-coran-ia.html" },
+    { "source": "/ms/aplikasi-al-quran-ai-terbaik", "destination": "/ms/aplikasi-al-quran-ai-terbaik.html" },
+    { "source": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi", "destination": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi.html" },
+    { "source": "/ur/behtareen-ai-quran-app", "destination": "/ur/behtareen-ai-quran-app.html" },
+    { "source": "/ar/tatbiqat-mithl-tarteel", "destination": "/ar/tatbiqat-mithl-tarteel.html" },
+    { "source": "/fr/applis-comme-tarteel", "destination": "/fr/applis-comme-tarteel.html" },
+    { "source": "/ms/aplikasi-seperti-tarteel", "destination": "/ms/aplikasi-seperti-tarteel.html" },
+    { "source": "/tr/tarteel-benzeri-uygulamalar", "destination": "/tr/tarteel-benzeri-uygulamalar.html" },
+    { "source": "/ur/tarteel-jaisi-apps", "destination": "/ur/tarteel-jaisi-apps.html" },
     {
       "source": "/ur/tajweed-ki-ghaltiyan",
       "destination": "/ur/tajweed-ki-ghaltiyan.html"
