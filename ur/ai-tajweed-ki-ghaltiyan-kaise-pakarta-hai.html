@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>اے آئی تجوید کی غلطیاں فوراً کیسے پکڑتا ہے | QariAI</title>
+<link rel="alternate" hreflang="en" href="https://qariai.app/academy/how-ai-detects-tajweed-mistakes">
+<link rel="alternate" hreflang="ar" href="https://qariai.app/ar/kashf-akhta-al-tajweed">
+<link rel="alternate" hreflang="fr" href="https://qariai.app/fr/comment-ia-detecte-erreurs-tajwid">
+<link rel="alternate" hreflang="ms" href="https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid">
+<link rel="alternate" hreflang="tr" href="https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">
+<link rel="alternate" hreflang="ur" href="https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">
+<link rel="alternate" hreflang="x-default" href="https://qariai.app/academy/how-ai-detects-tajweed-mistakes">
+<link rel="canonical" href="https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">
+<meta name="description" content="اے آئی سے تجوید کی جانچ کیسے ہوتی ہے، آسان الفاظ میں: آواز کی پروسیسنگ، صوتی اکائیوں (فونیمز) کی شناخت، قواعد سے موازنہ، اور اعتماد کی بنیاد پر نتائج کی چھانٹی۔">
+<meta name="keywords" content="اے آئی تجوید، تجوید کی غلطیوں کی شناخت، فونیم کی شناخت، اے آئی سے تجوید کی اصلاح">
+
+<!-- Open Graph -->
+<meta property="og:title" content="اے آئی تجوید کی غلطیاں فوراً کیسے پکڑتا ہے">
+<meta property="og:description" content="آواز کی لہر سے اصلاح تک: اے آئی آپ کی تجوید کی غلطیاں کیسے پکڑتا ہے، اور اس کی حد کہاں ختم ہوتی ہے۔">
+<meta property="og:url" content="https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
+<meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png">
+<meta property="og:site_name" content="QariAI">
+<meta property="og:locale" content="ur_PK">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اے آئی تجوید کی غلطیاں فوراً کیسے پکڑتا ہے">
+<meta name="twitter:description" content="آواز کی لہر سے اصلاح تک: اے آئی آپ کی تجوید کی غلطیاں کیسے پکڑتا ہے، اور اس کی حد کہاں ختم ہوتی ہے۔">
+
+<!-- Schema.org Article -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "اے آئی تجوید کی غلطیاں فوراً کیسے پکڑتا ہے",
+  "description": "اے آئی سے تجوید کی جانچ کیسے ہوتی ہے، آسان الفاظ میں: آواز کی پروسیسنگ، صوتی اکائیوں (فونیمز) کی شناخت، قواعد سے موازنہ، اور اعتماد کی بنیاد پر نتائج کی چھانٹی۔",
+  "inLanguage": "ur",
+  "author": {
+    "@type": "Organization",
+    "name": "QariAI",
+    "url": "https://qariai.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "QariAI"
+  },
+  "datePublished": "2026-11-11",
+  "dateModified": "2026-11-11",
+  "mainEntityOfPage": "https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai",
+  "image": "https://qariai.app/screenshots/og-image.png"
+}
+</script>
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
+
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', 'Amiri', -apple-system, sans-serif;
+    color: #1c1917;
+    background: #fafaf9;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* Nav */
+  nav {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    background: #ffffff;
+    backdrop-filter: blur(10px);
+    position: sticky; top: 0; z-index: 50;
+  }
+  .nav-inner {
+    max-width: 800px; margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-direction: row-reverse;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none;
+    flex-direction: row-reverse;
+  }
+  .nav-brand img { width: 76px; height: 76px; object-fit: contain; mix-blend-mode: multiply; }
+  .nav-brand .brand-tagline {
+    font-size: 11px; font-weight: 700; color: #78716c;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    max-width: 100px; line-height: 1.4;
+    text-align: right;
+  }
+  .nav-cta {
+    background: #1c1917; color: white;
+    padding: 8px 20px; border-radius: 999px;
+    font-weight: 700; font-size: 14px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    white-space: nowrap;
+  }
+
+  /* Article */
+  .article {
+    max-width: 800px; margin: 0 auto; padding: 48px 24px 80px;
+  }
+
+  .eyebrow {
+    font-size: 12px; font-weight: 800; color: #047857;
+    text-transform: uppercase; letter-spacing: 0.10em;
+    margin-bottom: 16px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1 {
+    font-size: 36px; font-weight: 900;
+    line-height: 1.3;
+    color: #0c0a09;
+    margin-bottom: 16px;
+    font-family: 'Inter', 'Amiri', sans-serif;
+  }
+
+  h1 em {
+    font-style: normal;
+    color: #047857;
+  }
+
+  .subtitle {
+    font-size: 18px; color: #57534e;
+    margin-bottom: 12px;
+    line-height: 1.8;
+  }
+
+  .meta {
+    font-size: 12px; color: #a8a29e;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e7e5e4;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h2 {
+    font-size: 24px; font-weight: 800;
+    color: #0c0a09;
+    margin: 52px 0 16px;
+    padding-top: 16px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #fbbf24;
+    display: inline-block;
+  }
+
+  h3 {
+    font-size: 19px; font-weight: 700;
+    color: #1c1917;
+    margin: 28px 0 10px;
+  }
+
+  p { margin-bottom: 16px; color: #44403c; font-size: 16px; line-height: 1.9; }
+
+  .lead {
+    font-size: 18px; color: #44403c;
+    margin-bottom: 32px;
+    line-height: 2;
+  }
+
+  /* Qur'anic text */
+  .quran {
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    line-height: 2.2;
+    color: #1c1917;
+    direction: rtl;
+  }
+
+  .quran .highlight {
+    color: #047857;
+    font-weight: 700;
+    background: #d1fae5;
+    padding: 0 4px;
+    border-radius: 4px;
+  }
+
+  /* Rule card */
+  .rule-card {
+    background: white;
+    border: 1px solid #e7e5e4;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 20px 0;
+    transition: border-color 0.2s;
+  }
+  .rule-card:hover { border-color: #047857; }
+
+  .rule-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #047857; color: white;
+    border-radius: 999px;
+    font-size: 12px; font-weight: 800;
+    padding: 4px 14px;
+    margin-bottom: 14px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.04em;
+  }
+
+  .rule-card h3 {
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  /* Example box */
+  .example-box {
+    background: #f0fdf4;
+    border-right: 4px solid #047857;
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+
+  .example-label {
+    font-size: 11px; font-weight: 800; color: #047857;
+    text-transform: uppercase; letter-spacing: 0.10em;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Insight box */
+  .insight-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+
+  .insight-box p {
+    margin: 0;
+    color: #78350f;
+    font-size: 15px;
+  }
+
+  .insight-box strong {
+    color: #92400e;
+  }
+
+  /* Transliteration */
+  .translit {
+    font-size: 13px;
+    color: #78716c;
+    font-style: italic;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Definition list */
+  .def-list { list-style: none; margin: 12px 0 16px; }
+  .def-list li {
+    padding: 8px 0 8px 0;
+    border-bottom: 1px solid #f5f5f4;
+    font-size: 15px; color: #44403c;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .def-list li:last-child { border-bottom: none; }
+  .def-dot {
+    display: inline-block;
+    width: 8px; height: 8px;
+    background: #047857;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+
+  /* Summary / CTA box */
+  .summary-box {
+    background: linear-gradient(160deg, #047857, #065f46);
+    color: white;
+    border-radius: 16px;
+    padding: 40px 32px;
+    margin: 56px 0 40px;
+    text-align: center;
+  }
+  .summary-box h2 {
+    color: white;
+    border-bottom: none;
+    display: block;
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 26px;
+  }
+  .summary-box p { color: rgba(255,255,255,0.88); margin-bottom: 24px; font-size: 17px; }
+  .summary-box a {
+    display: inline-block;
+    background: #fbbf24; color: #1c1917;
+    padding: 14px 32px; border-radius: 12px;
+    font-weight: 800; font-size: 16px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Footer */
+  footer {
+    padding: 32px 0;
+    text-align: center;
+    color: #a8a29e;
+    font-size: 13px;
+    border-top: 1px solid #e7e5e4;
+  }
+  footer a { color: #047857; text-decoration: none; font-weight: 600; margin: 0 8px; }
+
+  /* Section divider */
+  .section-intro {
+    background: #f5f5f4;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    color: #57534e;
+  }
+
+  /* Rule count badge in h2 area */
+  .rule-count {
+    display: inline-block;
+    background: #e7e5e4;
+    color: #57534e;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-right: 10px;
+    vertical-align: middle;
+    font-family: 'Inter', sans-serif;
+  }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; }
+    .rule-card { padding: 20px; }
+    .quran { font-size: 19px; }
+    .summary-box { padding: 28px 20px; }
+  }
+</style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>html[lang="ur"] body,html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] h4,html[lang="ur"] p,html[lang="ur"] li,html[lang="ur"] a,html[lang="ur"] span,html[lang="ur"] button,html[lang="ur"] summary,html[lang="ur"] td,html[lang="ur"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ur"] p,html[lang="ur"] li{line-height:2}html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3{line-height:1.5;letter-spacing:0}</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="qa-brand" href="/ur" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">تلاوت شروع کریں</a>
+  </div>
+</nav>
+<article class="article">
+  <div class="eyebrow">اکیڈمی · تکنیکی وضاحت</div>
+  <h1>اے آئی تجوید کی غلطیاں <em>فوراً کیسے پکڑتا ہے</em></h1>
+  <p class="subtitle">جب آپ کسی اے آئی تجوید ایپ میں تلاوت کرتے ہیں تو اصل میں کیا ہوتا ہے؟ یہ آواز کی لہر سے اصلاح تک پورے عمل کی آسان اور دیانت دارانہ وضاحت ہے، ان جگہوں سمیت جہاں ٹیکنالوجی ابھی کمزور ہے۔</p>
+  <div class="meta">11 نومبر 2026 کو شائع ہوا · QariAI ٹیم · پڑھنے کا وقت: 6 منٹ</div>
+  <p class="lead">ہر اے آئی تجوید نظام، چاہے کسی بھی ماڈل پر بنا ہو، چار مراحل سے گزرتا ہے۔ انہیں سمجھنے سے پتا چلتا ہے کہ ایپ کیا اچھا کرتی ہے اور کیا نہیں۔</p>
+  <h2>چار مراحل</h2>
+  <div class="rule-card">
+    <div class="rule-badge">پہلا مرحلہ</div>
+    <h3>آواز ریکارڈ کرنا اور اس کی پروسیسنگ</h3>
+    <p>فون آپ کی آواز کو ڈیجیٹل سگنل کے طور پر ریکارڈ کرتا ہے اور پھر اسے صاف کرتا ہے: شور کم کرنا، سطح برابر کرنا، اور اسے اسپیکٹروگرام میں بدلنا، یعنی وقت کے ساتھ فریکوئنسیوں کا نقشہ۔ اس مرحلے کا شور بعد کی ہر چیز خراب کر دیتا ہے، اسی لیے شور والی جگہوں پر تجوید ٹولز کمزور پڑتے ہیں؛ خرابی ان پٹ میں ہوتی ہے، ماڈل میں نہیں۔</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">دوسرا مرحلہ</div>
+    <h3>صوتی اکائیوں (فونیمز) کی شناخت</h3>
+    <p>فونیم آواز کی سب سے چھوٹی اکائی ہے جو ایک لفظ کو دوسرے سے الگ کرتی ہے۔ نشان زد ریکارڈنگز پر تربیت یافتہ نیورل نیٹ ورک اسپیکٹروگرام کے ہر ٹکڑے کو امکانات میں بدلنا سیکھتا ہے، مثلاً: ”غالباً 80٪ قاف، شاید 15٪ کاف“۔ قرآنی تلاوت پر تربیت یافتہ ماڈلز ضروری ہیں، کیونکہ بول چال کی عربی وہ فرق کھو چکی ہے جو قرآن میں لازم ہیں: تفخیم و ترقیق، مدود کی کیفیت، اور حا، عین اور خا کے مخارج۔</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">تیسرا مرحلہ</div>
+    <h3>قواعد سے موازنہ</h3>
+    <p>یہی مرحلہ ایک حقیقی تجوید نظام کو محض الفاظ پہچاننے والے نظام سے الگ کرتا ہے۔ آیت کی ہر جگہ پر نظام جانتا ہے کہ کون سا فونیم متوقع ہے اور کون سا قاعدہ اسے لازم کرتا ہے۔ اگر سنی گئی آواز مختلف ہو تو فرق کو ایک مخصوص قاعدے سے جوڑ دیا جاتا ہے۔</p>
+    <div class="example-box">
+      <div class="example-label">مثال</div>
+      <p class="quran">مِنْ <span class="highlight">بَ</span>عْدِ</p>
+      <p class="translit">(با سے پہلے نونِ ساکن: اقلاب، نون غنّے کے ساتھ میم میں بدل جاتا ہے)</p>
+    </div><p style="margin-top:12px">مدود میں آواز کی پہچان کے بجائے <strong>وقت</strong> ناپا جاتا ہے: مدِ طبعی کے لیے دو حرکات، متصل کے لیے چار سے پانچ۔ وقت ایک تقریبی ہدف ہے، اس لیے مد کی اصلاحات رہنمائی ہیں، حتمی فیصلہ نہیں۔</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">چوتھا مرحلہ</div>
+    <h3>اعتماد کی بنیاد پر نتائج کی چھانٹی</h3>
+    <p>ہر مرحلے میں کچھ غیر یقینی ہوتی ہے، اور یہ جمع ہوتی جاتی ہے۔ چھانٹی والا نظام ایک کم از کم حد رکھتا ہے: اعتماد اس سے نیچے ہو تو اصلاح نہیں دکھائی جاتی۔ یوں طالب علم غلط اصلاح دیکھنے کے بجائے کچھ نہیں دیکھتا، کیونکہ غلط اصلاح صرف بے فائدہ نہیں بلکہ غلط چیز کی مشق کرواتی ہے۔ اسی لیے QariAI مستقل عددی اسکور کے بجائے معقول حدِ اعتماد سے اوپر واضح حالتیں (درست / دوبارہ دیکھیں) دکھاتا ہے۔</p>
+  </div>
+  <h2>جہاں اے آئی اچھا کام کرتا ہے</h2>
+  <ul style="margin:12px 0 0 0;padding-right:22px"><li style="margin:8px 0">نونِ ساکن کے احکام: اگلا حرف انہیں طے کرتا ہے، اس لیے واضح صوتی ہدف بنتے ہیں</li><li style="margin:8px 0">قلقلہ: اس کا اچھال رکنے والے حروف میں واضح صوتی نشان چھوڑتا ہے</li><li style="margin:8px 0">غنّہ: ناک کی آواز فریکوئنسیوں کی تبدیلی سے ناپی جا سکتی ہے</li><li style="margin:8px 0">شدّہ: حرف کا دوہرا ہونا لہر میں قابلِ شناخت ٹھہراؤ پیدا کرتا ہے</li><li style="margin:8px 0">مد (رہنمائی کے طور پر): وقت ناپا جا سکتا ہے، اگرچہ گنتی بالکل درست نہیں ہوتی</li></ul>
+  <h2>جہاں یہ ابھی کمزور ہے</h2>
+  <ul style="margin:12px 0 0 0;padding-right:22px"><li style="margin:8px 0">مخارج: آواز منہ یا حلق میں درست جگہ سے نکلی یا نہیں، یہ صوتی طور پر اکثر مبہم ہوتا ہے، خاص طور پر حقیقی ماحول کے شور میں</li><li style="margin:8px 0">صفات: تفخیم، ترقیق، صفیر وغیرہ کے لیے باریک تجزیہ چاہیے جو عام ماڈلز ابھی اچھی طرح نہیں کر پاتے</li><li style="margin:8px 0">آیات کے درمیان تعلق: کچھ احکام آیت کی حد سے آگے جاتے ہیں، اور الگ الگ آیت پر تربیت یافتہ ماڈلز انہیں چھوڑ سکتے ہیں</li></ul>
+  <div class="insight-box" style="margin-top:40px;"><p><strong>آپ کے لیے اس کا مطلب</strong>: جن احکام میں اے آئی اچھا ہے (نونِ ساکن، مد، قلقلہ، غنّہ) ان میں اس کی اصلاح کو قابلِ اعتماد اشارہ سمجھیں۔ ہر الگ اصلاح کے بجائے بار بار آنے والے رجحانات دیکھیں۔ مخارج اور صفات کے لیے اسے توجہ کا نقطۂ آغاز بنائیں، پھر اپنے استاد سے تصدیق کریں۔</p></div>
+  <div class="summary-box">
+    <h2>واضح اصلاح کے ساتھ مشق کریں</h2>
+    <p>QariAI بتاتا ہے کہ آپ نے کون سا قاعدہ ادا کیا اور کون سا چھوٹ گیا۔ اینڈرائیڈ پر مفت۔</p>
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai">مفت تلاوت شروع کریں</a>
+  </div>
+  <h2>مفید روابط</h2>
+  <p><a href="/ur" style="color:#047857;font-weight:600;">ہوم</a> · <a href="/ur/tajweed-ki-ghaltiyan" style="color:#047857;font-weight:600;">تجوید کی غلطیاں</a> · <a href="/tajweed-rules" style="color:#047857;font-weight:600;">تجوید کے قواعد</a> · <a href="/academy/how-ai-detects-tajweed-mistakes" style="color:#047857;font-weight:600;">English</a> · <a href="/ar/kashf-akhta-al-tajweed" style="color:#047857;font-weight:600;">العربية</a> · <a href="/fr/comment-ia-detecte-erreurs-tajwid" style="color:#047857;font-weight:600;">Français</a> · <a href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid" style="color:#047857;font-weight:600;">Bahasa Melayu</a> · <a href="/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur" style="color:#047857;font-weight:600;">Türkçe</a> · <a href="/privacy" style="color:#047857;font-weight:600;">رازداری</a></p>
+</article>
+<footer>
+  <p>
+    © 2026 QariAI · <a href="/ur">ہوم</a> · <a href="/privacy">رازداری</a> · <a href="/terms">شرائط</a> · <a href="mailto:salam@qariai.app">رابطہ</a>
+  </p>
+</footer>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

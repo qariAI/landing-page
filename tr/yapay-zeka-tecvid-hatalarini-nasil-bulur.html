@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yapay zekâ tecvid hatalarını anında nasıl tespit eder | QariAI</title>
+<link rel="alternate" hreflang="en" href="https://qariai.app/academy/how-ai-detects-tajweed-mistakes">
+<link rel="alternate" hreflang="ar" href="https://qariai.app/ar/kashf-akhta-al-tajweed">
+<link rel="alternate" hreflang="fr" href="https://qariai.app/fr/comment-ia-detecte-erreurs-tajwid">
+<link rel="alternate" hreflang="ms" href="https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid">
+<link rel="alternate" hreflang="tr" href="https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">
+<link rel="alternate" hreflang="ur" href="https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">
+<link rel="alternate" hreflang="x-default" href="https://qariai.app/academy/how-ai-detects-tajweed-mistakes">
+<link rel="canonical" href="https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">
+<meta name="description" content="Yapay zekâ ile tecvid tespiti nasıl çalışır: ses işleme, ses birimlerinin çıkarılması, kurallarla karşılaştırma ve güven filtresi, sade bir dille.">
+<meta name="keywords" content="yapay zekâ tecvid, tecvid hatası tespiti, ses birimi tanıma, yapay zekâ ile tecvid düzeltme">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Yapay zekâ tecvid hatalarını anında nasıl tespit eder">
+<meta property="og:description" content="Ses sinyalinden düzeltmeye: yapay zekâ tecvid hatalarınızı nasıl bulur ve sınırları nelerdir.">
+<meta property="og:url" content="https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
+<meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png">
+<meta property="og:site_name" content="QariAI">
+<meta property="og:locale" content="tr_TR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yapay zekâ tecvid hatalarını anında nasıl tespit eder">
+<meta name="twitter:description" content="Ses sinyalinden düzeltmeye: yapay zekâ tecvid hatalarınızı nasıl bulur ve sınırları nelerdir.">
+
+<!-- Schema.org Article -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Yapay zekâ tecvid hatalarını anında nasıl tespit eder",
+  "description": "Yapay zekâ ile tecvid tespiti nasıl çalışır: ses işleme, ses birimlerinin çıkarılması, kurallarla karşılaştırma ve güven filtresi, sade bir dille.",
+  "inLanguage": "tr",
+  "author": {
+    "@type": "Organization",
+    "name": "QariAI",
+    "url": "https://qariai.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "QariAI"
+  },
+  "datePublished": "2026-11-11",
+  "dateModified": "2026-11-11",
+  "mainEntityOfPage": "https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur",
+  "image": "https://qariai.app/screenshots/og-image.png"
+}
+</script>
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
+
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', 'Amiri', -apple-system, sans-serif;
+    color: #1c1917;
+    background: #fafaf9;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+    direction: ltr;
+    text-align: left;
+  }
+
+  /* Nav */
+  nav {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    background: #ffffff;
+    backdrop-filter: blur(10px);
+    position: sticky; top: 0; z-index: 50;
+  }
+  .nav-inner {
+    max-width: 800px; margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-direction: row;
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none;
+    flex-direction: row;
+  }
+  .nav-brand img { width: 76px; height: 76px; object-fit: contain; mix-blend-mode: multiply; }
+  .nav-brand .brand-tagline {
+    font-size: 11px; font-weight: 700; color: #78716c;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    max-width: 100px; line-height: 1.4;
+    text-align: left;
+  }
+  .nav-cta {
+    background: #1c1917; color: white;
+    padding: 8px 20px; border-radius: 999px;
+    font-weight: 700; font-size: 14px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    white-space: nowrap;
+  }
+
+  /* Article */
+  .article {
+    max-width: 800px; margin: 0 auto; padding: 48px 24px 80px;
+  }
+
+  .eyebrow {
+    font-size: 12px; font-weight: 800; color: #047857;
+    text-transform: uppercase; letter-spacing: 0.10em;
+    margin-bottom: 16px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1 {
+    font-size: 36px; font-weight: 900;
+    line-height: 1.3;
+    color: #0c0a09;
+    margin-bottom: 16px;
+    font-family: 'Inter', 'Amiri', sans-serif;
+  }
+
+  h1 em {
+    font-style: normal;
+    color: #047857;
+  }
+
+  .subtitle {
+    font-size: 18px; color: #57534e;
+    margin-bottom: 12px;
+    line-height: 1.8;
+  }
+
+  .meta {
+    font-size: 12px; color: #a8a29e;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e7e5e4;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h2 {
+    font-size: 24px; font-weight: 800;
+    color: #0c0a09;
+    margin: 52px 0 16px;
+    padding-top: 16px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #fbbf24;
+    display: inline-block;
+  }
+
+  h3 {
+    font-size: 19px; font-weight: 700;
+    color: #1c1917;
+    margin: 28px 0 10px;
+  }
+
+  p { margin-bottom: 16px; color: #44403c; font-size: 16px; line-height: 1.9; }
+
+  .lead {
+    font-size: 18px; color: #44403c;
+    margin-bottom: 32px;
+    line-height: 2;
+  }
+
+  /* Qur'anic text */
+  .quran {
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    line-height: 2.2;
+    color: #1c1917;
+    direction: rtl;
+    text-align: right;
+  }
+
+  .quran .highlight {
+    color: #047857;
+    font-weight: 700;
+    background: #d1fae5;
+    padding: 0 4px;
+    border-radius: 4px;
+  }
+
+  /* Rule card */
+  .rule-card {
+    background: white;
+    border: 1px solid #e7e5e4;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 20px 0;
+    transition: border-color 0.2s;
+  }
+  .rule-card:hover { border-color: #047857; }
+
+  .rule-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #047857; color: white;
+    border-radius: 999px;
+    font-size: 12px; font-weight: 800;
+    padding: 4px 14px;
+    margin-bottom: 14px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.04em;
+  }
+
+  .rule-card h3 {
+    margin-top: 8px;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  /* Example box */
+  .example-box {
+    background: #f0fdf4;
+    border-left: 4px solid #047857;
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+
+  .example-label {
+    font-size: 11px; font-weight: 800; color: #047857;
+    text-transform: uppercase; letter-spacing: 0.10em;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Insight box */
+  .insight-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+
+  .insight-box p {
+    margin: 0;
+    color: #78350f;
+    font-size: 15px;
+  }
+
+  .insight-box strong {
+    color: #92400e;
+  }
+
+  /* Transliteration */
+  .translit {
+    font-size: 13px;
+    color: #78716c;
+    font-style: italic;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Definition list */
+  .def-list { list-style: none; margin: 12px 0 16px; }
+  .def-list li {
+    padding: 8px 0 8px 0;
+    border-bottom: 1px solid #f5f5f4;
+    font-size: 15px; color: #44403c;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .def-list li:last-child { border-bottom: none; }
+  .def-dot {
+    display: inline-block;
+    width: 8px; height: 8px;
+    background: #047857;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+
+  /* Summary / CTA box */
+  .summary-box {
+    background: linear-gradient(160deg, #047857, #065f46);
+    color: white;
+    border-radius: 16px;
+    padding: 40px 32px;
+    margin: 56px 0 40px;
+    text-align: center;
+  }
+  .summary-box h2 {
+    color: white;
+    border-bottom: none;
+    display: block;
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 26px;
+  }
+  .summary-box p { color: rgba(255,255,255,0.88); margin-bottom: 24px; font-size: 17px; }
+  .summary-box a {
+    display: inline-block;
+    background: #fbbf24; color: #1c1917;
+    padding: 14px 32px; border-radius: 12px;
+    font-weight: 800; font-size: 16px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Footer */
+  footer {
+    padding: 32px 0;
+    text-align: center;
+    color: #a8a29e;
+    font-size: 13px;
+    border-top: 1px solid #e7e5e4;
+  }
+  footer a { color: #047857; text-decoration: none; font-weight: 600; margin: 0 8px; }
+
+  /* Section divider */
+  .section-intro {
+    background: #f5f5f4;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    color: #57534e;
+  }
+
+  /* Rule count badge in h2 area */
+  .rule-count {
+    display: inline-block;
+    background: #e7e5e4;
+    color: #57534e;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-left: 10px;
+    vertical-align: middle;
+    font-family: 'Inter', sans-serif;
+  }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; }
+    .rule-card { padding: 20px; }
+    .quran { font-size: 19px; }
+    .summary-box { padding: 28px 20px; }
+  }
+</style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="qa-brand" href="/tr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">Başla</a>
+  </div>
+</nav>
+<article class="article">
+  <div class="eyebrow">Akademi · Teknik inceleme</div>
+  <h1>Yapay zekâ tecvid hatalarını <em>anında nasıl tespit eder</em></h1>
+  <p class="subtitle">Yapay zekâlı bir tecvid uygulamasında okuduğunuzda gerçekte ne olur? İşte ses dalgasından düzeltmeye kadar süreç; sade ve dürüst bir şekilde, teknolojinin hâlâ sınırlı kaldığı yerler dahil.</p>
+  <div class="meta">11 Kasım 2026’da yayımlandı · QariAI ekibi · Okuma süresi: 6 dakika</div>
+  <p class="lead">Modeli ne olursa olsun, her yapay zekâlı tecvid sistemi dört adımı izler. Bunları anlamak, aracın neyi yapabildiğini ve sınırlarını birlikte kavramanızı sağlar.</p>
+  <h2>Dört adım</h2>
+  <div class="rule-card">
+    <div class="rule-badge">Adım 1</div>
+    <h3>Sesin kaydı ve ön işlenmesi</h3>
+    <p>Telefon sesi dijital bir sinyal olarak kaydeder, sonra ön işler: gürültü süzme, normalleştirme ve spektrograma, yani frekansların zaman içindeki haritasına dönüştürme. Arka plan gürültüsü sonraki her adımı bozar: bu yüzden araçlar gürültülü ortamda daha az güvenilirdir; sorun modelden değil, girdiden kaynaklanır.</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">Adım 2</div>
+    <h3>Ses birimlerinin çıkarılması</h3>
+    <p>Ses birimi (fonem), bir kelimeyi diğerinden ayıran en küçük ses birimidir. Etiketli ses kayıtlarıyla eğitilmiş bir sinir ağı, spektrogramın her dilimini ses birimi olasılıklarıyla eşleştirir; örneğin “%80 ihtimalle kaf (ق), belki %15 kef (ك)”. Kur’an tilaveti üzerinde eğitilmiş modeller gerekir, çünkü günlük Arapça Kur’an’ın gerektirdiği ayrımları kaybetmiştir: kalın ünsüzler, uzun harekelerin niteliği, ha (ح), ayn ve hı (خ) harflerinin mahreçleri.</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">Adım 3</div>
+    <h3>Kurallarla karşılaştırma</h3>
+    <p>Gerçek bir tecvid sistemini basit kelime tanımadan ayıran adım budur. Sistem ayetin her noktasında hangi ses biriminin beklendiğini ve bunu hangi kuralın gerektirdiğini bilir. Duyulan ses farklıysa, fark belirli bir kurala bağlanır.</p>
+    <div class="example-box">
+      <div class="example-label">Örnek</div>
+      <p class="quran">مِنْ <span class="highlight">بَ</span>عْدِ</p>
+      <p class="translit">(be harfinden önce sakin nun: iklâb, nun gunneli bir mime dönüşür)</p>
+    </div><p style="margin-top:12px">Medde ise sesin kimliğinden çok <strong>süresi</strong> ölçülür: med-i tabii için iki elif, muttasıl için dört ila beş. Süre bulanık bir hedeftir; bu yüzden med düzeltmeleri kesin bir hüküm değil, bir işarettir.</p>
+  </div>
+  <div class="rule-card">
+    <div class="rule-badge">Adım 4</div>
+    <h3>Güven filtresi</h3>
+    <p>Her adımda bir belirsizlik vardır ve bunlar birbirine eklenir. Filtreli bir sistem bir eşik belirler: güven çok düşükse düzeltme gösterilmez. Öğrenci yanlış bir düzeltme görmek yerine hiçbir şey görmez. Hatalı bir düzeltme zararsız değildir: yanlış şeyi çalıştırır. Bu yüzden QariAI sürekli bir sayısal puan yerine, yalnızca güven eşiğinin üzerinde net durumlar (doğru / tekrar çalış) gösterir.</p>
+  </div>
+  <h2>Yapay zekânın iyi çalıştığı yerler</h2>
+  <ul style="margin:12px 0 0 0;padding-left:22px"><li style="margin:8px 0">Sakin nun: kural sonraki harfe bağlıdır ve birbirinden ayrı ses hedefleri verir</li><li style="margin:8px 0">Kalkale: sekme, patlamalı ünsüzlerde net bir akustik iz bırakır</li><li style="margin:8px 0">Gunne: genizden gelen ses, frekanslardaki değişimle ölçülür</li><li style="margin:8px 0">Şedde: harfin ikilenmesi ses dalgasında fark edilebilir bir duraklama oluşturur</li><li style="margin:8px 0">Med (yol gösterici olarak): süre ölçülebilir, ama tam elif sayısı yaklaşık kalır</li></ul>
+  <h2>Hâlâ sınırlı olduğu yerler</h2>
+  <ul style="margin:12px 0 0 0;padding-left:22px"><li style="margin:8px 0">Mahreçler: bir sesin ağzın ya da boğazın doğru noktasından çıkıp çıkmadığı akustik olarak çoğu zaman belirsizdir, özellikle gerçek ortam gürültüsünde</li><li style="margin:8px 0">Sıfatlar (sesin nitelikleri): kalınlık, incelik, ıslık sesi… genel modellerin henüz ustalaşmadığı çok ince bir analiz ister</li><li style="margin:8px 0">Ayetler arası etkileşimler: bazı kurallar bir ayetin sınırını aşar; ayet ayet eğitilmiş modeller bunları kaçırabilir</li></ul>
+  <div class="insight-box" style="margin-top:40px;"><p><strong>Bunun sizin için anlamı:</strong> Yapay zekânın geri bildirimini, iyi bildiği kurallarda güvenilir bir işaret olarak görün: sakin nun, med, kalkale, gunne. Tek tek düzeltmelerden çok eğilimlere bakın. Mahreçler ve ses nitelikleri için bunu bir başlangıç noktası olarak kullanın, sonra hocanızla doğrulayın.</p></div>
+  <div class="summary-box">
+    <h2>Net geri bildirimle pratik yapın</h2>
+    <p>QariAI hangi tecvid kuralını uyguladığınızı ya da kaçırdığınızı gösterir. Android’de ücretsiz.</p>
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai">Okumaya başla, ücretsiz</a>
+  </div>
+  <h2>Faydalı bağlantılar</h2>
+  <p><a href="/tr" style="color:#047857;font-weight:600;">Ana sayfa</a> · <a href="/tr/tecvid-hatalari" style="color:#047857;font-weight:600;">Tecvid hataları</a> · <a href="/tajweed-rules" style="color:#047857;font-weight:600;">Tecvid kuralları</a> · <a href="/academy/how-ai-detects-tajweed-mistakes" style="color:#047857;font-weight:600;">English</a> · <a href="/ar/kashf-akhta-al-tajweed" style="color:#047857;font-weight:600;">العربية</a> · <a href="/fr/comment-ia-detecte-erreurs-tajwid" style="color:#047857;font-weight:600;">Français</a> · <a href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid" style="color:#047857;font-weight:600;">Bahasa Melayu</a> · <a href="/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai" style="color:#047857;font-weight:600;">اردو</a> · <a href="/privacy" style="color:#047857;font-weight:600;">Gizlilik</a></p>
+</article>
+<footer>
+  <p>
+    © 2026 QariAI · <a href="/tr">Ana sayfa</a> · <a href="/privacy">Gizlilik</a> · <a href="/terms">Koşullar</a> · <a href="mailto:salam@qariai.app">İletişim</a>
+  </p>
+</footer>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
