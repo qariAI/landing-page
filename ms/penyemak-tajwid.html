@@ -19,10 +19,10 @@
 <link rel="alternate" hreflang="tr" href="https://qariai.app/tr/tecvid-kontrol">
 <link rel="alternate" hreflang="ur" href="https://qariai.app/ur/tajweed-checker">
 <link rel="alternate" hreflang="x-default" href="https://qariai.app/tajweed-mistakes-checker">
-<meta name="description" content="Kenal pasti kesilapan tajwid anda secara percuma. Semak makhraj, dengung, mad dan qalqalah dalam bacaan al-Quran anda. Tanpa pendaftaran.">
+<meta name="description" content="Kesilapan tajwid paling lazim dalam 6 surah pendek, berserta cara membetulkannya. Percuma.">
 <meta name="keywords" content="penyemak tajwid, kesilapan tajwid, semak bacaan al-Quran, makhraj, alat tajwid percuma">
 <meta property="og:title" content="Penyemak Kesilapan Tajwid Percuma | QariAI">
-<meta property="og:description" content="Cari kesilapan tajwid anda dalam 30 saat. Alat interaktif percuma.">
+<meta property="og:description" content="Kesilapan tajwid paling lazim dalam 6 surah pendek, berserta cara membetulkannya. Percuma.">
 <meta property="og:url" content="https://qariai.app/ms/penyemak-tajwid">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
@@ -398,8 +398,8 @@ footer a:hover { text-decoration: underline; }
 <!-- HERO -->
 <div class="hero">
   <div class="hero-tag">🎙️ Alat interaktif percuma</div>
-  <h1>Cari kesilapan tajwid anda<br><em>dalam 30 saat</em></h1>
-  <p class="hero-sub">Pilih surah, baca atau buat simulasi, dan dapatkan maklum balas segera tentang makhraj, dengung, mad dan banyak lagi — percuma sepenuhnya.</p>
+  <h1>Kesilapan tajwid lazim<br><em>surah demi surah</em></h1>
+  <p class="hero-sub">Pilih surah untuk melihat kesilapan tajwid yang paling kerap dibuat oleh pelajar, berserta cara membetulkannya: makhraj, dengung, mad dan banyak lagi. Percuma sepenuhnya. Untuk menyemak bacaan anda sendiri, gunakan aplikasi QariAI.</p>
 </div>
 
 <!-- TOOL -->
@@ -438,13 +438,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> Semak bacaan anda</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="Ketik untuk simulasi bacaan">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>Ketik untuk membaca</strong> — atau klik Analisis di bawah untuk melihat contoh semakan</p>
-    </div>
-    <div class="or-divider">atau</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Analisis bacaan saya →</button>
+    <div class="step-label"><span class="step-num">3</span> Kesilapan lazim dalam surah ini</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">Halaman ini tidak mendengar bacaan anda. Untuk maklum balas tentang suara anda sendiri, gunakan <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">aplikasi QariAI</a>.</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Lihat kesilapan lazim dalam surah ini →</button>
   </div>
 
   <!-- LOADING -->
@@ -456,7 +452,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">Laporan tajwid anda</div>
+      <div class="results-title">Kesilapan lazim dalam surah ini</div>
       <div class="score-badge mid" id="score-badge">Contoh maklum balas</div>
     </div>
 
@@ -495,15 +491,15 @@ footer a:hover { text-decoration: underline; }
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item"><div class="proof-num">30 saat</div><div class="proof-label">Untuk mencari kesilapan</div></div>
+  <div class="proof-item"><div class="proof-num">3–4</div><div class="proof-label">Kesilapan lazim setiap surah</div></div>
   <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Surah tersedia</div></div>
   <div class="proof-item"><div class="proof-num">Percuma</div><div class="proof-label">Selama-lamanya</div></div>
 </div>
 
 <!-- RULES SECTION -->
 <div class="rules-section">
-  <h2 class="section-heading">Apa yang kami semak</h2>
-  <p class="section-sub">Penyemak kami mengenal pasti kesilapan tajwid paling biasa dalam kalangan pelajar di setiap peringkat.</p>
+  <h2 class="section-heading">Hukum yang diliputi</h2>
+  <p class="section-sub">Kesilapan di halaman ini merangkumi hukum tajwid berikut.</p>
   <div class="rules-grid">
     <div class="rule-card">
       <div class="rule-emoji">🗣️</div>
@@ -609,6 +605,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>Ketik untuk membaca</strong> — atau klik Analisis di bawah untuk melihat contoh semakan';
@@ -678,14 +675,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {

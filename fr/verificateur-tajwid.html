@@ -19,10 +19,10 @@
 <link rel="alternate" hreflang="tr" href="https://qariai.app/tr/tecvid-kontrol">
 <link rel="alternate" hreflang="ur" href="https://qariai.app/ur/tajweed-checker">
 <link rel="alternate" hreflang="x-default" href="https://qariai.app/tajweed-mistakes-checker">
-<meta name="description" content="Repérez gratuitement vos erreurs de tajwid : makharij, ghunna, madd et qalqala dans votre récitation du Coran. Sans inscription.">
+<meta name="description" content="Les erreurs de tajwid les plus fréquentes dans 6 courtes sourates, avec leur correction. Gratuit.">
 <meta name="keywords" content="vérificateur tajwid, erreurs de tajwid, vérifier récitation Coran, makharij, outil tajwid gratuit">
 <meta property="og:title" content="Vérificateur gratuit des erreurs de tajwid | QariAI">
-<meta property="og:description" content="Trouvez vos erreurs de tajwid en 30 secondes. Outil interactif gratuit.">
+<meta property="og:description" content="Les erreurs de tajwid les plus fréquentes dans 6 courtes sourates, avec leur correction. Gratuit.">
 <meta property="og:url" content="https://qariai.app/fr/verificateur-tajwid">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
@@ -398,8 +398,8 @@ footer a:hover { text-decoration: underline; }
 <!-- HERO -->
 <div class="hero">
   <div class="hero-tag">🎙️ Outil interactif gratuit</div>
-  <h1>Trouvez vos erreurs de tajwid<br><em>en 30 secondes</em></h1>
-  <p class="hero-sub">Choisissez une sourate, récitez ou simulez, et obtenez un retour immédiat sur les makharij, la ghunna, le madd et plus encore, entièrement gratuit.</p>
+  <h1>Les erreurs de tajwid fréquentes<br><em>sourate par sourate</em></h1>
+  <p class="hero-sub">Choisissez une sourate pour voir les erreurs de tajwid les plus fréquentes chez les apprenants, avec la correction de chacune : makharij, ghunna, madd et plus encore. Entièrement gratuit. Pour faire vérifier votre propre récitation, utilisez l’application QariAI.</p>
 </div>
 
 <!-- TOOL -->
@@ -438,13 +438,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> Vérifiez votre récitation</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="Touchez pour simuler une récitation">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>Touchez pour réciter</strong> — ou cliquez sur Analyser ci-dessous pour voir un exemple</p>
-    </div>
-    <div class="or-divider">ou</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Analyser ma récitation →</button>
+    <div class="step-label"><span class="step-num">3</span> Erreurs fréquentes dans cette sourate</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">Cette page n’écoute pas votre récitation. Pour un retour sur votre propre voix, utilisez <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">l’application QariAI</a>.</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Voir les erreurs fréquentes de cette sourate →</button>
   </div>
 
   <!-- LOADING -->
@@ -456,7 +452,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">Votre rapport de tajwid</div>
+      <div class="results-title">Erreurs fréquentes dans cette sourate</div>
       <div class="score-badge mid" id="score-badge">Exemple de retour</div>
     </div>
 
@@ -495,15 +491,15 @@ footer a:hover { text-decoration: underline; }
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item"><div class="proof-num">30 s</div><div class="proof-label">Pour trouver vos erreurs</div></div>
+  <div class="proof-item"><div class="proof-num">3–4</div><div class="proof-label">Erreurs fréquentes par sourate</div></div>
   <div class="proof-item"><div class="proof-num">6</div><div class="proof-label">Sourates disponibles</div></div>
   <div class="proof-item"><div class="proof-num">Gratuit</div><div class="proof-label">Pour toujours</div></div>
 </div>
 
 <!-- RULES SECTION -->
 <div class="rules-section">
-  <h2 class="section-heading">Ce que nous vérifions</h2>
-  <p class="section-sub">Notre vérificateur repère les erreurs de tajwid les plus fréquentes chez les apprenants de tous niveaux.</p>
+  <h2 class="section-heading">Règles abordées</h2>
+  <p class="section-sub">Les erreurs présentées ici portent sur ces règles de tajwid.</p>
   <div class="rules-grid">
     <div class="rule-card">
       <div class="rule-emoji">🗣️</div>
@@ -609,6 +605,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>Touchez pour réciter</strong> — ou cliquez sur Analyser ci-dessous pour voir un exemple';
@@ -678,14 +675,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {
