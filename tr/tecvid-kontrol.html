@@ -399,7 +399,7 @@ footer a:hover { text-decoration: underline; }
 <div class="hero">
   <div class="hero-tag">🎙️ Ücretsiz etkileşimli araç</div>
   <h1>Tecvid hatalarınızı bulun<br><em>30 saniyede</em></h1>
-  <p class="hero-sub">Bir sure seçin, okuyun ya da simüle edin ve mahreç, gunne, med ve daha fazlası hakkında anında geri bildirim alın; tamamen ücretsiz.</p>
+  <p class="hero-sub">Bir sure seçin; öğrencilerin o surede en sık yaptığı tecvid hatalarını ve her birinin düzeltmesini görün: mahreç, gunne, med ve daha fazlası. Tamamen ücretsiz.</p>
 </div>
 
 <!-- TOOL -->
@@ -438,13 +438,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> Tilavetinizi kontrol edin</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="Tilaveti simüle etmek için dokunun">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>Okumak için dokunun</strong> — ya da örnek bir kontrol görmek için aşağıdaki Analiz Et'e tıklayın</p>
-    </div>
-    <div class="or-divider">ya da</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Tilavetimi analiz et →</button>
+    <div class="step-label"><span class="step-num">3</span> Bu suredeki yaygın hatalar</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">Bu sayfa tilavetinizi dinlemez. Kendi sesiniz hakkında geri bildirim için <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">QariAI uygulamasını</a> kullanın.</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Bu suredeki yaygın hataları gör →</button>
   </div>
 
   <!-- LOADING -->
@@ -456,7 +452,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">Tecvid raporunuz</div>
+      <div class="results-title">Bu suredeki yaygın hatalar</div>
       <div class="score-badge mid" id="score-badge">Örnek geri bildirim</div>
     </div>
 
@@ -609,6 +605,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>Okumak için dokunun</strong> — ya da örnek bir kontrol görmek için aşağıdaki Analiz Et\'e tıklayın';
@@ -678,14 +675,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {

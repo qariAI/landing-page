@@ -402,7 +402,7 @@ footer a:hover { text-decoration: underline; }
 <div class="hero">
   <div class="hero-tag">🎙️ مفت انٹرایکٹو ٹول</div>
   <h1>اپنی تجوید کی غلطیاں تلاش کریں<br><em>30 سیکنڈ میں</em></h1>
-  <p class="hero-sub">سورت منتخب کریں، تلاوت کریں یا سمیولیٹ کریں، اور مخارج، غنّہ، مد وغیرہ پر فوری رہنمائی پائیں، بالکل مفت۔</p>
+  <p class="hero-sub">سورت منتخب کریں اور دیکھیں کہ سیکھنے والے اس میں تجوید کی کون سی غلطیاں سب سے زیادہ کرتے ہیں، اور ہر غلطی کی اصلاح کیسے کریں: مخارج، غنّہ، مد وغیرہ۔ بالکل مفت۔</p>
 </div>
 
 <!-- TOOL -->
@@ -441,13 +441,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> اپنی تلاوت جانچیں</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="تلاوت سمیولیٹ کرنے کے لیے ٹیپ کریں">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>تلاوت کے لیے ٹیپ کریں</strong> — یا نمونہ جانچ دیکھنے کے لیے نیچے «تجزیہ کریں» پر کلک کریں</p>
-    </div>
-    <div class="or-divider">یا</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">میری تلاوت کا تجزیہ کریں ←</button>
+    <div class="step-label"><span class="step-num">3</span> اس سورت کی عام غلطیاں</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">یہ صفحہ آپ کی تلاوت نہیں سنتا۔ اپنی آواز پر رہنمائی کے لیے <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">QariAI ایپ</a> استعمال کریں۔</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">اس سورت کی عام غلطیاں دیکھیں ←</button>
   </div>
 
   <!-- LOADING -->
@@ -459,7 +455,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">آپ کی تجوید رپورٹ</div>
+      <div class="results-title">اس سورت کی عام غلطیاں</div>
       <div class="score-badge mid" id="score-badge">نمونہ رہنمائی</div>
     </div>
 
@@ -612,6 +608,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>تلاوت کے لیے ٹیپ کریں</strong> — یا نمونہ جانچ دیکھنے کے لیے نیچے «تجزیہ کریں» پر کلک کریں';
@@ -681,14 +678,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {

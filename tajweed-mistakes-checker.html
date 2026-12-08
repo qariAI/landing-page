@@ -399,7 +399,7 @@ footer a:hover { text-decoration: underline; }
 <div class="hero">
   <div class="hero-tag">🎙️ Free Interactive Tool</div>
   <h1>Find your Tajweed mistakes<br><em>in 30 seconds</em></h1>
-  <p class="hero-sub">Select a Surah, recite or simulate, and get instant feedback on Makharij, Ghunnah, Madd and more — completely free.</p>
+  <p class="hero-sub">Pick a surah to see the Tajweed mistakes learners make most often in it, with a fix for each one: Makharij, Ghunnah, Madd and more. Completely free.</p>
 </div>
 
 <!-- TOOL -->
@@ -438,13 +438,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> Check your recitation</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="Tap to simulate recitation">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>Tap to recite</strong> — or click Analyse below to see a sample check</p>
-    </div>
-    <div class="or-divider">or</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">Analyse My Recitation →</button>
+    <div class="step-label"><span class="step-num">3</span> Common mistakes in this surah</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">This page does not listen to your recitation. For feedback on your own voice, use the <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">QariAI app</a>.</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">See common mistakes in this surah →</button>
   </div>
 
   <!-- LOADING -->
@@ -456,7 +452,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">Your Tajweed Report</div>
+      <div class="results-title">Common mistakes in this surah</div>
       <div class="score-badge mid" id="score-badge">Example feedback</div>
     </div>
 
@@ -609,6 +605,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>Tap to recite</strong> — or click Analyse below to see a sample check';
@@ -678,14 +675,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {

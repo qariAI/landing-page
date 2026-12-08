@@ -402,7 +402,7 @@ footer a:hover { text-decoration: underline; }
 <div class="hero">
   <div class="hero-tag">🎙️ أداة تفاعلية مجانية</div>
   <h1>اكتشف أخطاء تجويدك<br><em>في 30 ثانية</em></h1>
-  <p class="hero-sub">اختر سورة، ثم اتلُ أو جرّب المحاكاة، واحصل على ملاحظات فورية في المخارج والغنّة والمدّ وغيرها، مجانًا بالكامل.</p>
+  <p class="hero-sub">اختر سورة لترى أكثر أخطاء التجويد شيوعًا عند المتعلمين فيها، مع طريقة تصحيح كل خطأ: المخارج والغنّة والمدّ وغيرها، مجانًا بالكامل.</p>
 </div>
 
 <!-- TOOL -->
@@ -441,13 +441,9 @@ footer a:hover { text-decoration: underline; }
 
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
-    <div class="step-label"><span class="step-num">3</span> افحص تلاوتك</div>
-    <div class="record-area">
-      <button class="record-btn" id="record-btn" onclick="toggleRecord()" title="اضغط لمحاكاة التلاوة">🎙️</button>
-      <p class="record-hint" id="record-hint"><strong>اضغط لتتلو</strong> — أو اضغط «حلّل» بالأسفل لترى مثالًا على الفحص</p>
-    </div>
-    <div class="or-divider">أو</div>
-    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">حلّل تلاوتي ←</button>
+    <div class="step-label"><span class="step-num">3</span> الأخطاء الشائعة في هذه السورة</div>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">هذه الصفحة لا تستمع إلى تلاوتك. للحصول على ملاحظات على صوتك أنت، استخدم <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">تطبيق QariAI</a>.</p>
+    <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">اعرض الأخطاء الشائعة في هذه السورة ←</button>
   </div>
 
   <!-- LOADING -->
@@ -459,7 +455,7 @@ footer a:hover { text-decoration: underline; }
   <!-- RESULTS -->
   <div id="results">
     <div class="results-header">
-      <div class="results-title">تقرير تجويدك</div>
+      <div class="results-title">الأخطاء الشائعة في هذه السورة</div>
       <div class="score-badge mid" id="score-badge">ملاحظات توضيحية</div>
     </div>
 
@@ -612,6 +608,7 @@ function selectSurah(btn, name, arabic, verse) {
 
 function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
+  if (!btn) return;
   btn.classList.remove('recording');
   btn.textContent = '🎙️';
   document.getElementById('record-hint').innerHTML = '<strong>اضغط لتتلو</strong> — أو اضغط «حلّل» بالأسفل لترى مثالًا على الفحص';
@@ -681,14 +678,13 @@ function runAnalysis() {
   const analyseBtn = document.getElementById('analyse-btn');
 
   analyseBtn.disabled = true;
-  loading.classList.add('visible');
   results.classList.remove('visible');
 
   setTimeout(() => {
     loading.classList.remove('visible');
     showResults();
     analyseBtn.disabled = false;
-  }, 2200);
+  }, 0);
 }
 
 function showResults() {
