@@ -1091,12 +1091,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-micro{margin-top:14px}
 .lx-note{font-size:12.5px;color:var(--lx-navy2)}
 
-/* tajweed-coloured demo verses + tighter nav (2026-12-09 round 2) */
-.lx-rc__ayah .tj-sh{color:#FCD34D}.lx-rc__ayah .tj-md{color:#93C5FD}.lx-rc__ayah .tj-sl{color:rgba(236,253,245,.5)}
-.lx-tjkey{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:2px 0 6px;padding:0;list-style:none;font:600 11.5px var(--lx-sans);color:rgba(236,253,245,.85)}
-.lx-tjkey li{display:inline-flex;align-items:center;gap:5px}.lx-tjkey i{width:8px;height:8px;border-radius:50%;display:inline-block}
-.lx-tjkey .k-sh{background:#FCD34D}.lx-tjkey .k-md{background:#93C5FD}.lx-tjkey .k-sl{background:rgba(236,253,245,.5)}
+/* tighter nav (2026-12-09 round 2) */
 @media(min-width:900px){.lx-nav__in{gap:8px}.lx-navlinks{margin-inline-end:2px}.lx-navlinks a{padding:0 9px;font-size:14px}.lx-nav .lx-btn{padding:0 16px}}
+
+/* result-only Recite tab (2026-12-09) */
+.lx-legend li{white-space:nowrap}@media(max-width:480px){.lx-legend{grid-template-columns:repeat(2,auto);gap:6px 18px}}
 </style>
 </head>
 <body>
@@ -1188,23 +1187,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
             <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
-              <div class="lx-rc">
-                <div class="lx-rc__mode" aria-hidden="true"><span class="on">Tajwid</span><span>Hafazan</span></div>
-                <button type="button" class="lx-mic" id="lx-rec" aria-pressed="false" aria-label="Rakam bacaan anda">
-                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>
-                </button>
-                <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
-                <div class="lx-rc__ref">Bacaan Al-Fātiḥah 1:5–6</div>
-                <div class="lx-rc__ayah lx-ar" lang="ar">إِ<span class="tj-sh">يَّ</span>اكَ نَعْبُدُ وَإِ<span class="tj-sh">يَّ</span>اكَ نَسْتَ<span class="tj-md">عِي</span>نُ <span class="lx-vm">﴿٥﴾</span><br>ٱهْدِنَا <span class="tj-sl">ٱل</span><span class="tj-sh">صِّ</span>رَٰطَ <span class="tj-sl">ٱ</span>لْمُسْتَ<span class="tj-md">قِي</span>مَ</div>
-                <ul class="lx-tjkey" aria-label="Warna tajwid"><li><i class="k-sh"></i>Syaddah</li><li><i class="k-md"></i>Mad ketika waqaf</li><li><i class="k-sl"></i>Tidak dibaca</li></ul>
-                <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">Tekan mikrofon dan baca dua ayat ini</p>
-              </div>
-              <div class="lx-row2">
-                <button type="button" class="lx-btn lx-btn--ghost" id="lx-listen" aria-pressed="false">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 010 7"/></svg><span>Dengar dahulu</span></button>
-                <button type="button" class="lx-btn lx-btn--ghost" id="lx-sim">Lihat contoh keputusan</button>
-              </div>
-              <div class="lx-card lx-res" id="lx-fb" hidden>
+              <div class="lx-card lx-res" id="lx-fb">
                 <div class="lx-res__head"><b>Keputusan analisis</b><span>Contoh</span></div>
                 <div class="lx-words" id="lx-phones" lang="ar" aria-label="Keputusan perkataan demi perkataan. Tekan perkataan untuk melihat tip."></div>
                 <ul class="lx-legend" aria-label="Petunjuk">
@@ -1214,10 +1197,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
                 <div class="lx-tip" id="lx-tip" aria-live="polite"></div>
                 <div class="lx-diff">
                   <span>Dengar perbezaannya</span>
-                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Rujukan</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ Bacaan anda</button></div>
+                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Rujukan</button></div>
                 </div>
               </div>
-              <p class="lx-note">Keputusan contoh sahaja. Suara anda kekal di peranti ini.</p>
             </div>
 
             <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
@@ -1817,71 +1799,22 @@ setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAn
     t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true);});
   });
 
-  /* ---- Tab 1: recite + analysis result ---- */
-  var wave=$('lx-wave'),N=24,bars=[];
-  for(var i=0;i<N;i++){var s=document.createElement('span');wave.appendChild(s);bars.push(s);}
-  var raf=0,mode='';
-  function idle(){cancelAnimationFrame(raf);wave.className='lx-wave';bars.forEach(function(b){b.style.height='6px';});mode='';}
-  function animate(getLevel,cls){
-    cancelAnimationFrame(raf);wave.className='lx-wave '+cls;var t0=performance.now();
-    (function loop(t){var lv=getLevel(t-t0);
-      bars.forEach(function(b,k){var h=6+Math.abs(Math.sin((t-t0)/170+k*0.55))*lv*30*(0.55+0.45*Math.sin(k*1.7+t/400));b.style.height=Math.max(6,Math.min(36,h))+'px';});
-      raf=requestAnimationFrame(loop);})(t0);
-  }
-  var status=$('lx-status'),listen=$('lx-listen'),rec=$('lx-rec'),sim=$('lx-sim'),refBtn=$('lx-ref'),mine=$('lx-mine');
-  function say(t){status.textContent=t;}
-
+  /* ---- Tab 1: analysis result (example) ---- */
+  var refBtn=$('lx-ref');
+  function say(){}
   // Reference recitation of 1:5 then 1:6 (Mishary Alafasy via EveryAyah).
   var REF=['https://everyayah.com/data/Alafasy_128kbps/001005.mp3','https://everyayah.com/data/Alafasy_128kbps/001006.mp3'];
-  var audio=null,refIdx=0,playing=null;
-  function stopAudio(){if(audio){audio.pause();}if(playing){playing.setAttribute('aria-pressed','false');}
-    listen.querySelector('span').textContent=t('Listen first');playing=null;if(mode==='listen')idle();}
-  function playRef(btn){
-    stopRec(true); stopAudio(); refIdx=0; playing=btn; btn.setAttribute('aria-pressed','true');
-    if(btn===listen)listen.querySelector('span').textContent=t('Stop');
-    mode='listen'; animate(function(){return 0.85;},'is-live'); say(t('Playing the reference recitation…'));
-    next();
-    function next(){
-      audio=new Audio(REF[refIdx]);
-      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing===btn)next();else{stopAudio();say(t('Now tap the mic and recite it yourself'));}});
-      audio.addEventListener('error',function(){stopAudio();say(t('Reference audio is unavailable right now. The app has full recitations.'));});
-      var p=audio.play();if(p&&p.catch)p.catch(function(){stopAudio();});
-    }
+  var audio=null,refIdx=0,playing=false;
+  function stopAudio(){if(audio)audio.pause();playing=false;refBtn.setAttribute('aria-pressed','false');}
+  refBtn.addEventListener('click',function(){
+    if(playing){stopAudio();return;}
+    stopAudio();playing=true;refIdx=0;refBtn.setAttribute('aria-pressed','true');
+    (function next(){audio=new Audio(REF[refIdx]);
+      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing)next();else stopAudio();});
+      audio.addEventListener('error',stopAudio);
+      var p=audio.play();if(p&&p.catch)p.catch(stopAudio);})();
     track('demo_listen');
-  }
-  listen.addEventListener('click',function(){if(playing===listen){stopAudio();return;}playRef(listen);});
-  refBtn.addEventListener('click',function(){if(playing===refBtn){stopAudio();return;}playRef(refBtn);});
-
-  // Mic: live waveform + local recording for "Your recitation" playback. Nothing is uploaded.
-  var stream=null,ctx=null,an=null,data=null,recTimer=0,mr=null,chunks=[],myUrl=null,myAudio=null;
-  function stopRec(silent){
-    clearTimeout(recTimer);
-    if(mr&&mr.state!=='inactive'){try{mr.stop();}catch(e){}}
-    if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}
-    if(ctx){try{ctx.close();}catch(e){}ctx=null;}
-    if(rec.getAttribute('aria-pressed')==='true'){rec.setAttribute('aria-pressed','false');rec.setAttribute('aria-label',t('Record yourself reciting'));if(!silent)showResult('rec');}
-    if(mode==='rec')idle();
-  }
-  rec.addEventListener('click',function(){
-    if(rec.getAttribute('aria-pressed')==='true'){stopRec(false);return;}
-    stopAudio();
-    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){noMic();return;}
-    say(t('Allow the microphone, then recite…'));
-    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
-      stream=s;var AC=window.AudioContext||window.webkitAudioContext;
-      if(AC){ctx=new AC();an=ctx.createAnalyser();an.fftSize=256;data=new Uint8Array(an.fftSize);ctx.createMediaStreamSource(s).connect(an);}
-      if(window.MediaRecorder){try{chunks=[];mr=new MediaRecorder(s);mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
-        mr.onstop=function(){if(chunks.length){if(myUrl)URL.revokeObjectURL(myUrl);myUrl=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'}));mine.disabled=false;}};mr.start();}catch(e){mr=null;}}
-      mode='rec';rec.setAttribute('aria-pressed','true');rec.setAttribute('aria-label',t('Stop recording'));
-      say(t('Listening… tap the mic again when you finish'));
-      animate(function(){if(!an)return .6;an.getByteTimeDomainData(data);var m=0;for(var j=0;j<data.length;j++){var v=Math.abs(data[j]-128);if(v>m)m=v;}return Math.min(1,m/48);},'is-rec');
-      recTimer=setTimeout(function(){stopRec(false);},15000);
-      track('demo_mic_start');
-    }).catch(function(){noMic();});
   });
-  function noMic(){say(t('No microphone access. Tap “See a sample result” instead.'));sim.classList.add('is-hl');sim.focus();}
-  sim.addEventListener('click',function(){stopRec(true);stopAudio();showResult('sim');});
-  mine.addEventListener('click',function(){if(!myUrl)return;stopAudio();if(myAudio)myAudio.pause();myAudio=new Audio(myUrl);myAudio.play();});
 
   // Example result for 1:5–6, using the app's six result categories.
   var CAT={ok:t('Correct'),makh:t('Articulation (makhraj)'),madd:t('Madd length'),sifa:t('Letter quality (ṣifah)'),mem:t('Word memory'),oth:t('Other')};
@@ -1901,7 +1834,7 @@ setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAn
     tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
   }
   function showResult(src){
-    var fb=$('lx-fb');fb.hidden=false;words.innerHTML='';
+    var fb=$('lx-fb');words.innerHTML='';
     W.forEach(function(w,k){
       var b=document.createElement('button');b.type='button';b.className='lx-w lx-k-'+w[2];b.setAttribute('aria-pressed','false');
       b.setAttribute('aria-label',w[1]+': '+CAT[w[2]]);
@@ -1912,9 +1845,11 @@ setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAn
     });
     words.children[6].setAttribute('aria-pressed','true');setTip(W[6]);
     say(src==='rec'?t('Done. Here’s the kind of result the app gives (example)'):t('Example result: tap any word for its tip'));
+    if(src==='init')return;
     if(fb.getBoundingClientRect().bottom>innerHeight&&fb.scrollIntoView)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
     track('demo_feedback',{source:src});
   }
+  showResult('init');
 
   /* ---- Roots catalogue (QariAI catalogue + Quranic Arabic Corpus counts) ---- */
   var ROOTS={
