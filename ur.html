@@ -1091,6 +1091,13 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-platform{display:none}html.is-ios .lx-platform{display:block}html.is-ios .lx-platform__ios{display:inline}
 .lx-micro{margin-top:14px}
 .lx-note{font-size:12.5px;color:var(--lx-navy2)}
+
+/* tajweed-coloured demo verses + tighter nav (2026-12-09 round 2) */
+.lx-rc__ayah .tj-sh{color:#FCD34D}.lx-rc__ayah .tj-md{color:#93C5FD}.lx-rc__ayah .tj-sl{color:rgba(236,253,245,.5)}
+.lx-tjkey{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:2px 0 6px;padding:0;list-style:none;font:600 11.5px var(--lx-sans);color:rgba(236,253,245,.85)}
+.lx-tjkey li{display:inline-flex;align-items:center;gap:5px}.lx-tjkey i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.lx-tjkey .k-sh{background:#FCD34D}.lx-tjkey .k-md{background:#93C5FD}.lx-tjkey .k-sl{background:rgba(236,253,245,.5)}
+@media(min-width:900px){.lx-nav__in{gap:8px}.lx-navlinks{margin-inline-end:2px}.lx-navlinks a{padding:0 9px;font-size:14px}.lx-nav .lx-btn{padding:0 16px}}
 </style>
 </head>
 <body>
@@ -1189,7 +1196,8 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
                 </button>
                 <div class="lx-wave" id="lx-wave" aria-hidden="true"></div>
                 <div class="lx-rc__ref">سورۃ الفاتحہ 1:5–6 کی تلاوت</div>
-                <div class="lx-rc__ayah lx-ar" lang="ar">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ <span class="lx-vm">﴿٥﴾</span><br>ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</div>
+                <div class="lx-rc__ayah lx-ar" lang="ar">إِ<span class="tj-sh">يَّ</span>اكَ نَعْبُدُ وَإِ<span class="tj-sh">يَّ</span>اكَ نَسْتَ<span class="tj-md">عِي</span>نُ <span class="lx-vm">﴿٥﴾</span><br>ٱهْدِنَا <span class="tj-sl">ٱل</span><span class="tj-sh">صِّ</span>رَٰطَ <span class="tj-sl">ٱ</span>لْمُسْتَ<span class="tj-md">قِي</span>مَ</div>
+                <ul class="lx-tjkey" aria-label="تجوید کے رنگ"><li><i class="k-sh"></i>تشدید</li><li><i class="k-md"></i>وقف پر مد</li><li><i class="k-sl"></i>پڑھا نہیں جاتا</li></ul>
                 <p class="lx-rc__hint" id="lx-status" role="status" aria-live="polite">مائیک دبائیں اور یہ دو آیات پڑھیں</p>
               </div>
               <div class="lx-row2">
