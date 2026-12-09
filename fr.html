@@ -1084,6 +1084,12 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-rc__ayah .lx-vm{font-size:.85em;color:#a78246;padding:0 .15em}
 .lx-note a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
 .lx-note a:hover,.lx-note a:focus-visible{border-bottom-color:currentColor}
+
+/* hero polish 2026-12-09: tighter nav, platform note in trust row, one-line demo note */
+@media(min-width:900px){.lx-navlinks{gap:0;margin-inline-end:6px}.lx-navlinks a{padding:0 11px;font-size:14px}}
+.lx-platform{display:none}html.is-ios .lx-platform{display:block}html.is-ios .lx-platform__ios{display:inline}
+.lx-micro{margin-top:14px}
+.lx-note{font-size:12.5px;color:var(--lx-navy2)}
 </style>
 </head>
 <body>
@@ -1152,11 +1158,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               Voir la démo (30 s)
             </button>
           </div>
-          <p class="lx-platform">Application Android · iOS bientôt<span class="lx-platform__ios">Sur iPhone ? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Essayez Racines arabes gratuitement dans votre navigateur</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
+          <p class="lx-platform"><span class="lx-platform__ios">Sur iPhone ? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Essayez Racines arabes gratuitement dans votre navigateur</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
           <ul class="lx-micro">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Application Android · iOS bientôt</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Gratuit pour commencer</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Noté 4,3 sur Google Play</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Idéal pour débuter</li>
           </ul>
           <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Appli connectée vérifiée sur <b>Quran.com</b></span></p>
         </div>
@@ -1203,7 +1209,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
                   <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Référence</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ Votre récitation</button></div>
                 </div>
               </div>
-              <p class="lx-note">Votre voix reste sur cet appareil : l’aperçu la rejoue mais ne l’évalue pas. Le résultat affiché est un exemple ; <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">l’application</a> analyse votre vraie récitation.</p>
+              <p class="lx-note">Résultat d’exemple. Votre voix reste sur cet appareil.</p>
             </div>
 
             <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->

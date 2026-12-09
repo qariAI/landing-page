@@ -1046,6 +1046,12 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-rc__ayah .lx-vm{font-size:.85em;color:#a78246;padding:0 .15em}
 .lx-note a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
 .lx-note a:hover,.lx-note a:focus-visible{border-bottom-color:currentColor}
+
+/* hero polish 2026-12-09: tighter nav, platform note in trust row, one-line demo note */
+@media(min-width:900px){.lx-navlinks{gap:0;margin-inline-end:6px}.lx-navlinks a{padding:0 11px;font-size:14px}}
+.lx-platform{display:none}html.is-ios .lx-platform{display:block}html.is-ios .lx-platform__ios{display:inline}
+.lx-micro{margin-top:14px}
+.lx-note{font-size:12.5px;color:var(--lx-navy2)}
 </style>
 
 </head>
@@ -1114,11 +1120,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               Watch the 30-sec demo
             </button>
           </div>
-          <p class="lx-platform">Android app · iOS coming soon<span class="lx-platform__ios">On iPhone? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Try Arabic Roots free in your browser</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
+          <p class="lx-platform"><span class="lx-platform__ios">On iPhone? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Try Arabic Roots free in your browser</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
           <ul class="lx-micro">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Android app · iOS coming soon</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Free to start</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Rated 4.3 on Google Play</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Beginner friendly</li>
           </ul>
           <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Verified connected app on <b>Quran.com</b></span></p>
         </div>
@@ -1165,7 +1171,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
                   <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Reference</button><button type="button" class="lx-btn lx-btn--ghost" id="lx-mine" disabled>▶ Your recitation</button></div>
                 </div>
               </div>
-              <p class="lx-note">Your voice stays on this device: the preview plays it back but doesn’t score it. Results shown are an example; <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="demo_coach_play_click">the app</a> analyses your real recitation.</p>
+              <p class="lx-note">Example result only. Your voice stays on this device.</p>
             </div>
 
             <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
