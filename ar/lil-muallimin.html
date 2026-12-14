@@ -25,7 +25,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://qariai.app/images/teachers/og-ar.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"QariAI للمعلّمين: تابع تدرّب صفّك على القرآن (تجربة أولية)","description":"رمز صف واحد لطلابك. اعرف من تدرّب، ودرجات التجويد والأخطاء المتكررة، وحدّد مهمة واحدة للأسبوع. انضم إلى التجربة الأولية للمعلّمين.","url":"https://qariai.app/ar/lil-muallimin","inLanguage":"ar","publisher":{"@type":"Organization","name":"QariAI","url":"https://qariai.app"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل يمكنني استخدام صف المعلّم الآن؟","acceptedAnswer":{"@type":"Answer","text":"ليس بعد. هو في تجربة أولية مع مجموعة صغيرة من المعلّمين. انضم إلى التجربة وسنراسلك عندما يصبح مكانك جاهزًا."}},{"@type":"Question","name":"هل يمكن للأطفال الانضمام؟","acceptedAnswer":{"@type":"Answer","text":"نعم، فالصف مصمّم أساسًا للأطفال. يحتاج من هم دون ١٨ إلى موافقة وليّ الأمر، ويظهرون باسم مستعار، ولا يُرى ترتيبهم إلا داخل الصف."}},{"@type":"Question","name":"ماذا أرى بصفتي معلّمًا؟","acceptedAnswer":{"@type":"Answer","text":"من تدرّب هذا الأسبوع، وآخر تلاوات كل طالب ودرجات تجويده، وأكثر أخطائه تكرارًا، وترتيبه الأسبوعي في الصف، والتقدّم في المهمة التي حدّدتها."}},{"@type":"Question","name":"ماذا يحتاج الطلاب؟","acceptedAnswer":{"@type":"Answer","text":"تطبيق QariAI على أندرويد. نسخة iOS قادمة قريبًا."}},{"@type":"Question","name":"هل يغني عن معلّم القرآن؟","acceptedAnswer":{"@type":"Answer","text":"لا. المعلّم المتقن أساسي في التلقّي والتصحيح والتوجيه. صف المعلّم يساعدك على رؤية ما يحدث بين الدروس."}},{"@type":"Question","name":"ما اللغات المتاحة؟","acceptedAnswer":{"@type":"Answer","text":"يعمل QariAI بالعربية والإنجليزية والفرنسية والملايوية والتركية والأردية."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل يمكنني استخدام صف المعلّم الآن؟","acceptedAnswer":{"@type":"Answer","text":"ليس بعد. هو في تجربة أولية مع مجموعة صغيرة من المعلّمين. انضم إلى التجربة وسنراسلك عندما يصبح مكانك جاهزًا."}},{"@type":"Question","name":"هل يمكن للأطفال الانضمام؟","acceptedAnswer":{"@type":"Answer","text":"نعم، فالصف مصمّم أساسًا للأطفال. يحتاج من هم دون ١٨ إلى موافقة وليّ الأمر، ويظهرون باسم مستعار، ولا يُرى ترتيبهم إلا داخل الصف."}},{"@type":"Question","name":"ماذا يحتاج الطلاب؟","acceptedAnswer":{"@type":"Answer","text":"تطبيق QariAI على أندرويد. نسخة iOS قادمة قريبًا."}},{"@type":"Question","name":"هل يغني عن معلّم القرآن؟","acceptedAnswer":{"@type":"Answer","text":"لا. المعلّم المتقن أساسي في التلقّي والتصحيح والتوجيه. صف المعلّم يساعدك على رؤية ما يحدث بين الدروس."}}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -81,6 +81,16 @@ h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;
 .ben__ic svg{width:24px;height:24px}
 .ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
 .ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
+.hb{list-style:none;display:grid;gap:12px;margin:0 0 32px}
+.hb li{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:700;color:var(--deep)}
+.hb li::before{content:"✓";display:grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:900}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.flow__step{text-align:center}
+.flow__step .screen-card{width:min(250px,80%);margin:0 auto 26px;border-radius:34px;padding:7px}
+.flow__step .screen-card img{border-radius:28px}
+.flow__step .step__number{margin:0 auto 14px}
+.flow__step h3{font-size:1.45rem;line-height:1.2;margin-bottom:8px}
+.flow__step p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:300px;margin:0 auto}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -143,7 +153,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben,.flow{grid-template-columns:1fr}.hb{justify-items:center}.flow{gap:56px}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
 @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -168,12 +178,13 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div>
           <span class="eyebrow">للمعلّمين · التجربة الأولية قريبًا</span>
           <h1>تدرّب صفّك على القرآن <em>في شاشة واحدة.</em></h1>
-          <p class="hero__lede">لا داعي للتخمين بعد اليوم. كل تلاوة يؤديها طلابك في البيت عبر QariAI تُقيَّم في التجويد، وتصلك أخطاؤهم المتكررة. ادخل الحلقة وأنت تعرف من يحتاجك، وماذا تعلّم.</p>
+          <p class="hero__lede">أعطِ طلابك رمز صف واحدًا. اعرف من تدرّب، ودرجات التجويد، والأخطاء التي تتكرر، قبل أن يبدأ الدرس.</p>
+          <ul class="hb"><li>وداعًا لملاحقة التسجيلات الصوتية</li><li>اعرف من يحتاجك قبل الدرس</li><li>واجب الأسبوع في أقل من دقيقة</li></ul>
           <div class="hero__actions">
             <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">انضم إلى تجربة المعلّمين</a>
             <a class="button button--ghost" href="#how-it-works">كيف يعمل</a>
           </div>
-          <div class="hero__proof"><span>غير متاح بعد: تجربة مع مجموعة صغيرة من المعلّمين</span><span>من هم دون ١٨ ينضمون بموافقة وليّ الأمر</span><span>٦ لغات</span></div>
+          <div class="hero__proof"><span>التجربة الأولية قريبًا</span><span>من هم دون ١٨ ينضمون بموافقة وليّ الأمر</span></div>
         </div>
         <div class="phone-wrap">
           <div class="phone"><img src="/images/teachers/ar-1.webp?v=20261214" alt="لوحة صف المعلّم مع رمز الصف وإحصاءات الأسبوع وتقدّم المهمة والطلاب" width="720" height="1520" fetchpriority="high"></div>
@@ -182,116 +193,31 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <aside class="truth-strip">
-      <div class="shell truth-grid">
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg></b><div><strong>وداعًا لملاحقة التسجيلات الصوتية</strong><span>تصلك التلاوات مُقيَّمة مسبقًا.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>اعرف من يتراجع</strong><span>قبل الدرس القادم، لا بعد الاختبار.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>تدرّب يحدث فعلًا</strong><span>مهمة واضحة كل أسبوع، وبدء بلمسة.</span></div></div>
-      </div>
-    </aside>
-
-    <section class="section section--paper">
-      <div class="shell">
-        <div class="section-head">
-          <span class="kicker">لماذا يريده المعلّمون</span>
-          <h2>تدرّب أكثر. تصحيح أقل. دروس أفضل.</h2>
-          <p>يتولى صف المعلّم الاستماع والمتابعة بين الدروس، ليبقى وقتك في الحلقة للتعليم.</p>
-        </div>
-        <div class="ben">
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>وقت يعود إليك كل أسبوع</h3><p>لا حاجة للاستماع إلى عشرات التسجيلات واحدًا واحدًا. يقيّم QariAI كل تلاوة أولًا، فتفتح فقط ما يحتاج أذنك.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0118 0v2"/><path d="M21 15a2 2 0 01-2 2h-1v-5h3zM3 15a2 2 0 002 2h1v-5H3z"/></svg></span><h3>كل طالب مسموع كل يوم</h3><p>يحصل الطلاب على ملاحظات في كل محاولة، حتى في الأيام التي لا درس فيها، وترى ذلك كله في مكان واحد.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>دروس تبدأ من حيث يقف الطلاب</h3><p>اعرف أكثر خطأ شائع في الصف قبل أن تصل، وابدأ بتعليمه.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>تحفيز مدمج</h3><p>مهمة أسبوعية وشريط تقدّم وترتيب ودّي داخل الصف تجعل الطلاب يعودون للتدرّب.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works" class="section section--soft">
+    <section id="how-it-works" class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">كيف يعمل</span>
-          <h2>من رمز الصف إلى تقدّم الأسبوع.</h2>
-          <p>مبني على ملاحظات التلاوة التي يحصل عليها الطلاب في QariAI. ترى ما تدرّبوا عليه دون أن تجمع التسجيلات بنفسك.</p>
+          <h2>ثلاث خطوات. كل أسبوع.</h2>
         </div>
-        <div class="steps">
-          <article class="step"><span class="step__number">١</span><h3>شارك رمز صفّك</h3><p>لكل معلّم رمز خاص. شاركه كرابط أو رمز QR في مجموعة الصف.</p></article>
-          <article class="step"><span class="step__number">٢</span><h3>ينضم الطلاب</h3><p>يُدخلون الرمز في QariAI. يحتاج من هم دون ١٨ إلى موافقة وليّ الأمر.</p></article>
-          <article class="step"><span class="step__number">٣</span><h3>تابع ووجّه</h3><p>اطّلع على أسبوع كل طالب، وحدّد مهمة، وأرسل تذكيرًا لمن لم يتدرّب.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/ar-1.webp?v=20261214" alt="لوحة صف المعلّم مع رمز الصف وإحصاءات الأسبوع وتقدّم المهمة والطلاب" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">لوحة الصف</span>
-          <h2>اعرف من يحتاجك قبل أن يبدأ الدرس.</h2>
-          <p>شاشة واحدة تخبرك من تدرّب، وكيف يتلو الصف، ومن انقطع، فلا يفوتك أي طالب.</p>
-          <ul class="checks"><li>اعرف بنظرة كم طالبًا تدرّب هذا الأسبوع.</li><li>تابع متوسط تجويد الصف من تلاوات حقيقية.</li><li>يظهر الطلاب المنقطعون أعلى القائمة لتصل إليهم مبكرًا.</li><li>شاهد مهمة الأسبوع تكتمل مع إنجاز الطلاب لها.</li></ul>
+        <div class="flow">
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ar-4.webp?v=20261214" alt="ما يراه الطالب: الانضمام برمز الصف ومهمة الأسبوع وترتيب الصف" width="720" height="1520" loading="lazy"></div><span class="step__number">١</span><h3>ينضم الطلاب برمزك</h3><p>رمز واحد لكل صف. من هم دون ١٨ ينضمون بموافقة وليّ الأمر.</p></article>
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ar-3.webp?v=20261214" alt="إسناد مهمة أسبوعية: تلاوة الملك ١–١٠ ثلاث مرات قبل الجمعة" width="720" height="1520" loading="lazy"></div><span class="step__number">٢</span><h3>حدّد مهمة الأسبوع</h3><p>الآيات وعدد المرات والموعد، في أقل من دقيقة.</p></article>
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ar-2.webp?v=20261214" alt="أسبوع طالب واحد: أيام التدرّب ودرجات التجويد وآخر التلاوات والأخطاء المتكررة" width="720" height="1520" loading="lazy"></div><span class="step__number">٣</span><h3>تابع كل طالب</h3><p>أيام التدرّب ودرجات التجويد والأخطاء التي تتكرر.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section section--soft">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/ar-2.webp?v=20261214" alt="أسبوع طالب واحد: أيام التدرّب ودرجات التجويد وآخر التلاوات والأخطاء المتكررة" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">طالب واحد</span>
-          <h2>عالج أصل الخطأ، لا الدرجة فقط.</h2>
-          <p>افتح صفحة أي طالب وانظر بدقة أين الخلل: أي الآيات، وأي حكم، وكم مرة. فيقع تصحيحك في موضعه.</p>
-          <ul class="checks"><li>أيام التدرّب هذا الأسبوع، فيظهر الجهد.</li><li>آخر التلاوات مع درجات التجويد، في وضع التلاوة أو الحفظ.</li><li>الأخطاء المتكررة بأسمائها، مثل غنّة قصيرة أو مدّ أطول من حقّه.</li><li>ترتيبه في الترتيب الأسبوعي للصف.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/ar-3.webp?v=20261214" alt="إسناد مهمة أسبوعية: تلاوة الملك ١–١٠ ثلاث مرات قبل الجمعة" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">مهمة الأسبوع</span>
-          <h2>واجب الأسبوع في أقل من دقيقة.</h2>
-          <p>اختر الآيات وعدد المرات والموعد، وأضف ملاحظة. يصل الواجب إلى هاتف كل طالب، وترى من أنجزه.</p>
-          <ul class="checks"><li>تلاوة أو حفظ أو لعبة.</li><li>أي سورة وأي مدى من الآيات.</li><li>حدّد عدد المرات والموعد.</li><li>أضف ملاحظة قصيرة، مثل: انتبهوا للغنّة في الآية ٣.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/ar-4.webp?v=20261214" alt="ما يراه الطالب: الانضمام برمز الصف ومهمة الأسبوع وترتيب الصف" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">ما يراه الطلاب</span>
-          <h2>يعرف الطلاب بالضبط ما عليهم الليلة.</h2>
-          <p>لا أوراق ضائعة ولا واجبات مبهمة. يرى الطلاب مهمة الأسبوع وتقدّمهم وزر البدء، ويضيف الترتيب داخل الصف دفعة ودّية.</p>
-          <ul class="checks"><li>الانضمام برمزك المكوّن من ٨ خانات.</li><li>مهمة الأسبوع والتقدّم فيها في أول شاشة.</li><li>ترتيب لا يراه إلا الصف.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">مصمّم لصفوف الأطفال</span>
           <h2>آمن للطلاب الصغار.</h2>
-          <p>أغلب حلقات القرآن من الأطفال، ولذلك صُمّم صف المعلّم لهم من البداية.</p>
         </div>
         <div class="safe">
           <article><h3>موافقة وليّ الأمر</h3><p>لا ينضم من هم دون ١٨ إلا بعد أن يؤكّد وليّ الأمر موافقته.</p></article>
           <article><h3>اسم مستعار وترتيب داخل الصف</h3><p>يظهر الطلاب باسم مستعار، ولا يُرى الترتيب إلا داخل الصف.</p></article>
           <article><h3>التحكم بيدك</h3><p>أزل أي طالب أو غيّر رمز الصف في أي وقت.</p></article>
         </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell teacher">
-        <div>
-          <span class="kicker">بقيادة المعلّم</span>
-          <h2>يدعم تعليمك ولا يحلّ محلّه.</h2>
-          <p>يتابع QariAI التدرّب بين الدروس. وتبقى أنت من يعلّم ويصحّح ويقرّر الخطوة التالية. اللوحة تريك فقط أين تنظر.</p>
-        </div>
-        <a class="button button--ghost" href="/ar/academy">زر الأكاديمية</a>
       </div>
     </section>
 
@@ -333,19 +259,9 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div class="faq">
           <details><summary>هل يمكنني استخدام صف المعلّم الآن؟</summary><p>ليس بعد. هو في تجربة أولية مع مجموعة صغيرة من المعلّمين. انضم إلى التجربة وسنراسلك عندما يصبح مكانك جاهزًا.</p></details>
           <details><summary>هل يمكن للأطفال الانضمام؟</summary><p>نعم، فالصف مصمّم أساسًا للأطفال. يحتاج من هم دون ١٨ إلى موافقة وليّ الأمر، ويظهرون باسم مستعار، ولا يُرى ترتيبهم إلا داخل الصف.</p></details>
-          <details><summary>ماذا أرى بصفتي معلّمًا؟</summary><p>من تدرّب هذا الأسبوع، وآخر تلاوات كل طالب ودرجات تجويده، وأكثر أخطائه تكرارًا، وترتيبه الأسبوعي في الصف، والتقدّم في المهمة التي حدّدتها.</p></details>
           <details><summary>ماذا يحتاج الطلاب؟</summary><p>تطبيق QariAI على أندرويد. نسخة iOS قادمة قريبًا.</p></details>
           <details><summary>هل يغني عن معلّم القرآن؟</summary><p>لا. المعلّم المتقن أساسي في التلقّي والتصحيح والتوجيه. صف المعلّم يساعدك على رؤية ما يحدث بين الدروس.</p></details>
-          <details><summary>ما اللغات المتاحة؟</summary><p>يعمل QariAI بالعربية والإنجليزية والفرنسية والملايوية والتركية والأردية.</p></details>
         </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="shell">
-        <h2>اجعل تدرّب صفّك أمام عينيك.</h2>
-        <p>الأماكن في التجربة محدودة. أخبرنا عن صفّك.</p>
-        <a class="button" href="#pilot" data-ga="teacher_final_pilot">انضم إلى تجربة المعلّمين</a>
       </div>
     </section>
   </main>

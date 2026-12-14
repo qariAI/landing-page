@@ -25,7 +25,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://qariai.app/images/teachers/og-ms.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"QariAI untuk Guru: pantau latihan al-Quran kelas anda (perintis)","description":"Satu kod kelas untuk pelajar anda. Lihat siapa yang berlatih, skor tajwid dan kesilapan berulang, dan tetapkan satu tugasan seminggu. Sertai program perintis guru QariAI.","url":"https://qariai.app/ms/untuk-guru","inLanguage":"ms","publisher":{"@type":"Organization","name":"QariAI","url":"https://qariai.app"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bolehkah saya guna Kelas Guru sekarang?","acceptedAnswer":{"@type":"Answer","text":"Belum. Ia dalam program perintis bersama sekumpulan kecil guru. Sertai perintis di atas dan kami akan e-mel apabila tempat anda sedia."}},{"@type":"Question","name":"Bolehkah kanak-kanak menyertai?","acceptedAnswer":{"@type":"Answer","text":"Ya. Kelas ini dibina terutamanya untuk kanak-kanak. Pelajar bawah 18 tahun perlukan izin ibu bapa, dipaparkan dengan nama samaran, dan ranking mereka hanya dilihat dalam kelas."}},{"@type":"Question","name":"Apa yang saya lihat sebagai guru?","acceptedAnswer":{"@type":"Answer","text":"Siapa yang berlatih minggu ini, bacaan terkini dan skor tajwid setiap pelajar, kesilapan paling kerap, kedudukan dalam ranking mingguan kelas, dan kemajuan tugasan yang anda tetapkan."}},{"@type":"Question","name":"Apa yang pelajar perlukan?","acceptedAnswer":{"@type":"Answer","text":"Aplikasi QariAI di Android. Versi iOS akan datang tidak lama lagi."}},{"@type":"Question","name":"Adakah ia menggantikan guru al-Quran?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Guru bertauliah tetap penting untuk talaqqi, pembetulan dan bimbingan. Kelas Guru membantu anda melihat apa yang berlaku antara kelas."}},{"@type":"Question","name":"Bahasa apa yang disokong?","acceptedAnswer":{"@type":"Answer","text":"QariAI berfungsi dalam bahasa Melayu, Inggeris, Arab, Perancis, Turki dan Urdu."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bolehkah saya guna Kelas Guru sekarang?","acceptedAnswer":{"@type":"Answer","text":"Belum. Ia dalam program perintis bersama sekumpulan kecil guru. Sertai perintis di atas dan kami akan e-mel apabila tempat anda sedia."}},{"@type":"Question","name":"Bolehkah kanak-kanak menyertai?","acceptedAnswer":{"@type":"Answer","text":"Ya. Kelas ini dibina terutamanya untuk kanak-kanak. Pelajar bawah 18 tahun perlukan izin ibu bapa, dipaparkan dengan nama samaran, dan ranking mereka hanya dilihat dalam kelas."}},{"@type":"Question","name":"Apa yang pelajar perlukan?","acceptedAnswer":{"@type":"Answer","text":"Aplikasi QariAI di Android. Versi iOS akan datang tidak lama lagi."}},{"@type":"Question","name":"Adakah ia menggantikan guru al-Quran?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Guru bertauliah tetap penting untuk talaqqi, pembetulan dan bimbingan. Kelas Guru membantu anda melihat apa yang berlaku antara kelas."}}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -81,6 +81,16 @@ h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;
 .ben__ic svg{width:24px;height:24px}
 .ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
 .ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
+.hb{list-style:none;display:grid;gap:12px;margin:0 0 32px}
+.hb li{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:700;color:var(--deep)}
+.hb li::before{content:"✓";display:grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:900}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.flow__step{text-align:center}
+.flow__step .screen-card{width:min(250px,80%);margin:0 auto 26px;border-radius:34px;padding:7px}
+.flow__step .screen-card img{border-radius:28px}
+.flow__step .step__number{margin:0 auto 14px}
+.flow__step h3{font-size:1.45rem;line-height:1.2;margin-bottom:8px}
+.flow__step p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:300px;margin:0 auto}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -143,7 +153,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben,.flow{grid-template-columns:1fr}.hb{justify-items:center}.flow{gap:56px}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
 @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 </style>
 
@@ -167,12 +177,13 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div>
           <span class="eyebrow">Untuk guru · Perintis akan datang</span>
           <h1>Latihan al-Quran kelas anda. <em>Dalam satu paparan.</em></h1>
-          <p class="hero__lede">Tak perlu lagi meneka siapa yang berlatih. Setiap bacaan pelajar di rumah dalam QariAI diberi skor tajwid, dan kesilapan berulang mereka sampai kepada anda. Masuk kelas dengan tahu siapa yang perlukan anda, dan apa yang perlu diajar.</p>
+          <p class="hero__lede">Beri pelajar satu kod kelas. Lihat siapa yang berlatih, skor tajwid dan kesilapan yang berulang, sebelum kelas bermula.</p>
+          <ul class="hb"><li>Tak perlu kejar nota suara lagi</li><li>Tahu siapa perlukan anda sebelum kelas</li><li>Kerja rumah siap dalam masa kurang seminit</li></ul>
           <div class="hero__actions">
             <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">Sertai perintis guru</a>
             <a class="button button--ghost" href="#how-it-works">Lihat cara ia berfungsi</a>
           </div>
-          <div class="hero__proof"><span>Belum dibuka: perintis bersama sekumpulan kecil guru</span><span>Bawah 18 tahun menyertai dengan izin ibu bapa</span><span>6 bahasa</span></div>
+          <div class="hero__proof"><span>Perintis akan datang</span><span>Bawah 18 tahun menyertai dengan izin ibu bapa</span></div>
         </div>
         <div class="phone-wrap">
           <div class="phone"><img src="/images/teachers/ms-1.webp?v=20261214" alt="Papan pemuka kelas guru dengan kod kelas, statistik mingguan, kemajuan tugasan dan pelajar" width="720" height="1520" fetchpriority="high"></div>
@@ -181,116 +192,31 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <aside class="truth-strip">
-      <div class="shell truth-grid">
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg></b><div><strong>Tak perlu kejar nota suara lagi</strong><span>Bacaan sampai dengan skor siap.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>Kesan siapa yang ketinggalan</strong><span>Sebelum kelas seterusnya, bukan selepas peperiksaan.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>Latihan yang benar-benar berlaku</strong><span>Satu tugasan jelas seminggu, satu sentuhan untuk mula.</span></div></div>
-      </div>
-    </aside>
-
-    <section class="section section--paper">
-      <div class="shell">
-        <div class="section-head">
-          <span class="kicker">Kenapa guru mahukannya</span>
-          <h2>Lebih latihan. Kurang menyemak. Kelas lebih baik.</h2>
-          <p>Kelas Guru mendengar dan memantau antara kelas, jadi masa anda di kelas digunakan untuk mengajar.</p>
-        </div>
-        <div class="ben">
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Masa kembali setiap minggu</h3><p>Tak perlu dengar berpuluh nota suara satu demi satu. QariAI menilai setiap bacaan dahulu, jadi anda hanya buka yang perlu didengar.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0118 0v2"/><path d="M21 15a2 2 0 01-2 2h-1v-5h3zM3 15a2 2 0 002 2h1v-5H3z"/></svg></span><h3>Setiap pelajar didengar, setiap hari</h3><p>Pelajar mendapat maklum balas pada setiap cubaan, walaupun pada hari tiada kelas. Anda lihat semuanya di satu tempat.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Kelas bermula di tahap pelajar</h3><p>Ketahui kesilapan paling biasa dalam kelas sebelum anda tiba, dan ajarkan itu dahulu.</p></article>
-          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>Motivasi terbina</h3><p>Tugasan mingguan, bar kemajuan dan ranking kelas yang mesra membuat pelajar kembali berlatih.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works" class="section section--soft">
+    <section id="how-it-works" class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">Cara ia berfungsi</span>
-          <h2>Daripada kod kelas kepada kemajuan mingguan.</h2>
-          <p>Dibina atas maklum balas bacaan yang pelajar sudah terima dalam QariAI. Anda nampak apa yang mereka latih tanpa perlu mengumpul rakaman sendiri.</p>
+          <h2>Tiga langkah. Setiap minggu.</h2>
         </div>
-        <div class="steps">
-          <article class="step"><span class="step__number">1</span><h3>Kongsi kod kelas</h3><p>Setiap guru mendapat kod unik. Kongsi sebagai pautan atau kod QR dalam kumpulan kelas.</p></article>
-          <article class="step"><span class="step__number">2</span><h3>Pelajar menyertai</h3><p>Mereka memasukkan kod dalam QariAI. Pelajar bawah 18 tahun perlukan izin ibu bapa.</p></article>
-          <article class="step"><span class="step__number">3</span><h3>Pantau dan bimbing</h3><p>Lihat minggu setiap pelajar, tetapkan satu tugasan dan hantar peringatan kepada yang belum berlatih.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/ms-1.webp?v=20261214" alt="Papan pemuka kelas guru dengan kod kelas, statistik mingguan, kemajuan tugasan dan pelajar" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">Papan pemuka kelas</span>
-          <h2>Tahu siapa perlukan anda sebelum kelas bermula.</h2>
-          <p>Satu skrin memberitahu siapa yang berlatih, bagaimana bacaan kelas dan siapa yang senyap, supaya tiada pelajar tercicir.</p>
-          <ul class="checks"><li>Lihat sekilas berapa ramai pelajar berlatih minggu ini.</li><li>Ikuti purata skor tajwid kelas daripada bacaan sebenar.</li><li>Pelajar yang senyap naik ke atas senarai, jadi anda boleh hubungi awal.</li><li>Lihat tugasan minggu ini dipenuhi apabila pelajar menyiapkannya.</li></ul>
+        <div class="flow">
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ms-4.webp?v=20261214" alt="Paparan pelajar: sertai dengan kod kelas, tugasan minggu ini dan ranking kelas" width="720" height="1520" loading="lazy"></div><span class="step__number">1</span><h3>Pelajar menyertai dengan kod anda</h3><p>Satu kod setiap kelas. Bawah 18 tahun perlukan izin ibu bapa.</p></article>
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ms-3.webp?v=20261214" alt="Menetapkan tugasan mingguan: baca Al-Mulk 1–10 tiga kali sebelum Jumaat" width="720" height="1520" loading="lazy"></div><span class="step__number">2</span><h3>Tetapkan tugasan minggu ini</h3><p>Ayat, berapa kali dan tarikh akhir. Siap dalam masa kurang seminit.</p></article>
+          <article class="flow__step"><div class="screen-card"><img src="/images/teachers/ms-2.webp?v=20261214" alt="Minggu seorang pelajar: hari latihan, skor tajwid, bacaan terkini dan kesilapan biasa" width="720" height="1520" loading="lazy"></div><span class="step__number">3</span><h3>Pantau setiap pelajar</h3><p>Hari latihan, skor tajwid dan kesilapan yang berulang.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section section--soft">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/ms-2.webp?v=20261214" alt="Minggu seorang pelajar: hari latihan, skor tajwid, bacaan terkini dan kesilapan biasa" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">Seorang pelajar</span>
-          <h2>Betulkan punca kesilapan, bukan sekadar skor.</h2>
-          <p>Buka mana-mana pelajar dan lihat dengan tepat apa yang salah: ayat mana, hukum mana dan berapa kerap. Teguran anda tepat pada sasaran.</p>
-          <ul class="checks"><li>Hari latihan minggu ini, jadi usaha kelihatan.</li><li>Bacaan terkini dengan skor tajwid, dalam mod bacaan atau hafazan.</li><li>Kesilapan berulang dinamakan untuk anda, seperti dengung terlalu pendek atau mad terlalu panjang.</li><li>Kedudukan dalam ranking mingguan kelas.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/ms-3.webp?v=20261214" alt="Menetapkan tugasan mingguan: baca Al-Mulk 1–10 tiga kali sebelum Jumaat" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">Tugasan mingguan</span>
-          <h2>Kerja rumah siap ditetapkan dalam masa kurang seminit.</h2>
-          <p>Pilih ayat, berapa kali dan tarikh akhir. Tambah nota. Setiap pelajar menerimanya di telefon, dan anda lihat siapa yang sudah buat.</p>
-          <ul class="checks"><li>Baca, hafal atau main permainan.</li><li>Mana-mana surah dan julat ayat.</li><li>Tetapkan bilangan kali dan tarikh akhir.</li><li>Tambah nota ringkas, contohnya: fokus pada dengung di ayat 3.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/ms-4.webp?v=20261214" alt="Paparan pelajar: sertai dengan kod kelas, tugasan minggu ini dan ranking kelas" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">Apa yang pelajar lihat</span>
-          <h2>Pelajar tahu tepat apa perlu dibuat malam ini.</h2>
-          <p>Tiada lagi lembaran hilang atau kerja rumah yang kabur. Pelajar melihat tugasan minggu ini, kemajuan mereka dan butang Mula. Ranking dalam kelas memberi dorongan mesra.</p>
-          <ul class="checks"><li>Sertai dengan kod 8 aksara anda.</li><li>Tugasan minggu ini dan kemajuannya, di skrin pertama.</li><li>Ranking yang hanya dilihat oleh kelas.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">Dibina untuk kelas kanak-kanak</span>
           <h2>Selamat untuk pelajar muda.</h2>
-          <p>Kebanyakan kelas al-Quran terdiri daripada kanak-kanak. Kelas Guru direka untuk mereka sejak awal.</p>
         </div>
         <div class="safe">
           <article><h3>Izin ibu bapa</h3><p>Pelajar bawah 18 tahun hanya boleh menyertai selepas ibu bapa menanda kotak izin.</p></article>
           <article><h3>Nama samaran dan ranking dalam kelas</h3><p>Pelajar dipaparkan dengan nama samaran. Ranking hanya dilihat dalam kelas.</p></article>
           <article><h3>Anda yang mengawal</h3><p>Keluarkan pelajar atau tukar kod kelas pada bila-bila masa.</p></article>
         </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell teacher">
-        <div>
-          <span class="kicker">Dipimpin guru</span>
-          <h2>Ia menyokong pengajaran anda, bukan menggantikannya.</h2>
-          <p>QariAI menyemak latihan antara kelas. Anda tetap yang mengajar, membetulkan dan menentukan langkah seterusnya. Papan pemuka hanya menunjukkan di mana perlu dilihat.</p>
-        </div>
-        <a class="button button--ghost" href="/ms/academy">Lawati Akademi</a>
       </div>
     </section>
 
@@ -332,19 +258,9 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div class="faq">
           <details><summary>Bolehkah saya guna Kelas Guru sekarang?</summary><p>Belum. Ia dalam program perintis bersama sekumpulan kecil guru. Sertai perintis di atas dan kami akan e-mel apabila tempat anda sedia.</p></details>
           <details><summary>Bolehkah kanak-kanak menyertai?</summary><p>Ya. Kelas ini dibina terutamanya untuk kanak-kanak. Pelajar bawah 18 tahun perlukan izin ibu bapa, dipaparkan dengan nama samaran, dan ranking mereka hanya dilihat dalam kelas.</p></details>
-          <details><summary>Apa yang saya lihat sebagai guru?</summary><p>Siapa yang berlatih minggu ini, bacaan terkini dan skor tajwid setiap pelajar, kesilapan paling kerap, kedudukan dalam ranking mingguan kelas, dan kemajuan tugasan yang anda tetapkan.</p></details>
           <details><summary>Apa yang pelajar perlukan?</summary><p>Aplikasi QariAI di Android. Versi iOS akan datang tidak lama lagi.</p></details>
           <details><summary>Adakah ia menggantikan guru al-Quran?</summary><p>Tidak. Guru bertauliah tetap penting untuk talaqqi, pembetulan dan bimbingan. Kelas Guru membantu anda melihat apa yang berlaku antara kelas.</p></details>
-          <details><summary>Bahasa apa yang disokong?</summary><p>QariAI berfungsi dalam bahasa Melayu, Inggeris, Arab, Perancis, Turki dan Urdu.</p></details>
         </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="shell">
-        <h2>Pantau latihan kelas anda dengan jelas.</h2>
-        <p>Tempat perintis terhad. Ceritakan tentang kelas anda.</p>
-        <a class="button" href="#pilot" data-ga="teacher_final_pilot">Sertai perintis guru</a>
       </div>
     </section>
   </main>

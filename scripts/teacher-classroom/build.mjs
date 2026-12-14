@@ -64,6 +64,16 @@ h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;
 .ben__ic svg{width:24px;height:24px}
 .ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
 .ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
+.hb{list-style:none;display:grid;gap:12px;margin:0 0 32px}
+.hb li{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:700;color:var(--deep)}
+.hb li::before{content:"✓";display:grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:900}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.flow__step{text-align:center}
+.flow__step .screen-card{width:min(250px,80%);margin:0 auto 26px;border-radius:34px;padding:7px}
+.flow__step .screen-card img{border-radius:28px}
+.flow__step .step__number{margin:0 auto 14px}
+.flow__step h3{font-size:1.45rem;line-height:1.2;margin-bottom:8px}
+.flow__step p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:300px;margin:0 auto}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -126,7 +136,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben,.flow{grid-template-columns:1fr}.hb{justify-items:center}.flow{gap:56px}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
 @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 `;
 
@@ -158,10 +168,11 @@ function build(L) {
         </div>
       </div>
     </section>`;
+  const faq = [0, 1, 3, 4].map((i) => p.faq[i]);
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
   };
   const pageLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: p.title, description: p.desc, url, inLanguage: L, publisher: { '@type': 'Organization', name: 'QariAI', url: SITE } };
   const langRow = LANGS.filter((x) => x !== L).map((x) => `<a href="${SLUGS[x]}" hreflang="${x}">${LANG_NAMES[x]}</a>`).join(' · ');
@@ -217,6 +228,7 @@ ${arabicFont}
           <span class="eyebrow">${p.eyebrow}</span>
           <h1>${p.h1} <em>${p.h1em}</em></h1>
           <p class="hero__lede">${p.lede}</p>
+          <ul class="hb">${p.hb.map((x) => `<li>${x}</li>`).join('')}</ul>
           <div class="hero__actions">
             <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">${p.ctaPilot}</a>
             <a class="button button--ghost" href="#how-it-works">${p.ctaHow}</a>
@@ -230,63 +242,27 @@ ${arabicFont}
       </div>
     </section>
 
-    <aside class="truth-strip">
-      <div class="shell truth-grid">
-        ${p.truth.map(([s, t], i) => `<div class="truth"><b>${[ICONS.code, ICONS.wave, ICONS.task][i]}</b><div><strong>${s}</strong><span>${t}</span></div></div>`).join('\n        ')}
-      </div>
-    </aside>
-
-    <section class="section section--paper">
-      <div class="shell">
-        <div class="section-head">
-          <span class="kicker">${p.benK}</span>
-          <h2>${p.benH}</h2>
-          <p>${p.benP}</p>
-        </div>
-        <div class="ben">
-          ${p.ben.map(([h, t], i) => `<article><span class="ben__ic">${[ICONS.clock, ICONS.ear, ICONS.target, ICONS.rise][i]}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works" class="section section--soft">
+    <section id="how-it-works" class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">${p.howK}</span>
           <h2>${p.howH}</h2>
-          <p>${p.howP}</p>
         </div>
-        <div class="steps">
-          ${p.steps.map(([h, t], i) => `<article class="step"><span class="step__number">${rtl ? (L === 'ar' ? '١٢٣' : '۱۲۳')[i] : i + 1}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
-        </div>
-      </div>
-    </section>
-${feature(1, p.f1K, p.f1H, p.f1P, p.f1C, false, false)}
-${feature(2, p.f2K, p.f2H, p.f2P, p.f2C, true, true)}
-${feature(3, p.f3K, p.f3H, p.f3P, p.f3C, false, false)}
-${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, true)}
-
-    <section class="section section--paper">
-      <div class="shell">
-        <div class="section-head">
-          <span class="kicker">${p.safeK}</span>
-          <h2>${p.safeH}</h2>
-          <p>${p.safeP}</p>
-        </div>
-        <div class="safe">
-          ${p.safe.map(([h, t]) => `<article><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
+        <div class="flow">
+          ${p.steps.map(([h, t], i) => `<article class="flow__step"><div class="screen-card"><img src="${img([4, 3, 2][i])}" alt="${esc(p.alt[[3, 2, 1][i]])}" width="720" height="1520" loading="lazy"></div><span class="step__number">${rtl ? (L === 'ar' ? '١٢٣' : '۱۲۳')[i] : i + 1}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
         </div>
       </div>
     </section>
 
     <section class="section section--soft">
-      <div class="shell teacher">
-        <div>
-          <span class="kicker">${p.tK}</span>
-          <h2>${p.tH}</h2>
-          <p>${p.tP}</p>
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">${p.safeK}</span>
+          <h2>${p.safeH}</h2>
         </div>
-        <a class="button button--ghost" href="${p.tHref}">${p.tLink}</a>
+        <div class="safe">
+          ${p.safe.map(([h, t]) => `<article><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
+        </div>
       </div>
     </section>
 
@@ -326,16 +302,8 @@ ${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, true)}
       <div class="shell">
         <div class="section-head"><span class="kicker">${p.faqK}</span><h2>${p.faqH}</h2></div>
         <div class="faq">
-          ${p.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n          ')}
+          ${faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('\n          ')}
         </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="shell">
-        <h2>${p.finalH}</h2>
-        <p>${p.finalP}</p>
-        <a class="button" href="#pilot" data-ga="teacher_final_pilot">${p.ctaPilot}</a>
       </div>
     </section>
   </main>
