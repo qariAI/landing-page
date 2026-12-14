@@ -3,7 +3,7 @@
 import { writeFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
-import { LANGS, SLUGS, HOMES, LANG_NAMES, PAGES } from './strings.mjs';
+import { LANGS, SLUGS, HOMES, LANG_NAMES, PAGES, SCREENS } from './strings.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const SITE = 'https://qariai.app';
@@ -28,11 +28,11 @@ a{color:inherit}img{display:block;max-width:100%}
 .button--solid:hover{transform:translateY(-2px);background:#095e47}
 .button--ghost{background:rgba(255,255,255,.65);border:1px solid rgba(18,56,41,.16);color:var(--deep)}
 .hero{padding:88px 0 82px;overflow:hidden}
-.hero__grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(360px,.72fr);gap:clamp(48px,8vw,104px);align-items:center}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,.95fr);gap:clamp(48px,8vw,104px);align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(11,110,82,.14);border-radius:999px;background:rgba(11,110,82,.08);color:var(--green);font-size:11px;font-weight:850;letter-spacing:.09em;text-transform:uppercase;margin-bottom:22px}
 .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(190,138,44,.13)}
 h1,h2,h3{font-family:'Spectral',serif;color:var(--deep)}
-h1{font-size:clamp(3.2rem,6vw,5.9rem);line-height:.93;letter-spacing:-.05em;max-width:760px;margin-bottom:25px}
+h1{font-size:clamp(3rem,5.2vw,5.3rem);line-height:.93;letter-spacing:-.05em;max-width:760px;margin-bottom:25px}
 h1 em{display:block;color:var(--gold);font-weight:700}
 .hero__lede{max-width:620px;font-size:clamp(1.02rem,1.6vw,1.22rem);line-height:1.67;color:#48564d;margin-bottom:30px}
 .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
@@ -74,6 +74,54 @@ h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;
 .flow__step .step__number{margin:0 auto 14px}
 .flow__step h3{font-size:1.45rem;line-height:1.2;margin-bottom:8px}
 .flow__step p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:300px;margin:0 auto}
+/* hero scene */
+.scene{position:relative;width:100%;max-width:560px;margin:0 auto;aspect-ratio:1/1.08;border-radius:36px;background:var(--deep);overflow:hidden;box-shadow:0 40px 90px rgba(18,56,41,.28);isolation:isolate}
+.scene::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23f1d692' stroke-opacity='.10' stroke-width='1.2'%3E%3Cpath d='M36 6l9 21 21 9-21 9-9 21-9-21-21-9 21-9z'/%3E%3Crect x='21' y='21' width='30' height='30' transform='rotate(45 36 36)'/%3E%3Ccircle cx='36' cy='36' r='6'/%3E%3C/g%3E%3C/svg%3E");background-size:72px 72px;z-index:-1}
+.scene::after{content:"";position:absolute;width:70%;height:70%;left:15%;top:15%;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.28),transparent 65%);z-index:-1}
+.scene svg.links{position:absolute;inset:0;width:100%;height:100%}
+.ticket{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fbf6ea;border-radius:18px;padding:16px 22px 14px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.25);min-width:52%;max-width:62%}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--deep)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.ticket small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+.ticket b{display:block;white-space:nowrap;font:800 clamp(1.25rem,3.2vw,1.9rem)/1 'Inter',sans-serif;letter-spacing:.1em;color:var(--deep);direction:ltr}
+.ticket i{display:block;margin-top:9px;font-style:normal;font-size:12px;color:var(--muted);border-top:1.5px dashed rgba(18,56,41,.18);padding-top:8px}
+.av{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:5px}
+.av span{display:grid;place-items:center;width:clamp(40px,9vw,52px);height:clamp(40px,9vw,52px);border-radius:50%;background:#f6ecd6;color:var(--deep);font-weight:800;font-size:16px;box-shadow:0 0 0 3px var(--ring,#6fbf9a),0 10px 22px rgba(0,0,0,.25)}
+.av em{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:rgba(255,255,255,.14);border-radius:99px;padding:2px 8px;backdrop-filter:blur(4px)}
+.chip{position:absolute;background:#fff;border-radius:16px;padding:11px 13px;box-shadow:0 16px 36px rgba(0,0,0,.22);font-size:12.5px;line-height:1.35;color:var(--ink);max-width:46%}
+.chip strong{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:4px}
+.chip .bar{height:6px;border-radius:6px;background:#efe6d3;margin-top:8px;overflow:hidden}.chip .bar i{display:block;height:100%;width:62%;background:var(--green);border-radius:6px}
+.chip .sub{display:block;margin-top:5px;font-size:11px;color:var(--muted)}
+.chip--task{top:6%;inset-inline-end:5%}
+.chip--mistake{bottom:7%;inset-inline-start:5%}
+.chip--mistake strong{color:#a16207}
+.chip--live{bottom:9%;inset-inline-end:5%;display:flex;align-items:center;gap:10px;max-width:50%}
+.chip--live .score{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:conic-gradient(var(--green) 87%,#e7dfcf 0);font-weight:800;font-size:12px}
+.chip--live .score span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff}
+.chip--live .ar,.vig .ayah{font-family:'Noto Naskh Arabic',serif}
+.float{animation:float 6s ease-in-out infinite}.float.d2{animation-delay:-2s}.float.d3{animation-delay:-4s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+[dir=rtl] .ticket small,[dir=rtl] .chip strong{letter-spacing:0;text-transform:none;font-size:12px}
+/* step vignettes */
+.vig{position:relative;height:230px;border-radius:28px;margin-bottom:26px;overflow:hidden;display:grid;place-items:center;padding:22px;background:linear-gradient(160deg,#fbf6ea,#efe5d1);border:1px solid var(--line)}
+.vig--dark{background:var(--deep)}
+.vig--dark::before{content:"";position:absolute;inset:0;background-image:inherit}
+.codes{display:flex;gap:6px;direction:ltr}.codes b{display:grid;place-items:center;width:30px;height:40px;border-radius:9px;background:#fff;font:800 18px Inter;color:var(--deep);box-shadow:0 6px 14px rgba(18,56,41,.12)}
+.codes b:nth-child(-n+3){background:var(--green);color:#fff}
+.joins{display:flex;justify-content:center;margin-top:18px}.joins span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#f6ecd6;font-weight:800;color:var(--deep);border:3px solid #fbf6ea;margin-inline-start:-10px;box-shadow:0 6px 12px rgba(18,56,41,.12)}
+.joins span:first-child{margin-inline-start:0}.joins span.more{background:var(--deep);color:#f1d692;font-size:12px}
+.vig .ayah{font-size:clamp(1.35rem,2.4vw,1.6rem);line-height:2;color:var(--deep);text-align:center;direction:rtl}
+.vig--mis{padding-top:46px}.vig--mis .ayah{font-size:clamp(1.15rem,2vw,1.35rem);line-height:2.1}
+.vig .pills{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.vig .pills span{font-size:12px;font-weight:800;padding:6px 11px;border-radius:99px;background:#fff;color:var(--deep);box-shadow:0 4px 10px rgba(18,56,41,.08)}
+.vig .pills span:first-child{background:var(--green);color:#fff}
+.vig mark{background:rgba(213,154,42,.16);color:inherit;border-radius:8px;padding:0 4px;text-decoration:underline 3px #d59a2a;text-underline-offset:10px}
+.vig .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:#a16207;background:#fbefd9;border-radius:99px;padding:6px 12px}
+.vig .ring{position:absolute;top:14px;inset-inline-end:16px;width:46px;height:46px;border-radius:50%;background:conic-gradient(#d59a2a 68%,#e7dfcf 0);display:grid;place-items:center;font-weight:800;font-size:13px}
+.vig .ring span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fbf6ea}
+@media(max-width:400px){.av--5{display:none}.codes{gap:4px}.codes b{width:25px;height:34px;font-size:15px}.vig{padding:16px}}
+@media(max-width:580px){.scene{border-radius:28px;aspect-ratio:1/1.24}.chip--task .sub{display:none}.chip--task{top:4%}.chip--mistake{bottom:4%}.chip--live{bottom:5%}.hb li{text-align:start}.chip{font-size:11.5px;padding:9px 10px;border-radius:13px}.chip strong{font-size:10px}.ticket{padding:12px 16px 10px}.ticket i{font-size:11px}.av em{font-size:10px}}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -136,7 +184,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot,.ben,.flow{grid-template-columns:1fr}.hb{justify-items:center}.flow{gap:56px}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:900px){.scene{max-width:440px}.hero__grid,.feature,.pilot,.ben,.flow{grid-template-columns:1fr}.hb{justify-items:center}.flow{gap:56px}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
 @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 `;
 
@@ -175,9 +223,28 @@ function build(L) {
     mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
   };
   const pageLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: p.title, description: p.desc, url, inLanguage: L, publisher: { '@type': 'Organization', name: 'QariAI', url: SITE } };
+  const S = SCREENS[L];
+  const codeWord = S.codeLabel.split('·')[0].trim();
+  const [mis1, mis2] = S.mistakesTxt.split('·').map((x) => x.trim());
+  const people = [[S.rows[0][0], S.rows[0][2], '#6fbf9a', 14, 19], [S.rows[1][0], S.rows[1][2], '#6fbf9a', 36, 11], [S.rows[2][0], S.rows[2][2], '#e0a43a', 89, 49], [S.rows[3][0], '–', '#9aa79f', 11, 52], [rtl ? 'ز' : 'Z', '', '#6fbf9a', 50, 72]];
+  const initial = (n) => [...n][0].replace(/[إأآ]/, 'ا');
+  const sceneHtml = `<div class="scene" role="img" aria-label="${esc(p.alt[0])}">
+            <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${people.map(([, , , x, y]) => `<path d="M50 50 Q ${(x + 50) / 2 + (y < 50 ? 8 : -8)} ${(y + 50) / 2} ${x} ${y}" stroke="#f1d692" stroke-opacity=".35" stroke-width=".35" stroke-dasharray="1.2 1.2" fill="none"/>`).join('')}</svg>
+            ${people.map(([n, sc, ring, x, y], i) => `<div class="av av--${i + 1} float d${(i % 3) + 1}" style="left:${rtl ? 100 - x : x}%;top:${y}%;--ring:${ring}"><span>${initial(n)}</span>${sc && sc !== '–' ? `<em>${sc}</em>` : ''}</div>`).join('')}
+            <div class="ticket"><small>${codeWord}</small><b>QF7K-2M9X</b><i>${S.className}</i></div>
+            <div class="chip chip--task float d2"><strong>${S.taskTitle}</strong>${S.task}<div class="bar"><i></i></div><span class="sub">${S.taskDone}</span></div>
+            <div class="chip chip--mistake float d3"><strong>${S.mistakes}</strong>${mis1}</div>
+            <div class="chip chip--live float"><span class="score"><span>${S.rows[1][2]}</span></span><div><b>${S.rows[1][0]}</b><span class="sub"><span class="ar">${S.ses[0][0]}</span> · ${S.rows[1][1].split('·')[0].trim()}</span></div></div>
+          </div>`;
+  const ayah = 'تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ <mark>عَلَىٰ</mark> كُلِّ شَيْءٍ قَدِيرٌ';
+  const vig = [
+    `<div class="vig"><div><div class="codes">${'QF7K2M9X'.split('').map((c) => `<b>${c}</b>`).join('')}</div><div class="joins">${S.rows.slice(0, 4).map(([n]) => `<span>${initial(n)}</span>`).join('')}<span class="more">+20</span></div></div></div>`,
+    `<div class="vig"><div><div class="ayah">تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ</div><div class="pills"><span>${S.kinds[0]}</span><span>×3</span><span>${S.dueVal}</span></div></div></div>`,
+    `<div class="vig vig--mis"><span class="ring"><span>${S.s2[0][0]}</span></span><div style="text-align:center"><div class="ayah">${ayah}</div><span class="tag">${mis2}</span></div></div>`,
+  ];
   const langRow = LANGS.filter((x) => x !== L).map((x) => `<a href="${SLUGS[x]}" hreflang="${x}">${LANG_NAMES[x]}</a>`).join(' · ');
-  const arabicFont = rtl ? `<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>html[lang="${L}"] body,html[lang="${L}"] h1,html[lang="${L}"] h2,html[lang="${L}"] h3,html[lang="${L}"] p,html[lang="${L}"] li,html[lang="${L}"] a,html[lang="${L}"] span,html[lang="${L}"] button,html[lang="${L}"] summary,html[lang="${L}"] label,html[lang="${L}"] input,html[lang="${L}"] select,html[lang="${L}"] textarea{font-family:'Noto Naskh Arabic','Inter',sans-serif}</style>` : '';
+  const arabicFont = `<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">` + (rtl ? `
+<style>html[lang="${L}"] body,html[lang="${L}"] h1,html[lang="${L}"] h2,html[lang="${L}"] h3,html[lang="${L}"] p,html[lang="${L}"] li,html[lang="${L}"] a,html[lang="${L}"] span,html[lang="${L}"] button,html[lang="${L}"] summary,html[lang="${L}"] label,html[lang="${L}"] input,html[lang="${L}"] select,html[lang="${L}"] textarea{font-family:'Noto Naskh Arabic','Inter',sans-serif}</style>` : '');
 
   return `<!DOCTYPE html>
 <html lang="${L}" dir="${rtl ? 'rtl' : 'ltr'}">
@@ -235,9 +302,8 @@ ${arabicFont}
           </div>
           <div class="hero__proof">${p.proof.map((x) => `<span>${x}</span>`).join('')}</div>
         </div>
-        <div class="phone-wrap">
-          <div class="phone"><img src="${img(1)}" alt="${esc(p.alt[0])}" width="720" height="1520" fetchpriority="high"></div>
-          <p class="preview">${p.preview}</p>
+        <div>
+          ${sceneHtml}
         </div>
       </div>
     </section>
@@ -249,7 +315,7 @@ ${arabicFont}
           <h2>${p.howH}</h2>
         </div>
         <div class="flow">
-          ${p.steps.map(([h, t], i) => `<article class="flow__step"><div class="screen-card"><img src="${img([4, 3, 2][i])}" alt="${esc(p.alt[[3, 2, 1][i]])}" width="720" height="1520" loading="lazy"></div><span class="step__number">${rtl ? (L === 'ar' ? '١٢٣' : '۱۲۳')[i] : i + 1}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
+          ${p.steps.map(([h, t], i) => `<article class="flow__step">${vig[i]}<span class="step__number">${rtl ? (L === 'ar' ? '١٢٣' : '۱۲۳')[i] : i + 1}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
         </div>
       </div>
     </section>
