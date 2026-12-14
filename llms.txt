@@ -20,8 +20,15 @@ complements — but does not replace — a qualified human teacher.
   no fabricated scores.
 - Tajweed guidance: identifies errors in individual Arabic sounds and rules, with
   mouth and tongue positioning guidance for Makharij (articulation points).
-- Languages: English, Arabic, French, and Malay.
-- Contact: salam@qariai.app.
+- Languages: English, Arabic, French, Malay, Turkish and Urdu (app and website).
+- Sign in with Quran.com: QariAI is a verified connected app of the Quran Foundation.
+
+## Features (December 2026)
+- Recite: phoneme-level Tajweed feedback and Hifz practice on any āyah.
+- Tadabbur: a 30-day journey of one āyah a day to reflect on, with its root word and a 20-second Tajweed clip. Shareable as an image with the āyah text.
+- Tarakeeb: Arabic roots and word patterns, guided by Idris, an Arabic roots tutor. Free web version: https://qariai.app/arabic-roots
+- Qur'an games: Qur'an Quest (daily challenge), Tajweed Quest, Harf Writer (letter tracing), Qur'an Connect, Wasl and Cryptogram, with a weekly ranking.
+- Teacher Classroom (coming soon): a class code for teachers to follow students' practice and set āyahs. https://qariai.app/for-teachers
 
 ## Quick answers
 - What are the letters of Qalqalah? ق ط ب ج د (Qaf, Ta, Ba, Jeem, Dal), remembered as قُطْبُ جَدٍّ. They bounce when they carry a sukoon: https://qariai.app/learn/qalqalah-explained
