@@ -153,9 +153,11 @@ const head = ({ title, desc, path, ld }) => `<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="stylesheet" href="/arabic-roots/roots.css?v=2">
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/arabic-roots/roots-nav.css?v=1">
 </head>
 <body>
-<nav><div class="nav-inner"><a href="/" class="nav-brand"><img src="/logo.png?v=20260923" alt="QariAI logo"></a><a href="/arabic-roots/app" class="nav-cta">Open the app</a></div></nav>
+<nav class="rn" aria-label="Main"><div class="nav-inner"><a class="qa-brand" href="/" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><div class="rn-links"><a href="/academy">Academy</a><a href="/quran-games">Games</a><a href="/arabic-roots">Arabic Roots</a></div><div class="rn-right"><select class="rn-lang" aria-label="Choose language" onchange="if(this.value)location.href=this.value"><option value="/arabic-roots" selected>EN</option><option value="/ar/arabic-roots">AR</option><option value="/fr/arabic-roots">FR</option><option value="/ms/arabic-roots">MS</option><option value="/tr/arabic-roots">TR</option><option value="/ur/arabic-roots">UR</option></select><a href="/arabic-roots/app" class="nav-cta">Open the app</a><details class="rn-menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="rn-drop"><a href="/academy">Academy</a><a href="/quran-games">Games</a><a href="/arabic-roots">Arabic Roots</a><a href="/arabic-roots/roots">All roots</a></div></details></div></div></nav>
 `;
 const foot = `<footer><p>© 2026 QariAI · <a href="/">Home</a> · <a href="/arabic-roots">Arabic Roots</a> · <a href="/arabic-roots/roots">All roots A–Z</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p><p style="font-size:12px;margin-top:8px">Root and word data is derived in part from the Quranic Arabic Corpus (corpus.quran.com). Ayah links open quran.com.</p></footer>
 </body>
