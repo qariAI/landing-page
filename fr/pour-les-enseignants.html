@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QariAI pour les enseignants : suivez la pratique du Coran de votre classe (pilote)</title>
+  <meta name="description" content="Un code de classe pour vos élèves. Voyez qui a pratiqué, leurs scores de tajwid et leurs erreurs récurrentes, et fixez une tâche par semaine. Rejoignez le pilote enseignants.">
+  <link rel="canonical" href="https://qariai.app/fr/pour-les-enseignants">
+  <link rel="alternate" hreflang="en" href="https://qariai.app/for-teachers">
+  <link rel="alternate" hreflang="ar" href="https://qariai.app/ar/lil-muallimin">
+  <link rel="alternate" hreflang="fr" href="https://qariai.app/fr/pour-les-enseignants">
+  <link rel="alternate" hreflang="ms" href="https://qariai.app/ms/untuk-guru">
+  <link rel="alternate" hreflang="tr" href="https://qariai.app/tr/ogretmenler-icin">
+  <link rel="alternate" hreflang="ur" href="https://qariai.app/ur/asatiza-ke-liye">
+  <link rel="alternate" hreflang="x-default" href="https://qariai.app/for-teachers">
+  <link rel="icon" type="image/png" href="/favicon.png?v=20260726d">
+  <link rel="apple-touch-icon" href="/favicon.png?v=20260726d">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://qariai.app/fr/pour-les-enseignants">
+  <meta property="og:title" content="QariAI pour les enseignants : suivez la pratique du Coran de votre classe (pilote)">
+  <meta property="og:description" content="Un code de classe pour vos élèves. Voyez qui a pratiqué, leurs scores de tajwid et leurs erreurs récurrentes, et fixez une tâche par semaine. Rejoignez le pilote enseignants.">
+  <meta property="og:image" content="https://qariai.app/images/teachers/og-fr.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://qariai.app/images/teachers/og-fr.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"QariAI pour les enseignants : suivez la pratique du Coran de votre classe (pilote)","description":"Un code de classe pour vos élèves. Voyez qui a pratiqué, leurs scores de tajwid et leurs erreurs récurrentes, et fixez une tâche par semaine. Rejoignez le pilote enseignants.","url":"https://qariai.app/fr/pour-les-enseignants","inLanguage":"fr","publisher":{"@type":"Organization","name":"QariAI","url":"https://qariai.app"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Puis-je utiliser la classe enseignant dès aujourd’hui ?","acceptedAnswer":{"@type":"Answer","text":"Pas encore. Elle est en pilote avec un petit groupe d’enseignants. Rejoignez le pilote ci-dessus et nous vous écrirons quand votre place sera prête."}},{"@type":"Question","name":"Les enfants peuvent-ils rejoindre ?","acceptedAnswer":{"@type":"Answer","text":"Oui. La classe est surtout pensée pour les enfants. Les moins de 18 ans ont besoin de l’accord d’un parent, apparaissent sous un pseudo, et leur classement n’est visible que dans la classe."}},{"@type":"Question","name":"Que vois-je en tant qu’enseignant ?","acceptedAnswer":{"@type":"Answer","text":"Qui a pratiqué cette semaine, les récitations récentes et scores de tajwid de chaque élève, ses erreurs les plus fréquentes, sa place dans le classement de la semaine et la progression sur la tâche fixée."}},{"@type":"Question","name":"De quoi les élèves ont-ils besoin ?","acceptedAnswer":{"@type":"Answer","text":"De l’application QariAI sur Android. Une version iOS arrive bientôt."}},{"@type":"Question","name":"Remplace-t-il un enseignant de Coran ?","acceptedAnswer":{"@type":"Answer","text":"Non. Un enseignant qualifié reste essentiel pour la transmission, la correction et l’accompagnement. La classe enseignant vous aide à voir ce qui se passe entre les cours."}},{"@type":"Question","name":"Quelles langues ?","acceptedAnswer":{"@type":"Answer","text":"QariAI fonctionne en français, anglais, arabe, malais, turc et ourdou."}}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--green:#0b6e52;--deep:#123829;--gold:#be8a2c;--cream:#f4efe4;--paper:#fffdf8;--ink:#17251e;--muted:#59665e;--line:rgba(18,56,41,.11)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block;max-width:100%}
+.shell{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,253,248,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav__inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav__links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:650;color:#4f5d54}
+.nav__links a{text-decoration:none}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:800;transition:.2s ease;border:0;cursor:pointer;font-family:inherit}
+.button--solid{background:var(--green);color:#fff;box-shadow:0 13px 28px rgba(11,110,82,.23)}
+.button--solid:hover{transform:translateY(-2px);background:#095e47}
+.button--ghost{background:rgba(255,255,255,.65);border:1px solid rgba(18,56,41,.16);color:var(--deep)}
+.hero{padding:88px 0 82px;overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(360px,.72fr);gap:clamp(48px,8vw,104px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(11,110,82,.14);border-radius:999px;background:rgba(11,110,82,.08);color:var(--green);font-size:11px;font-weight:850;letter-spacing:.09em;text-transform:uppercase;margin-bottom:22px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(190,138,44,.13)}
+h1,h2,h3{font-family:'Spectral',serif;color:var(--deep)}
+h1{font-size:clamp(3.2rem,6vw,5.9rem);line-height:.93;letter-spacing:-.05em;max-width:760px;margin-bottom:25px}
+h1 em{display:block;color:var(--gold);font-weight:700}
+.hero__lede{max-width:620px;font-size:clamp(1.02rem,1.6vw,1.22rem);line-height:1.67;color:#48564d;margin-bottom:30px}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
+.hero__proof{display:flex;flex-wrap:wrap;gap:10px 18px;color:#647168;font-size:12.5px;font-weight:700}
+.hero__proof span{display:inline-flex;align-items:center;gap:8px}.hero__proof span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);opacity:.55}
+.phone-wrap{position:relative;display:flex;flex-direction:column;align-items:center}
+.phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
+.phone{position:relative;width:min(330px,86vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
+.phone img,.screen-card img{width:100%;height:auto;aspect-ratio:360/760;object-fit:cover;object-position:top;border-radius:34px;background:#f7f4ec}
+.preview{position:relative;margin-top:22px;font-size:11.5px;font-weight:650;color:#7a857d;text-align:center}
+.truth-strip{background:var(--deep);color:#fffdf8;padding:28px 0}
+.truth-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.13)}
+.truth{background:var(--deep);padding:9px 28px;display:flex;gap:14px;align-items:center}
+.truth b{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:rgba(255,255,255,.1);color:#f1d692}
+.truth b svg{width:18px;height:18px}
+.truth strong{display:block;font-size:14px;margin-bottom:3px}
+.truth span{font-size:12px;color:rgba(255,253,248,.62)}
+.section{padding:100px 0}.section--paper{background:var(--paper)}.section--soft{background:#ede6d7}
+.section-head{max-width:780px;margin:0 auto 52px;text-align:center}
+.kicker{display:block;color:var(--green);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;margin-bottom:13px}
+h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:18px}
+.section-head p{font-size:16px;line-height:1.7;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
+.step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
+.step h3{font-size:1.42rem;line-height:1.15;margin-bottom:10px}
+.step p{color:var(--muted);font-size:14px;line-height:1.64}
+.feature{display:grid;grid-template-columns:minmax(320px,.75fr) minmax(0,1.25fr);gap:clamp(48px,8vw,110px);align-items:center}
+.feature--flip .screen-card{order:2}
+.screen-card{position:relative;width:min(330px,88%);margin:0 auto;padding:9px;border-radius:42px;background:#111a16;box-shadow:0 28px 65px rgba(18,56,41,.22)}
+.screen-card img{border-radius:33px}
+.feature-copy h2{max-width:650px}
+.feature-copy>p{font-size:17px;line-height:1.72;color:var(--muted);margin-bottom:26px;max-width:650px}
+.checks{display:grid;gap:12px;list-style:none}
+.checks li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.55);font-size:14px;line-height:1.5;color:#35463c}
+.checks li::before{content:"✓";display:grid;place-items:center;width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;font-weight:900}
+.safe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.safe article{border-radius:24px;padding:30px;border:1px solid var(--line);background:#fff}
+.safe article:first-child{background:var(--deep);color:#fffdf8}
+.safe h3{font-size:1.45rem;line-height:1.2;margin-bottom:12px}
+.safe article:first-child h3{color:#fffdf8}
+.safe p{font-size:14.5px;line-height:1.68;color:var(--muted)}
+.safe article:first-child p{color:rgba(255,253,248,.72)}
+.teacher{padding:42px;border-radius:28px;background:linear-gradient(135deg,#fffdf8,#f6eddc);border:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
+.teacher h2{font-size:clamp(2rem,3.8vw,3.3rem)}
+.teacher p{max-width:790px;color:var(--muted);line-height:1.72;font-size:15px}
+.pilot{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,80px);align-items:start}
+.pilot__copy p{font-size:17px;line-height:1.72;color:var(--muted)}
+.pilot__mail{margin-top:22px;font-size:14px;color:var(--muted)}
+.pilot__mail a{color:var(--green);font-weight:750}
+.form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:0 20px 50px rgba(18,56,41,.07);display:grid;gap:16px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:block;font-size:12.5px;font-weight:750;color:var(--deep);margin-bottom:7px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fbf8f1;border:1px solid rgba(18,56,41,.16);border-radius:13px;padding:12px 14px;outline:none}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(11,110,82,.14);background:#fff}
+.form textarea{resize:vertical;min-height:96px}
+.form .button{width:100%;padding:16px}
+.form .button[disabled]{opacity:.6;cursor:default;transform:none}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.msg{font-size:14px;line-height:1.55;color:var(--muted);min-height:1px}
+.msg.err{color:#9a3412}.msg.err a{color:#9a3412;font-weight:750}
+.ok{display:none;background:#e3f1eb;border:1px solid rgba(11,110,82,.2);border-radius:20px;padding:28px;color:var(--deep);font-size:16px;line-height:1.6;font-weight:650}
+.faq{max-width:860px;margin:0 auto;display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:17px;padding:0 21px}
+summary{cursor:pointer;list-style:none;padding:20px 0;padding-inline-end:34px;font-weight:750;color:var(--deep);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;inset-inline-end:2px;top:15px;color:var(--green);font-size:25px;font-weight:500}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 21px;color:var(--muted);font-size:14px;line-height:1.68}
+.final{padding:94px 0;text-align:center;background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.22),transparent 70%);top:-330px;right:-120px}
+.final .shell{position:relative}
+.final h2{color:#fffdf8;max-width:760px;margin:0 auto 17px}
+.final p{color:rgba(255,253,248,.68);max-width:620px;margin:0 auto 28px;line-height:1.65}
+.final .button{background:#fffdf8;color:var(--deep)}
+footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:12.5px;flex-wrap:wrap}
+.footer-links{display:flex;gap:18px}.footer-links a,.lang-row a{text-decoration:none}
+.lang-row{font-size:.8rem;color:#94a3b8}
+[dir=rtl] .eyebrow,[dir=rtl] .kicker{letter-spacing:0;text-transform:none;font-size:13px}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0;line-height:1.45}
+[dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
+[dir=rtl] p,[dir=rtl] li{line-height:2}
+[dir=rtl] .phone{transform:rotate(-1.2deg)}
+@media(max-width:900px){.hero__grid,.feature,.pilot{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
+</style>
+
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <div class="shell nav__inner">
+      <a class="qa-brand" href="/fr" aria-label="QariAI home"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+      <div class="nav__links">
+        <a href="/fr/academy">Apprendre</a>
+        <a href="/fr/quran-games">Jeux</a>
+        <a class="button button--solid" href="#pilot" data-ga="teacher_nav_pilot">Rejoindre le pilote</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero__grid">
+        <div>
+          <span class="eyebrow">Pour les enseignants · Pilote bientôt</span>
+          <h1>La pratique du Coran de votre classe. <em>En un coup d’œil.</em></h1>
+          <p class="hero__lede">Donnez un seul code de classe à vos élèves. Voyez qui a pratiqué cette semaine, leurs scores de tajwid et les erreurs qui reviennent. Puis fixez la tâche de la semaine.</p>
+          <div class="hero__actions">
+            <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">Rejoindre le pilote enseignants</a>
+            <a class="button button--ghost" href="#how-it-works">Voir comment ça marche</a>
+          </div>
+          <div class="hero__proof"><span>Pas encore ouvert : pilote avec un petit groupe d’enseignants</span><span>Les moins de 18 ans rejoignent avec l’accord d’un parent</span><span>6 langues</span></div>
+        </div>
+        <div class="phone-wrap">
+          <div class="phone"><img src="/images/teachers/fr-1.webp?v=20261214" alt="Tableau de bord de la classe avec code, statistiques de la semaine, progression de la tâche et élèves" width="720" height="1520" fetchpriority="high"></div>
+          <p class="preview">Aperçu du design du pilote. Les détails peuvent changer.</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="truth-strip">
+      <div class="shell truth-grid">
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></b><div><strong>Un code de classe</strong><span>Les élèves rejoignent en quelques secondes.</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>De vraies récitations</strong><span>Scores et erreurs pour chaque élève.</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>Une tâche par semaine</strong><span>Fixez-la, puis suivez la progression.</span></div></div>
+      </div>
+    </aside>
+
+    <section id="how-it-works" class="section section--paper">
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">Comment ça marche</span>
+          <h2>Du code de classe à la progression de la semaine.</h2>
+          <p>Basé sur les retours de récitation que les élèves reçoivent déjà dans QariAI. Vous voyez ce qu’ils ont pratiqué, sans collecter d’enregistrements à la main.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="step__number">1</span><h3>Partagez votre code</h3><p>Chaque enseignant reçoit un code unique. Partagez-le en lien ou en QR code dans le groupe de la classe.</p></article>
+          <article class="step"><span class="step__number">2</span><h3>Les élèves rejoignent</h3><p>Ils saisissent le code dans QariAI. Les moins de 18 ans ont besoin de l’accord d’un parent.</p></article>
+          <article class="step"><span class="step__number">3</span><h3>Suivez et guidez</h3><p>Voyez la semaine de chaque élève, fixez une tâche et relancez ceux qui n’ont pas pratiqué.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="shell feature">
+        <div class="screen-card"><img src="/images/teachers/fr-1.webp?v=20261214" alt="Tableau de bord de la classe avec code, statistiques de la semaine, progression de la tâche et élèves" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">Tableau de bord</span>
+          <h2>Toute la classe d’un coup d’œil.</h2>
+          <p>Qui a pratiqué cette semaine, le score de tajwid moyen de la classe et qui relancer, triés par activité récente.</p>
+          <ul class="checks"><li>Le nombre d’élèves qui ont pratiqué cette semaine.</li><li>Le score de tajwid moyen, issu de vraies récitations.</li><li>Une liste par activité récente : les élèves discrets ressortent.</li><li>La progression sur la tâche de la semaine.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="shell feature feature--flip">
+        <div class="screen-card"><img src="/images/teachers/fr-2.webp?v=20261214" alt="La semaine d’un élève : jours de pratique, scores de tajwid, récitations récentes et erreurs fréquentes" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">Un élève</span>
+          <h2>Chaque récitation. Chaque erreur récurrente.</h2>
+          <p>Ouvrez la fiche d’un élève : jours de pratique, récitations récentes avec scores, place dans la classe et erreurs qui se répètent.</p>
+          <ul class="checks"><li>Les jours de pratique de la semaine.</li><li>Les récitations récentes avec score de tajwid, en mode récitation ou hifz.</li><li>Les erreurs fréquentes, comme une ghunna trop courte ou un madd trop long.</li><li>Sa place dans le classement hebdomadaire de la classe.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="shell feature">
+        <div class="screen-card"><img src="/images/teachers/fr-3.webp?v=20261214" alt="Fixer une tâche : réciter Al-Mulk 1–10 trois fois pour vendredi" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">Tâche de la semaine</span>
+          <h2>Le travail de la semaine en moins d’une minute.</h2>
+          <p>Choisissez quoi pratiquer, quels versets, combien de fois et pour quand. Ajoutez une note : toute la classe la reçoit.</p>
+          <ul class="checks"><li>Réciter, mémoriser ou jouer.</li><li>Une sourate et une plage de versets.</li><li>Le nombre de fois et une échéance.</li><li>Une courte note, par exemple : attention à la ghunna au verset 3.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="shell feature feature--flip">
+        <div class="screen-card"><img src="/images/teachers/fr-4.webp?v=20261214" alt="Vue élève : rejoindre avec le code, tâche de la semaine et classement" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">Côté élèves</span>
+          <h2>Une tâche. Un bouton pour commencer.</h2>
+          <p>Les élèves rejoignent avec votre code, voient la tâche de la semaine et leur progression, et récitent en un geste. Un classement visible seulement par la classe garde l’ambiance bienveillante.</p>
+          <ul class="checks"><li>Rejoindre avec le code à 8 caractères.</li><li>La tâche de la semaine et leur progression.</li><li>Un classement visible seulement par la classe.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">Pensé pour les classes d’enfants</span>
+          <h2>Sûr pour les jeunes élèves.</h2>
+          <p>La plupart des cours de Coran accueillent des enfants. La classe enseignant est conçue pour eux dès le départ.</p>
+        </div>
+        <div class="safe">
+          <article><h3>Accord parental</h3><p>Les moins de 18 ans ne rejoignent qu’après qu’un parent a coché la case d’accord.</p></article>
+          <article><h3>Pseudo et classement interne</h3><p>Les élèves apparaissent sous un pseudo. Le classement n’est visible que dans la classe.</p></article>
+          <article><h3>Vous gardez la main</h3><p>Retirez un élève ou changez le code de classe à tout moment.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="shell teacher">
+        <div>
+          <span class="kicker">Guidé par l’enseignant</span>
+          <h2>Il soutient votre enseignement. Il ne le remplace pas.</h2>
+          <p>QariAI vérifie la pratique entre les cours. C’est vous qui enseignez, corrigez et décidez de la suite. Le tableau de bord vous montre où regarder.</p>
+        </div>
+        <a class="button button--ghost" href="/fr/academy">Visiter l’Académie</a>
+      </div>
+    </section>
+
+    <section id="pilot" class="section section--soft">
+      <div class="shell pilot">
+        <div class="pilot__copy">
+          <span class="kicker">Pilote enseignants</span>
+          <h2>Rejoignez le pilote.</h2>
+          <p>Nous ouvrons d’abord la classe enseignant à un petit groupe d’enseignants. Parlez-nous de votre classe, nous vous répondrons par e-mail.</p>
+          <p class="pilot__mail">Vous préférez l’e-mail ? Écrivez à <a href="mailto:salam@qariai.app?subject=Teacher%20Classroom%20pilot">salam@qariai.app</a></p>
+        </div>
+        <div>
+          <form class="form" id="tf" novalidate>
+            <div class="row">
+              <div><label for="tf-n">Votre nom *</label><input id="tf-n" name="name" type="text" autocomplete="name" required maxlength="120"></div>
+              <div><label for="tf-e">E-mail *</label><input id="tf-e" name="email" type="email" autocomplete="email" required maxlength="160" dir="ltr"></div>
+            </div>
+            <div class="row">
+              <div><label for="tf-c">Pays *</label><input id="tf-c" name="country" type="text" autocomplete="country-name" required maxlength="80"></div>
+              <div><label for="tf-o">École, madrasa ou mosquée</label><input id="tf-o" name="link" type="text" maxlength="300"></div>
+            </div>
+            <div class="row">
+              <div><label for="tf-s">Combien d’élèves ?</label><select id="tf-s" name="students"><option value="">Choisir…</option><option>1–10</option><option>11–25</option><option>26–60</option><option>Plus de 60</option></select></div>
+              <div><label for="tf-a">Âge des élèves</label><select id="tf-a" name="ages"><option value="">Choisir…</option><option>Moins de 12 ans</option><option>12–17 ans</option><option>18 ans et plus</option><option>Âges mélangés</option></select></div>
+            </div>
+            <div><label for="tf-x">Quelque chose à nous dire ? (facultatif)</label><textarea id="tf-x" name="notes" rows="3" maxlength="1500"></textarea></div>
+            <div class="hp" aria-hidden="true"><label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+            <button class="button button--solid" type="submit" id="tf-go">Demander une place</button>
+            <div class="msg" id="tf-msg" role="status"></div>
+          </form>
+          <div class="ok" id="tf-ok" role="status">JazakAllahu khayran. Nous avons bien reçu votre demande et vous écrirons.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="shell">
+        <div class="section-head"><span class="kicker">Questions</span><h2>La classe enseignant, clairement expliquée.</h2></div>
+        <div class="faq">
+          <details><summary>Puis-je utiliser la classe enseignant dès aujourd’hui ?</summary><p>Pas encore. Elle est en pilote avec un petit groupe d’enseignants. Rejoignez le pilote ci-dessus et nous vous écrirons quand votre place sera prête.</p></details>
+          <details><summary>Les enfants peuvent-ils rejoindre ?</summary><p>Oui. La classe est surtout pensée pour les enfants. Les moins de 18 ans ont besoin de l’accord d’un parent, apparaissent sous un pseudo, et leur classement n’est visible que dans la classe.</p></details>
+          <details><summary>Que vois-je en tant qu’enseignant ?</summary><p>Qui a pratiqué cette semaine, les récitations récentes et scores de tajwid de chaque élève, ses erreurs les plus fréquentes, sa place dans le classement de la semaine et la progression sur la tâche fixée.</p></details>
+          <details><summary>De quoi les élèves ont-ils besoin ?</summary><p>De l’application QariAI sur Android. Une version iOS arrive bientôt.</p></details>
+          <details><summary>Remplace-t-il un enseignant de Coran ?</summary><p>Non. Un enseignant qualifié reste essentiel pour la transmission, la correction et l’accompagnement. La classe enseignant vous aide à voir ce qui se passe entre les cours.</p></details>
+          <details><summary>Quelles langues ?</summary><p>QariAI fonctionne en français, anglais, arabe, malais, turc et ourdou.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="shell">
+        <h2>Gardez un œil sur la pratique de votre classe.</h2>
+        <p>Les places du pilote sont limitées. Parlez-nous de votre classe.</p>
+        <a class="button" href="#pilot" data-ga="teacher_final_pilot">Rejoindre le pilote enseignants</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>© 2026 QariAI · Conçu pour la Oumma</span>
+      <div class="footer-links"><a href="/fr/academy">Apprendre</a><a href="/about">À propos</a><a href="/privacy">Confidentialité</a><a href="mailto:salam@qariai.app">Contact</a></div>
+      <span class="lang-row"><a href="/for-teachers" hreflang="en">English</a> · <a href="/ar/lil-muallimin" hreflang="ar">العربية</a> · <a href="/ms/untuk-guru" hreflang="ms">Bahasa Melayu</a> · <a href="/tr/ogretmenler-icin" hreflang="tr">Türkçe</a> · <a href="/ur/asatiza-ke-liye" hreflang="ur">اردو</a></span>
+    </div>
+  </footer>
+<script>(function(){
+var T={"sending":"Envoi…","submit":"Demander une place","required":"Merci de remplir les champs obligatoires.","err":"L’envoi a échoué. Écrivez-nous plutôt :","errLink":"ouvrir un e-mail prérempli","subject":"Teacher Classroom pilot","lang":"fr"};
+document.querySelectorAll('[data-ga]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','teacher_pilot_cta',{place:a.getAttribute('data-ga'),lang:T.lang})})});
+var f=document.getElementById('tf'),b=document.getElementById('tf-go'),m=document.getElementById('tf-msg');
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var d={track:'classroom',lang:T.lang};new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.country){m.className='msg err';m.textContent=T.required;return}
+b.disabled=true;b.textContent=T.sending;m.className='msg';m.textContent='';
+fetch('/api/partner',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return r.ok&&j.ok})}).then(function(ok){
+if(!ok)throw 0;f.style.display='none';document.getElementById('tf-ok').style.display='block';if(window.gtag)gtag('event','teacher_pilot_request',{lang:T.lang,students:d.students||'',ages:d.ages||''})}).catch(function(){
+b.disabled=false;b.textContent=T.submit;m.className='msg err';
+var body=encodeURIComponent('Name: '+d.name+'\nCountry: '+d.country+'\nSchool: '+(d.link||'')+'\nStudents: '+(d.students||'')+'\nAges: '+(d.ages||'')+'\n\n'+(d.notes||''));
+m.innerHTML=T.err+' <a href="mailto:salam@qariai.app?subject='+encodeURIComponent(T.subject)+'&body='+body+'">'+T.errLink+'</a>'})});
+})()</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
