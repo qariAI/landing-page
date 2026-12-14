@@ -55,6 +55,15 @@ h1 em{display:block;color:var(--gold);font-weight:700}
 .kicker{display:block;color:var(--green);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;margin-bottom:13px}
 h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:18px}
 .section-head p{font-size:16px;line-height:1.7;color:var(--muted)}
+.ben{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ben article{position:relative;background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px 32px 30px;box-shadow:0 16px 42px rgba(18,56,41,.055);overflow:hidden}
+.ben article:first-child{background:var(--deep);border-color:var(--deep)}
+.ben article:first-child h3{color:#fffdf8}.ben article:first-child p{color:rgba(255,253,248,.72)}
+.ben article:first-child .ben__ic{background:rgba(255,255,255,.1);color:#f1d692}
+.ben__ic{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:rgba(11,110,82,.09);color:var(--green);margin-bottom:22px}
+.ben__ic svg{width:24px;height:24px}
+.ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
+.ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -117,14 +126,18 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
-@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 `;
 
 const ICONS = {
-  code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>',
+  code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg>',
   wave: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg>',
   task: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  ear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0118 0v2"/><path d="M21 15a2 2 0 01-2 2h-1v-5h3zM3 15a2 2 0 002 2h1v-5H3z"/></svg>',
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
+  rise: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>',
 };
 
 function build(L) {
@@ -223,7 +236,20 @@ ${arabicFont}
       </div>
     </aside>
 
-    <section id="how-it-works" class="section section--paper">
+    <section class="section section--paper">
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">${p.benK}</span>
+          <h2>${p.benH}</h2>
+          <p>${p.benP}</p>
+        </div>
+        <div class="ben">
+          ${p.ben.map(([h, t], i) => `<article><span class="ben__ic">${[ICONS.clock, ICONS.ear, ICONS.target, ICONS.rise][i]}</span><h3>${h}</h3><p>${t}</p></article>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section section--soft">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">${p.howK}</span>
@@ -235,12 +261,12 @@ ${arabicFont}
         </div>
       </div>
     </section>
-${feature(1, p.f1K, p.f1H, p.f1P, p.f1C, false, true)}
-${feature(2, p.f2K, p.f2H, p.f2P, p.f2C, true, false)}
-${feature(3, p.f3K, p.f3H, p.f3P, p.f3C, false, true)}
-${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, false)}
+${feature(1, p.f1K, p.f1H, p.f1P, p.f1C, false, false)}
+${feature(2, p.f2K, p.f2H, p.f2P, p.f2C, true, true)}
+${feature(3, p.f3K, p.f3H, p.f3P, p.f3C, false, false)}
+${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, true)}
 
-    <section class="section section--soft">
+    <section class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">${p.safeK}</span>
@@ -253,7 +279,7 @@ ${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, false)}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell teacher">
         <div>
           <span class="kicker">${p.tK}</span>
@@ -264,7 +290,7 @@ ${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, false)}
       </div>
     </section>
 
-    <section id="pilot" class="section section--soft">
+    <section id="pilot" class="section section--paper">
       <div class="shell pilot">
         <div class="pilot__copy">
           <span class="kicker">${p.formK}</span>
@@ -296,7 +322,7 @@ ${feature(4, p.f4K, p.f4H, p.f4P, p.f4C, true, false)}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell">
         <div class="section-head"><span class="kicker">${p.faqK}</span><h2>${p.faqH}</h2></div>
         <div class="faq">

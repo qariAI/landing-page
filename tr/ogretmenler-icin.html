@@ -72,6 +72,15 @@ h1 em{display:block;color:var(--gold);font-weight:700}
 .kicker{display:block;color:var(--green);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;margin-bottom:13px}
 h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:18px}
 .section-head p{font-size:16px;line-height:1.7;color:var(--muted)}
+.ben{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ben article{position:relative;background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px 32px 30px;box-shadow:0 16px 42px rgba(18,56,41,.055);overflow:hidden}
+.ben article:first-child{background:var(--deep);border-color:var(--deep)}
+.ben article:first-child h3{color:#fffdf8}.ben article:first-child p{color:rgba(255,253,248,.72)}
+.ben article:first-child .ben__ic{background:rgba(255,255,255,.1);color:#f1d692}
+.ben__ic{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:rgba(11,110,82,.09);color:var(--green);margin-bottom:22px}
+.ben__ic svg{width:24px;height:24px}
+.ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
+.ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -134,8 +143,8 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
-@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 </style>
 
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
@@ -158,7 +167,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div>
           <span class="eyebrow">Öğretmenler için · Pilot yakında</span>
           <h1>Sınıfınızın Kur’an çalışması. <em>Tek ekranda.</em></h1>
-          <p class="hero__lede">Öğrencilerinize tek bir sınıf kodu verin. Bu hafta kimin çalıştığını, tecvid puanlarını ve tekrar eden hataları görün. Sonra haftanın ödevini belirleyin.</p>
+          <p class="hero__lede">Kimin çalıştığını tahmin etmeye son. Öğrencilerinizin evde QariAI’da yaptığı her okuma tecvid açısından puanlanır ve tekrarlayan hataları size gelir. Derse kimin size ihtiyacı olduğunu ve neyi öğreteceğinizi bilerek girin.</p>
           <div class="hero__actions">
             <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">Öğretmen pilotuna katıl</a>
             <a class="button button--ghost" href="#how-it-works">Nasıl çalışır</a>
@@ -174,13 +183,29 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 
     <aside class="truth-strip">
       <div class="shell truth-grid">
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></b><div><strong>Tek sınıf kodu</strong><span>Öğrenciler saniyeler içinde katılır.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>Gerçek okumalar</strong><span>Her öğrencinin puanı ve hataları.</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>Haftada bir ödev</strong><span>Belirleyin, ilerlemeyi izleyin.</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg></b><div><strong>Sesli mesaj peşinde koşmaya son</strong><span>Okumalar puanlanmış olarak gelir.</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>Kimin geride kaldığını görün</strong><span>Sınavdan sonra değil, bir sonraki dersten önce.</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>Gerçekten yapılan çalışma</strong><span>Haftada bir net ödev, başlamak için tek dokunuş.</span></div></div>
       </div>
     </aside>
 
-    <section id="how-it-works" class="section section--paper">
+    <section class="section section--paper">
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">Öğretmenler neden istiyor</span>
+          <h2>Daha çok çalışma. Daha az kontrol. Daha iyi dersler.</h2>
+          <p>Öğretmen Sınıfı dersler arasında dinlemeyi ve takibi üstlenir; sınıftaki vaktiniz öğretmeye kalır.</p>
+        </div>
+        <div class="ben">
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Her hafta kazanılan zaman</h3><p>Onlarca sesli mesajı tek tek dinlemeyin. QariAI her okumayı önce puanlar; siz yalnızca kulak vermeniz gerekeni açarsınız.</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0118 0v2"/><path d="M21 15a2 2 0 01-2 2h-1v-5h3zM3 15a2 2 0 002 2h1v-5H3z"/></svg></span><h3>Her öğrenci, her gün duyulur</h3><p>Öğrenciler ders olmayan günlerde bile her denemede geri bildirim alır. Hepsini tek yerde görürsünüz.</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Öğrencinin olduğu yerden başlayan dersler</h3><p>Derse girmeden sınıfın en sık hatasını bilin ve önce onu öğretin.</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>Yerleşik motivasyon</h3><p>Haftalık ödev, ilerleme çubuğu ve dostça sınıf sıralaması öğrencileri çalışmaya geri getirir.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section section--soft">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">Nasıl çalışır</span>
@@ -195,55 +220,55 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--soft">
+    <section class="section section--paper">
       <div class="shell feature">
         <div class="screen-card"><img src="/images/teachers/tr-1.webp?v=20261214" alt="Sınıf kodu, haftalık istatistikler, ödev ilerlemesi ve öğrencilerle öğretmen paneli" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
           <span class="kicker">Sınıf paneli</span>
-          <h2>Bütün sınıf tek bakışta.</h2>
-          <p>Bu hafta kimin çalıştığı, sınıfın ortalama tecvid puanı ve kime hatırlatma gerektiği, son etkinliğe göre sıralı.</p>
-          <ul class="checks"><li>Bu hafta kaç öğrencinin çalıştığı.</li><li>Gerçek okumalardan ortalama tecvid puanı.</li><li>Son etkinliğe göre liste: sessiz kalan öğrenciler hemen görünür.</li><li>Haftanın ödevindeki ilerleme.</li></ul>
+          <h2>Ders başlamadan kimin size ihtiyacı olduğunu bilin.</h2>
+          <p>Tek ekran kimin çalıştığını, sınıfın nasıl okuduğunu ve kimin sessizleştiğini söyler; hiçbir öğrenci gözden kaçmaz.</p>
+          <ul class="checks"><li>Bu hafta kaç öğrencinin çalıştığını bir bakışta görün.</li><li>Sınıfın ortalama tecvid puanını gerçek okumalardan takip edin.</li><li>Sessiz kalan öğrenciler listenin başına çıkar, onlara erkenden ulaşırsınız.</li><li>Öğrenciler tamamladıkça haftanın ödevinin dolduğunu izleyin.</li></ul>
         </div>
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell feature feature--flip">
         <div class="screen-card"><img src="/images/teachers/tr-2.webp?v=20261214" alt="Bir öğrencinin haftası: çalışma günleri, tecvid puanları, son okumalar ve sık hatalar" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
           <span class="kicker">Tek öğrenci</span>
-          <h2>Her okuma. Tekrarlayan her hata.</h2>
-          <p>Herhangi bir öğrenciyi açın: çalıştığı günler, puanlarıyla son okumaları, sınıftaki sırası ve tekrar eden hataları.</p>
-          <ul class="checks"><li>Bu haftaki çalışma günleri.</li><li>Okuma veya hafızlık modunda, tecvid puanlı son okumalar.</li><li>Kısa gunne ya da fazla uzatılan med gibi sık hatalar.</li><li>Sınıfın haftalık sıralamasındaki yeri.</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/tr-3.webp?v=20261214" alt="Haftalık ödev verme: Mülk 1–10’u Cuma’ya kadar üç kez oku" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">Haftalık ödev</span>
-          <h2>Haftanın ödevini bir dakikadan kısa sürede verin.</h2>
-          <p>Neye çalışılacağını, hangi ayetleri, kaç kez ve ne zamana kadar olduğunu seçin. Bir not ekleyin, tüm sınıfa gitsin.</p>
-          <ul class="checks"><li>Okuma, ezber ya da oyun.</li><li>Bir sure ve ayet aralığı seçin.</li><li>Kaç kez ve son tarihi belirleyin.</li><li>Kısa bir not ekleyin, örneğin: 3. ayetteki gunneye dikkat edin.</li></ul>
+          <h2>Sadece puanı değil, hatanın kökünü düzeltin.</h2>
+          <p>Herhangi bir öğrenciyi açın ve neyin yanlış gittiğini tam olarak görün: hangi ayetler, hangi kural, ne sıklıkla. Düzeltmeniz doğru yere iner.</p>
+          <ul class="checks"><li>Bu haftaki çalışma günleri, emek görünür olur.</li><li>Okuma veya hafızlık modunda, tecvid puanlı son okumalar.</li><li>Kısa gunne ya da fazla uzatılan med gibi tekrarlayan hatalar adıyla.</li><li>Sınıfın haftalık sıralamasındaki yeri.</li></ul>
         </div>
       </div>
     </section>
 
     <section class="section section--paper">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/tr-4.webp?v=20261214" alt="Öğrenci görünümü: kodla katılım, haftanın ödevi ve sınıf sıralaması" width="720" height="1520" loading="lazy"></div>
+      <div class="shell feature">
+        <div class="screen-card"><img src="/images/teachers/tr-3.webp?v=20261214" alt="Haftalık ödev verme: Mülk 1–10’u Cuma’ya kadar üç kez oku" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
-          <span class="kicker">Öğrenciler ne görür</span>
-          <h2>Tek ödev. Başlamak için tek düğme.</h2>
-          <p>Öğrenciler kodunuzla katılır, haftanın ödevini ve ilerlemelerini görür, tek dokunuşla okumaya başlar. Yalnızca sınıf içi sıralama rekabeti dostça tutar.</p>
-          <ul class="checks"><li>8 karakterlik kodla katılım.</li><li>Haftanın ödevi ve ilerleme.</li><li>Yalnızca sınıfın görebildiği sıralama.</li></ul>
+          <span class="kicker">Haftalık ödev</span>
+          <h2>Ödev bir dakikadan kısa sürede hazır.</h2>
+          <p>Ayetleri, kaç kez okunacağını ve son tarihi seçin. Bir not ekleyin. Her öğrencinin telefonuna gider, kimin yaptığını görürsünüz.</p>
+          <ul class="checks"><li>Okuma, ezber ya da oyun.</li><li>Herhangi bir sure ve ayet aralığı.</li><li>Kaç kez ve son tarihi belirleyin.</li><li>Kısa bir not ekleyin, örneğin: 3. ayetteki gunneye dikkat edin.</li></ul>
         </div>
       </div>
     </section>
 
     <section class="section section--soft">
+      <div class="shell feature feature--flip">
+        <div class="screen-card"><img src="/images/teachers/tr-4.webp?v=20261214" alt="Öğrenci görünümü: kodla katılım, haftanın ödevi ve sınıf sıralaması" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">Öğrenciler ne görür</span>
+          <h2>Öğrenciler bu akşam ne yapacaklarını tam olarak bilir.</h2>
+          <p>Kaybolan kâğıtlar ve belirsiz ödevler yok. Öğrenciler haftanın ödevini, ilerlemelerini ve Başla düğmesini görür. Sınıf içi sıralama dostça bir teşvik katar.</p>
+          <ul class="checks"><li>8 karakterlik kodunuzla katılım.</li><li>Haftanın ödevi ve ilerleme, ilk ekranda.</li><li>Yalnızca sınıfın görebildiği sıralama.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">Çocuk sınıfları için</span>
@@ -258,7 +283,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell teacher">
         <div>
           <span class="kicker">Öğretmen rehberliğinde</span>
@@ -269,7 +294,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section id="pilot" class="section section--soft">
+    <section id="pilot" class="section section--paper">
       <div class="shell pilot">
         <div class="pilot__copy">
           <span class="kicker">Öğretmen pilotu</span>
@@ -301,7 +326,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell">
         <div class="section-head"><span class="kicker">Sorular</span><h2>Öğretmen Sınıfı, açıkça.</h2></div>
         <div class="faq">

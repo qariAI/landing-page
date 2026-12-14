@@ -72,6 +72,15 @@ h1 em{display:block;color:var(--gold);font-weight:700}
 .kicker{display:block;color:var(--green);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;margin-bottom:13px}
 h2{font-size:clamp(2.35rem,4.5vw,4.1rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:18px}
 .section-head p{font-size:16px;line-height:1.7;color:var(--muted)}
+.ben{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ben article{position:relative;background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px 32px 30px;box-shadow:0 16px 42px rgba(18,56,41,.055);overflow:hidden}
+.ben article:first-child{background:var(--deep);border-color:var(--deep)}
+.ben article:first-child h3{color:#fffdf8}.ben article:first-child p{color:rgba(255,253,248,.72)}
+.ben article:first-child .ben__ic{background:rgba(255,255,255,.1);color:#f1d692}
+.ben__ic{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:rgba(11,110,82,.09);color:var(--green);margin-bottom:22px}
+.ben__ic svg{width:24px;height:24px}
+.ben h3{font-size:1.6rem;line-height:1.15;margin-bottom:10px}
+.ben p{color:var(--muted);font-size:15px;line-height:1.66;max-width:460px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 16px 42px rgba(18,56,41,.055)}
 .step__number{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--deep);color:#f1d692;font-weight:850;margin-bottom:24px}
@@ -134,8 +143,8 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 [dir=rtl] h1{font-size:clamp(2.6rem,5.2vw,4.6rem);line-height:1.3}
 [dir=rtl] p,[dir=rtl] li{line-height:2}
 [dir=rtl] .phone{transform:rotate(-1.2deg)}
-@media(max-width:900px){.hero__grid,.feature,.pilot{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
-@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
+@media(max-width:900px){.hero__grid,.feature,.pilot,.ben{grid-template-columns:1fr}.hero__grid,.feature{text-align:center}.hero__lede{margin-inline:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps,.safe{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-inline:auto}.checks{text-align:start}.feature--flip .screen-card{order:0}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
+@media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px;width:auto}.hero{padding:56px 0 64px}.hero__grid{gap:30px}h1{font-size:clamp(2.7rem,13vw,4rem)}[dir=rtl] h1{font-size:clamp(2.3rem,11vw,3.4rem)}h2{font-size:clamp(2rem,9vw,2.6rem)}.hero__actions{display:grid}.button{width:100%}.section{padding:72px 0}.steps{gap:12px}.step{padding:24px}.ben article{padding:26px 22px}.ben h3{font-size:1.4rem}.teacher{padding:28px 22px}.form{padding:22px}.form .row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}.hero__proof{display:grid;gap:6px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>html[lang="ur"] body,html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] p,html[lang="ur"] li,html[lang="ur"] a,html[lang="ur"] span,html[lang="ur"] button,html[lang="ur"] summary,html[lang="ur"] label,html[lang="ur"] input,html[lang="ur"] select,html[lang="ur"] textarea{font-family:'Noto Naskh Arabic','Inter',sans-serif}</style>
@@ -159,7 +168,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
         <div>
           <span class="eyebrow">اساتذہ کے لیے · پائلٹ جلد</span>
           <h1>آپ کی کلاس کی قرآن مشق <em>ایک ہی نظر میں۔</em></h1>
-          <p class="hero__lede">اپنے طلبہ کو ایک کلاس کوڈ دیں۔ دیکھیں اس ہفتے کس نے مشق کی، ان کے تجوید اسکور اور کون سی غلطیاں بار بار ہو رہی ہیں۔ پھر ہفتے کا کام طے کریں۔</p>
+          <p class="hero__lede">اب اندازے لگانا بند کریں کہ کس نے مشق کی۔ آپ کے طلبہ گھر پر QariAI میں جو بھی تلاوت کرتے ہیں اس کا تجوید اسکور بنتا ہے، اور ان کی بار بار کی غلطیاں آپ تک پہنچتی ہیں۔ کلاس میں یہ جانتے ہوئے آئیں کہ کسے آپ کی ضرورت ہے، اور کیا پڑھانا ہے۔</p>
           <div class="hero__actions">
             <a class="button button--solid" href="#pilot" data-ga="teacher_hero_pilot">اساتذہ پائلٹ میں شامل ہوں</a>
             <a class="button button--ghost" href="#how-it-works">یہ کیسے کام کرتا ہے</a>
@@ -175,13 +184,29 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
 
     <aside class="truth-strip">
       <div class="shell truth-grid">
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></b><div><strong>ایک کلاس کوڈ</strong><span>طلبہ چند سیکنڈ میں شامل۔</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>حقیقی تلاوتیں</strong><span>ہر طالب علم کے اسکور اور غلطیاں۔</span></div></div>
-        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>ہفتے کا ایک کام</strong><span>طے کریں اور پیش رفت دیکھیں۔</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg></b><div><strong>وائس نوٹس کے پیچھے بھاگنا ختم</strong><span>تلاوتیں پہلے سے اسکور شدہ آتی ہیں۔</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></b><div><strong>دیکھیں کون پیچھے رہ رہا ہے</strong><span>امتحان کے بعد نہیں، اگلے سبق سے پہلے۔</span></div></div>
+        <div class="truth"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></b><div><strong>مشق جو واقعی ہوتی ہے</strong><span>ہر ہفتے ایک واضح کام، شروع کرنے کو ایک ٹچ۔</span></div></div>
       </div>
     </aside>
 
-    <section id="how-it-works" class="section section--paper">
+    <section class="section section--paper">
+      <div class="shell">
+        <div class="section-head">
+          <span class="kicker">اساتذہ اسے کیوں چاہتے ہیں</span>
+          <h2>زیادہ مشق۔ کم جانچ۔ بہتر اسباق۔</h2>
+          <p>ٹیچر کلاس روم اسباق کے درمیان سننے اور نظر رکھنے کا کام کرتا ہے، تاکہ کلاس کا وقت پڑھانے میں لگے۔</p>
+        </div>
+        <div class="ben">
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>ہر ہفتے وقت کی بچت</h3><p>درجنوں وائس نوٹس ایک ایک کر کے سننے کی ضرورت نہیں۔ QariAI پہلے ہر تلاوت کا اسکور بناتا ہے، آپ صرف وہی کھولیں جسے سننا ضروری ہے۔</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0118 0v2"/><path d="M21 15a2 2 0 01-2 2h-1v-5h3zM3 15a2 2 0 002 2h1v-5H3z"/></svg></span><h3>ہر طالب علم، ہر روز سنا جائے</h3><p>طلبہ کو ہر کوشش پر فیڈبیک ملتا ہے، ان دنوں بھی جب کلاس نہیں ہوتی۔ آپ سب کچھ ایک جگہ دیکھتے ہیں۔</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>سبق وہاں سے شروع جہاں طلبہ ہیں</h3><p>کلاس آنے سے پہلے جانیں کہ سب سے عام غلطی کیا ہے، اور پہلے وہی پڑھائیں۔</p></article>
+          <article><span class="ben__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>حوصلہ افزائی ساتھ ساتھ</h3><p>ہفتہ وار کام، پیش رفت کی پٹی اور کلاس کی دوستانہ رینکنگ طلبہ کو بار بار مشق پر واپس لاتی ہے۔</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section section--soft">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">یہ کیسے کام کرتا ہے</span>
@@ -196,55 +221,55 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--soft">
+    <section class="section section--paper">
       <div class="shell feature">
         <div class="screen-card"><img src="/images/teachers/ur-1.webp?v=20261214" alt="کلاس کوڈ، ہفتہ وار اعداد، کام کی پیش رفت اور طلبہ کے ساتھ استاد کا ڈیش بورڈ" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
           <span class="kicker">کلاس ڈیش بورڈ</span>
-          <h2>پوری کلاس ایک نظر میں۔</h2>
-          <p>اس ہفتے کس نے مشق کی، کلاس کا اوسط تجوید اسکور، اور کسے یاد دہانی چاہیے، آخری سرگرمی کے لحاظ سے۔</p>
-          <ul class="checks"><li>اس ہفتے کتنے طلبہ نے مشق کی۔</li><li>حقیقی تلاوتوں سے اوسط تجوید اسکور۔</li><li>آخری سرگرمی کے لحاظ سے فہرست، تاکہ پیچھے رہ جانے والے نظر آئیں۔</li><li>اس ہفتے کے کام میں پیش رفت۔</li></ul>
+          <h2>کلاس شروع ہونے سے پہلے جانیں کسے آپ کی ضرورت ہے۔</h2>
+          <p>ایک ہی اسکرین بتاتی ہے کس نے مشق کی، کلاس کیسی تلاوت کر رہی ہے اور کون خاموش ہو گیا، تاکہ کوئی طالب علم نظر سے نہ چھوٹے۔</p>
+          <ul class="checks"><li>ایک نظر میں دیکھیں اس ہفتے کتنے طلبہ نے مشق کی۔</li><li>حقیقی تلاوتوں سے کلاس کا اوسط تجوید اسکور دیکھیں۔</li><li>خاموش طلبہ فہرست میں اوپر آ جاتے ہیں تاکہ آپ جلد ان تک پہنچیں۔</li><li>طلبہ کے مکمل کرتے ہی ہفتے کا کام بھرتا دیکھیں۔</li></ul>
         </div>
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell feature feature--flip">
         <div class="screen-card"><img src="/images/teachers/ur-2.webp?v=20261214" alt="ایک طالب علم کا ہفتہ: مشق کے دن، تجوید اسکور، حالیہ تلاوتیں اور عام غلطیاں" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
           <span class="kicker">ایک طالب علم</span>
-          <h2>ہر تلاوت۔ ہر بار بار کی غلطی۔</h2>
-          <p>کسی بھی طالب علم کو کھولیں: مشق کے دن، اسکور کے ساتھ حالیہ تلاوتیں، کلاس میں درجہ، اور بار بار ہونے والی غلطیاں۔</p>
-          <ul class="checks"><li>اس ہفتے مشق کے دن۔</li><li>تلاوت یا حفظ موڈ میں تجوید اسکور کے ساتھ حالیہ تلاوتیں۔</li><li>عام غلطیاں، جیسے مختصر غنہ یا ضرورت سے لمبا مد۔</li><li>کلاس کی ہفتہ وار رینکنگ میں جگہ۔</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft">
-      <div class="shell feature">
-        <div class="screen-card"><img src="/images/teachers/ur-3.webp?v=20261214" alt="ہفتہ وار کام دینا: جمعہ تک الملک ۱–۱۰ کی تین بار تلاوت" width="720" height="1520" loading="lazy"></div>
-        <div class="feature-copy">
-          <span class="kicker">ہفتہ وار کام</span>
-          <h2>ایک منٹ سے کم میں ہفتے کا کام دیں۔</h2>
-          <p>منتخب کریں کیا مشق کرنی ہے، کون سی آیات، کتنی بار اور کب تک۔ ایک نوٹ لکھیں، پوری کلاس کو مل جائے گا۔</p>
-          <ul class="checks"><li>تلاوت، حفظ یا گیم۔</li><li>سورت اور آیات کی حد منتخب کریں۔</li><li>کتنی بار اور آخری تاریخ طے کریں۔</li><li>مختصر نوٹ، مثلاً: آیت ۳ میں غنہ پر توجہ دیں۔</li></ul>
+          <h2>صرف اسکور نہیں، غلطی کی جڑ درست کریں۔</h2>
+          <p>کسی بھی طالب علم کو کھولیں اور ٹھیک ٹھیک دیکھیں کہاں مسئلہ ہے: کون سی آیات، کون سا قاعدہ، اور کتنی بار۔ آپ کی اصلاح صحیح جگہ پر پہنچتی ہے۔</p>
+          <ul class="checks"><li>اس ہفتے مشق کے دن، تاکہ محنت نظر آئے۔</li><li>تلاوت یا حفظ موڈ میں تجوید اسکور کے ساتھ حالیہ تلاوتیں۔</li><li>بار بار کی غلطیاں نام کے ساتھ، جیسے مختصر غنہ یا ضرورت سے لمبا مد۔</li><li>کلاس کی ہفتہ وار رینکنگ میں جگہ۔</li></ul>
         </div>
       </div>
     </section>
 
     <section class="section section--paper">
-      <div class="shell feature feature--flip">
-        <div class="screen-card"><img src="/images/teachers/ur-4.webp?v=20261214" alt="طالب علم کا منظر: کوڈ سے شمولیت، ہفتے کا کام اور کلاس رینکنگ" width="720" height="1520" loading="lazy"></div>
+      <div class="shell feature">
+        <div class="screen-card"><img src="/images/teachers/ur-3.webp?v=20261214" alt="ہفتہ وار کام دینا: جمعہ تک الملک ۱–۱۰ کی تین بار تلاوت" width="720" height="1520" loading="lazy"></div>
         <div class="feature-copy">
-          <span class="kicker">طلبہ کیا دیکھتے ہیں</span>
-          <h2>ایک کام۔ شروع کرنے کا ایک بٹن۔</h2>
-          <p>طلبہ آپ کے کوڈ سے شامل ہوتے ہیں، ہفتے کا کام اور اپنی پیش رفت دیکھتے ہیں، اور ایک ٹچ میں تلاوت شروع کرتے ہیں۔ صرف کلاس کے اندر رینکنگ ماحول کو دوستانہ رکھتی ہے۔</p>
-          <ul class="checks"><li>۸ حروف کے کوڈ سے شمولیت۔</li><li>اس ہفتے کا کام اور پیش رفت۔</li><li>رینکنگ جو صرف کلاس دیکھ سکتی ہے۔</li></ul>
+          <span class="kicker">ہفتہ وار کام</span>
+          <h2>ایک منٹ سے کم میں ہوم ورک تیار۔</h2>
+          <p>آیات، کتنی بار اور آخری تاریخ منتخب کریں۔ نوٹ لکھیں۔ ہر طالب علم کے فون پر پہنچ جاتا ہے، اور آپ دیکھتے ہیں کس نے کر لیا۔</p>
+          <ul class="checks"><li>تلاوت، حفظ یا گیم۔</li><li>کوئی بھی سورت اور آیات کی حد۔</li><li>کتنی بار اور آخری تاریخ طے کریں۔</li><li>مختصر نوٹ، مثلاً: آیت ۳ میں غنہ پر توجہ دیں۔</li></ul>
         </div>
       </div>
     </section>
 
     <section class="section section--soft">
+      <div class="shell feature feature--flip">
+        <div class="screen-card"><img src="/images/teachers/ur-4.webp?v=20261214" alt="طالب علم کا منظر: کوڈ سے شمولیت، ہفتے کا کام اور کلاس رینکنگ" width="720" height="1520" loading="lazy"></div>
+        <div class="feature-copy">
+          <span class="kicker">طلبہ کیا دیکھتے ہیں</span>
+          <h2>طلبہ کو ٹھیک معلوم ہوتا ہے آج رات کیا کرنا ہے۔</h2>
+          <p>نہ گم شدہ کاغذ، نہ مبہم ہوم ورک۔ طلبہ ہفتے کا کام، اپنی پیش رفت اور شروع کا بٹن دیکھتے ہیں۔ صرف کلاس کے اندر رینکنگ دوستانہ حوصلہ دیتی ہے۔</p>
+          <ul class="checks"><li>آپ کے ۸ حروف کے کوڈ سے شمولیت۔</li><li>ہفتے کا کام اور پیش رفت، پہلی ہی اسکرین پر۔</li><li>رینکنگ جو صرف کلاس دیکھ سکتی ہے۔</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
       <div class="shell">
         <div class="section-head">
           <span class="kicker">بچوں کی کلاسوں کے لیے</span>
@@ -259,7 +284,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell teacher">
         <div>
           <span class="kicker">استاد کی رہنمائی میں</span>
@@ -270,7 +295,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section id="pilot" class="section section--soft">
+    <section id="pilot" class="section section--paper">
       <div class="shell pilot">
         <div class="pilot__copy">
           <span class="kicker">اساتذہ پائلٹ</span>
@@ -302,7 +327,7 @@ footer{background:#0d1712;color:rgba(255,255,255,.54);padding:34px 0}
       </div>
     </section>
 
-    <section class="section section--paper">
+    <section class="section section--soft">
       <div class="shell">
         <div class="section-head"><span class="kicker">سوالات</span><h2>ٹیچر کلاس روم، واضح انداز میں۔</h2></div>
         <div class="faq">
