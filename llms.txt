@@ -28,7 +28,7 @@ complements — but does not replace — a qualified human teacher.
 - Tadabbur: a 30-day journey of one āyah a day to reflect on, with its root word and a 20-second Tajweed clip. Shareable as an image with the āyah text.
 - Tarakeeb: Arabic roots and word patterns, guided by Idris, an Arabic roots tutor. Free web version: https://qariai.app/arabic-roots
 - Qur'an games: Qur'an Quest (daily challenge), Tajweed Quest, Harf Writer (letter tracing), Qur'an Connect, Wasl and Cryptogram, with a weekly ranking.
-- Teacher Classroom (coming soon): a class code for teachers to follow students' practice and set āyahs. https://qariai.app/for-teachers
+- Teacher Classroom (coming soon): a class code for teachers to follow students' practice and set āyahs (see "For teachers" under Links).
 
 ## Quick answers
 - What are the letters of Qalqalah? ق ط ب ج د (Qaf, Ta, Ba, Jeem, Dal), remembered as قُطْبُ جَدٍّ. They bounce when they carry a sukoon: https://qariai.app/learn/qalqalah-explained
