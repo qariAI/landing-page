@@ -1,0 +1,1206 @@
+{
+ "en": {
+  "published": "2026-06-01",
+  "og_locale": "en_US",
+  "meta_title": "How AI Detects Tajweed Mistakes, and Where It Still Misses | QariAI Academy",
+  "meta_desc": "How QariAI checks your recitation: an AI model that can listen (Google Gemini) hears your recording next to the Mushaf text and reports Tajweed findings word by word. What it catches well, and its honest limits.",
+  "nav": [
+   "Features",
+   "Learn",
+   "About",
+   "Download Free"
+  ],
+  "crumb_academy": "Academy",
+  "crumb_here": "How AI detects mistakes",
+  "tag": "How it works",
+  "h1a": "How AI Detects Tajweed Mistakes",
+  "h1b": "and where it still misses",
+  "read": "7 min read",
+  "reviewed": "Reviewed 14 December 2026",
+  "by": "By the QariAI team",
+  "lede": "When you recite into QariAI, your recording goes to an AI model that listens to it next to the Mushaf text and reports what it heard, word by word. Here is each step in plain language, including what the AI catches well and what it can still miss.",
+  "lang_label": "Read in",
+  "toc_title": "Contents",
+  "toc": [
+   "Two ways to build a checker",
+   "What happens when you recite",
+   "What AI catches well",
+   "Where it can still miss",
+   "How to get the most from it",
+   "Common questions"
+  ],
+  "s1_h": "Two ways to build a Tajweed checker",
+  "s1_p": "Most explanations online describe a classic speech pipeline: one system turns sound into phonemes, then software compares them with a table of Tajweed rules. QariAI takes a different route. It uses an AI model that can listen to audio, Google Gemini, which hears the recording and reasons about it in a single step.",
+  "compare": [
+   {
+    "title": "Classic speech pipeline",
+    "flow": "Sound → phonemes → rule tables",
+    "plus": "Each step can be measured on its own",
+    "minus": "Needs large labelled Quran recitation datasets for every rule, and struggles with accents and noise"
+   },
+   {
+    "title": "AI model that listens",
+    "badge": "What QariAI uses",
+    "flow": "Sound + Mushaf text → one model listens",
+    "plus": "Covers many rules at once and explains mistakes in plain words",
+    "minus": "Can be swayed by the words it expects to hear, and is harder to measure"
+   }
+  ],
+  "s2_h": "What happens when you recite",
+  "s2_intro": "From the moment you tap the microphone to the moment you see your results, four things happen.",
+  "steps": [
+   [
+    "Record",
+    "You recite, the app records"
+   ],
+   [
+    "Check",
+    "Is it Quran? Which verse?"
+   ],
+   [
+    "Listen",
+    "Word-by-word comparison"
+   ],
+   [
+    "Coach",
+    "Findings sorted into drills"
+   ]
+  ],
+  "st1_h": "1. Recording",
+  "st1_p": "The app records your voice as mono audio at 16,000 samples per second, the usual standard for speech. Analysis starts when you stop reciting, not while you recite: QariAI does not listen live, word by word. Your results usually appear a few seconds later.",
+  "noise_label": "Why a quiet room matters",
+  "noise_p": "Everything that follows depends on this recording. Traffic, a fan or a television blurs exactly the details Tajweed depends on, such as a soft ghunnah or a short qalqalah. If a result looks odd, recite again somewhere quieter before trusting it.",
+  "st2_h": "2. Checking that it is the Quran, and which verse",
+  "st2_p": "Before judging anything, the model checks that the recording really is Quran recitation. Silence, noise, speech in another language or a phrase on its own is turned away with a clear message instead of invented feedback. It then identifies the verse you recited (or uses the one you chose) and loads its Mushaf text, so every finding is tied to a real word of the Quran.",
+  "st3_h": "3. Listening word by word",
+  "st3_p1": "The model receives two things: your audio and the Mushaf text of the verse. The text tells it which words to expect. Its instructions are explicit that the text is not evidence of how those words sounded: it must judge each one from the audio. For every problem it hears, it returns:",
+  "st3_list": [
+   "the word in the verse",
+   "the Tajweed rule involved, such as iqlab, madd or qalqalah",
+   "the sound expected and the sound it heard, written phonetically",
+   "how serious the slip is",
+   "a short tip to practise"
+  ],
+  "example": {
+   "label": "Illustrative finding",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "Iqlab",
+   "cat": "Sound Quality",
+   "expected_k": "Expected",
+   "expected_v": "The noon turns into a hidden meem, with ghunnah held for two counts",
+   "heard_k": "Heard",
+   "heard_v": "A clear noon (n), with no ghunnah",
+   "tip_k": "Practice tip",
+   "tip_v": "Bring your lips lightly together on the noon and hold the nasal sound before the bā’."
+  },
+  "score_h": "How the score out of 100 is split",
+  "score_note": "The model also scores the recitation as a whole. Articulation carries the most weight.",
+  "score_items": [
+   "Makharij (articulation)",
+   "Madd timing",
+   "Ghunnah",
+   "Qalqalah",
+   "Tafkhīm and tarqīq",
+   "Shaddah",
+   "Flow and breath"
+  ],
+  "st4_h": "4. Sorting and coaching",
+  "st4_p": "The app then runs its own checks. It always shows the real word from the Mushaf, never the model's spelling of what it heard. It sorts each finding into one of four families, so you can see where your recitation needs work:",
+  "cats": [
+   [
+    "Mouth Position",
+    "A different letter was heard: a makharij slip, such as ه in place of ح."
+   ],
+   [
+    "Vowel Length",
+    "A madd held too short or too long."
+   ],
+   [
+    "Sound Quality",
+    "Ghunnah, qalqalah, heavy and light letters, shaddah."
+   ],
+   [
+    "Word Memory",
+    "A word skipped or added, in Hifz mode."
+   ]
+  ],
+  "st4_p2": "Findings you can practise become short drills, so your next session starts where you slipped.",
+  "well_h": "What AI catches well",
+  "well_intro": "An AI model that listens is at its best on mistakes with a clear, audible signature:",
+  "well_list": [
+   "Letter swaps: a different letter in place of the right one, such as ك for ق",
+   "Skipped or added words when you recite from memory",
+   "Ghunnah or qalqalah that is clearly missing",
+   "Madd that is obviously rushed or dragged",
+   "Overall flow: hesitations, restarts and broken breath"
+  ],
+  "miss_h": "Where it can still miss",
+  "miss_intro": "We would rather you know the limits than trust a number blindly:",
+  "miss_list": [
+   "<strong>Subtle slips.</strong> Because the model knows which words to expect, it can sometimes “hear” what should be there. It flags clear errors reliably but can miss small ones, so a careless recitation may score closer to a careful one than it should.",
+   "<strong>Exact madd counts.</strong> Length is judged by ear, not timed with a stopwatch. Treat madd feedback as direction, not a verdict.",
+   "<strong>Fine makharij and sifāt.</strong> Fine differences in where a letter starts in the throat, or how heavy it is, are hard to judge from a phone recording.",
+   "<strong>Noisy recordings.</strong> Background sound hides exactly the details Tajweed depends on.",
+   "<strong>Live correction.</strong> QariAI gives feedback after you finish a recitation, not while you recite."
+  ],
+  "claim_label": "What QariAI is not",
+  "claim_p": "QariAI is a practice partner, not an examiner. Its score is a guide for your next session, not a certificate, and it does not replace a qualified teacher or an ijāzah.",
+  "use_h": "How to get the most from it",
+  "use_list": [
+   "Recite in a quiet room, with the phone about 20 to 30 cm from your mouth.",
+   "Recite at your natural pace. Rushing to finish lowers the quality of the analysis.",
+   "Look for patterns across several sessions rather than reacting to one finding.",
+   "If the same Mouth Position finding keeps coming back, ask your teacher to listen to that letter.",
+   "If a finding seems wrong, recite the verse again before changing how you read."
+  ],
+  "faq_h": "Common questions",
+  "faq": [
+   [
+    "Does QariAI correct me while I recite?",
+    "No. You recite first; the analysis runs when you stop, and results usually appear a few seconds later."
+   ],
+   [
+    "Which AI model does QariAI use?",
+    "Google Gemini, an AI model that can listen to audio. QariAI gives it the Mushaf text and its own Tajweed instructions, then runs its own checks on the results before you see them."
+   ],
+   [
+    "Can it replace my teacher?",
+    "No. It is useful between lessons to catch clear mistakes and show patterns. For makharij, sifāt and anything you are unsure about, your teacher has the final word."
+   ]
+  ],
+  "cta_h": "Hear what you're missing",
+  "cta_p": "Recite a verse and get word-by-word Tajweed feedback. Free to download on Android.",
+  "cta_btn": "Download QariAI",
+  "cta_btn2": "Explore the Academy",
+  "side_p": "Word-by-word Tajweed feedback on your own recitation.",
+  "side_btn": "Download QariAI →",
+  "related_h": "Related",
+  "related": [
+   [
+    "AI Tajweed correction explained",
+    "/academy/ai-tajweed"
+   ],
+   [
+    "Common Tajweed mistakes",
+    "/learn/common-tajweed-mistakes"
+   ],
+   [
+    "Can AI teach Tajweed?",
+    "/academy/can-ai-teach-tajweed"
+   ],
+   [
+    "Open Evaluation Framework",
+    "/qaef"
+   ]
+  ],
+  "footer": [
+   "Home",
+   "Academy",
+   "About",
+   "Contact",
+   "Privacy",
+   "Terms"
+  ],
+  "footer_line": "© 2026 QariAI · Built with ❤️ for the Ummah · Download on Android"
+ },
+ "fr": {
+  "published": "2026-11-11",
+  "og_locale": "fr_FR",
+  "meta_title": "Comment l’IA détecte les erreurs de tajwid, et ce qu’elle manque encore | Académie QariAI",
+  "meta_desc": "Comment QariAI analyse votre récitation : un modèle d’IA capable d’écouter (Google Gemini) entend votre enregistrement à côté du texte du Mushaf et signale les erreurs de tajwid mot par mot. Ce qu’il repère bien, et ses limites.",
+  "nav": [
+   "Fonctionnalités",
+   "Apprendre",
+   "À propos",
+   "Télécharger"
+  ],
+  "crumb_academy": "Académie",
+  "crumb_here": "Comment l’IA détecte les erreurs",
+  "tag": "Fonctionnement",
+  "h1a": "Comment l’IA détecte les erreurs de tajwid",
+  "h1b": "et ce qu’elle manque encore",
+  "read": "7 min de lecture",
+  "reviewed": "Revu le 14 décembre 2026",
+  "by": "Par l’équipe QariAI",
+  "lede": "Quand vous récitez dans QariAI, votre enregistrement est envoyé à un modèle d’IA qui l’écoute à côté du texte du Mushaf et indique, mot par mot, ce qu’il a entendu. Voici chaque étape expliquée simplement, y compris ce que l’IA repère bien et ce qu’elle peut encore manquer.",
+  "lang_label": "Lire en",
+  "toc_title": "Sommaire",
+  "toc": [
+   "Deux façons de construire un correcteur",
+   "Ce qui se passe quand vous récitez",
+   "Ce que l’IA repère bien",
+   "Ce qu’elle peut encore manquer",
+   "Bien l’utiliser",
+   "Questions fréquentes"
+  ],
+  "s1_h": "Deux façons de construire un correcteur de tajwid",
+  "s1_p": "La plupart des explications en ligne décrivent une chaîne classique de traitement de la parole : un système transforme le son en phonèmes, puis un logiciel les compare à une table de règles de tajwid. QariAI procède autrement. Il utilise un modèle d’IA capable d’écouter de l’audio, Google Gemini, qui entend l’enregistrement et l’analyse en une seule étape.",
+  "compare": [
+   {
+    "title": "Chaîne classique",
+    "flow": "Son → phonèmes → tables de règles",
+    "plus": "Chaque étape peut être mesurée séparément",
+    "minus": "Exige de grandes bases de récitations coraniques annotées pour chaque règle, et supporte mal les accents et le bruit"
+   },
+   {
+    "title": "Modèle d’IA qui écoute",
+    "badge": "Ce qu’utilise QariAI",
+    "flow": "Son + texte du Mushaf → un modèle écoute",
+    "plus": "Couvre de nombreuses règles à la fois et explique les erreurs avec des mots simples",
+    "minus": "Peut être influencé par les mots qu’il s’attend à entendre, et se mesure plus difficilement"
+   }
+  ],
+  "s2_h": "Ce qui se passe quand vous récitez",
+  "s2_intro": "Entre le moment où vous touchez le micro et celui où vous voyez vos résultats, quatre choses se produisent.",
+  "steps": [
+   [
+    "Enregistrer",
+    "Vous récitez, l’appli enregistre"
+   ],
+   [
+    "Vérifier",
+    "Est-ce le Coran ? Quel verset ?"
+   ],
+   [
+    "Écouter",
+    "Comparaison mot par mot"
+   ],
+   [
+    "Accompagner",
+    "Erreurs classées en exercices"
+   ]
+  ],
+  "st1_h": "1. L’enregistrement",
+  "st1_p": "L’application enregistre votre voix en mono à 16 000 échantillons par seconde, la norme habituelle pour la parole. L’analyse commence quand vous arrêtez de réciter, pas pendant : QariAI n’écoute pas en direct, mot par mot. Vos résultats s’affichent en général quelques secondes plus tard.",
+  "noise_label": "Pourquoi le calme compte",
+  "noise_p": "Tout ce qui suit dépend de cet enregistrement. La circulation, un ventilateur ou une télévision brouillent justement les détails dont dépend le tajwid, comme une ghunna douce ou une qalqala brève. Si un résultat vous semble étrange, récitez à nouveau dans un endroit plus calme avant de vous y fier.",
+  "st2_h": "2. Vérifier qu’il s’agit du Coran, et de quel verset",
+  "st2_p": "Avant de juger quoi que ce soit, le modèle vérifie que l’enregistrement est bien une récitation du Coran. Le silence, le bruit, une parole dans une autre langue ou une formule isolée sont refusés avec un message clair, plutôt que de produire un faux retour. Il identifie ensuite le verset récité (ou utilise celui que vous avez choisi) et charge son texte du Mushaf : chaque remarque est ainsi liée à un vrai mot du Coran.",
+  "st3_h": "3. Écouter mot par mot",
+  "st3_p1": "Le modèle reçoit deux choses : votre audio et le texte du verset dans le Mushaf. Le texte lui indique quels mots attendre. Ses consignes précisent que ce texte ne prouve pas comment les mots ont été prononcés : il doit juger chacun à partir de l’audio. Pour chaque problème entendu, il renvoie :",
+  "st3_list": [
+   "le mot concerné dans le verset",
+   "la règle de tajwid en jeu, par exemple iqlab, madd ou qalqala",
+   "le son attendu et le son entendu, en notation phonétique",
+   "la gravité de l’erreur",
+   "un court conseil pour s’exercer"
+  ],
+  "example": {
+   "label": "Exemple illustratif",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "Iqlab",
+   "cat": "Qualité du son",
+   "expected_k": "Attendu",
+   "expected_v": "Le noun devient un mim caché, avec une ghunna tenue deux temps",
+   "heard_k": "Entendu",
+   "heard_v": "Un noun net (n), sans ghunna",
+   "tip_k": "Conseil",
+   "tip_v": "Rapprochez légèrement les lèvres sur le noun et tenez le son nasal avant le ba."
+  },
+  "score_h": "Comment se répartit le score sur 100",
+  "score_note": "Le modèle note aussi la récitation dans son ensemble. L’articulation pèse le plus.",
+  "score_items": [
+   "Makharij (articulation)",
+   "Durée des madd",
+   "Ghunna",
+   "Qalqala",
+   "Tafkhim et tarqiq",
+   "Chadda",
+   "Fluidité et souffle"
+  ],
+  "st4_h": "4. Classer et accompagner",
+  "st4_p": "L’application applique ensuite ses propres vérifications. Elle affiche toujours le vrai mot du Mushaf, jamais la transcription du modèle. Elle range chaque remarque dans l’une de quatre familles, pour que vous voyiez où porter vos efforts :",
+  "cats": [
+   [
+    "Articulation",
+    "Une autre lettre a été entendue : une erreur de makhraj, par exemple ه à la place de ح."
+   ],
+   [
+    "Durée",
+    "Un madd tenu trop court ou trop long."
+   ],
+   [
+    "Qualité du son",
+    "Ghunna, qalqala, lettres épaisses ou fines, chadda."
+   ],
+   [
+    "Mémoire",
+    "Un mot oublié ou ajouté, en mode Hifz."
+   ]
+  ],
+  "st4_p2": "Les remarques qui s’y prêtent deviennent de courts exercices : votre séance suivante reprend là où vous avez trébuché.",
+  "well_h": "Ce que l’IA repère bien",
+  "well_intro": "Un modèle d’IA qui écoute donne le meilleur de lui-même sur les erreurs qui s’entendent clairement :",
+  "well_list": [
+   "Les confusions de lettres : une autre lettre à la place de la bonne, comme ك au lieu de ق",
+   "Les mots oubliés ou ajoutés quand vous récitez de mémoire",
+   "Une ghunna ou une qalqala clairement absente",
+   "Un madd nettement trop rapide ou trop étiré",
+   "La fluidité générale : hésitations, reprises, souffle coupé"
+  ],
+  "miss_h": "Ce qu’elle peut encore manquer",
+  "miss_intro": "Nous préférons que vous connaissiez les limites plutôt que de vous fier aveuglément à un chiffre :",
+  "miss_list": [
+   "<strong>Les petites erreurs.</strong> Comme le modèle sait quels mots attendre, il lui arrive « d’entendre » ce qui devrait être là. Il signale bien les erreurs nettes mais peut manquer les petites : une récitation négligée peut obtenir un score plus proche d’une récitation soignée qu’elle ne le mérite.",
+   "<strong>Le compte exact des madd.</strong> La durée est jugée à l’oreille, pas chronométrée. Prenez les remarques sur le madd comme une indication, pas un verdict.",
+   "<strong>Les nuances de makharij et de sifat.</strong> Le point exact d’où part une lettre dans la gorge, ou son épaisseur, est difficile à juger sur un enregistrement de téléphone.",
+   "<strong>Les enregistrements bruyants.</strong> Le bruit de fond masque justement les détails dont dépend le tajwid.",
+   "<strong>La correction en direct.</strong> QariAI donne son retour après la récitation, pas pendant."
+  ],
+  "claim_label": "Ce que QariAI n’est pas",
+  "claim_p": "QariAI est un partenaire d’entraînement, pas un examinateur. Son score guide votre prochaine séance ; ce n’est pas un certificat, et il ne remplace ni un enseignant qualifié ni une ijaza.",
+  "use_h": "Bien l’utiliser",
+  "use_list": [
+   "Récitez dans une pièce calme, le téléphone à environ 20 ou 30 cm de la bouche.",
+   "Récitez à votre rythme naturel : vous presser pour finir dégrade l’analyse.",
+   "Cherchez les tendances sur plusieurs séances plutôt que de réagir à une seule remarque.",
+   "Si la même remarque d’articulation revient, demandez à votre enseignant d’écouter cette lettre.",
+   "Si une remarque vous semble fausse, récitez à nouveau le verset avant de changer votre lecture."
+  ],
+  "faq_h": "Questions fréquentes",
+  "faq": [
+   [
+    "QariAI me corrige-t-il pendant que je récite ?",
+    "Non. Vous récitez d’abord ; l’analyse démarre quand vous vous arrêtez, et les résultats s’affichent en général quelques secondes plus tard."
+   ],
+   [
+    "Quel modèle d’IA QariAI utilise-t-il ?",
+    "Google Gemini, un modèle d’IA capable d’écouter de l’audio. QariAI lui fournit le texte du Mushaf et ses propres consignes de tajwid, puis vérifie les résultats avant de vous les montrer."
+   ],
+   [
+    "Peut-il remplacer mon enseignant ?",
+    "Non. Il est utile entre deux cours pour repérer les erreurs nettes et voir des tendances. Pour les makharij, les sifat et tout ce dont vous doutez, votre enseignant a le dernier mot."
+   ]
+  ],
+  "cta_h": "Entendez ce qui vous échappe",
+  "cta_p": "Récitez un verset et recevez un retour de tajwid mot par mot. Téléchargement gratuit sur Android.",
+  "cta_btn": "Télécharger QariAI",
+  "cta_btn2": "Explorer l’Académie",
+  "side_p": "Un retour de tajwid mot par mot sur votre propre récitation.",
+  "side_btn": "Télécharger QariAI →",
+  "related_h": "À lire aussi",
+  "related": [
+   [
+    "Le tajwid et l’IA",
+    "/fr/tajwid-et-ia"
+   ],
+   [
+    "Les erreurs de tajwid courantes",
+    "/fr/erreurs-de-tajwid"
+   ],
+   [
+    "L’Académie QariAI",
+    "/fr/academy"
+   ]
+  ],
+  "footer": [
+   "Accueil",
+   "Académie",
+   "À propos",
+   "Contact",
+   "Confidentialité",
+   "Conditions"
+  ],
+  "footer_line": "© 2026 QariAI · Fait avec ❤️ pour la Oumma · Télécharger sur Android"
+ },
+ "ms": {
+  "published": "2026-11-11",
+  "og_locale": "ms_MY",
+  "meta_title": "Bagaimana AI Mengesan Kesilapan Tajwid, dan Apa yang Masih Terlepas | Akademi QariAI",
+  "meta_desc": "Cara QariAI menyemak bacaan anda: model AI yang boleh mendengar (Google Gemini) mendengar rakaman anda bersama teks Mushaf dan melaporkan kesilapan tajwid perkataan demi perkataan. Apa yang dikesan dengan baik, dan hadnya.",
+  "nav": [
+   "Ciri-ciri",
+   "Belajar",
+   "Tentang",
+   "Muat Turun"
+  ],
+  "crumb_academy": "Akademi",
+  "crumb_here": "Bagaimana AI mengesan kesilapan",
+  "tag": "Cara ia berfungsi",
+  "h1a": "Bagaimana AI Mengesan Kesilapan Tajwid",
+  "h1b": "dan apa yang masih terlepas",
+  "read": "7 minit bacaan",
+  "reviewed": "Disemak 14 Disember 2026",
+  "by": "Oleh pasukan QariAI",
+  "lede": "Apabila anda membaca dalam QariAI, rakaman anda dihantar kepada model AI yang mendengarnya bersama teks Mushaf dan melaporkan apa yang didengarnya, perkataan demi perkataan. Berikut setiap langkah dalam bahasa mudah, termasuk apa yang dikesan AI dengan baik dan apa yang mungkin masih terlepas.",
+  "lang_label": "Baca dalam",
+  "toc_title": "Kandungan",
+  "toc": [
+   "Dua cara membina penyemak",
+   "Apa yang berlaku semasa anda membaca",
+   "Apa yang dikesan AI dengan baik",
+   "Apa yang mungkin masih terlepas",
+   "Cara menggunakannya dengan baik",
+   "Soalan lazim"
+  ],
+  "s1_h": "Dua cara membina penyemak tajwid",
+  "s1_p": "Kebanyakan penerangan dalam talian menggambarkan rantaian pemprosesan pertuturan klasik: satu sistem menukar bunyi kepada fonem, kemudian perisian membandingkannya dengan jadual hukum tajwid. QariAI menggunakan cara lain. Ia menggunakan model AI yang boleh mendengar audio, Google Gemini, yang mendengar rakaman dan menganalisisnya dalam satu langkah.",
+  "compare": [
+   {
+    "title": "Rantaian pertuturan klasik",
+    "flow": "Bunyi → fonem → jadual hukum",
+    "plus": "Setiap langkah boleh diukur secara berasingan",
+    "minus": "Memerlukan set data bacaan al-Quran berlabel yang besar untuk setiap hukum, dan sukar menghadapi loghat serta bunyi bising"
+   },
+   {
+    "title": "Model AI yang mendengar",
+    "badge": "Yang digunakan QariAI",
+    "flow": "Bunyi + teks Mushaf → satu model mendengar",
+    "plus": "Merangkumi banyak hukum sekali gus dan menerangkan kesilapan dengan bahasa mudah",
+    "minus": "Boleh terpengaruh oleh perkataan yang dijangka didengar, dan lebih sukar diukur"
+   }
+  ],
+  "s2_h": "Apa yang berlaku semasa anda membaca",
+  "s2_intro": "Dari saat anda menekan mikrofon hingga keputusan dipaparkan, empat perkara berlaku.",
+  "steps": [
+   [
+    "Rakam",
+    "Anda membaca, aplikasi merakam"
+   ],
+   [
+    "Semak",
+    "Al-Quran? Ayat yang mana?"
+   ],
+   [
+    "Dengar",
+    "Perbandingan setiap perkataan"
+   ],
+   [
+    "Bimbing",
+    "Kesilapan disusun jadi latihan"
+   ]
+  ],
+  "st1_h": "1. Rakaman",
+  "st1_p": "Aplikasi merakam suara anda sebagai audio mono pada 16,000 sampel sesaat, piawaian biasa untuk pertuturan. Analisis bermula apabila anda berhenti membaca, bukan semasa membaca: QariAI tidak mendengar secara langsung perkataan demi perkataan. Keputusan biasanya muncul beberapa saat kemudian.",
+  "noise_label": "Mengapa bilik yang senyap penting",
+  "noise_p": "Semua langkah seterusnya bergantung pada rakaman ini. Bunyi trafik, kipas atau televisyen mengaburkan butiran yang menjadi asas tajwid, seperti dengung yang lembut atau qalqalah yang pendek. Jika keputusan kelihatan pelik, baca semula di tempat yang lebih senyap sebelum mempercayainya.",
+  "st2_h": "2. Menyemak bahawa ia al-Quran, dan ayat yang mana",
+  "st2_p": "Sebelum menilai apa-apa, model memastikan rakaman itu benar-benar bacaan al-Quran. Kesenyapan, bunyi bising, pertuturan dalam bahasa lain atau satu ungkapan sahaja ditolak dengan mesej yang jelas, bukannya maklum balas rekaan. Kemudian ia mengenal pasti ayat yang anda baca (atau menggunakan ayat yang anda pilih) dan memuatkan teks Mushafnya, supaya setiap dapatan dikaitkan dengan perkataan sebenar al-Quran.",
+  "st3_h": "3. Mendengar perkataan demi perkataan",
+  "st3_p1": "Model menerima dua perkara: audio anda dan teks Mushaf bagi ayat itu. Teks memberitahu perkataan yang dijangka. Arahannya jelas bahawa teks itu bukan bukti bagaimana perkataan itu dibaca: ia mesti menilai setiap perkataan daripada audio. Bagi setiap masalah yang didengar, ia memulangkan:",
+  "st3_list": [
+   "perkataan dalam ayat",
+   "hukum tajwid yang terlibat, seperti iqlab, mad atau qalqalah",
+   "bunyi yang dijangka dan bunyi yang didengar, ditulis secara fonetik",
+   "tahap kesilapan",
+   "tip ringkas untuk berlatih"
+  ],
+  "example": {
+   "label": "Contoh ilustrasi",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "Iqlab",
+   "cat": "Kualiti Bunyi",
+   "expected_k": "Dijangka",
+   "expected_v": "Nun bertukar menjadi mim yang tersembunyi, dengan dengung dua harakat",
+   "heard_k": "Didengar",
+   "heard_v": "Nun yang jelas (n), tanpa dengung",
+   "tip_k": "Tip latihan",
+   "tip_v": "Rapatkan bibir dengan ringan pada nun dan tahan bunyi dengung sebelum ba."
+  },
+  "score_h": "Bagaimana markah 100 dibahagikan",
+  "score_note": "Model juga memberi markah kepada keseluruhan bacaan. Makhraj membawa pemberat paling besar.",
+  "score_items": [
+   "Makhraj (sebutan)",
+   "Tempoh mad",
+   "Dengung",
+   "Qalqalah",
+   "Tafkhim dan tarqiq",
+   "Syaddah",
+   "Kelancaran dan nafas"
+  ],
+  "st4_h": "4. Menyusun dan membimbing",
+  "st4_p": "Aplikasi kemudian menjalankan semakannya sendiri. Ia sentiasa memaparkan perkataan sebenar daripada Mushaf, bukan ejaan model tentang apa yang didengarnya. Setiap dapatan disusun ke dalam salah satu daripada empat kumpulan, supaya anda nampak bahagian yang perlu diperbaiki:",
+  "cats": [
+   [
+    "Kedudukan Mulut",
+    "Huruf lain yang didengar, iaitu kesilapan makhraj, contohnya ه menggantikan ح."
+   ],
+   [
+    "Panjang Vokal",
+    "Mad dibaca terlalu pendek atau terlalu panjang."
+   ],
+   [
+    "Kualiti Bunyi",
+    "Dengung, qalqalah, huruf tebal dan nipis, syaddah."
+   ],
+   [
+    "Ingatan Perkataan",
+    "Perkataan tertinggal atau tertambah, dalam mod Hafazan."
+   ]
+  ],
+  "st4_p2": "Dapatan yang boleh dilatih menjadi latihan ringkas, supaya sesi seterusnya bermula di tempat anda tersilap.",
+  "well_h": "Apa yang dikesan AI dengan baik",
+  "well_intro": "Model AI yang mendengar paling baik pada kesilapan yang jelas kedengaran:",
+  "well_list": [
+   "Huruf tertukar: huruf lain menggantikan huruf yang betul, seperti ك untuk ق",
+   "Perkataan tertinggal atau tertambah semasa membaca secara hafazan",
+   "Dengung atau qalqalah yang jelas tiada",
+   "Mad yang jelas terlalu cepat atau terlalu panjang",
+   "Kelancaran keseluruhan: teragak-agak, mengulang dan nafas terputus"
+  ],
+  "miss_h": "Apa yang mungkin masih terlepas",
+  "miss_intro": "Kami lebih suka anda tahu hadnya daripada mempercayai markah secara membuta tuli:",
+  "miss_list": [
+   "<strong>Kesilapan halus.</strong> Oleh kerana model tahu perkataan yang dijangka, kadangkala ia “mendengar” apa yang sepatutnya ada. Ia mengesan kesilapan jelas dengan baik tetapi boleh terlepas yang kecil, jadi bacaan yang cuai mungkin mendapat markah lebih dekat dengan bacaan yang teliti daripada sepatutnya.",
+   "<strong>Kiraan mad yang tepat.</strong> Panjang dinilai dengan telinga, bukan dikira dengan jam randik. Anggap maklum balas mad sebagai panduan, bukan keputusan muktamad.",
+   "<strong>Perincian makhraj dan sifat.</strong> Perbezaan halus tentang tempat huruf bermula di kerongkong, atau tebal nipisnya, sukar dinilai daripada rakaman telefon.",
+   "<strong>Rakaman yang bising.</strong> Bunyi latar menyembunyikan butiran yang menjadi asas tajwid.",
+   "<strong>Pembetulan secara langsung.</strong> QariAI memberi maklum balas selepas anda selesai membaca, bukan semasa membaca."
+  ],
+  "claim_label": "Apa yang QariAI bukan",
+  "claim_p": "QariAI ialah rakan latihan, bukan pemeriksa. Markahnya panduan untuk sesi seterusnya, bukan sijil, dan ia tidak menggantikan guru yang bertauliah atau ijazah sanad.",
+  "use_h": "Cara menggunakannya dengan baik",
+  "use_list": [
+   "Baca di bilik yang senyap, dengan telefon kira-kira 20 hingga 30 cm dari mulut.",
+   "Baca pada rentak biasa anda. Tergesa-gesa untuk habis menurunkan kualiti analisis.",
+   "Perhatikan corak merentas beberapa sesi, bukan bertindak balas kepada satu dapatan.",
+   "Jika dapatan Kedudukan Mulut yang sama berulang, minta guru anda mendengar huruf itu.",
+   "Jika sesuatu dapatan kelihatan salah, baca semula ayat itu sebelum mengubah bacaan anda."
+  ],
+  "faq_h": "Soalan lazim",
+  "faq": [
+   [
+    "Adakah QariAI membetulkan saya semasa saya membaca?",
+    "Tidak. Anda membaca dahulu; analisis berjalan apabila anda berhenti, dan keputusan biasanya muncul beberapa saat kemudian."
+   ],
+   [
+    "Model AI apakah yang digunakan QariAI?",
+    "Google Gemini, model AI yang boleh mendengar audio. QariAI memberikannya teks Mushaf dan arahan tajwidnya sendiri, kemudian menjalankan semakannya sendiri ke atas keputusan sebelum anda melihatnya."
+   ],
+   [
+    "Bolehkah ia menggantikan guru saya?",
+    "Tidak. Ia berguna di antara kelas untuk mengesan kesilapan yang jelas dan menunjukkan corak. Bagi makhraj, sifat dan apa-apa yang anda ragui, guru anda yang menentukan."
+   ]
+  ],
+  "cta_h": "Dengar apa yang anda terlepas",
+  "cta_p": "Baca satu ayat dan dapatkan maklum balas tajwid perkataan demi perkataan. Muat turun percuma di Android.",
+  "cta_btn": "Muat turun QariAI",
+  "cta_btn2": "Terokai Akademi",
+  "side_p": "Maklum balas tajwid perkataan demi perkataan untuk bacaan anda sendiri.",
+  "side_btn": "Muat turun QariAI →",
+  "related_h": "Bacaan berkaitan",
+  "related": [
+   [
+    "Tajwid dan AI",
+    "/ms/tajwid-dan-ai"
+   ],
+   [
+    "Kesilapan tajwid biasa",
+    "/ms/kesilapan-tajwid"
+   ],
+   [
+    "Akademi QariAI",
+    "/ms/academy"
+   ]
+  ],
+  "footer": [
+   "Utama",
+   "Akademi",
+   "Tentang",
+   "Hubungi",
+   "Privasi",
+   "Terma"
+  ],
+  "footer_line": "© 2026 QariAI · Dibina dengan ❤️ untuk Ummah · Muat turun di Android"
+ },
+ "tr": {
+  "published": "2026-12-07",
+  "og_locale": "tr_TR",
+  "meta_title": "Yapay Zekâ Tecvid Hatalarını Nasıl Bulur, Neleri Hâlâ Kaçırır | QariAI Akademi",
+  "meta_desc": "QariAI okuyuşunuzu nasıl kontrol eder: ses dinleyebilen bir yapay zekâ modeli (Google Gemini) kaydınızı Mushaf metniyle birlikte dinler ve tecvid hatalarını kelime kelime bildirir. Neyi iyi yakalar, sınırları neler.",
+  "nav": [
+   "Özellikler",
+   "Öğren",
+   "Hakkında",
+   "Ücretsiz İndir"
+  ],
+  "crumb_academy": "Akademi",
+  "crumb_here": "Yapay zekâ hataları nasıl bulur",
+  "tag": "Nasıl çalışır",
+  "h1a": "Yapay Zekâ Tecvid Hatalarını Nasıl Bulur",
+  "h1b": "ve neleri hâlâ kaçırır",
+  "read": "7 dk okuma",
+  "reviewed": "14 Aralık 2026'da gözden geçirildi",
+  "by": "QariAI ekibi",
+  "lede": "QariAI'de okuduğunuzda kaydınız, onu Mushaf metniyle birlikte dinleyen ve duyduğunu kelime kelime bildiren bir yapay zekâ modeline gönderilir. Aşağıda her adımı sade bir dille anlatıyoruz; yapay zekânın neyi iyi yakaladığını ve neyi hâlâ kaçırabileceğini de.",
+  "lang_label": "Dil",
+  "toc_title": "İçindekiler",
+  "toc": [
+   "Denetleyici kurmanın iki yolu",
+   "Okuduğunuzda neler olur",
+   "Yapay zekânın iyi yakaladıkları",
+   "Hâlâ kaçırabildikleri",
+   "En iyi nasıl kullanılır",
+   "Sık sorulan sorular"
+  ],
+  "s1_h": "Tecvid denetleyicisi kurmanın iki yolu",
+  "s1_p": "İnternetteki açıklamaların çoğu klasik bir konuşma işleme zincirini anlatır: bir sistem sesi fonemlere çevirir, ardından bir yazılım bunları tecvid kuralları tablosuyla karşılaştırır. QariAI farklı bir yol izler. Ses dinleyebilen bir yapay zekâ modeli olan Google Gemini'yi kullanır; model kaydı dinler ve tek adımda değerlendirir.",
+  "compare": [
+   {
+    "title": "Klasik konuşma zinciri",
+    "flow": "Ses → fonemler → kural tabloları",
+    "plus": "Her adım ayrı ayrı ölçülebilir",
+    "minus": "Her kural için büyük, etiketli Kur'an tilaveti veri setleri gerektirir; şive ve gürültüde zorlanır"
+   },
+   {
+    "title": "Dinleyen yapay zekâ modeli",
+    "badge": "QariAI'nin kullandığı",
+    "flow": "Ses + Mushaf metni → tek model dinler",
+    "plus": "Pek çok kuralı aynı anda kapsar ve hataları sade bir dille açıklar",
+    "minus": "Duymayı beklediği kelimelerden etkilenebilir ve ölçülmesi daha zordur"
+   }
+  ],
+  "s2_h": "Okuduğunuzda neler olur",
+  "s2_intro": "Mikrofona dokunduğunuz andan sonuçları gördüğünüz ana kadar dört şey olur.",
+  "steps": [
+   [
+    "Kaydet",
+    "Siz okursunuz, uygulama kaydeder"
+   ],
+   [
+    "Kontrol et",
+    "Kur'an mı? Hangi ayet?"
+   ],
+   [
+    "Dinle",
+    "Kelime kelime karşılaştırma"
+   ],
+   [
+    "Yönlendir",
+    "Hatalar alıştırmaya dönüşür"
+   ]
+  ],
+  "st1_h": "1. Kayıt",
+  "st1_p": "Uygulama sesinizi, konuşma için yaygın standart olan saniyede 16.000 örnekle mono olarak kaydeder. Analiz siz okumayı bitirdiğinizde başlar, okurken değil: QariAI canlı olarak kelime kelime dinlemez. Sonuçlar genellikle birkaç saniye sonra görünür.",
+  "noise_label": "Sessiz bir oda neden önemli",
+  "noise_p": "Sonraki her adım bu kayda bağlıdır. Trafik, vantilatör ya da televizyon sesi, tecvidin dayandığı ayrıntıları bulanıklaştırır: hafif bir gunne ya da kısa bir kalkale gibi. Bir sonuç tuhaf görünürse, ona güvenmeden önce daha sessiz bir yerde yeniden okuyun.",
+  "st2_h": "2. Kur'an olduğunu ve hangi ayet olduğunu kontrol etmek",
+  "st2_p": "Model hiçbir şeyi değerlendirmeden önce kaydın gerçekten Kur'an tilaveti olduğunu kontrol eder. Sessizlik, gürültü, başka bir dilde konuşma ya da tek başına bir ifade, uydurma geri bildirim yerine açık bir mesajla geri çevrilir. Ardından okuduğunuz ayeti belirler (ya da seçtiğiniz ayeti kullanır) ve Mushaf metnini yükler; böylece her tespit Kur'an'daki gerçek bir kelimeye bağlanır.",
+  "st3_h": "3. Kelime kelime dinlemek",
+  "st3_p1": "Model iki şey alır: sesiniz ve ayetin Mushaf metni. Metin hangi kelimelerin beklendiğini söyler. Talimatları açıktır: metin, kelimelerin nasıl okunduğunun kanıtı değildir; model her kelimeyi sese bakarak değerlendirmelidir. Duyduğu her sorun için şunları döndürür:",
+  "st3_list": [
+   "ayetteki kelime",
+   "ilgili tecvid kuralı, örneğin iklab, med ya da kalkale",
+   "beklenen ses ve duyulan ses, fonetik olarak yazılmış",
+   "hatanın ne kadar ciddi olduğu",
+   "pratik için kısa bir ipucu"
+  ],
+  "example": {
+   "label": "Örnek tespit",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "İklab",
+   "cat": "Ses Niteliği",
+   "expected_k": "Beklenen",
+   "expected_v": "Nun, iki hareke miktarı gunne ile gizli bir mîme dönüşür",
+   "heard_k": "Duyulan",
+   "heard_v": "Açık bir nun (n), gunne yok",
+   "tip_k": "İpucu",
+   "tip_v": "Nun'da dudakları hafifçe kapatın ve be harfinden önce genizden gelen sesi tutun."
+  },
+  "score_h": "100 puanlık skor nasıl dağılır",
+  "score_note": "Model okuyuşun bütününe de puan verir. En büyük ağırlık mahreçtedir.",
+  "score_items": [
+   "Mahreç (telaffuz)",
+   "Med süresi",
+   "Gunne",
+   "Kalkale",
+   "Tefhim ve terkik",
+   "Şedde",
+   "Akıcılık ve nefes"
+  ],
+  "st4_h": "4. Sınıflandırma ve yönlendirme",
+  "st4_p": "Uygulama ardından kendi kontrollerini uygular. Her zaman Mushaf'taki gerçek kelimeyi gösterir, modelin duyduğu şeyi yazışını değil. Her tespiti dört gruptan birine ayırır, böylece okuyuşunuzun nerede çalışma gerektirdiğini görürsünüz:",
+  "cats": [
+   [
+    "Mahreç",
+    "Başka bir harf duyuldu, yani bir mahreç hatası; örneğin ح yerine ه."
+   ],
+   [
+    "Med Süresi",
+    "Med çok kısa ya da çok uzun tutuldu."
+   ],
+   [
+    "Ses Niteliği",
+    "Gunne, kalkale, kalın ve ince harfler, şedde."
+   ],
+   [
+    "Kelime Hafızası",
+    "Hafızlık modunda atlanan ya da eklenen kelime."
+   ]
+  ],
+  "st4_p2": "Çalışılabilecek tespitler kısa alıştırmalara dönüşür; bir sonraki oturumunuz hata yaptığınız yerden başlar.",
+  "well_h": "Yapay zekânın iyi yakaladıkları",
+  "well_intro": "Dinleyen bir yapay zekâ modeli, açıkça duyulan hatalarda en iyi sonucu verir:",
+  "well_list": [
+   "Harf karışıklıkları: doğru harfin yerine başka bir harf, örneğin ق yerine ك",
+   "Ezberden okurken atlanan ya da eklenen kelimeler",
+   "Açıkça eksik olan gunne ya da kalkale",
+   "Belirgin şekilde aceleye getirilen ya da fazla uzatılan med",
+   "Genel akıcılık: duraksamalar, baştan başlamalar ve kesilen nefes"
+  ],
+  "miss_h": "Hâlâ kaçırabildikleri",
+  "miss_intro": "Bir puana körü körüne güvenmenizdense sınırları bilmenizi isteriz:",
+  "miss_list": [
+   "<strong>İnce hatalar.</strong> Model hangi kelimelerin beklendiğini bildiği için bazen orada olması gerekeni “duyar”. Belirgin hataları güvenilir şekilde yakalar ama küçükleri kaçırabilir; bu yüzden özensiz bir okuyuş, özenli bir okuyuşa olması gerekenden daha yakın puan alabilir.",
+   "<strong>Tam med sayısı.</strong> Uzunluk kronometreyle değil kulakla değerlendirilir. Med geri bildirimini kesin hüküm değil, yön gösterici kabul edin.",
+   "<strong>İnce mahreç ve sıfat farkları.</strong> Bir harfin boğazın tam neresinden çıktığı ya da ne kadar kalın okunduğu gibi ince farkları telefon kaydından değerlendirmek zordur.",
+   "<strong>Gürültülü kayıtlar.</strong> Arka plan sesi, tecvidin dayandığı ayrıntıları örter.",
+   "<strong>Canlı düzeltme.</strong> QariAI geri bildirimi okumanızı bitirdikten sonra verir, okurken değil."
+  ],
+  "claim_label": "QariAI ne değildir",
+  "claim_p": "QariAI bir sınav görevlisi değil, bir çalışma arkadaşıdır. Puanı bir sonraki oturumunuz için yol göstericidir, bir sertifika değildir; ehil bir hocanın ya da icazetin yerini tutmaz.",
+  "use_h": "En iyi nasıl kullanılır",
+  "use_list": [
+   "Sessiz bir odada, telefon ağzınızdan yaklaşık 20-30 cm uzaktayken okuyun.",
+   "Doğal hızınızda okuyun. Bitirmek için acele etmek analizin kalitesini düşürür.",
+   "Tek bir tespite tepki vermek yerine birkaç oturum boyunca tekrar eden kalıplara bakın.",
+   "Aynı Mahreç tespiti tekrar tekrar çıkıyorsa, hocanızdan o harfi dinlemesini isteyin.",
+   "Bir tespit yanlış görünüyorsa, okuyuşunuzu değiştirmeden önce ayeti yeniden okuyun."
+  ],
+  "faq_h": "Sık sorulan sorular",
+  "faq": [
+   [
+    "QariAI ben okurken beni düzeltir mi?",
+    "Hayır. Önce siz okursunuz; analiz durduğunuzda başlar ve sonuçlar genellikle birkaç saniye sonra görünür."
+   ],
+   [
+    "QariAI hangi yapay zekâ modelini kullanıyor?",
+    "Ses dinleyebilen bir yapay zekâ modeli olan Google Gemini'yi. QariAI ona Mushaf metnini ve kendi tecvid talimatlarını verir, sonuçları size göstermeden önce kendi kontrollerinden geçirir."
+   ],
+   [
+    "Hocamın yerini tutabilir mi?",
+    "Hayır. Dersler arasında belirgin hataları yakalamak ve kalıpları görmek için faydalıdır. Mahreç, sıfat ve emin olmadığınız her konuda son söz hocanızındır."
+   ]
+  ],
+  "cta_h": "Kaçırdığınızı duyun",
+  "cta_p": "Bir ayet okuyun, kelime kelime tecvid geri bildirimi alın. Android'de ücretsiz indirin.",
+  "cta_btn": "QariAI'yi indir",
+  "cta_btn2": "Akademi'yi keşfet",
+  "side_p": "Kendi okuyuşunuz için kelime kelime tecvid geri bildirimi.",
+  "side_btn": "QariAI'yi indir →",
+  "related_h": "İlgili yazılar",
+  "related": [
+   [
+    "Yapay zekâ ile tecvid",
+    "/tr/yapay-zeka-ile-tecvid"
+   ],
+   [
+    "Sık yapılan tecvid hataları",
+    "/tr/tecvid-hatalari"
+   ],
+   [
+    "QariAI Akademi",
+    "/tr/academy"
+   ]
+  ],
+  "footer": [
+   "Ana sayfa",
+   "Akademi",
+   "Hakkında",
+   "İletişim",
+   "Gizlilik",
+   "Şartlar"
+  ],
+  "footer_line": "© 2026 QariAI · Ümmet için ❤️ ile yapıldı · Android'de indir"
+ },
+ "ar": {
+  "published": "2026-11-11",
+  "og_locale": "ar_AR",
+  "meta_title": "كيف يكتشف الذكاء الاصطناعي أخطاء التجويد، وما الذي قد يفوته | أكاديمية QariAI",
+  "meta_desc": "كيف يفحص QariAI تلاوتك: نموذج ذكاء اصطناعي قادر على الاستماع (Google Gemini) يسمع تسجيلك إلى جانب نص المصحف ويُبيّن ملاحظات التجويد كلمةً كلمة. ما يلتقطه جيدًا، وحدوده بصدق.",
+  "nav": [
+   "المزايا",
+   "تعلّم",
+   "من نحن",
+   "حمّل مجانًا"
+  ],
+  "crumb_academy": "الأكاديمية",
+  "crumb_here": "كيف يكتشف الذكاء الاصطناعي الأخطاء",
+  "tag": "كيف يعمل",
+  "h1a": "كيف يكتشف الذكاء الاصطناعي أخطاء التجويد",
+  "h1b": "وما الذي قد يفوته",
+  "read": "قراءة في 7 دقائق",
+  "reviewed": "رُوجع في 14 ديسمبر 2026",
+  "by": "فريق QariAI",
+  "lede": "عندما تتلو في QariAI يُرسَل تسجيلك إلى نموذج ذكاء اصطناعي يستمع إليه إلى جانب نص المصحف، ويُبيّن ما سمعه كلمةً كلمة. نشرح هنا كل خطوة بلغة واضحة، بما في ذلك ما يلتقطه الذكاء الاصطناعي جيدًا وما قد يفوته.",
+  "lang_label": "اللغة",
+  "toc_title": "المحتويات",
+  "toc": [
+   "طريقتان لبناء مدقق تجويد",
+   "ماذا يحدث عندما تتلو",
+   "ما يلتقطه الذكاء الاصطناعي جيدًا",
+   "ما قد يفوته",
+   "كيف تستفيد منه أكثر",
+   "أسئلة شائعة"
+  ],
+  "s1_h": "طريقتان لبناء مدقق تجويد",
+  "s1_p": "تصف معظم الشروح على الإنترنت سلسلة معالجة كلام تقليدية: نظام يحوّل الصوت إلى وحدات صوتية (فونيمات)، ثم يقارنها برنامج بجدول لأحكام التجويد. أما QariAI فيسلك طريقًا آخر: يستخدم نموذج ذكاء اصطناعي قادرًا على الاستماع إلى الصوت، هو Google Gemini، فيسمع التسجيل ويحلله في خطوة واحدة.",
+  "compare": [
+   {
+    "title": "سلسلة معالجة الكلام التقليدية",
+    "flow": "صوت ← فونيمات ← جداول الأحكام",
+    "plus": "يمكن قياس كل خطوة على حدة",
+    "minus": "تحتاج إلى قواعد بيانات ضخمة من التلاوات المُعلَّمة لكل حكم، وتتعثر مع اختلاف اللهجات والضوضاء"
+   },
+   {
+    "title": "نموذج ذكاء اصطناعي يستمع",
+    "badge": "ما يستخدمه QariAI",
+    "flow": "صوت + نص المصحف ← نموذج واحد يستمع",
+    "plus": "يغطي أحكامًا كثيرة معًا ويشرح الأخطاء بلغة بسيطة",
+    "minus": "قد يتأثر بالكلمات التي يتوقع سماعها، وقياس دقته أصعب"
+   }
+  ],
+  "s2_h": "ماذا يحدث عندما تتلو",
+  "s2_intro": "من لحظة لمسك للميكروفون إلى ظهور نتائجك، تجري أربعة أمور.",
+  "steps": [
+   [
+    "التسجيل",
+    "تتلو ويسجّل التطبيق"
+   ],
+   [
+    "التحقق",
+    "هل هو قرآن؟ وأي آية؟"
+   ],
+   [
+    "الاستماع",
+    "مقارنة كلمةً كلمة"
+   ],
+   [
+    "التوجيه",
+    "تحويل الملاحظات إلى تمارين"
+   ]
+  ],
+  "st1_h": "1. التسجيل",
+  "st1_p": "يسجّل التطبيق صوتك بقناة واحدة بمعدل 16,000 عيّنة في الثانية، وهو المعيار المعتاد للكلام. يبدأ التحليل عندما تتوقف عن التلاوة لا أثناءها؛ فـQariAI لا يستمع مباشرةً كلمةً بكلمة. وتظهر النتائج عادةً بعد ثوانٍ قليلة.",
+  "noise_label": "لماذا يهمّ المكان الهادئ",
+  "noise_p": "كل ما يلي يعتمد على هذا التسجيل. فضجيج الطريق أو المروحة أو التلفاز يطمس التفاصيل التي يقوم عليها التجويد، كغنّة خفيفة أو قلقلة قصيرة. إذا بدت لك نتيجة غريبة فأعد التلاوة في مكان أهدأ قبل أن تعتمد عليها.",
+  "st2_h": "2. التحقق من أنها تلاوة قرآن، وتحديد الآية",
+  "st2_p": "قبل الحكم على أي شيء يتحقق النموذج من أن التسجيل تلاوة قرآن فعلًا. فالصمت أو الضوضاء أو الكلام بلغة أخرى أو عبارة منفردة تُرفَض برسالة واضحة، بدلًا من اختلاق ملاحظات. ثم يحدد الآية التي تلوتها (أو يستخدم الآية التي اخترتها) ويُحمّل نصها من المصحف، فترتبط كل ملاحظة بكلمة حقيقية من القرآن.",
+  "st3_h": "3. الاستماع كلمةً كلمة",
+  "st3_p1": "يتلقى النموذج أمرين: تسجيلك ونص الآية من المصحف. النص يخبره بالكلمات المتوقعة، وتعليماته صريحة بأن النص ليس دليلًا على كيفية نطقها، بل عليه أن يحكم على كل كلمة من الصوت نفسه. ولكل مشكلة يسمعها يُعيد:",
+  "st3_list": [
+   "الكلمة المعنية في الآية",
+   "حكم التجويد المعني، مثل الإقلاب أو المدّ أو القلقلة",
+   "الصوت المتوقع والصوت المسموع، مكتوبَين بالرموز الصوتية",
+   "درجة الخطأ",
+   "نصيحة قصيرة للتدرّب"
+  ],
+  "example": {
+   "label": "مثال توضيحي",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "الإقلاب",
+   "cat": "صفة الحرف",
+   "expected_k": "المتوقع",
+   "expected_v": "تُقلب النون ميمًا مخفاة مع غنّة بمقدار حركتين",
+   "heard_k": "المسموع",
+   "heard_v": "نون مُظهَرة (n) بلا غنّة",
+   "tip_k": "نصيحة",
+   "tip_v": "أطبِق الشفتين إطباقًا خفيفًا عند النون وأمسك الغنّة قبل الباء."
+  },
+  "score_h": "كيف تتوزع الدرجة من 100",
+  "score_note": "يقيّم النموذج التلاوة كاملةً أيضًا، وللمخارج الوزن الأكبر.",
+  "score_items": [
+   "المخارج",
+   "زمن المدود",
+   "الغنّة",
+   "القلقلة",
+   "التفخيم والترقيق",
+   "الشدّة",
+   "الانسياب والنَّفَس"
+  ],
+  "st4_h": "4. الترتيب والتوجيه",
+  "st4_p": "ثم يطبّق التطبيق فحوصه الخاصة. فهو يعرض دائمًا الكلمة الصحيحة من المصحف، لا تهجئة النموذج لما سمعه. ويصنّف كل ملاحظة في واحدة من أربع فئات لترى أين تحتاج تلاوتك إلى عمل:",
+  "cats": [
+   [
+    "مخرج الحرف",
+    "سُمع حرف آخر، أي خطأ في المخرج، مثل هاء مكان حاء."
+   ],
+   [
+    "مقدار المدّ",
+    "مدّ أقصر أو أطول من حقه."
+   ],
+   [
+    "صفة الحرف",
+    "الغنّة، والقلقلة، والتفخيم والترقيق، والشدّة."
+   ],
+   [
+    "حفظ الكلمة",
+    "كلمة سقطت أو زيدت، في وضع الحفظ."
+   ]
+  ],
+  "st4_p2": "وتتحول الملاحظات القابلة للتدريب إلى تمارين قصيرة، لتبدأ جلستك التالية من حيث تعثّرت.",
+  "well_h": "ما يلتقطه الذكاء الاصطناعي جيدًا",
+  "well_intro": "يكون نموذج الذكاء الاصطناعي الذي يستمع في أفضل حالاته مع الأخطاء الواضحة للسمع:",
+  "well_list": [
+   "إبدال الحروف: حرف مكان الحرف الصحيح، مثل الكاف مكان القاف",
+   "الكلمات الساقطة أو الزائدة عند التلاوة من الحفظ",
+   "غياب واضح للغنّة أو القلقلة",
+   "مدّ مستعجل أو مطوَّل بشكل ظاهر",
+   "الانسياب العام: التردد، وإعادة البدء، وانقطاع النَّفَس"
+  ],
+  "miss_h": "ما قد يفوته",
+  "miss_intro": "نفضّل أن تعرف الحدود على أن تثق بالرقم ثقةً عمياء:",
+  "miss_list": [
+   "<strong>الأخطاء الدقيقة.</strong> لأن النموذج يعرف الكلمات المتوقعة فقد «يسمع» أحيانًا ما ينبغي أن يكون. يلتقط الأخطاء الواضحة بثبات لكنه قد يفوّت الصغيرة، فقد تنال تلاوة متعجّلة درجة أقرب إلى المتقنة مما تستحق.",
+   "<strong>عدد الحركات بدقة.</strong> يُقدَّر طول المدّ بالأذن لا بالتوقيت الدقيق، فاعتبر ملاحظات المدّ اتجاهًا لا حكمًا نهائيًا.",
+   "<strong>دقائق المخارج والصفات.</strong> الفروق الدقيقة في موضع خروج الحرف من الحلق أو في درجة تفخيمه يصعب الحكم عليها من تسجيل هاتف.",
+   "<strong>التسجيلات المشوَّشة.</strong> الضوضاء تخفي التفاصيل التي يقوم عليها التجويد.",
+   "<strong>التصحيح المباشر.</strong> يقدّم QariAI ملاحظاته بعد انتهائك من التلاوة لا أثناءها."
+  ],
+  "claim_label": "ما ليس عليه QariAI",
+  "claim_p": "QariAI رفيق تدريب لا لجنة اختبار. درجته دليل لجلستك القادمة وليست شهادة، ولا تغني عن معلّم متقن ولا عن الإجازة.",
+  "use_h": "كيف تستفيد منه أكثر",
+  "use_list": [
+   "اتلُ في غرفة هادئة، والهاتف على بُعد 20 إلى 30 سم من فمك.",
+   "اتلُ بسرعتك الطبيعية؛ فالاستعجال لإنهاء التلاوة يُضعف جودة التحليل.",
+   "ابحث عن الأنماط المتكررة عبر عدة جلسات بدل التفاعل مع ملاحظة واحدة.",
+   "إذا تكررت ملاحظة المخرج نفسها، فاطلب من معلّمك أن يستمع إلى ذلك الحرف.",
+   "إذا بدت لك ملاحظة خاطئة، فأعد تلاوة الآية قبل أن تغيّر طريقة قراءتك."
+  ],
+  "faq_h": "أسئلة شائعة",
+  "faq": [
+   [
+    "هل يصحّح QariAI تلاوتي أثناء القراءة؟",
+    "لا. تتلو أولًا، ويبدأ التحليل عندما تتوقف، وتظهر النتائج عادةً بعد ثوانٍ قليلة."
+   ],
+   [
+    "ما نموذج الذكاء الاصطناعي الذي يستخدمه QariAI؟",
+    "Google Gemini، وهو نموذج ذكاء اصطناعي قادر على الاستماع إلى الصوت. يزوّده QariAI بنص المصحف وبتعليمات التجويد الخاصة به، ثم يُخضع النتائج لفحوصه قبل أن تراها."
+   ],
+   [
+    "هل يغني عن معلّمي؟",
+    "لا. هو مفيد بين الدروس لالتقاط الأخطاء الواضحة وإظهار الأنماط. أما المخارج والصفات وكل ما تشكّ فيه، فالكلمة الأخيرة لمعلّمك."
+   ]
+  ],
+  "cta_h": "اسمع ما يفوتك",
+  "cta_p": "اتلُ آية واحصل على ملاحظات تجويد كلمةً كلمة. تنزيل مجاني على أندرويد.",
+  "cta_btn": "حمّل QariAI",
+  "cta_btn2": "استكشف الأكاديمية",
+  "side_p": "ملاحظات تجويد كلمةً كلمة على تلاوتك أنت.",
+  "side_btn": "حمّل QariAI ←",
+  "related_h": "مقالات ذات صلة",
+  "related": [
+   [
+    "تصحيح التجويد بالذكاء الاصطناعي",
+    "/ar/tashih-at-tajweed-bil-dhakaa-al-istinai"
+   ],
+   [
+    "أخطاء التجويد الشائعة",
+    "/ar/tajweed-mistakes"
+   ],
+   [
+    "أكاديمية QariAI",
+    "/ar/academy"
+   ]
+  ],
+  "footer": [
+   "الرئيسية",
+   "الأكاديمية",
+   "من نحن",
+   "تواصل معنا",
+   "الخصوصية",
+   "الشروط"
+  ],
+  "footer_line": "© 2026 QariAI · صُنع بـ❤️ للأمة · حمّل على أندرويد"
+ },
+ "ur": {
+  "published": "2026-12-07",
+  "og_locale": "ur_PK",
+  "meta_title": "AI تجوید کی غلطیاں کیسے پکڑتا ہے، اور کیا اب بھی چھوٹ جاتا ہے | QariAI اکیڈمی",
+  "meta_desc": "QariAI آپ کی تلاوت کیسے جانچتا ہے: آواز سن سکنے والا AI ماڈل (Google Gemini) آپ کی ریکارڈنگ کو مصحف کے متن کے ساتھ سنتا ہے اور تجوید کی غلطیاں لفظ بہ لفظ بتاتا ہے۔ یہ کیا اچھی طرح پکڑتا ہے، اور اس کی حدود۔",
+  "nav": [
+   "خصوصیات",
+   "سیکھیں",
+   "تعارف",
+   "مفت ڈاؤن لوڈ"
+  ],
+  "crumb_academy": "اکیڈمی",
+  "crumb_here": "AI غلطیاں کیسے پکڑتا ہے",
+  "tag": "یہ کیسے کام کرتا ہے",
+  "h1a": "AI تجوید کی غلطیاں کیسے پکڑتا ہے",
+  "h1b": "اور کیا اب بھی چھوٹ جاتا ہے",
+  "read": "7 منٹ کا مطالعہ",
+  "reviewed": "14 دسمبر 2026 کو نظرثانی",
+  "by": "QariAI ٹیم",
+  "lede": "جب آپ QariAI میں تلاوت کرتے ہیں تو آپ کی ریکارڈنگ ایک AI ماڈل کو بھیجی جاتی ہے جو اسے مصحف کے متن کے ساتھ سنتا ہے اور لفظ بہ لفظ بتاتا ہے کہ اس نے کیا سنا۔ یہاں ہر مرحلہ آسان زبان میں بیان کیا گیا ہے، یہ بھی کہ AI کیا اچھی طرح پکڑتا ہے اور کیا اب بھی اس سے چھوٹ سکتا ہے۔",
+  "lang_label": "زبان",
+  "toc_title": "فہرست",
+  "toc": [
+   "تجوید چیکر بنانے کے دو طریقے",
+   "تلاوت کرتے وقت کیا ہوتا ہے",
+   "AI کیا اچھی طرح پکڑتا ہے",
+   "کیا اب بھی چھوٹ سکتا ہے",
+   "بہترین استعمال کیسے کریں",
+   "عام سوالات"
+  ],
+  "s1_h": "تجوید چیکر بنانے کے دو طریقے",
+  "s1_p": "انٹرنیٹ پر زیادہ تر وضاحتیں ایک روایتی اسپیچ پروسیسنگ سلسلہ بیان کرتی ہیں: ایک نظام آواز کو صوتی اکائیوں (فونیم) میں بدلتا ہے، پھر ایک سافٹ ویئر انہیں تجوید کے قواعد کی جدول سے ملاتا ہے۔ QariAI ایک مختلف راستہ اپناتا ہے۔ یہ آواز سن سکنے والا AI ماڈل، Google Gemini، استعمال کرتا ہے جو ریکارڈنگ سنتا ہے اور ایک ہی قدم میں اس کا تجزیہ کرتا ہے۔",
+  "compare": [
+   {
+    "title": "روایتی اسپیچ سلسلہ",
+    "flow": "آواز ← فونیم ← قواعد کی جدول",
+    "plus": "ہر مرحلے کو الگ سے ناپا جا سکتا ہے",
+    "minus": "ہر قاعدے کے لیے نشان زد قرآنی تلاوتوں کے بڑے ڈیٹا سیٹ چاہییں، اور لہجوں اور شور میں مشکل ہوتی ہے"
+   },
+   {
+    "title": "سننے والا AI ماڈل",
+    "badge": "QariAI یہی استعمال کرتا ہے",
+    "flow": "آواز + مصحف کا متن ← ایک ماڈل سنتا ہے",
+    "plus": "ایک ساتھ کئی قواعد کا احاطہ کرتا ہے اور غلطیاں آسان الفاظ میں سمجھاتا ہے",
+    "minus": "جن الفاظ کی اسے توقع ہو ان سے متاثر ہو سکتا ہے، اور اسے ناپنا زیادہ مشکل ہے"
+   }
+  ],
+  "s2_h": "تلاوت کرتے وقت کیا ہوتا ہے",
+  "s2_intro": "مائیک دبانے سے لے کر نتائج دیکھنے تک چار کام ہوتے ہیں۔",
+  "steps": [
+   [
+    "ریکارڈ",
+    "آپ تلاوت کرتے ہیں، ایپ ریکارڈ کرتی ہے"
+   ],
+   [
+    "جانچ",
+    "کیا یہ قرآن ہے؟ کون سی آیت؟"
+   ],
+   [
+    "سننا",
+    "لفظ بہ لفظ موازنہ"
+   ],
+   [
+    "رہنمائی",
+    "غلطیاں مشقوں میں بدلتی ہیں"
+   ]
+  ],
+  "st1_h": "1. ریکارڈنگ",
+  "st1_p": "ایپ آپ کی آواز کو 16,000 نمونے فی سیکنڈ پر مونو آڈیو میں ریکارڈ کرتی ہے، جو گفتگو کے لیے عام معیار ہے۔ تجزیہ تب شروع ہوتا ہے جب آپ تلاوت روکتے ہیں، تلاوت کے دوران نہیں: QariAI براہِ راست لفظ بہ لفظ نہیں سنتا۔ نتائج عموماً چند سیکنڈ بعد آ جاتے ہیں۔",
+  "noise_label": "پرسکون کمرہ کیوں ضروری ہے",
+  "noise_p": "آگے کا ہر مرحلہ اسی ریکارڈنگ پر منحصر ہے۔ ٹریفک، پنکھے یا ٹی وی کا شور انہی باریکیوں کو دھندلا دیتا ہے جن پر تجوید قائم ہے، جیسے ہلکا سا غنہ یا مختصر قلقلہ۔ اگر کوئی نتیجہ عجیب لگے تو اس پر بھروسا کرنے سے پہلے کسی پرسکون جگہ دوبارہ تلاوت کریں۔",
+  "st2_h": "2. یہ جانچنا کہ یہ قرآن ہے، اور کون سی آیت",
+  "st2_p": "کسی بھی چیز کو جانچنے سے پہلے ماڈل یقینی بناتا ہے کہ ریکارڈنگ واقعی قرآن کی تلاوت ہے۔ خاموشی، شور، کسی اور زبان میں بات چیت یا اکیلا کوئی جملہ واضح پیغام کے ساتھ رد کر دیا جاتا ہے، من گھڑت رائے نہیں دی جاتی۔ پھر یہ آپ کی پڑھی ہوئی آیت پہچانتا ہے (یا آپ کی منتخب کردہ آیت استعمال کرتا ہے) اور اس کا مصحف والا متن لوڈ کرتا ہے، تاکہ ہر نشاندہی قرآن کے کسی اصل لفظ سے جڑی ہو۔",
+  "st3_h": "3. لفظ بہ لفظ سننا",
+  "st3_p1": "ماڈل کو دو چیزیں ملتی ہیں: آپ کی آواز اور آیت کا مصحف والا متن۔ متن بتاتا ہے کہ کون سے الفاظ متوقع ہیں۔ اس کی ہدایات واضح ہیں کہ متن اس بات کا ثبوت نہیں کہ الفاظ کیسے ادا ہوئے: اسے ہر لفظ کا فیصلہ آواز سے کرنا ہے۔ ہر سنی گئی مشکل کے لیے یہ بتاتا ہے:",
+  "st3_list": [
+   "آیت میں متعلقہ لفظ",
+   "متعلقہ تجوید کا قاعدہ، جیسے اقلاب، مد یا قلقلہ",
+   "متوقع آواز اور سنی گئی آواز، صوتی علامات میں",
+   "غلطی کتنی سنگین ہے",
+   "مشق کے لیے ایک مختصر مشورہ"
+  ],
+  "example": {
+   "label": "مثالی نشاندہی",
+   "word_html": "<mark>مِنۢ</mark> بَعْدِ",
+   "rule": "اقلاب",
+   "cat": "صفات",
+   "expected_k": "متوقع",
+   "expected_v": "نون مخفی میم میں بدلتا ہے، دو حرکات کے غنہ کے ساتھ",
+   "heard_k": "سنا گیا",
+   "heard_v": "صاف نون (n)، بغیر غنہ کے",
+   "tip_k": "مشورہ",
+   "tip_v": "نون پر ہونٹ ہلکے سے ملائیں اور با سے پہلے غنہ کی آواز روکے رکھیں۔"
+  },
+  "score_h": "100 نمبروں کا اسکور کیسے تقسیم ہوتا ہے",
+  "score_note": "ماڈل پوری تلاوت کو بھی نمبر دیتا ہے۔ سب سے زیادہ وزن مخارج کا ہے۔",
+  "score_items": [
+   "مخارج",
+   "مد کا دورانیہ",
+   "غنہ",
+   "قلقلہ",
+   "تفخیم و ترقیق",
+   "شدہ",
+   "روانی اور سانس"
+  ],
+  "st4_h": "4. درجہ بندی اور رہنمائی",
+  "st4_p": "پھر ایپ اپنی جانچ کرتی ہے۔ یہ ہمیشہ مصحف کا اصل لفظ دکھاتی ہے، ماڈل کا سنا ہوا ہجا نہیں۔ ہر نشاندہی کو چار گروپوں میں سے ایک میں رکھا جاتا ہے، تاکہ آپ دیکھ سکیں کہ تلاوت میں کہاں محنت درکار ہے:",
+  "cats": [
+   [
+    "مخرج",
+    "کوئی اور حرف سنا گیا، یعنی مخرج کی غلطی، مثلاً ح کی جگہ ہ۔"
+   ],
+   [
+    "آواز کی لمبائی",
+    "مد ضرورت سے چھوٹا یا لمبا۔"
+   ],
+   [
+    "صفات",
+    "غنہ، قلقلہ، پُر اور باریک حروف، شدہ۔"
+   ],
+   [
+    "لفظ کی یاد",
+    "حفظ موڈ میں کوئی لفظ چھوٹ گیا یا زیادہ ہو گیا۔"
+   ]
+  ],
+  "st4_p2": "جن نشاندہیوں کی مشق ہو سکتی ہے وہ مختصر مشقوں میں بدل جاتی ہیں، تاکہ اگلا سیشن وہیں سے شروع ہو جہاں آپ سے چوک ہوئی۔",
+  "well_h": "AI کیا اچھی طرح پکڑتا ہے",
+  "well_intro": "سننے والا AI ماڈل ان غلطیوں میں سب سے بہتر ہے جو صاف سنائی دیتی ہیں:",
+  "well_list": [
+   "حروف کا بدل جانا: درست حرف کی جگہ کوئی اور حرف، جیسے ق کی جگہ ک",
+   "زبانی تلاوت میں چھوٹے یا زائد الفاظ",
+   "غنہ یا قلقلہ کا واضح طور پر غائب ہونا",
+   "صاف طور پر جلدی یا بہت کھینچا ہوا مد",
+   "مجموعی روانی: ہچکچاہٹ، دوبارہ شروع کرنا اور ٹوٹی سانس"
+  ],
+  "miss_h": "کیا اب بھی چھوٹ سکتا ہے",
+  "miss_intro": "ہم چاہتے ہیں کہ آپ کسی نمبر پر آنکھ بند کر کے بھروسا کرنے کے بجائے اس کی حدود جانیں:",
+  "miss_list": [
+   "<strong>باریک غلطیاں۔</strong> چونکہ ماڈل جانتا ہے کہ کون سے الفاظ متوقع ہیں، اس لیے کبھی وہ وہی “سن” لیتا ہے جو ہونا چاہیے۔ واضح غلطیاں یہ قابلِ اعتماد طور پر پکڑتا ہے مگر چھوٹی غلطیاں چھوٹ سکتی ہیں، اس لیے بے دھیانی کی تلاوت کو احتیاط والی تلاوت کے قریب نمبر مل سکتے ہیں۔",
+   "<strong>مد کی ٹھیک گنتی۔</strong> لمبائی کان سے پرکھی جاتی ہے، اسٹاپ واچ سے نہیں۔ مد کی رائے کو حتمی فیصلہ نہیں، سمت سمجھیں۔",
+   "<strong>مخارج اور صفات کی باریکیاں۔</strong> حرف حلق کے کس حصے سے نکلا یا کتنا پُر تھا، ایسی باریکیاں فون کی ریکارڈنگ سے پرکھنا مشکل ہے۔",
+   "<strong>شور والی ریکارڈنگ۔</strong> پس منظر کا شور انہی تفصیلات کو چھپا دیتا ہے جن پر تجوید قائم ہے۔",
+   "<strong>براہِ راست تصحیح۔</strong> QariAI تلاوت مکمل ہونے کے بعد رائے دیتا ہے، تلاوت کے دوران نہیں۔"
+  ],
+  "claim_label": "QariAI کیا نہیں ہے",
+  "claim_p": "QariAI مشق کا ساتھی ہے، ممتحن نہیں۔ اس کا اسکور اگلے سیشن کے لیے رہنمائی ہے، سند نہیں، اور یہ کسی ماہر استاد یا اجازت کا متبادل نہیں۔",
+  "use_h": "بہترین استعمال کیسے کریں",
+  "use_list": [
+   "پرسکون کمرے میں تلاوت کریں، فون منہ سے تقریباً 20 سے 30 سینٹی میٹر دور رکھیں۔",
+   "اپنی فطری رفتار سے پڑھیں۔ جلدی ختم کرنے کی کوشش تجزیے کا معیار کم کرتی ہے۔",
+   "ایک نشاندہی پر ردعمل کے بجائے کئی سیشنز میں دہرائے جانے والے رجحانات دیکھیں۔",
+   "اگر مخرج کی ایک ہی نشاندہی بار بار آئے تو اپنے استاد سے وہ حرف سنوائیں۔",
+   "اگر کوئی نشاندہی غلط لگے تو پڑھنے کا طریقہ بدلنے سے پہلے آیت دوبارہ تلاوت کریں۔"
+  ],
+  "faq_h": "عام سوالات",
+  "faq": [
+   [
+    "کیا QariAI تلاوت کے دوران میری اصلاح کرتا ہے؟",
+    "نہیں۔ پہلے آپ تلاوت کرتے ہیں؛ رکنے پر تجزیہ شروع ہوتا ہے اور نتائج عموماً چند سیکنڈ بعد آتے ہیں۔"
+   ],
+   [
+    "QariAI کون سا AI ماڈل استعمال کرتا ہے؟",
+    "Google Gemini، جو آواز سن سکنے والا AI ماڈل ہے۔ QariAI اسے مصحف کا متن اور اپنی تجوید کی ہدایات دیتا ہے، پھر نتائج آپ کو دکھانے سے پہلے اپنی جانچ سے گزارتا ہے۔"
+   ],
+   [
+    "کیا یہ میرے استاد کی جگہ لے سکتا ہے؟",
+    "نہیں۔ یہ اسباق کے درمیان واضح غلطیاں پکڑنے اور رجحانات دکھانے کے لیے مفید ہے۔ مخارج، صفات اور جس بات میں شک ہو، اس میں آخری بات آپ کے استاد کی ہے۔"
+   ]
+  ],
+  "cta_h": "سنیں کہ آپ سے کیا چھوٹ رہا ہے",
+  "cta_p": "ایک آیت تلاوت کریں اور لفظ بہ لفظ تجوید کی رائے پائیں۔ اینڈرائیڈ پر مفت ڈاؤن لوڈ۔",
+  "cta_btn": "QariAI ڈاؤن لوڈ کریں",
+  "cta_btn2": "اکیڈمی دیکھیں",
+  "side_p": "آپ کی اپنی تلاوت پر لفظ بہ لفظ تجوید کی رائے۔",
+  "side_btn": "QariAI ڈاؤن لوڈ کریں ←",
+  "related_h": "متعلقہ مضامین",
+  "related": [
+   [
+    "AI سے تجوید",
+    "/ur/ai-se-tajweed"
+   ],
+   [
+    "تجوید کی عام غلطیاں",
+    "/ur/tajweed-ki-ghaltiyan"
+   ],
+   [
+    "QariAI اکیڈمی",
+    "/ur/academy"
+   ]
+  ],
+  "footer": [
+   "ہوم",
+   "اکیڈمی",
+   "تعارف",
+   "رابطہ",
+   "رازداری",
+   "شرائط"
+  ],
+  "footer_line": "© 2026 QariAI · امت کے لیے ❤️ سے بنایا گیا · اینڈرائیڈ پر ڈاؤن لوڈ کریں"
+ }
+}
