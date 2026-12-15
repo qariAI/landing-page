@@ -86,7 +86,7 @@ form .primary { margin-top: 16px; }
 .rule-madd { color: #735014; }
 .steps { grid-row: 7; list-style: none; padding: 0; margin: 21px 0 0; counter-reset: step; display: grid; gap: 15px; }
 .steps li { counter-increment: step; position: relative; padding-inline-start: 48px; }
-.steps li::before, .steps li::after { position: absolute; inset: 0 auto auto 0; width: 34px; height: 34px; clip-path: polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%); }
+.steps li::before, .steps li::after { position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 34px; height: 34px; clip-path: polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%); }
 .steps li::before { content: ""; background: var(--gold); }
 .steps li::after { content: counter(step); display: grid; place-items: center; color: #173b2e; background: #eee1be; transform: scale(.84); font-family: Spectral, Georgia, serif; font-size: 1.05rem; font-weight: 700; }
 .steps span { display: block; margin-top: 4px; font-size: .94rem; color: var(--muted); }
@@ -156,3 +156,12 @@ h1 { grid-row: 2; }
   .verse-strip li { grid-column: span 2; }
   .verse-strip li:last-child { grid-column: 2 / span 2; }
 }
+
+.lang-row { flex: 0 0 100%; margin: 0; font-size: .84rem; color: var(--muted); }
+.lang-row a { color: var(--emerald); }
+[dir=rtl] .academy span { transform: scaleX(-1); }
+:lang(ar), :lang(ur) { letter-spacing: 0; }
+html[lang=ar] body, html[lang=ur] body, html[lang=ar] button, html[lang=ur] button, html[lang=ar] select, html[lang=ur] select { font-family: 'Noto Naskh Arabic', system-ui, sans-serif; }
+html[lang=ar] h1, html[lang=ur] h1, html[lang=ar] h2, html[lang=ur] h2 { font-family: 'Noto Naskh Arabic', Amiri, serif; letter-spacing: 0; line-height: 1.45; }
+html[lang=ar] p, html[lang=ur] p, html[lang=ar] .steps span, html[lang=ur] .steps span { line-height: 1.95; }
+html[lang=ar] .eyebrow, html[lang=ur] .eyebrow { letter-spacing: 0; }

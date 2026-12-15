@@ -360,6 +360,11 @@
       "source": "/tajweed-challenge/thank-you",
       "destination": "/tajweed-challenge.html"
     },
+    { "source": "/ar/tajweed-challenge", "destination": "/ar/tajweed-challenge.html" },
+    { "source": "/fr/tajweed-challenge", "destination": "/fr/tajweed-challenge.html" },
+    { "source": "/ms/tajweed-challenge", "destination": "/ms/tajweed-challenge.html" },
+    { "source": "/tr/tajweed-challenge", "destination": "/tr/tajweed-challenge.html" },
+    { "source": "/ur/tajweed-challenge", "destination": "/ur/tajweed-challenge.html" },
     {
       "source": "/feedback",
       "destination": "/feedback.html"
