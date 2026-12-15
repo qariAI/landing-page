@@ -389,6 +389,30 @@
       "destination": "/hifz.html"
     },
     {
+      "source": "/for-teachers",
+      "destination": "/for-teachers.html"
+    },
+    {
+      "source": "/ar/lil-muallimin",
+      "destination": "/ar/lil-muallimin.html"
+    },
+    {
+      "source": "/fr/pour-les-enseignants",
+      "destination": "/fr/pour-les-enseignants.html"
+    },
+    {
+      "source": "/ms/untuk-guru",
+      "destination": "/ms/untuk-guru.html"
+    },
+    {
+      "source": "/tr/ogretmenler-icin",
+      "destination": "/tr/ogretmenler-icin.html"
+    },
+    {
+      "source": "/ur/asatiza-ke-liye",
+      "destination": "/ur/asatiza-ke-liye.html"
+    },
+    {
       "source": "/faq",
       "destination": "/faq.html"
     },

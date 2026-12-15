@@ -20,6 +20,10 @@ Open http://127.0.0.1:4173/tajweed-challenge. Use an example.test email and try 
 - [ ] Configure the workflow on the dedicated confirmed list. Trigger on list entry after DOI, disable re-entry, send Day 1 immediately, and insert a one-day wait before each of Days 2–5. Use marketing email with the Brevo unsubscribe link on every lesson. Exit on unsubscribe and check suppression before each send. Test a controlled inbox by confirming, receiving Day 1, unsubscribing, and checking that Days 2–5 are skipped. [Brevo automation triggers](https://help.brevo.com/hc/en-us/articles/15445989568402-Available-triggers-actions-and-rules-in-an-automation) · [Unsubscribe links](https://help.brevo.com/hc/en-us/articles/9741388688402-Do-I-need-to-add-an-unsubscribe-link-to-my-emails)
 - [ ] Review the privacy notice for the campaign's providers, use and retention. Confirm that the Vercel ingress, Redis, private PDFs and Brevo work together in a protected preview before enabling the public campaign.
 
+## Email course switch
+
+The five-day course opt-in is hidden and refused by the API until `TAJWEED_EMAIL_COURSE=true` is set together with `BREVO_API_KEY`, `BREVO_TAJWEED_LIST_ID`, `BREVO_TAJWEED_DOI_TEMPLATE_ID` and `TAJWEED_PUBLIC_ORIGIN`. The page asks `GET /api/tajweed-challenge?status=1` and shows the checkbox only when it returns `course: true`. Preview still accepts only the nominated test inbox with list 45 and template 57. Leave the switch unset in Production until the staging DOI, Day 1 and unsubscribe checks pass.
+
 ## Five-day email workflow
 
 Use the reviewed campaign materials as the source for the final daily copy. The workflow topics below are ready to map to Brevo templates.
