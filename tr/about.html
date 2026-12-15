@@ -236,13 +236,15 @@
         }
 
         /* Line icons (replace emoji) */
-        .ab-ic { width: 1.1rem; height: 1.1rem; fill: none; stroke: #047857; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+        .ab-ic { width: 1.15rem; height: 1.15rem; color: #0C3B2E; --qi-accent: #A78246; flex: none; }
+        .ab-ic--dark { color: #6ee7b7; --qi-accent: #d4b483; width: 1rem; height: 1rem; }
         .page-tag { display: inline-flex; align-items: center; gap: 0.4rem; }
-        .page-tag .ab-ic { width: 0.95rem; height: 0.95rem; stroke: #065f46; }
-        .value-card .v-icon { width: 2.25rem; height: 2.25rem; border-radius: 0.6rem; background: #ecfdf5; border: 1px solid #d1fae5; display: flex; align-items: center; justify-content: center; margin-bottom: 0.6rem; }
-        .value-card .v-icon .ab-ic { width: 1.2rem; height: 1.2rem; }
+        .page-tag .ab-ic { width: 1rem; height: 1rem; }
+        .section-icon { width: 2rem; height: 2rem; background: #FBF8F1; border: 1px solid #ead9b9; }
+        .value-card .v-icon { width: 2.5rem; height: 2.5rem; border-radius: 0.65rem; background: #FBF8F1; border: 1px solid #ead9b9; display: flex; align-items: center; justify-content: center; margin-bottom: 0.6rem; }
+        .value-card .v-icon .ab-ic { width: 1.4rem; height: 1.4rem; }
         .cta-btn { display: inline-flex; align-items: center; gap: 0.5rem; }
-        .cta-btn .ab-ic { fill: #059669; stroke: none; width: 1rem; height: 1rem; }
+        .ab-play { width: 1rem; height: 1rem; fill: #059669; }
         .lang-row { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
         .lang-row a { font-size: 0.82rem; color: #94a3b8; }
         .lang-row a[aria-current] { color: #fff; font-weight: 700; }
@@ -270,7 +272,7 @@
 <div class="page-wrapper">
 
     <div class="page-header">
-        <span class="page-tag"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v2"/><path d="M6.5 11a5.5 5.5 0 0 1 11 0"/><path d="M5 11h14"/><path d="M6 11v9.5h12V11"/><path d="M10 20.5v-3.2a2 2 0 0 1 4 0v3.2"/><path d="M3 20.5h18"/><path d="M3.5 20.5V13M20.5 20.5V13"/></svg>Hikâyemiz</span>
+        <span class="page-tag"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mosque"/></svg>Hikâyemiz</span>
         <h1 class="page-title"><span class="gradient-text">QariAI</span> Hakkında</h1>
         <p class="page-subtitle">Çalışma, pratik ve düzenli ilerleme için tasarlanmış bir Kur’an öğrenme platformu</p>
     </div>
@@ -280,7 +282,7 @@
         <!-- Mission -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span> Misyonumuz
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-target"/></svg></span> Misyonumuz
             </h2>
             <p>QariAI tek bir amaç için var: <strong>düzenli Kur’an öğrenimini ve anlamlı tilavet pratiğini herkes için daha erişilebilir kılmak.</strong></p>
             <p>Tecvidin temellerini, hafızlık çalışmasını, Kur’an öğrenme oyunlarını ve kişiye özel yapay zekâ geri bildirimini tek bir öğrenme yolunda topluyoruz. İster yeni başlıyor olun, ister yıllar sonra geri dönüyor, yeni sayfalar ezberliyor ya da günlük okuyuşunuzu güçlendiriyor olun; QariAI net bir sonraki adımla çalışmanıza, pratik yapmanıza ve ilerlemenize yardım eder.</p>
@@ -294,7 +296,7 @@
         <!-- Why we built it -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2v.5h5v-.5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></span> QariAI’yi neden kurduk
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bulb"/></svg></span> QariAI’yi neden kurduk
             </h2>
             <p>Sorun gerçek ve yaygın. Pek çok Müslüman okuyuşunu iyileştirmek ya da hafızlığını güçlendirmek istiyor; ancak bir kuralı anlamakla onu sürekli uygulamak arasındaki yol çoğu zaman belirsiz kalıyor.</p>
             <p>Ehil bir hoca; aktarım, uzman düzeltmesi ve Kur’an öğreniminin kalbindeki insani bağ için vazgeçilmezdir. Ama öğrencilerin dersler arasında da düzene ve tekrara ihtiyacı vardır: temelleri gözden geçirmenin, kendi başına pratik yapmanın, tekrarlayan zayıflıkları fark etmenin ve derse daha iyi sorularla dönmenin bir yolu.</p>
@@ -307,26 +309,26 @@
         <!-- Values -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></span> Değerlerimiz
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg></span> Değerlerimiz
             </h2>
             <div class="values-grid">
                 <div class="value-card">
-                    <div class="v-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-hands"/></svg></div>
                     <div class="v-title">İhlas (Samimiyet)</div>
                     <div class="v-desc">Bu proje samimi bir niyetle başladı. Allah’tan onu böyle korumasını diliyoruz.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg></div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-globe"/></svg></div>
                     <div class="v-title">Herkes için erişim</div>
                     <div class="v-desc">Her öğrenci, nerede olursa olsun ve programı ne olursa olsun, çalışmak ve pratik yapmak için net bir yolu hak eder.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg></div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-quran"/></svg></div>
                     <div class="v-title">Kur’an’a saygı</div>
                     <div class="v-desc">Teknoloji Kur’an’ın hizmetinde; asla tersi değil.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-lock"/></svg></div>
                     <div class="v-title">Önce gizlilik</div>
                     <div class="v-desc">Okuyuşlarınız kıymetlidir. Verilerinize de aynı saygıyla yaklaşıyoruz.</div>
                 </div>
@@ -336,7 +338,7 @@
         <!-- Vision -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon"><svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18"/><path d="M6.5 18a5.5 5.5 0 0 1 11 0"/><path d="M12 6v2.5M5.2 9.2l1.7 1.7M18.8 9.2l-1.7 1.7M2.5 14h2M19.5 14h2"/></svg></span> Vizyonumuz
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-rocket"/></svg></span> Vizyonumuz
             </h2>
             <p>QariAI bugün Android’de; tecvid ve hafızlık modları, düzenli dersler, kişiye özel tilavet geri bildirimi, ilerleme araçları ve Kur’an öğrenme oyunlarıyla kullanılabilir. iOS’a ve özenle düşünülmüş topluluk özelliklerine doğru çalışırken bu bağlantılı öğrenme yolunu derinleştirmeye devam ediyoruz.</p>
             <p>Vizyonumuz, şöyle bir dünya: <strong>her Müslümanın Kur’an’la bağını düzenli olarak çalışarak, pratik yaparak ve güçlendirerek sürdürebildiği</strong>bir dünya; faydalı teknolojiyle desteklenen, İslami değerlere dayanan ve ehil hocalarla uyumlu.</p>
@@ -350,7 +352,7 @@
         <h3>Bir sonraki adıma hazır mısınız?</h3>
         <p>QariAI ile tecvid çalışın, hafızlık pratiği yapın ve okuyuşunuza kişiye özel geri bildirim alın. Android’de başlamak ücretsiz.</p>
         <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener" class="cta-btn">
-            <svg class="ab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4a.8.8 0 0 0 1.2.7l13.4-8.2a.8.8 0 0 0 0-1.4L7.2 3.1A.8.8 0 0 0 6 3.8z"/></svg>Google Play’den ücretsiz indir
+            <svg class="ab-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4a.8.8 0 0 0 1.2.7l13.4-8.2a.8.8 0 0 0 0-1.4L7.2 3.1A.8.8 0 0 0 6 3.8z"/></svg>Google Play’den ücretsiz indir
         </a>
     </div>
 
@@ -359,7 +361,7 @@
 <!-- Footer -->
 <div style="max-width:760px;margin:40px auto 0;padding:0 2rem">
   <div style="background:#0d1820;border:1px solid rgba(16,185,129,0.15);border-radius:14px;padding:20px 24px">
-    <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6b8a7a;margin-bottom:12px">KEŞFET</p>
+    <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6b8a7a;margin-bottom:12px;display:flex;align-items:center;gap:8px"><svg class="ab-ic ab-ic--dark" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg>KEŞFET</p>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
       <a href='/tr/en-iyi-yapay-zeka-kuran-uygulamasi' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>→ 2026’nın en iyi yapay zekâlı Kur’an uygulamaları</a>
       <a href='/compare/qari-ai-vs-tarteel' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>→ Qari AI ve Tarteel karşılaştırması</a>
