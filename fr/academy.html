@@ -368,6 +368,13 @@
     .topics-index { padding: 24px; }
   }
   .nav-links{gap:1.2rem}
+
+  /* localized hub: English-only marker + RTL arrows */
+  .en-chip{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:50px;font-size:.62rem;font-weight:700;letter-spacing:.04em;color:var(--text-light);border:1px solid var(--line);background:var(--white);vertical-align:middle}
+  .card-tags{display:flex;align-items:center;gap:6px;margin-bottom:12px}.card-tags .card-tag{margin-bottom:0}.card-tags .en-chip{margin-inline-start:0}
+  .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
+  [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
+  [dir="rtl"] .topic-link::before{content:'↲'}
 </style>
 </head>
 <body>
@@ -387,69 +394,304 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="learn-hero">
   <span class="badge">✦ Apprendre avec QariAI</span>
   <h1>Commencez par les <em>bases.</em></h1>
   <p>Étudiez le tajwid, renforcez votre hifz et apprenez à pratiquer avec l’IA, une étape claire à la fois.</p>
 </section>
 
+<!-- CATEGORY PILLS -->
+<div class="cat-nav">
+  <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>Fondations</a>
+  <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>Tajwid</a>
+  <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>Hifz</a>
+  <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>Pratique avec l’IA</a>
+  <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>Familles &amp; enseignants</a>
+</div>
+
+<!-- MAIN -->
 <main class="learn-main">
 
-  <p class="section-label">Commencer ici</p>
+  <p class="section-label" id="foundations">Commencer ici</p>
   <a class="featured-card" href="/fr/tajwid-pour-debutants">
     <div class="featured-card-body">
       <span class="featured-tag">Fondations · Commencez ici</span>
-      <h2>Tajwid pour débutants : le parcours complet</h2>
-      <p>Un parcours structuré pour apprendre le tajwid depuis zéro : points d’articulation, règles de base et récitation pratique.</p>
-      <span class="read-link">Voir le parcours</span>
+      <h2>Posez des bases solides pour mieux réciter</h2>
+      <p>Commencez par les makharij et les sifat, progressez à travers les règles essentielles du tajwid, puis mettez en pratique ce que vous étudiez grâce à la récitation guidée.</p>
+      <span class="read-link">Découvrir le parcours débutant</span>
     </div>
     <div class="featured-card-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></div>
   </a>
+  <p class="hub-note">Les articles marqués EN sont pour l’instant disponibles en anglais.</p>
 
-  <p class="section-label">Guides en français</p>
+  <p class="section-label" id="families">Choisissez votre parcours</p>
+  <h2 class="section-title">Pour les apprenants, les parents et les enseignants</h2>
   <div class="card-grid">
-    <a class="card" href="/fr/qu-est-ce-que-le-qalqalah">
-      <span class="card-tag tajweed">Règle</span>
-      <h3>Qu’est-ce que le qalqalah ?</h3>
-      <p>Le rebond des lettres ق ط ب ج د : sens, règles et exemples.</p>
+    <a class="card" href="/fr/programme-coran">
+      <span class="card-tags"><span class="card-tag tajweed">Parcours</span></span>
+      <h3>Le programme du débutant à l’avancé</h3>
+      <p>Le parcours complet, des premiers makharij au tajwid avancé, avec le hifz intégré, et par où commencer.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Adultes</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Étudier le Coran à son rythme quand on est adulte</h3>
+      <p>Un guide pratique pour les convertis, les autodidactes et ceux qui reprennent : quoi prioriser et quelle place donner au retour de l’IA.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Familles</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Outils coraniques IA pour enfants, familles et écoles du week-end</h3>
+      <p>Une démarche pas à pas pour les parents qui accompagnent la pratique à la maison, les erreurs à éviter, et comment les écoles ou programmes de hifz peuvent l’essayer.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/tajwid-pour-enfants">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span></span>
+      <h3>Choisir une appli de tajwid pour son enfant</h3>
+      <p>Ce qu’il faut chercher dans une appli de tajwid pour enfants, et pourquoi un planificateur de mémorisation n’est pas un retour sur la prononciation.</p>
       <span class="card-arrow">Lire</span>
     </a>
     <a class="card" href="/fr/jeux-coraniques-pour-seniors">
-      <span class="card-tag hifz">Seniors</span>
+      <span class="card-tags"><span class="card-tag hifz">Seniors</span></span>
       <h3>Jeux coraniques pour seniors</h3>
-      <p>Six jeux calmes pour apprendre à son rythme.</p>
-      <span class="card-arrow">Lire</span>
-    </a>
-    <a class="card" href="/fr/types-de-tajwid">
-      <span class="card-tag tajweed">Tajwid</span>
-      <h3>Les types de tajwid</h3>
-      <p>Un aperçu des principales règles de tajwid.</p>
-      <span class="card-arrow">Lire</span>
-    </a>
-    <a class="card" href="/fr/erreurs-de-tajwid">
-      <span class="card-tag compare">Erreurs</span>
-      <h3>Erreurs de tajwid courantes</h3>
-      <p>Les erreurs les plus fréquentes et comment les corriger.</p>
-      <span class="card-arrow">Lire</span>
-    </a>
-    <a class="card" href="/fr/comment-ia-detecte-erreurs-tajwid">
-      <span class="card-tag ai">IA</span>
-      <h3>Comment l’IA détecte les erreurs de tajwid</h3>
-      <p>Du son à la correction, étape par étape.</p>
+      <p>Six jeux calmes pour apprendre et réviser à son rythme.</p>
       <span class="card-arrow">Lire</span>
     </a>
     <a class="card" href="/fr/quran-games">
-      <span class="card-tag hifz">Jeux</span>
+      <span class="card-tags"><span class="card-tag hifz">Jeux</span></span>
       <h3>Jeux coraniques QariAI</h3>
-      <p>Tous les jeux pour apprendre en s’amusant.</p>
+      <p>Tous les jeux pour apprendre le vocabulaire et les racines du Coran en s’amusant.</p>
       <span class="card-arrow">Lire</span>
     </a>
   </div>
 
-  <p class="section-label">Plus de guides (en anglais)</p>
-  <p style="max-width:640px;line-height:1.8;color:var(--text-mid)">Le reste de l’Académie QariAI est pour l’instant disponible en anglais. <a href="/academy" hreflang="en" style="color:var(--green-dark);font-weight:600">Voir toutes les guides en anglais →</a> · <a href="/arabic-roots" hreflang="en" style="color:var(--green-dark);font-weight:600">Arabic Roots</a></p>
+  <p class="section-label" id="ai">Pratiquer avec sagesse</p>
+  <h2 class="section-title">L’IA et l’apprentissage du Coran</h2>
+  <div class="card-grid">
+    <a class="card" href="/fr/coran-et-ia">
+      <span class="card-tags"><span class="card-tag ai">IA</span></span>
+      <h3>L’IA et le Coran : ce qui est vraiment possible aujourd’hui</h3>
+      <p>Un regard lucide sur ce que l’IA actuelle peut et ne peut pas faire pour les apprenants, de la reconnaissance vocale à la correction du tajwid.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/tajwid-et-ia">
+      <span class="card-tags"><span class="card-tag ai">IA · Tajwid</span></span>
+      <h3>La correction du tajwid par l’IA expliquée</h3>
+      <p>En quoi un retour fondé sur les règles diffère de la reconnaissance vocale générique, et pourquoi c’est important pour les étudiants sérieux.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/hifz-et-ia">
+      <span class="card-tags"><span class="card-tag ai">IA · Hifz</span></span>
+      <h3>L’accompagnement du hifz par l’IA : comment ça marche</h3>
+      <p>Répétition espacée, suivi des erreurs et planification intelligente des révisions : un guide de la mémorisation assistée par l’IA.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-quran-app" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">IA</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Ce qu’il faut chercher dans une appli coranique IA</h3>
+      <p>Toutes les applis IA ne se valent pas. Comment les évaluer : fiabilité, précision du retour et honnêteté sur leurs limites.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Avenir</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>L’avenir de l’apprentissage du Coran avec l’IA</h3>
+      <p>Où va la technologie : retour multimodal, programmes personnalisés, et ce qui reste propre à l’humain dans l’enseignement du Coran.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">IA</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>L’IA peut-elle enseigner le tajwid ? Une réponse honnête</h3>
+      <p>La réponse directe : ce que l’IA peut faire, ce qu’elle ne peut pas faire, et pourquoi la différence compte.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/comment-ia-detecte-erreurs-tajwid">
+      <span class="card-tags"><span class="card-tag ai">IA</span></span>
+      <h3>Comment l’IA détecte les erreurs de tajwid</h3>
+      <p>Les quatre étapes de la détection, de la capture audio à une correction proposée seulement quand le modèle est sûr de lui.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">IA</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>IA ou enseignant humain : ce que chacun fait le mieux</h3>
+      <p>Une comparaison honnête : ce que seul un enseignant apporte, et comment l’IA aide vraiment entre deux cours.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+  </div>
 
-  <div class="newsletter" style="margin-top:56px">
+  <p class="section-label" id="tajweed">Tajwid</p>
+  <h2 class="section-title">Règles de tajwid et pratique</h2>
+  <div class="card-grid">
+    <a class="card" href="/fr/erreurs-de-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Les erreurs de tajwid les plus courantes (et comment les corriger)</h3>
+      <p>Un guide pratique des erreurs les plus fréquentes, avec une explication claire des règles concernées.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/qu-est-ce-que-le-qalqalah">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Le qalqalah expliqué</h3>
+      <p>Les lettres à rebond et les trois niveaux de qalqalah, expliqués clairement avec des exemples.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/prononcer-le-ayn">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Bien prononcer le ʿayn</h3>
+      <p>L’une des lettres arabes les plus souvent mal prononcées : un guide ciblé pour la réussir.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/al-nabr-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tajwid</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Al-Nabr : la règle de tajwid oubliée</h3>
+      <p>Une règle méconnue d’accentuation dans la récitation, que même des récitants expérimentés négligent.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/types-de-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Les règles de tajwid : référence complète</h3>
+      <p>Un guide de référence couvrant les grandes règles du tajwid, organisé pour une consultation rapide.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/tableau-des-makharij">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Tableau des makharij : les 17 points d’articulation</h3>
+      <p>Où chaque lettre arabe est produite dans la bouche et la gorge, avec un tableau visuel de référence.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/verificateur-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Vérificateur gratuit d’erreurs de tajwid</h3>
+      <p>Vérifiez votre récitation pour repérer les erreurs courantes avant de les mémoriser.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tajwid</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Guide de l’enseignant sur les outils de tajwid IA</h3>
+      <p>Ce que les enseignants du Coran doivent savoir sur la correction par l’IA : où elle aide et où elle n’aide pas.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="hifz">Hifz</p>
+  <h2 class="section-title">Mémorisation (hifz)</h2>
+  <div class="card-grid">
+    <a class="card" href="/fr/hifz-et-ia">
+      <span class="card-tags"><span class="card-tag hifz">Hifz</span></span>
+      <h3>L’accompagnement du hifz par l’IA : comment ça marche</h3>
+      <p>Répétition espacée, suivi des erreurs et planification intelligente des révisions : un guide de la mémorisation assistée par l’IA.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Hifz</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Les meilleures applis de hifz en 2026</h3>
+      <p>Une comparaison honnête des applis qui repèrent les erreurs de mémoire pendant la pratique en autonomie.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/memoriser-le-coran-a-la-maison">
+      <span class="card-tags"><span class="card-tag hifz">Hifz</span></span>
+      <h3>Mémoriser le Coran à la maison</h3>
+      <p>Un guide pratique pour mémoriser à son rythme sans accès régulier à un enseignant.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/feuille-de-route-hifz-autonome">
+      <span class="card-tags"><span class="card-tag hifz">Hifz</span></span>
+      <h3>Mémoriser le Coran seul : une feuille de route en 5 étapes</h3>
+      <p>Le parcours autonome pour ceux qui n’ont pas de cercle de hifz près de chez eux : bases, ordre, méthode, rétention, autocontrôle.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/planificateur-de-revision-hifz">
+      <span class="card-tags"><span class="card-tag hifz">Hifz</span></span>
+      <h3>Construisez votre plan de révision du hifz</h3>
+      <p>Un planificateur structuré pour organiser la nouvelle mémorisation et la murājaʿah.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="comparisons">Comparatifs</p>
+  <h2 class="section-title">Comparatifs d’applis</h2>
+  <div class="card-grid">
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>QariAI ou Tarteel : quelle différence ?</h3>
+      <p>Reconnaissance des mots ou correction des règles de tajwid : une comparaison détaillée pour qui veut un vrai retour.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Alternative à Tarteel : QariAI et Tarteel comparés</h3>
+      <p>Une comparaison objective : ce que Tarteel fait bien, et où QariAI convient mieux.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/meilleure-appli-coran-ia">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span></span>
+      <h3>Les meilleures applis coraniques IA en 2026</h3>
+      <p>QariAI, Tarteel, Quranly, Ayah : comparées en toute transparence sur cinq critères.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tajweedmate" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>QariAI ou TajweedMate</h3>
+      <p>Comment les deux applis se comparent sur la profondeur du retour, le prix et les plateformes.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-quran-com" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>QariAI ou Quran.com : coach de tajwid ou appli de lecture ?</h3>
+      <p>Elles ne répondent pas au même besoin. Coaching de la récitation d’un côté, lecture, traduction et tafsir de l’autre, et quand utiliser les deux.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="/fr/applis-comme-tarteel">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span></span>
+      <h3>Applis comme Tarteel : les meilleures alternatives</h3>
+      <p>Vous cherchez une alternative à Tarteel ? Voici comment se comparent les meilleures options.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+    <a class="card" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Comparatif</span><span class="en-chip" title="Article en anglais">EN</span></span>
+      <h3>Comparatif des applis coraniques 2026</h3>
+      <p>QariAI, Tarteel, Tajweedmate, Quran.com et Muslim Pro : 12 fonctionnalités, 5 applis, un seul tableau.</p>
+      <span class="card-arrow">Lire</span>
+    </a>
+  </div>
+
+  <div class="topics-index">
+    <h3>Tous les sujets</h3>
+    <div class="topics-cols">
+      <a class="topic-link" href="/fr/coran-et-ia">L’IA et le Coran</a>
+      <a class="topic-link" href="/fr/tajwid-et-ia">Correction du tajwid par l’IA</a>
+      <a class="topic-link" href="/fr/hifz-et-ia">Hifz assisté par l’IA</a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-quran-app" hreflang="en">Choisir une appli IA <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/comment-ia-detecte-erreurs-tajwid">Comment l’IA détecte les erreurs</a>
+      <a class="topic-link" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">Avenir de l’apprentissage <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">L’IA peut-elle enseigner le tajwid ? <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">IA ou enseignant humain <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/meilleure-appli-coran-ia">Meilleures applis IA</a>
+      <a class="topic-link" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">Alternative à Tarteel <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/erreurs-de-tajwid">Erreurs de tajwid courantes</a>
+      <a class="topic-link" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">QariAI ou Tarteel <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/qaef" hreflang="en">Cadre d’évaluation ouvert <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/programme-coran">Programme débutant à avancé</a>
+      <a class="topic-link" href="/fr/tajwid-pour-debutants">Tajwid pour débutants</a>
+      <a class="topic-link" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">Guide d’étude autonome <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">Familles et écoles <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/tajwid-pour-enfants">Appli de tajwid pour enfants</a>
+      <a class="topic-link" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">Meilleures applis de hifz <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/memoriser-le-coran-a-la-maison">Mémoriser à la maison</a>
+      <a class="topic-link" href="/fr/planificateur-de-revision-hifz">Planificateur de révision</a>
+      <a class="topic-link" href="/fr/feuille-de-route-hifz-autonome">Feuille de route hifz</a>
+      <a class="topic-link" href="/fr/tableau-des-makharij">Tableau des makharij</a>
+      <a class="topic-link" href="/fr/verificateur-tajwid">Vérificateur de tajwid</a>
+      <a class="topic-link" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">Guide de l’enseignant <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/applis-comme-tarteel">Applis comme Tarteel</a>
+      <a class="topic-link" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">Comparatif 2026 <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/maqamat-quran-guide" hreflang="en">Guide des maqamat <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/tajweed-app-evaluation" hreflang="en">Évaluation des applis de tajwid <span class="en-chip" title="Article en anglais">EN</span></a>
+      <a class="topic-link" href="/fr/jeux-coraniques-pour-seniors">Jeux pour seniors</a>
+      <a class="topic-link" href="/fr/quran-games">Jeux coraniques</a>
+    </div>
+  </div>
+
+  <div class="newsletter">
     <div class="newsletter-text">
       <h3>Prêt à passer à la pratique ?</h3>
       <p>Poursuivez avec des leçons structurées, un retour sur le tajwid, la pratique du hifz et des jeux coraniques dans QariAI.</p>
@@ -458,7 +700,6 @@
       <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">Commencer gratuitement</a>
     </div>
   </div>
-
 </main>
 
 <footer>

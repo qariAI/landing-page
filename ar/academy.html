@@ -368,6 +368,13 @@
     .topics-index { padding: 24px; }
   }
   body{direction:rtl;font-family:'Amiri',serif} h1,h2,h3,p,a,span{letter-spacing:0!important} .learn-hero h1{font-family:'Amiri',serif;line-height:1.5} .card p,.featured-card p,.learn-hero p{line-height:1.9} .section-label,.learn-hero .badge,.card-tag,.featured-tag{text-transform:none;letter-spacing:0}
+
+  /* localized hub: English-only marker + RTL arrows */
+  .en-chip{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:50px;font-size:.62rem;font-weight:700;letter-spacing:.04em;color:var(--text-light);border:1px solid var(--line);background:var(--white);vertical-align:middle}
+  .card-tags{display:flex;align-items:center;gap:6px;margin-bottom:12px}.card-tags .card-tag{margin-bottom:0}.card-tags .en-chip{margin-inline-start:0}
+  .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
+  [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
+  [dir="rtl"] .topic-link::before{content:'↲'}
 </style>
 </head>
 <body>
@@ -387,90 +394,312 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="learn-hero">
   <span class="badge">✦ تعلّم مع QariAI</span>
-  <h1>ابدأ <em>بالأساسيات.</em></h1>
-  <p>ادرس التجويد، وقوّ حفظك، وتعلّم كيف تتدرّب بحكمة مع الذكاء الاصطناعي، خطوة واضحة في كل مرة.</p>
+  <h1>ابدأ من <em>الأساس.</em></h1>
+  <p>ادرس التجويد، وقوِّ حفظك، وتعلّم كيف تتدرّب بحكمة مع الذكاء الاصطناعي، خطوةً واضحةً في كل مرة.</p>
 </section>
 
+<!-- CATEGORY PILLS -->
+<div class="cat-nav">
+  <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>الأساسيات</a>
+  <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>التجويد</a>
+  <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>الحفظ</a>
+  <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>التدرّب بالذكاء الاصطناعي</a>
+  <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>الأسر والمعلّمون</a>
+</div>
+
+<!-- MAIN -->
 <main class="learn-main">
 
-  <p class="section-label">ابدأ من هنا</p>
+  <p class="section-label" id="foundations">ابدأ هنا</p>
   <a class="featured-card" href="/ar/at-tajweed-lilmubtadiin">
     <div class="featured-card-body">
-      <span class="featured-tag">الأساسيات · ابدأ من هنا</span>
-      <h2>التجويد للمبتدئين: مسار التعلّم الكامل</h2>
-      <p>مسار منظّم لتعلّم التجويد من الصفر: مخارج الحروف والأحكام الأساسية وتلاوة السور عمليًا.</p>
-      <span class="read-link">استعرض المسار</span>
+      <span class="featured-tag">الأساسيات · ابدأ هنا</span>
+      <h2>ابنِ أساسًا متينًا لتلاوة أفضل</h2>
+      <p>ابدأ بمخارج الحروف وصفاتها، ثم تدرّج في أحكام التجويد الأساسية، ثم طبّق ما تتعلّمه بتلاوة موجَّهة.</p>
+      <span class="read-link">استعرض مسار المبتدئين</span>
     </div>
     <div class="featured-card-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></div>
   </a>
+  <p class="hub-note">المقالات التي تحمل علامة EN متاحة حاليًا بالإنجليزية فقط.</p>
 
-  <p class="section-label">أدلة بالعربية</p>
+  <p class="section-label" id="families">اختر مسارك</p>
+  <h2 class="section-title">للمتعلّمين وأولياء الأمور والمعلّمين</h2>
   <div class="card-grid">
-    <a class="card" href="/ar/ma-hiya-al-qalqala">
-      <span class="card-tag tajweed">حكم</span>
-      <h3>ما هي القلقلة؟</h3>
-      <p>الصوت المرتدّ على ق ط ب ج د: المعنى والأحكام والأمثلة.</p>
+    <a class="card" href="/ar/manhaj-taallum-al-quran">
+      <span class="card-tags"><span class="card-tag tajweed">مسار</span></span>
+      <h3>المنهج من المبتدئ إلى المتقدّم</h3>
+      <p>مسار التعلّم الكامل من أول تدريب على المخارج إلى التجويد المتقدّم، مع إدماج الحفظ، ومن أين تبدأ.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">الكبار</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>دراسة القرآن ذاتيًا للمتعلّمين الكبار</h3>
+      <p>دليل عملي للمسلمين الجدد والمتعلّمين ذاتيًا والعائدين إلى التعلّم: ما الذي تبدأ به، وأين تفيد ملاحظات الذكاء الاصطناعي.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">الأسر</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>أدوات القرآن بالذكاء الاصطناعي للأطفال والأسر ومدارس نهاية الأسبوع</h3>
+      <p>خطوات عملية لأولياء الأمور الذين يدعمون التدريب في البيت، وأخطاء شائعة يجب تجنّبها، وكيف تجرّبها المدارس وحلقات التحفيظ.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/at-tajweed-lil-atfal">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span></span>
+      <h3>اختيار تطبيق تجويد لطفلك</h3>
+      <p>ما الذي تبحث عنه في تطبيق تجويد للأطفال، ولماذا لا يغني مخطِّط الحفظ عن ملاحظات النطق.</p>
       <span class="card-arrow">اقرأ</span>
     </a>
     <a class="card" href="/ar/alaab-quran-lilkibar">
-      <span class="card-tag hifz">كبار السن</span>
+      <span class="card-tags"><span class="card-tag hifz">كبار السن</span></span>
       <h3>ألعاب قرآنية لكبار السن</h3>
-      <p>ست ألعاب هادئة للتعلّم بالسرعة التي تناسبك.</p>
-      <span class="card-arrow">اقرأ</span>
-    </a>
-    <a class="card" href="/ar/tajweed-rules">
-      <span class="card-tag tajweed">أحكام</span>
-      <h3>أحكام التجويد</h3>
-      <p>مرجع شامل لقواعد التجويد.</p>
-      <span class="card-arrow">اقرأ</span>
-    </a>
-    <a class="card" href="/ar/anwa-al-tajweed">
-      <span class="card-tag tajweed">التجويد</span>
-      <h3>أنواع التجويد</h3>
-      <p>نظرة عامة على أهم أحكام التجويد.</p>
-      <span class="card-arrow">اقرأ</span>
-    </a>
-    <a class="card" href="/ar/tajweed-mistakes">
-      <span class="card-tag compare">أخطاء</span>
-      <h3>أخطاء التجويد الشائعة</h3>
-      <p>أكثر الأخطاء شيوعًا وكيف تصحّحها.</p>
-      <span class="card-arrow">اقرأ</span>
-    </a>
-    <a class="card" href="/ar/kashf-akhta-al-tajweed">
-      <span class="card-tag ai">ذكاء اصطناعي</span>
-      <h3>كيف يكشف الذكاء الاصطناعي أخطاء التجويد</h3>
-      <p>من الصوت إلى التصحيح، خطوة بخطوة.</p>
-      <span class="card-arrow">اقرأ</span>
-    </a>
-    <a class="card" href="/ar/how-qari-ai-works">
-      <span class="card-tag ai">QariAI</span>
-      <h3>كيف يعمل QariAI</h3>
-      <p>نظرة على كيفية عمل المدرّب.</p>
+      <p>ست ألعاب هادئة للتعلّم والمراجعة على مهل.</p>
       <span class="card-arrow">اقرأ</span>
     </a>
     <a class="card" href="/ar/quran-games">
-      <span class="card-tag hifz">ألعاب</span>
+      <span class="card-tags"><span class="card-tag hifz">ألعاب</span></span>
       <h3>ألعاب QariAI القرآنية</h3>
-      <p>كل الألعاب للتعلّم باللعب.</p>
+      <p>جميع الألعاب لتعلّم مفردات القرآن وجذوره بطريقة ممتعة.</p>
       <span class="card-arrow">اقرأ</span>
     </a>
   </div>
 
-  <p class="section-label">المزيد من الأدلة (بالإنجليزية)</p>
-  <p style="max-width:640px;line-height:1.8;color:var(--text-mid)">باقي أكاديمية QariAI متاح حاليًا بالإنجليزية فقط. <a href="/academy" hreflang="en" style="color:var(--green-dark);font-weight:600">عرض كل الأدلة بالإنجليزية ←</a> · <a href="/arabic-roots" hreflang="en" style="color:var(--green-dark);font-weight:600">Arabic Roots</a></p>
+  <p class="section-label" id="ai">تدرّب بحكمة</p>
+  <h2 class="section-title">الذكاء الاصطناعي وتعلّم القرآن</h2>
+  <div class="card-grid">
+    <a class="card" href="/ar/al-quran-bil-dhakaa-al-istinai">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي</span></span>
+      <h3>القرآن والذكاء الاصطناعي: ما الممكن فعلًا اليوم</h3>
+      <p>نظرة واقعية إلى ما يستطيعه الذكاء الاصطناعي الحالي وما لا يستطيعه لمتعلّمي القرآن، من التعرّف على الصوت إلى تصحيح التجويد.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/tashih-at-tajweed-bil-dhakaa-al-istinai">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي · تجويد</span></span>
+      <h3>تصحيح التجويد بالذكاء الاصطناعي</h3>
+      <p>كيف تختلف الملاحظات المبنية على الأحكام عن التعرّف العام على الكلام، ولماذا يهمّ ذلك الطالب الجادّ.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/al-hifz-bil-dhakaa-al-istinai">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي · حفظ</span></span>
+      <h3>مرافقة الحفظ بالذكاء الاصطناعي: كيف تعمل</h3>
+      <p>التكرار المتباعد وتتبّع الأخطاء وجدولة المراجعة الذكية: دليل الحفظ بمساعدة الذكاء الاصطناعي.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-quran-app" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>ما الذي تبحث عنه في تطبيق قرآن بالذكاء الاصطناعي</h3>
+      <p>ليست كل التطبيقات سواء. كيف تقيّمها: الدقّة، ووضوح الملاحظات، والصدق في بيان حدودها.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">المستقبل</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>مستقبل تعلّم القرآن مع الذكاء الاصطناعي</h3>
+      <p>إلى أين تتّجه التقنية: ملاحظات متعدّدة الوسائط، ومناهج مخصّصة، وما يبقى إنسانيًا خالصًا في تعليم القرآن.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>هل يستطيع الذكاء الاصطناعي تعليم التجويد؟ إجابة صادقة</h3>
+      <p>الإجابة المباشرة: ما يستطيعه الذكاء الاصطناعي، وما لا يستطيعه، ولماذا يهمّ هذا الفرق.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/kashf-akhta-al-tajweed">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي</span></span>
+      <h3>كيف يكتشف الذكاء الاصطناعي أخطاء التجويد</h3>
+      <p>مراحل الاكتشاف الأربع، من تسجيل الصوت إلى تصحيح لا يُعرض إلا حين يكون النموذج واثقًا.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">ذكاء اصطناعي</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>الذكاء الاصطناعي أم المعلّم: ما يتقنه كلٌّ منهما</h3>
+      <p>مقارنة صادقة: ما لا يقدّمه إلا المعلّم، وكيف يساعد الذكاء الاصطناعي حقًا بين الدروس.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+  </div>
 
-  <div class="newsletter" style="margin-top:56px">
+  <p class="section-label" id="tajweed">التجويد</p>
+  <h2 class="section-title">أحكام التجويد والتطبيق</h2>
+  <div class="card-grid">
+    <a class="card" href="/ar/tajweed-mistakes">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>أكثر أخطاء التجويد شيوعًا (وكيف تصحّحها)</h3>
+      <p>دليل عملي لأكثر الأخطاء التي يقع فيها الطلاب، مع شرح واضح للأحكام المتعلّقة بها.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/ma-hiya-al-qalqala">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>القلقلة: شرح مبسّط</h3>
+      <p>حروف القلقلة ومراتبها الثلاث، مشروحة بوضوح مع الأمثلة.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/nutq-harf-al-ayn">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>كيف تنطق حرف العين نطقًا صحيحًا</h3>
+      <p>من أكثر الحروف العربية التي يُخطأ في نطقها: دليل مركّز لإتقانه.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/al-nabr-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">تجويد</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>النَّبر: حكم التجويد المنسيّ</h3>
+      <p>حكم قليل الشهرة يتعلّق بالضغط في التلاوة، يغفل عنه حتى بعض القرّاء المتمرّسين.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/anwa-al-tajweed">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>أحكام التجويد: مرجع شامل</h3>
+      <p>دليل مرجعي يغطّي أحكام التجويد الرئيسية، مرتّب للرجوع السريع.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/makharij-al-huruf">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>مخطّط المخارج: سبعة عشر مخرجًا</h3>
+      <p>أين يخرج كل حرف عربي من الفم والحلق، مع مخطّط مرئي للرجوع إليه.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/fahs-akhta-al-tajweed">
+      <span class="card-tags"><span class="card-tag">تجويد</span></span>
+      <h3>فاحص أخطاء التجويد المجاني</h3>
+      <p>افحص تلاوتك بحثًا عن أخطاء التجويد الشائعة قبل أن ترسخ في حفظك.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">تجويد</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>دليل المعلّم لأدوات التجويد بالذكاء الاصطناعي</h3>
+      <p>ما يحتاج معلّمو القرآن إلى معرفته عن تصحيح التجويد بالذكاء الاصطناعي: أين يفيد وأين لا يفيد.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="hifz">الحفظ</p>
+  <h2 class="section-title">حفظ القرآن</h2>
+  <div class="card-grid">
+    <a class="card" href="/ar/al-hifz-bil-dhakaa-al-istinai">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>مرافقة الحفظ بالذكاء الاصطناعي: كيف تعمل</h3>
+      <p>التكرار المتباعد وتتبّع الأخطاء وجدولة المراجعة الذكية: دليل الحفظ بمساعدة الذكاء الاصطناعي.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>أفضل تطبيقات حفظ القرآن في 2026</h3>
+      <p>مقارنة صادقة للتطبيقات التي تلتقط أخطاء الحفظ أثناء التدريب الفردي دون معلّم.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/hifz-al-quran-fil-bayt">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>كيف تحفظ القرآن في البيت</h3>
+      <p>دليل عملي للحفظ وفق وتيرتك دون معلّم منتظم.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/khittat-al-hifz-adh-dhati">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>حفظ القرآن وحدك: خطة من خمس مراحل</h3>
+      <p>مسار ذاتي لمن لا تتوفّر لديه حلقة تحفيظ قريبة: الأساس، والترتيب، والطريقة، والتثبيت، والمراجعة الذاتية.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/mukhattit-muraja-at-al-hifz">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>أنشئ خطة مراجعة حفظك</h3>
+      <p>مخطِّط منظّم لجدولة الحفظ الجديد والمراجعة.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="comparisons">مقارنات</p>
+  <h2 class="section-title">مقارنات التطبيقات</h2>
+  <div class="card-grid">
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>QariAI أم Tarteel: ما الفرق؟</h3>
+      <p>التعرّف على الكلمات أم تصحيح أحكام التجويد: مقارنة مفصّلة لمن يريد ملاحظات حقيقية.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>بديل Tarteel: مقارنة بين QariAI وTarteel</h3>
+      <p>مقارنة موضوعية: ما يحسنه Tarteel، وأين يناسبك QariAI أكثر.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span></span>
+      <h3>أفضل تطبيقات القرآن بالذكاء الاصطناعي في 2026</h3>
+      <p>QariAI وTarteel وQuranly وAyah: مقارنة شفّافة وفق خمسة معايير.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tajweedmate" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>QariAI أم TajweedMate</h3>
+      <p>مقارنة بين التطبيقين في عمق ملاحظات التجويد والسعر والمنصّات.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-quran-com" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>QariAI أم Quran.com: مدرّب تجويد أم تطبيق قراءة؟</h3>
+      <p>يحلّان مشكلتين مختلفتين. مقارنة صادقة بين تدريب التلاوة من جهة، والقراءة والترجمة والتفسير من جهة أخرى، ومتى تستعمل الاثنين.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="/ar/tatbiqat-mithl-tarteel">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span></span>
+      <h3>تطبيقات مثل Tarteel: أفضل البدائل</h3>
+      <p>تبحث عن بديل لـ Tarteel؟ إليك مقارنة أقوى الخيارات.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+    <a class="card" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">مقارنة</span><span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></span>
+      <h3>مقارنة تطبيقات القرآن 2026</h3>
+      <p>QariAI وTarteel وTajweedmate وQuran.com وMuslim Pro: ‏12 ميزة، 5 تطبيقات، جدول واحد.</p>
+      <span class="card-arrow">اقرأ</span>
+    </a>
+  </div>
+
+  <div class="topics-index">
+    <h3>جميع الموضوعات</h3>
+    <div class="topics-cols">
+      <a class="topic-link" href="/ar/al-quran-bil-dhakaa-al-istinai">القرآن والذكاء الاصطناعي</a>
+      <a class="topic-link" href="/ar/tashih-at-tajweed-bil-dhakaa-al-istinai">تصحيح التجويد بالذكاء الاصطناعي</a>
+      <a class="topic-link" href="/ar/al-hifz-bil-dhakaa-al-istinai">الحفظ بالذكاء الاصطناعي</a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-quran-app" hreflang="en">اختيار تطبيق ذكاء اصطناعي <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/kashf-akhta-al-tajweed">كيف يكتشف الأخطاء</a>
+      <a class="topic-link" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">مستقبل تعلّم القرآن <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">هل يعلّم الذكاء الاصطناعي التجويد؟ <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">الذكاء الاصطناعي أم المعلّم <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai">أفضل تطبيقات الذكاء الاصطناعي</a>
+      <a class="topic-link" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">بديل Tarteel <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/tajweed-mistakes">أخطاء التجويد الشائعة</a>
+      <a class="topic-link" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">QariAI أم Tarteel <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/qaef" hreflang="en">إطار التقييم المفتوح <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/manhaj-taallum-al-quran">المنهج من المبتدئ إلى المتقدّم</a>
+      <a class="topic-link" href="/ar/at-tajweed-lilmubtadiin">التجويد للمبتدئين</a>
+      <a class="topic-link" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">دليل الدراسة الذاتية <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">الأسر والمدارس <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/at-tajweed-lil-atfal">تطبيق تجويد للأطفال</a>
+      <a class="topic-link" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">أفضل تطبيقات الحفظ <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/hifz-al-quran-fil-bayt">الحفظ في البيت</a>
+      <a class="topic-link" href="/ar/mukhattit-muraja-at-al-hifz">مخطِّط المراجعة</a>
+      <a class="topic-link" href="/ar/khittat-al-hifz-adh-dhati">خطة الحفظ الذاتي</a>
+      <a class="topic-link" href="/ar/makharij-al-huruf">مخطّط المخارج</a>
+      <a class="topic-link" href="/ar/fahs-akhta-al-tajweed">فاحص التجويد</a>
+      <a class="topic-link" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">دليل المعلّم <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/tatbiqat-mithl-tarteel">تطبيقات مثل Tarteel</a>
+      <a class="topic-link" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">مقارنة 2026 <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/maqamat-quran-guide" hreflang="en">دليل المقامات <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/tajweed-app-evaluation" hreflang="en">تقييم تطبيقات التجويد <span class="en-chip" title="مقال باللغة الإنجليزية">EN</span></a>
+      <a class="topic-link" href="/ar/alaab-quran-lilkibar">ألعاب لكبار السن</a>
+      <a class="topic-link" href="/ar/quran-games">الألعاب القرآنية</a>
+    </div>
+  </div>
+
+  <div class="newsletter">
     <div class="newsletter-text">
-      <h3>مستعدّ للتطبيق العملي؟</h3>
-      <p>تابع مع دروس منظّمة وملاحظات التجويد وتدريب الحفظ وألعاب قرآنية في QariAI.</p>
+      <h3>مستعدّ للتطبيق؟</h3>
+      <p>تابع مع دروس منظّمة، وملاحظات على التجويد، وتدريب على الحفظ، وألعاب قرآنية في QariAI.</p>
     </div>
     <div class="newsletter-form">
       <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">ابدأ التعلّم مجانًا</a>
     </div>
   </div>
-
 </main>
 
 <footer>
