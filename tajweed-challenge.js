@@ -116,12 +116,23 @@
   $('play').addEventListener('click', () => event('lead_play_click'));
   document.querySelector('.restart').href = cleanUrl(landing);
 
-  function showThanks(focus) {
+  // Show the course opt-in only when the server says the course is switched on.
+  fetch('/api/tajweed-challenge?status=1', { signal: AbortSignal.timeout(8000) })
+    .then((response) => response.ok ? response.json() : {})
+    .then(({ course }) => {
+      if (course !== true) return;
+      $('course-option').hidden = false;
+      $('email-note').textContent = 'Your email unlocks the downloads. We send it to Brevo only if you choose the email course.';
+    })
+    .catch(() => { /* Course stays hidden. */ });
+
+  function showThanks(marketing, focus) {
     $('signup').hidden = true;
     $('thanks').hidden = false;
+    $('course-note').hidden = !marketing;
     if (focus) $('thanks-title').focus();
   }
-  if (thankYou) showThanks(false);
+  if (thankYou) showThanks(read('tajweed-signup') === 'course', false);
   if (confirmed) {
     $('signup-title').textContent = 'Tajweed Challenge downloads';
     $('signup').querySelector('p').textContent = 'Enter your email to unlock both PDFs again.';
@@ -136,26 +147,28 @@
     button.disabled = true;
     button.textContent = 'Starting…';
     $('signup-error').textContent = '';
-    const { email, website } = Object.fromEntries(new FormData(form));
+    const { email, marketing, website } = Object.fromEntries(new FormData(form));
+    const course = marketing === 'yes' && !$('course-option').hidden;
     try {
       const response = await fetch('/api/tajweed-challenge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, marketing: false, website }),
+        body: JSON.stringify({ email, marketing: course, website }),
         signal: AbortSignal.timeout(20000),
       });
       if (!response.ok) {
         $('signup-error').textContent = ({
           400: 'Enter a valid email address and try again.',
+          409: 'A request is already in progress. Please try again in a moment.',
           429: 'Too many attempts. Please try again in a few minutes.',
         })[response.status] || 'We couldn’t start the challenge. Please try again shortly.';
         return;
       }
       form.reset();
       if (!read('tajweed-signup')) event('lead_signup_success');
-      write('tajweed-signup', 'downloads');
+      write('tajweed-signup', course ? 'course' : 'downloads');
       history.replaceState(null, '', cleanUrl(thanksPath));
-      showThanks(true);
+      showThanks(course, true);
     } catch {
       $('signup-error').textContent = 'We couldn’t start the challenge. Please try again shortly.';
     } finally {

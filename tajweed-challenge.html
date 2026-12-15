@@ -12,8 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Spectral:wght@600;700&amp;display=swap">
-  <link rel="stylesheet" href="/tajweed-challenge.css?v=polish-2">
-  <script defer src="/tajweed-challenge.js?v=polish-2"></script>
+  <link rel="stylesheet" href="/tajweed-challenge.css?v=course-1">
+  <script defer src="/tajweed-challenge.js?v=course-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -26,7 +26,7 @@
     <section class="intro" aria-labelledby="headline">
       <p class="eyebrow">Free Tajweed challenge</p>
       <h1 id="headline">7 Days to Better Tajweed</h1>
-      <p class="lede">Build a stronger Al-Fātiḥah recitation habit in five minutes a day. Download two free teacher-approved PDFs and practise with QariAI.</p>
+      <p class="lede">Build a stronger Al-Fātiḥah recitation habit in five minutes a day. Download two free practice PDFs and practise with QariAI.</p>
       <!-- Lesson colours identify whole examples. This new visual treatment needs teacher approval before release. -->
       <figure class="verse-strip">
         <figcaption>Practise with Al-Fātiḥah</figcaption>
@@ -109,14 +109,16 @@
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
         <div hidden><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="check" id="course-option" hidden><input type="checkbox" name="marketing" value="yes"> <span>Send me QariAI’s five-day Tajweed email course (optional). I can unsubscribe in any lesson.</span></label>
         <button class="primary" type="submit">Get my free PDFs</button>
         <p class="error" role="alert" id="signup-error"></p>
-        <p class="small">Your email unlocks the downloads. This challenge does not send email. Read our <a href="/privacy">privacy notice</a>.</p>
+        <p class="small"><span id="email-note">Your email unlocks the downloads. This challenge does not send email.</span> Read our <a href="/privacy">privacy notice</a>.</p>
       </form>
     </section>
     <section class="card" id="thanks" aria-labelledby="thanks-title" hidden>
       <p class="eyebrow">Your challenge starts here</p>
       <h2 id="thanks-title" tabindex="-1">You’re ready to practise</h2>
+      <p id="course-note" hidden>If you’re new to the course, check your inbox for a confirmation email. You can unsubscribe in any lesson.</p>
       <p>Download both PDFs to get started.</p>
       <ul class="downloads">
         <li><a href="/api/tajweed-challenge?pdf=guide" data-pdf="guide">Download Tajweed Checklist <span>PDF</span></a></li>
