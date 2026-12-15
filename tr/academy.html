@@ -368,6 +368,13 @@
     .topics-index { padding: 24px; }
   }
   .nav-links{gap:1.2rem}
+
+  /* localized hub: English-only marker + RTL arrows */
+  .en-chip{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:50px;font-size:.62rem;font-weight:700;letter-spacing:.04em;color:var(--text-light);border:1px solid var(--line);background:var(--white);vertical-align:middle}
+  .card-tags{display:flex;align-items:center;gap:6px;margin-bottom:12px}.card-tags .card-tag{margin-bottom:0}.card-tags .en-chip{margin-inline-start:0}
+  .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
+  [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
+  [dir="rtl"] .topic-link::before{content:'↲'}
 </style>
 </head>
 <body>
@@ -387,54 +394,312 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="learn-hero">
   <span class="badge">✦ QariAI ile öğren</span>
   <h1><em>Temellerle</em> başlayın.</h1>
-  <p>Tecvid çalışın, Hıfzınızı güçlendirin ve yapay zekâ ile akıllıca pratik yapmayı öğrenin; her seferinde net bir adım.</p>
+  <p>Tecvid çalışın, hafızlığınızı güçlendirin ve yapay zekâ ile bilinçli pratik yapmayı öğrenin; her seferinde net bir adım.</p>
 </section>
 
+<!-- CATEGORY PILLS -->
+<div class="cat-nav">
+  <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>Temeller</a>
+  <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>Tecvid</a>
+  <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>Hafızlık</a>
+  <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>Yapay zekâ ile pratik</a>
+  <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>Aileler ve öğretmenler</a>
+</div>
+
+<!-- MAIN -->
 <main class="learn-main">
 
-  <p class="section-label">Buradan başlayın</p>
+  <p class="section-label" id="foundations">Buradan başlayın</p>
   <a class="featured-card" href="/tr/yeni-baslayanlar-icin-tecvid">
     <div class="featured-card-body">
       <span class="featured-tag">Temeller · Buradan başlayın</span>
-      <h2>Yeni Başlayanlar için Tecvid: Tam Öğrenme Yolu</h2>
-      <p>Tecvidi sıfırdan öğrenmek için yapılandırılmış yol: mahreçler, temel kurallar ve sure okuma uygulaması.</p>
-      <span class="read-link">Yolu incele</span>
+      <h2>Daha iyi bir kıraat için sağlam bir temel kurun</h2>
+      <p>Mahreç ve sıfatlarla başlayın, temel tecvid kurallarını adım adım ilerleyin, ardından öğrendiklerinizi rehberli okumayla pratiğe dökün.</p>
+      <span class="read-link">Başlangıç yolunu keşfedin</span>
     </div>
     <div class="featured-card-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></div>
   </a>
+  <p class="hub-note">EN işaretli makaleler şimdilik yalnızca İngilizce.</p>
 
-  <p class="section-label">Türkçe rehberler</p>
+  <p class="section-label" id="families">Yolunuzu seçin</p>
+  <h2 class="section-title">Öğrenciler, ebeveynler ve eğitimciler için</h2>
   <div class="card-grid">
-    <a class="card" href="/tr/kalkale-nedir">
-      <span class="card-tag tajweed">Kural</span>
-      <h3>Kalkale nedir?</h3>
-      <p>ق ط ب ج د harflerindeki yankı: anlamı, kuralları ve örnekler.</p>
+    <a class="card" href="/tr/kuran-mufredati">
+      <span class="card-tags"><span class="card-tag tajweed">Yol haritası</span></span>
+      <h3>Başlangıçtan ileri seviyeye müfredat</h3>
+      <p>İlk mahreç çalışmasından ileri tecvide kadar tüm öğrenme yolu, araya eklenmiş hafızlıkla birlikte; ve nereden başlanacağı.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Yetişkinler</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Yetişkinler için kendi hızında Kur’an çalışması</h3>
+      <p>Yeni Müslümanlar, kendi kendine öğrenenler ve yeniden başlayanlar için pratik rehber: önce neye odaklanmalı, yapay zekâ geri bildirimi nereye oturur.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Aileler</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Çocuklar, aileler ve hafta sonu okulları için YZ Kur’an araçları</h3>
+      <p>Evde pratiği destekleyen ebeveynler için adım adım bir yaklaşım, kaçınılacak hatalar ve hafta sonu okullarının ya da hafızlık programlarının nasıl deneyebileceği.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/cocuklar-icin-tecvid">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span></span>
+      <h3>Çocuğunuz için tecvid uygulaması seçmek</h3>
+      <p>Çocuklar için bir tecvid uygulamasında nelere bakmalı ve bir ezber planlayıcının neden telaffuz geri bildirimiyle aynı şey olmadığı.</p>
       <span class="card-arrow">Oku</span>
     </a>
     <a class="card" href="/tr/yaslilar-icin-kuran-oyunlari">
-      <span class="card-tag hifz">Yaşlılar</span>
-      <h3>Yaşlılar için Kur’an Oyunları</h3>
-      <p>Kendi hızınızda öğrenmek için altı sakin oyun.</p>
+      <span class="card-tags"><span class="card-tag hifz">Yaşlılar</span></span>
+      <h3>Yaşlılar için Kur’an oyunları</h3>
+      <p>Kendi temponuzda öğrenmek ve tekrar etmek için altı sakin oyun.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/quran-games">
+      <span class="card-tags"><span class="card-tag hifz">Oyunlar</span></span>
+      <h3>QariAI Kur’an oyunları</h3>
+      <p>Kur’an kelimelerini ve köklerini eğlenerek öğrenmek için tüm oyunlar.</p>
       <span class="card-arrow">Oku</span>
     </a>
   </div>
 
-  <p class="section-label">Daha fazla rehber (İngilizce)</p>
-  <p style="max-width:640px;line-height:1.8;color:var(--text-mid)">QariAI Akademi’nin geri kalanı şimdilik yalnızca İngilizce. <a href="/academy" hreflang="en" style="color:var(--green-dark);font-weight:600">Tüm rehberleri İngilizce gör →</a> · <a href="/arabic-roots" hreflang="en" style="color:var(--green-dark);font-weight:600">Arabic Roots</a></p>
+  <p class="section-label" id="ai">Bilinçli pratik</p>
+  <h2 class="section-title">Yapay zekâ ve Kur’an öğrenimi</h2>
+  <div class="card-grid">
+    <a class="card" href="/tr/yapay-zeka-ile-kuran">
+      <span class="card-tags"><span class="card-tag ai">Yapay zekâ</span></span>
+      <h3>Yapay zekâ ve Kur’an: bugün gerçekten neler mümkün</h3>
+      <p>Bugünkü yapay zekânın Kur’an öğrencileri için neleri yapıp neleri yapamadığına gerçekçi bir bakış; ses tanımadan tecvid düzeltmeye.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/yapay-zeka-ile-tecvid">
+      <span class="card-tags"><span class="card-tag ai">YZ · Tecvid</span></span>
+      <h3>Yapay zekâ ile tecvid düzeltme</h3>
+      <p>Kurala dayalı geri bildirimin genel konuşma tanımadan farkı ve bunun ciddi öğrenciler için neden önemli olduğu.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/yapay-zeka-ile-hafizlik">
+      <span class="card-tags"><span class="card-tag ai">YZ · Hafızlık</span></span>
+      <h3>Yapay zekâ destekli hafızlık koçluğu nasıl çalışır</h3>
+      <p>Aralıklı tekrar, hata takibi ve akıllı tekrar planlaması: yapay zekâ destekli ezber rehberi.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-quran-app" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Yapay zekâ</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Bir yapay zekâ Kur’an uygulamasında nelere bakmalı</h3>
+      <p>Tüm YZ uygulamaları aynı değil. Nasıl değerlendirilir: doğruluk, geri bildirimin netliği ve sınırları konusunda dürüstlük.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Gelecek</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Yapay zekâ ile Kur’an öğreniminin geleceği</h3>
+      <p>Teknolojinin yönü: çok kipli geri bildirim, kişiselleştirilmiş müfredat ve Kur’an eğitiminde insana özgü kalanlar.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Yapay zekâ</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Yapay zekâ tecvid öğretebilir mi? Dürüst bir cevap</h3>
+      <p>Doğrudan cevap: yapay zekâ neyi yapabilir, neyi yapamaz ve bu fark neden önemli.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">
+      <span class="card-tags"><span class="card-tag ai">Yapay zekâ</span></span>
+      <h3>Yapay zekâ tecvid hatalarını nasıl bulur</h3>
+      <p>Ses kaydından, yalnızca model emin olduğunda verilen düzeltmeye kadar dört aşamalı tespit süreci.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Yapay zekâ</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Yapay zekâ mı, hoca mı: her biri en iyi neyi yapar</h3>
+      <p>Dürüst bir karşılaştırma: yalnızca bir hocanın verebildikleri ve yapay zekânın dersler arasında gerçekten nasıl yardımcı olduğu.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+  </div>
 
-  <div class="newsletter" style="margin-top:56px">
-    <div class="newsletter-text">
-      <h3>Pratiğe geçmeye hazır mısınız?</h3>
-      <p>QariAI’de yapılandırılmış derslerle, Tecvid geri bildirimiyle, Hıfz çalışmasıyla ve Kur’an oyunlarıyla devam edin.</p>
-    </div>
-    <div class="newsletter-form">
-      <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">Ücretsiz öğrenmeye başla</a>
+  <p class="section-label" id="tajweed">Tecvid</p>
+  <h2 class="section-title">Tecvid kuralları ve pratik</h2>
+  <div class="card-grid">
+    <a class="card" href="/tr/tecvid-hatalari">
+      <span class="card-tags"><span class="card-tag">Tecvid</span></span>
+      <h3>En yaygın tecvid hataları (ve nasıl düzeltilir)</h3>
+      <p>Öğrencilerin en sık yaptığı hatalar için pratik bir rehber; ilgili kuralların açık anlatımıyla.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/kalkale-nedir">
+      <span class="card-tags"><span class="card-tag">Tecvid</span></span>
+      <h3>Kalkale nedir</h3>
+      <p>Yankılanan harfler ve kalkalenin üç derecesi, örneklerle açıkça anlatılıyor.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/ayn-harfi-telaffuzu">
+      <span class="card-tags"><span class="card-tag">Tecvid</span></span>
+      <h3>Ayn harfi doğru nasıl telaffuz edilir</h3>
+      <p>En sık yanlış telaffuz edilen Arap harflerinden biri: doğru çıkarmak için odaklı bir rehber.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/al-nabr-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tecvid</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>En-Nebr: unutulan tecvid kuralı</h3>
+      <p>Deneyimli kârilerin bile çoğu zaman gözden kaçırdığı, okuyuşta vurguyla ilgili az bilinen bir kural.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/tajweed-rules" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tecvid</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Tecvid kuralları: eksiksiz başvuru kaynağı</h3>
+      <p>Başlıca tecvid kurallarını kapsayan, hızlı başvuru için düzenlenmiş bir rehber.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/mahrec-tablosu">
+      <span class="card-tags"><span class="card-tag">Tecvid</span></span>
+      <h3>Mahreç tablosu: 17 çıkış noktası</h3>
+      <p>Her Arap harfinin ağızda ve boğazda nereden çıktığı, görsel bir başvuru tablosuyla.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/tecvid-kontrol">
+      <span class="card-tags"><span class="card-tag">Tecvid</span></span>
+      <h3>Ücretsiz tecvid hatası kontrolü</h3>
+      <p>Yaygın tecvid hatalarını ezberinize yerleşmeden önce okuyuşunuzda kontrol edin.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tecvid</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Öğretmenler için yapay zekâ tecvid araçları rehberi</h3>
+      <p>Kur’an öğretmenlerinin YZ ile tecvid düzeltme hakkında bilmesi gerekenler: nerede yardımcı olur, nerede olmaz.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="hifz">Hafızlık</p>
+  <h2 class="section-title">Hafızlık (ezber)</h2>
+  <div class="card-grid">
+    <a class="card" href="/tr/yapay-zeka-ile-hafizlik">
+      <span class="card-tags"><span class="card-tag hifz">Hafızlık</span></span>
+      <h3>Yapay zekâ destekli hafızlık koçluğu nasıl çalışır</h3>
+      <p>Aralıklı tekrar, hata takibi ve akıllı tekrar planlaması: yapay zekâ destekli ezber rehberi.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Hafızlık</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>2026’nın en iyi hafızlık uygulamaları</h3>
+      <p>Hocasız pratikte ezber hatalarını yakalayan uygulamaların dürüst bir karşılaştırması.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/evde-kuran-ezberleme">
+      <span class="card-tags"><span class="card-tag hifz">Hafızlık</span></span>
+      <h3>Kur’an’ı evde ezberlemek</h3>
+      <p>Düzenli bir hocaya erişimi olmadan kendi hızında ezberlemek için pratik rehber.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/kendi-kendine-hafizlik-yol-haritasi">
+      <span class="card-tags"><span class="card-tag hifz">Hafızlık</span></span>
+      <h3>Kur’an’ı tek başına ezberlemek: 5 aşamalı yol haritası</h3>
+      <p>Yakınında hafızlık kursu olmayanlar için kendi kendine çalışma yolu: temel, sıra, yöntem, kalıcılık, kendini kontrol.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/hafizlik-tekrar-planlayici">
+      <span class="card-tags"><span class="card-tag hifz">Hafızlık</span></span>
+      <h3>Hafızlık tekrar planınızı oluşturun</h3>
+      <p>Yeni ezberi ve murâcaʿayı (tekrarı) planlamak için yapılandırılmış bir planlayıcı.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="comparisons">Karşılaştırmalar</p>
+  <h2 class="section-title">Uygulama karşılaştırmaları</h2>
+  <div class="card-grid">
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>QariAI ve Tarteel: fark nedir?</h3>
+      <p>Kelime tanıma mı, tecvid kuralı düzeyinde düzeltme mi: gerçek geri bildirim isteyenler için ayrıntılı karşılaştırma.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Tarteel alternatifi: QariAI ve Tarteel karşılaştırması</h3>
+      <p>Tarafsız bir karşılaştırma: Tarteel’in iyi yaptıkları ve QariAI’ın daha uygun olduğu yerler.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/en-iyi-yapay-zeka-kuran-uygulamasi">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span></span>
+      <h3>2026’nın en iyi yapay zekâ Kur’an uygulamaları</h3>
+      <p>QariAI, Tarteel, Quranly, Ayah: beş değerlendirme ölçütüyle şeffafça karşılaştırıldı.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tajweedmate" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>QariAI ve TajweedMate</h3>
+      <p>İki uygulamanın tecvid geri bildiriminin derinliği, fiyat ve platform desteği açısından karşılaştırması.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-quran-com" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>QariAI ve Quran.com: tecvid koçu mu, okuma uygulaması mı?</h3>
+      <p>Farklı ihtiyaçlara cevap veriyorlar. Kıraat koçluğu ile okuma, meal ve tefsirin dürüst bir karşılaştırması; ve ikisini ne zaman birlikte kullanmalı.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="/tr/tarteel-benzeri-uygulamalar">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span></span>
+      <h3>Tarteel benzeri uygulamalar: en iyi alternatifler</h3>
+      <p>Tarteel’e alternatif mi arıyorsunuz? En güçlü seçeneklerin karşılaştırması.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+    <a class="card" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Karşılaştırma</span><span class="en-chip" title="İngilizce makale">EN</span></span>
+      <h3>Kur’an uygulamaları karşılaştırması 2026</h3>
+      <p>QariAI, Tarteel, Tajweedmate, Quran.com ve Muslim Pro: 12 özellik, 5 uygulama, tek tablo.</p>
+      <span class="card-arrow">Oku</span>
+    </a>
+  </div>
+
+  <div class="topics-index">
+    <h3>Tüm konular</h3>
+    <div class="topics-cols">
+      <a class="topic-link" href="/tr/yapay-zeka-ile-kuran">Yapay zekâ ve Kur’an</a>
+      <a class="topic-link" href="/tr/yapay-zeka-ile-tecvid">YZ ile tecvid düzeltme</a>
+      <a class="topic-link" href="/tr/yapay-zeka-ile-hafizlik">YZ destekli hafızlık</a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-quran-app" hreflang="en">YZ uygulaması seçmek <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur">YZ hataları nasıl bulur</a>
+      <a class="topic-link" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">Öğrenmenin geleceği <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">YZ tecvid öğretebilir mi? <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">YZ mi, hoca mı <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/en-iyi-yapay-zeka-kuran-uygulamasi">En iyi YZ uygulamaları</a>
+      <a class="topic-link" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">Tarteel alternatifi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/tecvid-hatalari">Yaygın tecvid hataları</a>
+      <a class="topic-link" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">QariAI ve Tarteel <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/qaef" hreflang="en">Açık değerlendirme çerçevesi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/kuran-mufredati">Başlangıçtan ileri müfredat</a>
+      <a class="topic-link" href="/tr/yeni-baslayanlar-icin-tecvid">Yeni başlayanlar için tecvid</a>
+      <a class="topic-link" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">Kendi hızında çalışma rehberi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">Aileler ve okullar <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/cocuklar-icin-tecvid">Çocuklar için tecvid uygulaması</a>
+      <a class="topic-link" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">En iyi hafızlık uygulamaları <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/evde-kuran-ezberleme">Evde ezber</a>
+      <a class="topic-link" href="/tr/hafizlik-tekrar-planlayici">Tekrar planlayıcı</a>
+      <a class="topic-link" href="/tr/kendi-kendine-hafizlik-yol-haritasi">Hafızlık yol haritası</a>
+      <a class="topic-link" href="/tr/mahrec-tablosu">Mahreç tablosu</a>
+      <a class="topic-link" href="/tr/tecvid-kontrol">Tecvid kontrolü</a>
+      <a class="topic-link" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">Öğretmen rehberi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/tarteel-benzeri-uygulamalar">Tarteel benzeri uygulamalar</a>
+      <a class="topic-link" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">2026 karşılaştırması <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/maqamat-quran-guide" hreflang="en">Makamlar rehberi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/tajweed-app-evaluation" hreflang="en">Tecvid uygulaması değerlendirmesi <span class="en-chip" title="İngilizce makale">EN</span></a>
+      <a class="topic-link" href="/tr/yaslilar-icin-kuran-oyunlari">Yaşlılar için oyunlar</a>
+      <a class="topic-link" href="/tr/quran-games">Kur’an oyunları</a>
     </div>
   </div>
 
+  <div class="newsletter">
+    <div class="newsletter-text">
+      <h3>Pratiğe geçmeye hazır mısınız?</h3>
+      <p>QariAI’da yapılandırılmış dersler, tecvid geri bildirimi, hafızlık pratiği ve Kur’an oyunlarıyla devam edin.</p>
+    </div>
+    <div class="newsletter-form">
+      <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">Ücretsiz başlayın</a>
+    </div>
+  </div>
 </main>
 
 <footer>

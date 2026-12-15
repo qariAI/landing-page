@@ -368,6 +368,13 @@
     .topics-index { padding: 24px; }
   }
   body{direction:rtl;font-family:'Noto Naskh Arabic','Amiri',serif} h1,h2,h3,p,a,span{letter-spacing:0!important} .learn-hero h1{font-family:'Noto Naskh Arabic','Amiri',serif;line-height:1.5} .card p,.featured-card p,.learn-hero p{line-height:1.9} .section-label,.learn-hero .badge,.card-tag,.featured-tag{text-transform:none;letter-spacing:0}
+
+  /* localized hub: English-only marker + RTL arrows */
+  .en-chip{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:50px;font-size:.62rem;font-weight:700;letter-spacing:.04em;color:var(--text-light);border:1px solid var(--line);background:var(--white);vertical-align:middle}
+  .card-tags{display:flex;align-items:center;gap:6px;margin-bottom:12px}.card-tags .card-tag{margin-bottom:0}.card-tags .en-chip{margin-inline-start:0}
+  .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
+  [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
+  [dir="rtl"] .topic-link::before{content:'↲'}
 </style>
 </head>
 <body>
@@ -387,54 +394,312 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="learn-hero">
   <span class="badge">✦ QariAI کے ساتھ سیکھیں</span>
-  <h1><em>بنیادوں</em> سے شروع کریں۔</h1>
-  <p>تجوید پڑھیں، حفظ مضبوط کریں اور AI کے ساتھ سمجھداری سے مشق کرنا سیکھیں، ایک وقت میں ایک واضح قدم۔</p>
+  <h1><em>بنیاد</em> سے آغاز کریں۔</h1>
+  <p>تجوید پڑھیں، اپنا حفظ مضبوط کریں، اور AI کے ساتھ سمجھداری سے مشق کرنا سیکھیں، ہر بار ایک واضح قدم۔</p>
 </section>
 
+<!-- CATEGORY PILLS -->
+<div class="cat-nav">
+  <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>بنیادیں</a>
+  <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>تجوید</a>
+  <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>حفظ</a>
+  <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>AI کے ساتھ مشق</a>
+  <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>خاندان اور اساتذہ</a>
+</div>
+
+<!-- MAIN -->
 <main class="learn-main">
 
-  <p class="section-label">یہاں سے شروع کریں</p>
+  <p class="section-label" id="foundations">یہاں سے شروع کریں</p>
   <a class="featured-card" href="/ur/mubtadi-ke-liye-tajweed">
     <div class="featured-card-body">
       <span class="featured-tag">بنیادیں · یہاں سے شروع کریں</span>
-      <h2>مبتدیوں کے لیے تجوید: سیکھنے کا مکمل راستہ</h2>
-      <p>تجوید کو شروع سے سیکھنے کے لیے منظم راستہ: مخارج، بنیادی قواعد اور سورتوں کی عملی تلاوت۔</p>
-      <span class="read-link">راستہ دیکھیں</span>
+      <h2>بہتر تلاوت کے لیے مضبوط بنیاد بنائیں</h2>
+      <p>مخارج اور صفات سے آغاز کریں، تجوید کے بنیادی احکام میں آگے بڑھیں، پھر رہنمائی والی تلاوت سے جو سیکھا ہے اس کی مشق کریں۔</p>
+      <span class="read-link">مبتدی کا راستہ دیکھیں</span>
     </div>
     <div class="featured-card-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></div>
   </a>
+  <p class="hub-note">EN والے مضامین فی الحال صرف انگریزی میں دستیاب ہیں۔</p>
 
-  <p class="section-label">اردو رہنما</p>
+  <p class="section-label" id="families">اپنا راستہ چنیں</p>
+  <h2 class="section-title">طلبہ، والدین اور اساتذہ کے لیے</h2>
   <div class="card-grid">
-    <a class="card" href="/ur/qalqalah-kya-hai">
-      <span class="card-tag tajweed">قاعدہ</span>
-      <h3>قلقلہ کیا ہے؟</h3>
-      <p>ق ط ب ج د پر گونج: مفہوم، قواعد اور مثالیں۔</p>
+    <a class="card" href="/ur/quran-nisab">
+      <span class="card-tags"><span class="card-tag tajweed">راستہ</span></span>
+      <h3>مبتدی سے ماہر تک کا نصاب</h3>
+      <p>پہلی مخارج کی مشق سے اعلیٰ تجوید تک مکمل تعلیمی راستہ، ساتھ حفظ بھی، اور کہاں سے شروع کریں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">بالغ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>بالغ افراد کے لیے اپنی رفتار سے قرآن کا مطالعہ</h3>
+      <p>نومسلموں، خود سیکھنے والوں اور دوبارہ شروع کرنے والوں کے لیے عملی رہنما: پہلے کس چیز پر توجہ دیں اور AI کی رائے کہاں کام آتی ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">خاندان</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>بچوں، خاندانوں اور ویک اینڈ اسکولوں کے لیے AI قرآن ٹولز</h3>
+      <p>گھر پر مشق میں مدد دینے والے والدین کے لیے قدم بہ قدم طریقہ، عام غلطیاں جن سے بچنا ہے، اور اسکول یا حفظ پروگرام اسے کیسے آزما سکتے ہیں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/bachon-ke-liye-tajweed">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span></span>
+      <h3>اپنے بچے کے لیے تجوید ایپ کا انتخاب</h3>
+      <p>بچوں کی تجوید ایپ میں کیا دیکھیں، اور حفظ کا منصوبہ ساز تلفظ پر رائے کے برابر کیوں نہیں۔</p>
       <span class="card-arrow">پڑھیں</span>
     </a>
     <a class="card" href="/ur/buzurgon-ke-liye-quran-games">
-      <span class="card-tag hifz">بزرگ</span>
-      <h3>بزرگوں کے لیے قرآنی کھیل</h3>
-      <p>اپنی رفتار سے سیکھنے کے لیے چھ پُرسکون کھیل۔</p>
+      <span class="card-tags"><span class="card-tag hifz">بزرگ</span></span>
+      <h3>بزرگوں کے لیے قرآنی گیمز</h3>
+      <p>اپنی رفتار سے سیکھنے اور دہرانے کے لیے چھ پُرسکون گیمز۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/quran-games">
+      <span class="card-tags"><span class="card-tag hifz">گیمز</span></span>
+      <h3>QariAI قرآنی گیمز</h3>
+      <p>قرآن کے الفاظ اور مادّے مزے سے سیکھنے کے لیے تمام گیمز۔</p>
       <span class="card-arrow">پڑھیں</span>
     </a>
   </div>
 
-  <p class="section-label">مزید رہنما (انگریزی میں)</p>
-  <p style="max-width:640px;line-height:1.8;color:var(--text-mid)">QariAI اکیڈمی کا باقی حصہ فی الحال صرف انگریزی میں ہے۔ <a href="/academy" hreflang="en" style="color:var(--green-dark);font-weight:600">تمام رہنما انگریزی میں دیکھیں ←</a> · <a href="/arabic-roots" hreflang="en" style="color:var(--green-dark);font-weight:600">Arabic Roots</a></p>
+  <p class="section-label" id="ai">سمجھداری سے مشق</p>
+  <h2 class="section-title">AI اور قرآن کی تعلیم</h2>
+  <div class="card-grid">
+    <a class="card" href="/ur/ai-aur-quran">
+      <span class="card-tags"><span class="card-tag ai">AI</span></span>
+      <h3>AI اور قرآن: آج واقعی کیا ممکن ہے</h3>
+      <p>آج کی AI قرآن سیکھنے والوں کے لیے کیا کر سکتی ہے اور کیا نہیں، آواز پہچاننے سے تجوید کی اصلاح تک ایک حقیقت پسندانہ جائزہ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/ai-se-tajweed">
+      <span class="card-tags"><span class="card-tag ai">AI · تجوید</span></span>
+      <h3>AI سے تجوید کی اصلاح کی وضاحت</h3>
+      <p>احکام پر مبنی رائے عام اسپیچ ریکگنیشن سے کیسے مختلف ہے، اور سنجیدہ طلبہ کے لیے یہ فرق کیوں اہم ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/ai-se-hifz">
+      <span class="card-tags"><span class="card-tag ai">AI · حفظ</span></span>
+      <h3>AI کے ساتھ حفظ کی رہنمائی: یہ کیسے کام کرتی ہے</h3>
+      <p>وقفے وقفے سے دہرائی، غلطیوں کا ریکارڈ اور ذہین دہرائی شیڈول: AI کی مدد سے حفظ کا رہنما۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-quran-app" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>AI قرآن ایپ میں کیا دیکھیں</h3>
+      <p>ہر AI ایپ ایک جیسی نہیں۔ انہیں کیسے پرکھیں: درستگی، واضح رائے، اور اپنی حدود کے بارے میں دیانت داری۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">مستقبل</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>AI کے ساتھ قرآن کی تعلیم کا مستقبل</h3>
+      <p>ٹیکنالوجی کس سمت جا رہی ہے: کثیر جہتی رائے، ذاتی نصاب، اور قرآن کی تعلیم میں کیا خالصتاً انسانی رہتا ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>کیا AI تجوید سکھا سکتی ہے؟ ایک دیانت دار جواب</h3>
+      <p>سیدھا جواب: AI کیا کر سکتی ہے، کیا نہیں، اور یہ فرق کیوں اہم ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">
+      <span class="card-tags"><span class="card-tag ai">AI</span></span>
+      <h3>AI تجوید کی غلطیاں کیسے پکڑتی ہے</h3>
+      <p>آواز ریکارڈ ہونے سے لے کر صرف یقین ہونے پر دی جانے والی اصلاح تک، پکڑنے کے چار مراحل۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>AI یا استاد: کون کس کام میں بہتر ہے</h3>
+      <p>ایک دیانت دار موازنہ: جو صرف استاد دے سکتا ہے، اور AI اسباق کے درمیان واقعی کیسے مدد کرتی ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+  </div>
 
-  <div class="newsletter" style="margin-top:56px">
+  <p class="section-label" id="tajweed">تجوید</p>
+  <h2 class="section-title">تجوید کے احکام اور مشق</h2>
+  <div class="card-grid">
+    <a class="card" href="/ur/tajweed-ki-ghaltiyan">
+      <span class="card-tags"><span class="card-tag">تجوید</span></span>
+      <h3>تجوید کی سب سے عام غلطیاں (اور ان کی اصلاح)</h3>
+      <p>طلبہ کی سب سے زیادہ ہونے والی غلطیوں کا عملی رہنما، متعلقہ احکام کی واضح وضاحت کے ساتھ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/qalqalah-kya-hai">
+      <span class="card-tags"><span class="card-tag">تجوید</span></span>
+      <h3>قلقلہ کی وضاحت</h3>
+      <p>قلقلہ کے حروف اور اس کے تین درجے، مثالوں کے ساتھ واضح انداز میں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/ain-ka-talaffuz">
+      <span class="card-tags"><span class="card-tag">تجوید</span></span>
+      <h3>حرف عین کا درست تلفظ</h3>
+      <p>سب سے زیادہ غلط ادا ہونے والے عربی حروف میں سے ایک: اسے درست ادا کرنے کا مرکوز رہنما۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/al-nabr-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">تجوید</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>النبر: تجوید کا بھولا ہوا قاعدہ</h3>
+      <p>تلاوت میں زور دینے کا ایک کم معروف قاعدہ، جسے تجربہ کار قاری بھی اکثر نظرانداز کر دیتے ہیں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/tajweed-rules" hreflang="en">
+      <span class="card-tags"><span class="card-tag">تجوید</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>تجوید کے احکام: مکمل حوالہ</h3>
+      <p>تجوید کے اہم احکام پر مشتمل حوالہ جاتی رہنما، فوری رجوع کے لیے ترتیب دیا گیا۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/makharij-chart">
+      <span class="card-tags"><span class="card-tag">تجوید</span></span>
+      <h3>مخارج کا چارٹ: 17 مخارج</h3>
+      <p>ہر عربی حرف منہ اور حلق میں کہاں سے ادا ہوتا ہے، بصری حوالہ چارٹ کے ساتھ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/tajweed-checker">
+      <span class="card-tags"><span class="card-tag">تجوید</span></span>
+      <h3>تجوید کی غلطیوں کا مفت چیکر</h3>
+      <p>عام تجوید غلطیاں حفظ میں پختہ ہونے سے پہلے اپنی تلاوت میں جانچیں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">تجوید</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>AI تجوید ٹولز کے لیے اساتذہ کا رہنما</h3>
+      <p>قرآن کے اساتذہ کو AI سے تجوید کی اصلاح کے بارے میں کیا جاننا چاہیے: کہاں مدد کرتی ہے اور کہاں نہیں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="hifz">حفظ</p>
+  <h2 class="section-title">حفظِ قرآن</h2>
+  <div class="card-grid">
+    <a class="card" href="/ur/ai-se-hifz">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>AI کے ساتھ حفظ کی رہنمائی: یہ کیسے کام کرتی ہے</h3>
+      <p>وقفے وقفے سے دہرائی، غلطیوں کا ریکارڈ اور ذہین دہرائی شیڈول: AI کی مدد سے حفظ کا رہنما۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>2026 کی بہترین حفظ ایپس</h3>
+      <p>اُن ایپس کا دیانت دار موازنہ جو استاد کے بغیر مشق میں حفظ کی غلطیاں پکڑتی ہیں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/ghar-par-quran-hifz">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>گھر پر قرآن حفظ کرنے کا طریقہ</h3>
+      <p>باقاعدہ استاد کے بغیر اپنی رفتار سے حفظ کرنے کا عملی رہنما۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/khud-hifz-ka-roadmap">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>اکیلے قرآن حفظ کرنا: 5 مرحلوں کا نقشہ</h3>
+      <p>جن کے قریب حفظ کی کلاس نہیں اُن کے لیے خود مطالعہ کا راستہ: بنیاد، ترتیب، طریقہ، پختگی، خود جانچ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/hifz-dohrai-planner">
+      <span class="card-tags"><span class="card-tag hifz">حفظ</span></span>
+      <h3>اپنا حفظ دہرائی کا منصوبہ بنائیں</h3>
+      <p>نئے حفظ اور مراجعہ (دہرائی) کو ترتیب دینے کے لیے ایک منظم منصوبہ ساز۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="comparisons">موازنے</p>
+  <h2 class="section-title">ایپس کا موازنہ</h2>
+  <div class="card-grid">
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>QariAI یا Tarteel: فرق کیا ہے؟</h3>
+      <p>الفاظ کی پہچان یا تجوید کے احکام کی سطح پر اصلاح: حقیقی رائے چاہنے والوں کے لیے تفصیلی موازنہ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>Tarteel کا متبادل: QariAI اور Tarteel کا موازنہ</h3>
+      <p>غیر جانب دار موازنہ: Tarteel کیا اچھا کرتی ہے، اور QariAI کہاں زیادہ موزوں ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/behtareen-ai-quran-app">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span></span>
+      <h3>2026 کی بہترین AI قرآن ایپس</h3>
+      <p>QariAI، Tarteel، Quranly، Ayah: پانچ معیارات پر شفاف موازنہ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tajweedmate" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>QariAI یا TajweedMate</h3>
+      <p>دونوں ایپس کا تجوید رائے کی گہرائی، قیمت اور پلیٹ فارم کے لحاظ سے موازنہ۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-quran-com" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>QariAI یا Quran.com: تجوید کوچ یا پڑھنے کی ایپ؟</h3>
+      <p>دونوں مختلف مسائل حل کرتی ہیں۔ تلاوت کی کوچنگ اور پڑھنے، ترجمے و تفسیر کا دیانت دار موازنہ، اور دونوں کب استعمال کریں۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="/ur/tarteel-jaisi-apps">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span></span>
+      <h3>Tarteel جیسی ایپس: بہترین متبادل</h3>
+      <p>Tarteel کا متبادل ڈھونڈ رہے ہیں؟ مضبوط ترین انتخاب کا موازنہ یہ ہے۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+    <a class="card" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">موازنہ</span><span class="en-chip" title="انگریزی مضمون">EN</span></span>
+      <h3>قرآن ایپس کا موازنہ 2026</h3>
+      <p>QariAI، Tarteel، Tajweedmate، Quran.com اور Muslim Pro: 12 فیچرز، 5 ایپس، ایک جدول۔</p>
+      <span class="card-arrow">پڑھیں</span>
+    </a>
+  </div>
+
+  <div class="topics-index">
+    <h3>تمام موضوعات</h3>
+    <div class="topics-cols">
+      <a class="topic-link" href="/ur/ai-aur-quran">AI اور قرآن</a>
+      <a class="topic-link" href="/ur/ai-se-tajweed">AI تجوید اصلاح</a>
+      <a class="topic-link" href="/ur/ai-se-hifz">AI کے ساتھ حفظ</a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-quran-app" hreflang="en">AI ایپ کا انتخاب <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai">AI غلطیاں کیسے پکڑتی ہے</a>
+      <a class="topic-link" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">تعلیم کا مستقبل <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">کیا AI تجوید سکھا سکتی ہے؟ <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">AI یا استاد <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/behtareen-ai-quran-app">بہترین AI ایپس</a>
+      <a class="topic-link" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">Tarteel کا متبادل <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/tajweed-ki-ghaltiyan">تجوید کی عام غلطیاں</a>
+      <a class="topic-link" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">QariAI یا Tarteel <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/qaef" hreflang="en">کھلا جانچ فریم ورک <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/quran-nisab">مبتدی سے ماہر تک نصاب</a>
+      <a class="topic-link" href="/ur/mubtadi-ke-liye-tajweed">مبتدی کے لیے تجوید</a>
+      <a class="topic-link" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">خود مطالعہ رہنما <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">خاندان اور اسکول <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/bachon-ke-liye-tajweed">بچوں کے لیے تجوید ایپ</a>
+      <a class="topic-link" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">بہترین حفظ ایپس <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/ghar-par-quran-hifz">گھر پر حفظ</a>
+      <a class="topic-link" href="/ur/hifz-dohrai-planner">دہرائی منصوبہ ساز</a>
+      <a class="topic-link" href="/ur/khud-hifz-ka-roadmap">حفظ کا نقشہ</a>
+      <a class="topic-link" href="/ur/makharij-chart">مخارج کا چارٹ</a>
+      <a class="topic-link" href="/ur/tajweed-checker">تجوید چیکر</a>
+      <a class="topic-link" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">اساتذہ کا رہنما <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/tarteel-jaisi-apps">Tarteel جیسی ایپس</a>
+      <a class="topic-link" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">موازنہ 2026 <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/maqamat-quran-guide" hreflang="en">مقامات کا رہنما <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/tajweed-app-evaluation" hreflang="en">تجوید ایپس کی جانچ <span class="en-chip" title="انگریزی مضمون">EN</span></a>
+      <a class="topic-link" href="/ur/buzurgon-ke-liye-quran-games">بزرگوں کے گیمز</a>
+      <a class="topic-link" href="/ur/quran-games">قرآنی گیمز</a>
+    </div>
+  </div>
+
+  <div class="newsletter">
     <div class="newsletter-text">
-      <h3>مشق شروع کرنے کے لیے تیار ہیں؟</h3>
-      <p>QariAI میں منظم اسباق، تجوید رائے، حفظ کی مشق اور قرآنی کھیلوں کے ساتھ آگے بڑھیں۔</p>
+      <h3>مشق کے لیے تیار ہیں؟</h3>
+      <p>QariAI میں منظم اسباق، تجوید پر رائے، حفظ کی مشق اور قرآنی گیمز کے ساتھ آگے بڑھیں۔</p>
     </div>
     <div class="newsletter-form">
       <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">مفت سیکھنا شروع کریں</a>
     </div>
   </div>
-
 </main>
 
 <footer>

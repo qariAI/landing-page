@@ -368,6 +368,13 @@
     .topics-index { padding: 24px; }
   }
   .nav-links{gap:1.2rem}
+
+  /* localized hub: English-only marker + RTL arrows */
+  .en-chip{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:50px;font-size:.62rem;font-weight:700;letter-spacing:.04em;color:var(--text-light);border:1px solid var(--line);background:var(--white);vertical-align:middle}
+  .card-tags{display:flex;align-items:center;gap:6px;margin-bottom:12px}.card-tags .card-tag{margin-bottom:0}.card-tags .en-chip{margin-inline-start:0}
+  .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
+  [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
+  [dir="rtl"] .topic-link::before{content:'↲'}
 </style>
 </head>
 <body>
@@ -387,78 +394,312 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="learn-hero">
   <span class="badge">✦ Belajar bersama QariAI</span>
   <h1>Mulakan dengan <em>asas.</em></h1>
-  <p>Pelajari tajwid, kukuhkan hifz dan belajar berlatih dengan bijak menggunakan AI, satu langkah yang jelas pada satu masa.</p>
+  <p>Pelajari tajwid, kukuhkan hafazan anda dan belajar berlatih dengan bijak bersama AI, selangkah demi selangkah.</p>
 </section>
 
+<!-- CATEGORY PILLS -->
+<div class="cat-nav">
+  <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>Asas</a>
+  <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>Tajwid</a>
+  <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>Hafazan</a>
+  <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>Latihan AI</a>
+  <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>Keluarga &amp; Guru</a>
+</div>
+
+<!-- MAIN -->
 <main class="learn-main">
 
-  <p class="section-label">Mula di sini</p>
+  <p class="section-label" id="foundations">Mula di sini</p>
   <a class="featured-card" href="/ms/tajwid-untuk-pemula">
     <div class="featured-card-body">
       <span class="featured-tag">Asas · Mula di sini</span>
-      <h2>Tajwid untuk Pemula: Laluan Pembelajaran Lengkap</h2>
-      <p>Laluan berstruktur untuk belajar tajwid dari mula: makhraj, hukum asas dan bacaan surah secara praktikal.</p>
-      <span class="read-link">Lihat laluan ini</span>
+      <h2>Bina asas untuk bacaan yang lebih baik</h2>
+      <p>Mulakan dengan makhraj dan sifat huruf, teruskan dengan hukum tajwid utama, kemudian amalkan apa yang anda pelajari melalui bacaan berpandu.</p>
+      <span class="read-link">Terokai laluan pemula</span>
     </div>
     <div class="featured-card-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></div>
   </a>
+  <p class="hub-note">Artikel bertanda EN buat masa ini hanya tersedia dalam bahasa Inggeris.</p>
 
-  <p class="section-label">Panduan dalam Bahasa Melayu</p>
+  <p class="section-label" id="families">Pilih laluan anda</p>
+  <h2 class="section-title">Untuk pelajar, ibu bapa dan pendidik</h2>
   <div class="card-grid">
-    <a class="card" href="/ms/apa-itu-qalqalah">
-      <span class="card-tag tajweed">Hukum</span>
-      <h3>Apa itu Qalqalah?</h3>
-      <p>Bunyi memantul pada ق ط ب ج د: maksud, hukum dan contoh.</p>
+    <a class="card" href="/ms/kurikulum-al-quran">
+      <span class="card-tags"><span class="card-tag tajweed">Laluan</span></span>
+      <h3>Kurikulum pemula hingga mahir</h3>
+      <p>Laluan pembelajaran penuh daripada latihan makhraj pertama hingga tajwid lanjutan, dengan hafazan diselitkan, serta tempat untuk bermula.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Dewasa</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Belajar al-Quran sendiri untuk orang dewasa</h3>
+      <p>Panduan praktikal untuk mualaf, pelajar kendiri dan mereka yang kembali belajar: apa yang perlu diutamakan dan peranan maklum balas AI.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Keluarga</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Alat AI al-Quran untuk kanak-kanak, keluarga dan sekolah hujung minggu</h3>
+      <p>Pendekatan langkah demi langkah untuk ibu bapa yang menyokong latihan di rumah, kesilapan yang perlu dielakkan, dan cara sekolah atau program tahfiz boleh mencubanya.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/tajwid-untuk-kanak-kanak">
+      <span class="card-tags"><span class="card-tag compare">Banding</span></span>
+      <h3>Memilih aplikasi tajwid untuk anak anda</h3>
+      <p>Apa yang perlu dicari dalam aplikasi tajwid untuk kanak-kanak, dan mengapa perancang hafazan tidak sama dengan maklum balas sebutan.</p>
       <span class="card-arrow">Baca</span>
     </a>
     <a class="card" href="/ms/permainan-quran-untuk-warga-emas">
-      <span class="card-tag hifz">Warga emas</span>
-      <h3>Permainan Al-Quran untuk Warga Emas</h3>
-      <p>Enam permainan yang tenang untuk belajar mengikut rentak sendiri.</p>
-      <span class="card-arrow">Baca</span>
-    </a>
-    <a class="card" href="/ms/jenis-jenis-tajwid">
-      <span class="card-tag tajweed">Tajwid</span>
-      <h3>Jenis-jenis Tajwid</h3>
-      <p>Gambaran ringkas hukum tajwid utama.</p>
-      <span class="card-arrow">Baca</span>
-    </a>
-    <a class="card" href="/ms/kesilapan-tajwid">
-      <span class="card-tag compare">Kesilapan</span>
-      <h3>Kesilapan Tajwid Biasa</h3>
-      <p>Kesilapan paling kerap dan cara membetulkannya.</p>
-      <span class="card-arrow">Baca</span>
-    </a>
-    <a class="card" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid">
-      <span class="card-tag ai">AI</span>
-      <h3>Bagaimana AI Mengesan Kesilapan Tajwid</h3>
-      <p>Dari bunyi kepada pembetulan, langkah demi langkah.</p>
+      <span class="card-tags"><span class="card-tag hifz">Warga emas</span></span>
+      <h3>Permainan al-Quran untuk warga emas</h3>
+      <p>Enam permainan tenang untuk belajar dan mengulang kaji mengikut rentak sendiri.</p>
       <span class="card-arrow">Baca</span>
     </a>
     <a class="card" href="/ms/quran-games">
-      <span class="card-tag hifz">Permainan</span>
-      <h3>Permainan Al-Quran QariAI</h3>
-      <p>Semua permainan untuk belajar sambil bermain.</p>
+      <span class="card-tags"><span class="card-tag hifz">Permainan</span></span>
+      <h3>Permainan al-Quran QariAI</h3>
+      <p>Semua permainan untuk belajar kosa kata dan akar kata al-Quran dengan cara yang menyeronokkan.</p>
       <span class="card-arrow">Baca</span>
     </a>
   </div>
 
-  <p class="section-label">Lebih banyak panduan (dalam bahasa Inggeris)</p>
-  <p style="max-width:640px;line-height:1.8;color:var(--text-mid)">Bahagian lain Akademi QariAI buat masa ini hanya dalam bahasa Inggeris. <a href="/academy" hreflang="en" style="color:var(--green-dark);font-weight:600">Lihat semua panduan dalam bahasa Inggeris →</a> · <a href="/arabic-roots" hreflang="en" style="color:var(--green-dark);font-weight:600">Arabic Roots</a></p>
+  <p class="section-label" id="ai">Berlatih dengan bijak</p>
+  <h2 class="section-title">AI &amp; pembelajaran al-Quran</h2>
+  <div class="card-grid">
+    <a class="card" href="/ms/al-quran-dan-ai">
+      <span class="card-tags"><span class="card-tag ai">AI</span></span>
+      <h3>AI &amp; al-Quran: apa yang benar-benar mungkin hari ini</h3>
+      <p>Pandangan jujur tentang apa yang AI masa kini boleh dan tidak boleh lakukan untuk pelajar al-Quran, daripada pengecaman suara hingga pembetulan tajwid.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/tajwid-dan-ai">
+      <span class="card-tags"><span class="card-tag ai">AI · Tajwid</span></span>
+      <h3>Pembetulan tajwid AI dijelaskan</h3>
+      <p>Bagaimana maklum balas berasaskan hukum berbeza daripada pengecaman pertuturan biasa, dan mengapa ia penting.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/hafazan-dan-ai">
+      <span class="card-tags"><span class="card-tag ai">AI · Hafazan</span></span>
+      <h3>Bimbingan hafazan dengan AI: cara ia berfungsi</h3>
+      <p>Ulangan berjarak, penjejakan kesilapan dan jadual ulang kaji pintar: panduan hafazan dibantu AI.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-quran-app" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Apa yang perlu dicari dalam aplikasi al-Quran AI</h3>
+      <p>Tidak semua aplikasi AI sama. Cara menilainya: ketepatan, maklum balas yang spesifik dan kejujuran tentang hadnya.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">Masa depan</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Masa depan pembelajaran al-Quran dengan AI</h3>
+      <p>Hala tuju teknologi: maklum balas multimodal, kurikulum peribadi, dan apa yang kekal unik bagi manusia dalam pendidikan al-Quran.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Bolehkah AI mengajar tajwid? Jawapan yang jujur</h3>
+      <p>Jawapan terus: apa yang AI boleh lakukan, apa yang tidak, dan mengapa perbezaannya penting.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid">
+      <span class="card-tags"><span class="card-tag ai">AI</span></span>
+      <h3>Bagaimana AI mengesan kesilapan tajwid</h3>
+      <p>Empat peringkat pengesanan, daripada rakaman audio hingga pembetulan yang hanya diberi apabila model yakin.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">
+      <span class="card-tags"><span class="card-tag ai">AI</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>AI lawan guru al-Quran: kelebihan masing-masing</h3>
+      <p>Perbandingan jujur: apa yang hanya guru boleh beri, dan bagaimana AI benar-benar membantu antara kelas.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+  </div>
 
-  <div class="newsletter" style="margin-top:56px">
+  <p class="section-label" id="tajweed">Tajwid</p>
+  <h2 class="section-title">Hukum tajwid &amp; latihan</h2>
+  <div class="card-grid">
+    <a class="card" href="/ms/kesilapan-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Kesilapan tajwid paling biasa (dan cara membetulkannya)</h3>
+      <p>Panduan praktikal tentang kesilapan yang paling kerap dilakukan, dengan penjelasan jelas tentang hukum yang berkaitan.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/apa-itu-qalqalah">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Qalqalah dijelaskan</h3>
+      <p>Huruf-huruf yang memantul dan tiga tahap qalqalah, dijelaskan dengan contoh.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/sebutan-huruf-ain">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Cara menyebut huruf ʿAin dengan betul</h3>
+      <p>Salah satu huruf Arab yang paling kerap tersilap sebut: panduan khusus untuk menyebutnya dengan tepat.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/al-nabr-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tajwid</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Al-Nabr: hukum tajwid yang dilupakan</h3>
+      <p>Hukum penekanan dalam bacaan yang kurang dikenali, malah sering terlepas pandang oleh qari berpengalaman.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/jenis-jenis-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Hukum tajwid: rujukan lengkap</h3>
+      <p>Panduan rujukan yang merangkumi hukum-hukum tajwid utama, disusun untuk carian pantas.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/carta-makhraj">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Carta makhraj: 17 tempat keluar huruf</h3>
+      <p>Di mana setiap huruf Arab dihasilkan di mulut dan kerongkong, dengan carta rujukan visual.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/penyemak-tajwid">
+      <span class="card-tags"><span class="card-tag">Tajwid</span></span>
+      <h3>Penyemak kesilapan tajwid percuma</h3>
+      <p>Semak bacaan anda untuk kesilapan tajwid biasa sebelum ia terhafal.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">
+      <span class="card-tags"><span class="card-tag">Tajwid</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Panduan guru tentang alat tajwid AI</h3>
+      <p>Apa yang guru al-Quran perlu tahu tentang pembetulan tajwid AI: di mana ia membantu dan di mana tidak.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="hifz">Hafazan</p>
+  <h2 class="section-title">Hafazan al-Quran</h2>
+  <div class="card-grid">
+    <a class="card" href="/ms/hafazan-dan-ai">
+      <span class="card-tags"><span class="card-tag hifz">Hafazan</span></span>
+      <h3>Bimbingan hafazan dengan AI: cara ia berfungsi</h3>
+      <p>Ulangan berjarak, penjejakan kesilapan dan jadual ulang kaji pintar: panduan hafazan dibantu AI.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">
+      <span class="card-tags"><span class="card-tag hifz">Hafazan</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Aplikasi hafazan terbaik 2026</h3>
+      <p>Perbandingan jujur aplikasi yang mengesan kesilapan hafazan semasa latihan sendiri, tanpa guru.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/menghafal-al-quran-di-rumah">
+      <span class="card-tags"><span class="card-tag hifz">Hafazan</span></span>
+      <h3>Cara menghafal al-Quran di rumah</h3>
+      <p>Panduan praktikal untuk menghafal mengikut rentak sendiri tanpa akses tetap kepada guru.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/pelan-hafazan-kendiri">
+      <span class="card-tags"><span class="card-tag hifz">Hafazan</span></span>
+      <h3>Menghafal al-Quran sendiri: peta jalan 5 peringkat</h3>
+      <p>Laluan belajar sendiri bagi mereka tanpa kelas tahfiz berdekatan: asas, susunan, kaedah, pengekalan, semakan kendiri.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/perancang-ulangkaji-hafazan">
+      <span class="card-tags"><span class="card-tag hifz">Hafazan</span></span>
+      <h3>Bina pelan ulang kaji hafazan anda</h3>
+      <p>Perancang berstruktur untuk menjadualkan hafazan baharu dan murājaʿah.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+  </div>
+
+  <p class="section-label" id="comparisons">Perbandingan</p>
+  <h2 class="section-title">Perbandingan aplikasi</h2>
+  <div class="card-grid">
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Banding</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>QariAI lawan Tarteel: apa bezanya?</h3>
+      <p>Pengecaman perkataan lawan pembetulan hukum tajwid: perbandingan terperinci untuk pelajar yang mahukan maklum balas sebenar.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Banding</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Alternatif Tarteel: QariAI dan Tarteel dibandingkan</h3>
+      <p>Perbandingan objektif: kelebihan Tarteel, dan di mana QariAI lebih sesuai.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/aplikasi-al-quran-ai-terbaik">
+      <span class="card-tags"><span class="card-tag compare">Banding</span></span>
+      <h3>Aplikasi al-Quran AI terbaik 2026</h3>
+      <p>QariAI, Tarteel, Quranly, Ayah: dibandingkan secara telus merentas lima dimensi penilaian.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-tajweedmate" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Banding</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>QariAI lawan TajweedMate</h3>
+      <p>Perbandingan kedua-dua aplikasi dari segi kedalaman maklum balas tajwid, harga dan platform.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/compare/qari-ai-vs-quran-com" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Banding</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>QariAI lawan Quran.com: jurulatih tajwid atau aplikasi bacaan?</h3>
+      <p>Kedua-duanya menyelesaikan masalah berbeza. Bimbingan bacaan berbanding bacaan, terjemahan dan tafsir, serta bila menggunakan kedua-duanya.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="/ms/aplikasi-seperti-tarteel">
+      <span class="card-tags"><span class="card-tag compare">Banding</span></span>
+      <h3>Aplikasi seperti Tarteel: alternatif terbaik</h3>
+      <p>Mencari alternatif kepada Tarteel? Begini perbandingan pilihan terbaik.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+    <a class="card" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">
+      <span class="card-tags"><span class="card-tag compare">Banding</span><span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></span>
+      <h3>Perbandingan aplikasi al-Quran 2026</h3>
+      <p>QariAI, Tarteel, Tajweedmate, Quran.com dan Muslim Pro: 12 ciri, 5 aplikasi, satu jadual.</p>
+      <span class="card-arrow">Baca</span>
+    </a>
+  </div>
+
+  <div class="topics-index">
+    <h3>Semua topik</h3>
+    <div class="topics-cols">
+      <a class="topic-link" href="/ms/al-quran-dan-ai">AI &amp; al-Quran</a>
+      <a class="topic-link" href="/ms/tajwid-dan-ai">Pembetulan tajwid AI</a>
+      <a class="topic-link" href="/ms/hafazan-dan-ai">Hafazan dengan AI</a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-quran-app" hreflang="en">Memilih aplikasi AI <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid">Cara AI mengesan kesilapan</a>
+      <a class="topic-link" href="https://qariai.app/academy/future-of-quran-learning" hreflang="en">Masa depan pembelajaran <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/can-ai-teach-tajweed" hreflang="en">Bolehkah AI mengajar tajwid? <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/ai-vs-human-quran-teacher" hreflang="en">AI lawan guru <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/aplikasi-al-quran-ai-terbaik">Aplikasi AI terbaik</a>
+      <a class="topic-link" href="https://qariai.app/academy/tarteel-alternative" hreflang="en">Alternatif Tarteel <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/kesilapan-tajwid">Kesilapan tajwid biasa</a>
+      <a class="topic-link" href="https://qariai.app/compare/qari-ai-vs-tarteel" hreflang="en">QariAI lawan Tarteel <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/qaef" hreflang="en">Rangka penilaian terbuka <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/kurikulum-al-quran">Kurikulum pemula hingga mahir</a>
+      <a class="topic-link" href="/ms/tajwid-untuk-pemula">Tajwid untuk pemula</a>
+      <a class="topic-link" href="https://qariai.app/academy/self-paced-quran-study-guide" hreflang="en">Panduan belajar kendiri <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/academy/quran-learning-for-families-and-schools" hreflang="en">Keluarga &amp; sekolah <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/tajwid-untuk-kanak-kanak">Aplikasi tajwid kanak-kanak</a>
+      <a class="topic-link" href="https://qariai.app/academy/best-hifz-memorization-apps" hreflang="en">Aplikasi hafazan terbaik <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/menghafal-al-quran-di-rumah">Menghafal di rumah</a>
+      <a class="topic-link" href="/ms/perancang-ulangkaji-hafazan">Perancang ulang kaji</a>
+      <a class="topic-link" href="/ms/pelan-hafazan-kendiri">Peta jalan hafazan</a>
+      <a class="topic-link" href="/ms/carta-makhraj">Carta makhraj</a>
+      <a class="topic-link" href="/ms/penyemak-tajwid">Penyemak tajwid</a>
+      <a class="topic-link" href="https://qariai.app/teachers-guide-ai-tajweed" hreflang="en">Panduan guru <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/aplikasi-seperti-tarteel">Aplikasi seperti Tarteel</a>
+      <a class="topic-link" href="https://qariai.app/quran-app-comparison-2026" hreflang="en">Perbandingan 2026 <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/maqamat-quran-guide" hreflang="en">Panduan maqamat <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="https://qariai.app/tajweed-app-evaluation" hreflang="en">Penilaian aplikasi tajwid <span class="en-chip" title="Artikel dalam bahasa Inggeris">EN</span></a>
+      <a class="topic-link" href="/ms/permainan-quran-untuk-warga-emas">Permainan warga emas</a>
+      <a class="topic-link" href="/ms/quran-games">Permainan al-Quran</a>
+    </div>
+  </div>
+
+  <div class="newsletter">
     <div class="newsletter-text">
-      <h3>Bersedia untuk berlatih?</h3>
-      <p>Teruskan dengan pelajaran berstruktur, maklum balas tajwid, latihan hifz dan permainan Al-Quran dalam QariAI.</p>
+      <h3>Sedia untuk mempraktikkannya?</h3>
+      <p>Teruskan dengan pelajaran berstruktur, maklum balas tajwid, latihan hafazan dan permainan al-Quran dalam QariAI.</p>
     </div>
     <div class="newsletter-form">
       <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener">Mula belajar percuma</a>
     </div>
   </div>
-
 </main>
 
 <footer>
