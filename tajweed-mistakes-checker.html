@@ -394,7 +394,7 @@ footer a:hover { text-decoration: underline; }
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-tag">🎙️ Free Interactive Tool</div>
+  <div class="hero-tag"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg> Free Interactive Tool</div>
   <h1>Common Tajweed mistakes<br><em>surah by surah</em></h1>
   <p class="hero-sub">Pick a surah to see the Tajweed mistakes learners make most often in it, with a fix for each one: Makharij, Ghunnah, Madd and more. Completely free. To have your own recitation checked, use the QariAI app.</p>
 </div>
@@ -456,7 +456,7 @@ footer a:hover { text-decoration: underline; }
     <div class="mistakes-list" id="mistakes-list"></div>
 
     <div class="internal-links">
-    <h4>📚 Related Pages</h4>
+    <h4><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg> Related Pages</h4>
     <ul>
       <li><a href="/best-ai-quran-app">→ Best AI Quran Apps 2026</a></li>
       <li><a href="/compare/qari-ai-vs-tarteel">→ Qari AI vs Tarteel</a></li>
@@ -499,32 +499,32 @@ footer a:hover { text-decoration: underline; }
   <p class="section-sub">The mistakes on this page cover these Tajweed rules.</p>
   <div class="rules-grid">
     <div class="rule-card">
-      <div class="rule-emoji">🗣️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg></div>
       <div class="rule-name">Makharij al-Huruf</div>
       <div class="rule-desc">Correct articulation points for each letter — throat, tongue, lips and nose.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">〰️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-wave"/></svg></div>
       <div class="rule-name">Ghunnah</div>
       <div class="rule-desc">Nasalisation on Noon and Meem — duration, quality and consistency.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">⏱️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-clock"/></svg></div>
       <div class="rule-name">Madd (Elongation)</div>
       <div class="rule-desc">Correct length of vowel elongations — natural, connected and obligatory Madd.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔔</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bell"/></svg></div>
       <div class="rule-name">Qalqalah</div>
       <div class="rule-desc">The "echoing" bounce on the five Qalqalah letters at sukoon.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔇</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mute"/></svg></div>
       <div class="rule-name">Ikhfa</div>
       <div class="rule-desc">Partial hiding of Noon Sakinah and Tanween before 15 specific letters.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔗</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-link"/></svg></div>
       <div class="rule-name">Idgham</div>
       <div class="rule-desc">Merging of Noon Sakinah or Tanween into the following letter.</div>
     </div>
@@ -604,7 +604,7 @@ function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
   if (!btn) return;
   btn.classList.remove('recording');
-  btn.textContent = '🎙️';
+  btn.textContent = '';
   document.getElementById('record-hint').innerHTML = '<strong>Tap to recite</strong> — or click Analyse below to see a sample check';
   isRecording = false;
   clearTimeout(recordTimer);
@@ -615,16 +615,16 @@ function toggleRecord() {
   if (!selectedSurah) { alert('Please select a Surah first!'); return; }
   if (isRecording) {
     resetRecordBtn();
-    document.getElementById('record-hint').innerHTML = '✅ <strong>Recitation recorded</strong> — click Analyse to see results';
+    document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg> <strong>Recitation recorded</strong> — click Analyse to see results';
   } else {
     isRecording = true;
     const btn = document.getElementById('record-btn');
     btn.classList.add('recording');
-    btn.textContent = '⏹️';
-    document.getElementById('record-hint').innerHTML = '🔴 <strong>Recording…</strong> tap again to stop';
+    btn.textContent = '';
+    document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg> <strong>Recording…</strong> tap again to stop';
     recordTimer = setTimeout(() => {
       resetRecordBtn();
-      document.getElementById('record-hint').innerHTML = '✅ <strong>Recitation recorded</strong> — click Analyse to see results';
+      document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg> <strong>Recitation recorded</strong> — click Analyse to see results';
     }, 5000);
   }
 }
@@ -632,35 +632,35 @@ function toggleRecord() {
 // ── Analysis ──
 const MISTAKE_POOLS = {
   'Al-Fatiha': [
-    { type:'error', icon:'🔴', rule:'Makharij — ح vs ه', desc:'The ح in "الرَّحْمَٰنِ" is from the middle of the throat. Replacing it with a soft ه loses the friction needed.', fix:'Fix: Push air from mid-throat with gentle constriction.' },
-    { type:'warning', icon:'🟡', rule:'Natural Madd — الرَّحْمَٰنِ', desc:'The alif after the meem in "الرَّحْمَٰنِ" is a natural madd of exactly 2 counts. A common mistake is cutting it short to 1 count.', fix:'Fix: Hold the vowel for a steady 2-beat count.' },
-    { type:'warning', icon:'🟡', rule:'Izhar — أَنْعَمْتَ', desc:'The noon sakinah in "أَنْعَمْتَ" comes before ع, a throat letter, so it is pronounced clearly (Izhar Halqi) with no ghunnah. A common mistake is to nasalise or hide it.', fix:'Fix: Say the noon fully, then move straight to the ʿayn.' },
-    { type:'tip', icon:'🟢', rule:'Waqf Position', desc:'"الْعَالَمِينَ" ends a verse, so it is a good place to stop. Take your breath there, never in the middle of a word.', fix:'Tip: Mark your breath points before reciting.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — ح vs ه', desc:'The ح in "الرَّحْمَٰنِ" is from the middle of the throat. Replacing it with a soft ه loses the friction needed.', fix:'Fix: Push air from mid-throat with gentle constriction.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Natural Madd — الرَّحْمَٰنِ', desc:'The alif after the meem in "الرَّحْمَٰنِ" is a natural madd of exactly 2 counts. A common mistake is cutting it short to 1 count.', fix:'Fix: Hold the vowel for a steady 2-beat count.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Izhar — أَنْعَمْتَ', desc:'The noon sakinah in "أَنْعَمْتَ" comes before ع, a throat letter, so it is pronounced clearly (Izhar Halqi) with no ghunnah. A common mistake is to nasalise or hide it.', fix:'Fix: Say the noon fully, then move straight to the ʿayn.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Waqf Position', desc:'"الْعَالَمِينَ" ends a verse, so it is a good place to stop. Take your breath there, never in the middle of a word.', fix:'Tip: Mark your breath points before reciting.' },
   ],
   'Al-Ikhlas': [
-    { type:'error', icon:'🔴', rule:'Qalqalah — الدَّال', desc:'When you stop on "أَحَدٌ", the daal (د) takes a sukoon. It is a Qalqalah letter, so it needs a clear echo.', fix:'Fix: Let the letter "bounce" — a brief release after the stop.' },
-    { type:'warning', icon:'🟡', rule:'Tanween before Hamzat al-Wasl', desc:'If you join "أَحَدٌ" to "اللَّهُ الصَّمَدُ", the tanween meets a hamzat al-wasl, so the noon takes a short kasra: "aḥadunil-lāh".', fix:'Fix: Either stop on أَحَدْ, or join with a short kasra on the noon.' },
-    { type:'tip', icon:'🟢', rule:'Sifat — الصَّمَد', desc:'"الصَّمَدُ" contains Sad (ص) which is a heavy (Isti\'la) letter — the vowels must be raised and full.', fix:'Tip: Raise the back of your tongue slightly for Sad.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Qalqalah — الدَّال', desc:'When you stop on "أَحَدٌ", the daal (د) takes a sukoon. It is a Qalqalah letter, so it needs a clear echo.', fix:'Fix: Let the letter "bounce" — a brief release after the stop.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Tanween before Hamzat al-Wasl', desc:'If you join "أَحَدٌ" to "اللَّهُ الصَّمَدُ", the tanween meets a hamzat al-wasl, so the noon takes a short kasra: "aḥadunil-lāh".', fix:'Fix: Either stop on أَحَدْ, or join with a short kasra on the noon.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Sifat — الصَّمَد', desc:'"الصَّمَدُ" contains Sad (ص) which is a heavy (Isti\'la) letter — the vowels must be raised and full.', fix:'Tip: Raise the back of your tongue slightly for Sad.' },
   ],
   'Al-Falaq': [
-    { type:'error', icon:'🔴', rule:'Makharij — الْعَيْن', desc:'The Ayn (ع) in "أَعُوذُ" is from the middle of the throat — one of the most mispronounced letters by non-Arabic speakers.', fix:'Fix: Constrict the throat mid-point, not the top.' },
-    { type:'warning', icon:'🟡', rule:'Natural Madd — أَعُوذُ', desc:'The waw in "أَعُوذُ" is a natural madd of 2 counts. It comes before ذ, not a hamza, so it should not be stretched longer.', fix:'Fix: Hold the "oo" for an even 2 counts, no longer.' },
-    { type:'tip', icon:'🟢', rule:'Ikhfa — النُّون', desc:'The Noon in "مِن شَرِّ" requires Ikhfa — a hidden nasal sound (not full Idgham, not full Izhar).', fix:'Tip: Keep the nasal channel open while approaching the Shin.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — الْعَيْن', desc:'The Ayn (ع) in "أَعُوذُ" is from the middle of the throat — one of the most mispronounced letters by non-Arabic speakers.', fix:'Fix: Constrict the throat mid-point, not the top.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Natural Madd — أَعُوذُ', desc:'The waw in "أَعُوذُ" is a natural madd of 2 counts. It comes before ذ, not a hamza, so it should not be stretched longer.', fix:'Fix: Hold the "oo" for an even 2 counts, no longer.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ikhfa — النُّون', desc:'The Noon in "مِن شَرِّ" requires Ikhfa — a hidden nasal sound (not full Idgham, not full Izhar).', fix:'Tip: Keep the nasal channel open while approaching the Shin.' },
   ],
   'An-Nas': [
-    { type:'error', icon:'🔴', rule:'Ghunnah — النَّاس', desc:'The Noon (ن) in "النَّاس" is a Shaddah Noon — doubled and nasalised. Many reciters drop the doubling.', fix:'Fix: Hold the Noon position with nasal vibration for 2 full counts.' },
-    { type:'warning', icon:'🟡', rule:'Sun letter — النَّاس', desc:'The lam in "النَّاسِ" is silent: it merges into the noon, a sun letter. A common mistake is to pronounce it as "al-nās".', fix:'Fix: Go straight from the alif to a doubled noon: "an-nās".' },
-    { type:'tip', icon:'🟢', rule:'Heavy Raa — بِرَبِّ', desc:'The raa in "بِرَبِّ" has a fatha, so it is heavy (Tafkheem), even though the ba before it has a kasra.', fix:'Tip: Raise the back of your tongue slightly on the raa.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ghunnah — النَّاس', desc:'The Noon (ن) in "النَّاس" is a Shaddah Noon — doubled and nasalised. Many reciters drop the doubling.', fix:'Fix: Hold the Noon position with nasal vibration for 2 full counts.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Sun letter — النَّاس', desc:'The lam in "النَّاسِ" is silent: it merges into the noon, a sun letter. A common mistake is to pronounce it as "al-nās".', fix:'Fix: Go straight from the alif to a doubled noon: "an-nās".' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Heavy Raa — بِرَبِّ', desc:'The raa in "بِرَبِّ" has a fatha, so it is heavy (Tafkheem), even though the ba before it has a kasra.', fix:'Tip: Raise the back of your tongue slightly on the raa.' },
   ],
   'Al-Kawthar': [
-    { type:'error', icon:'🔴', rule:'Ghunnah — إِنَّا', desc:'The noon in "إِنَّا" has a shaddah, so it needs a full ghunnah of 2 counts. A common mistake is to rush past it.', fix:'Fix: Hold the nasal hum on the noon for 2 even counts.' },
-    { type:'warning', icon:'🟡', rule:'Leen — الْكَوْثَرَ', desc:'The waw in "الْكَوْثَرَ" has a sukoon after a fatha. It is a soft (leen) letter, not a madd, so do not stretch it.', fix:'Fix: Say "kaw" short and smooth, then move on to the tha.' },
-    { type:'tip', icon:'🟢', rule:'Stopping on the raa', desc:'The Ra (ر) in "وَانْحَرْ" at waqf has no Qalqalah — Ra is not a Qalqalah letter. End it cleanly.', fix:'Tip: Simply stop the Ra without any bounce or echo.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ghunnah — إِنَّا', desc:'The noon in "إِنَّا" has a shaddah, so it needs a full ghunnah of 2 counts. A common mistake is to rush past it.', fix:'Fix: Hold the nasal hum on the noon for 2 even counts.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Leen — الْكَوْثَرَ', desc:'The waw in "الْكَوْثَرَ" has a sukoon after a fatha. It is a soft (leen) letter, not a madd, so do not stretch it.', fix:'Fix: Say "kaw" short and smooth, then move on to the tha.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Stopping on the raa', desc:'The Ra (ر) in "وَانْحَرْ" at waqf has no Qalqalah — Ra is not a Qalqalah letter. End it cleanly.', fix:'Tip: Simply stop the Ra without any bounce or echo.' },
   ],
   'Al-Asr': [
-    { type:'error', icon:'🔴', rule:'Makharij — الْعَصْر', desc:'The Ayn (ع) in "الْعَصْرِ" needs the mid-throat constriction — a defining letter of Arabic with no equivalent in English.', fix:'Fix: Start from the lower throat, tighten gently mid-way.' },
-    { type:'warning', icon:'🟡', rule:'Sifat — الصَّاد', desc:'The sad (ص) in "الْعَصْرِ" is heavy and has a whistling sound (Safeer). A common mistake is to say a light sīn (س) instead.', fix:'Fix: Keep the sad full and heavy, and do not let it become a sīn.' },
-    { type:'tip', icon:'🟢', rule:'Stopping on tanween — خُسْرٍ', desc:'When you stop on "خُسْرٍ", the tanween is dropped and the raa takes a sukoon: "khusr".', fix:'Tip: Do not add a noon sound when you stop here.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — الْعَصْر', desc:'The Ayn (ع) in "الْعَصْرِ" needs the mid-throat constriction — a defining letter of Arabic with no equivalent in English.', fix:'Fix: Start from the lower throat, tighten gently mid-way.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Sifat — الصَّاد', desc:'The sad (ص) in "الْعَصْرِ" is heavy and has a whistling sound (Safeer). A common mistake is to say a light sīn (س) instead.', fix:'Fix: Keep the sad full and heavy, and do not let it become a sīn.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Stopping on tanween — خُسْرٍ', desc:'When you stop on "خُسْرٍ", the tanween is dropped and the raa takes a sukoon: "khusr".', fix:'Tip: Do not add a noon sound when you stop here.' },
   ],
 };
 

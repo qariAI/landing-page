@@ -394,7 +394,7 @@ footer a:hover { text-decoration: underline; }
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-tag">🎙️ Outil interactif gratuit</div>
+  <div class="hero-tag"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg> Outil interactif gratuit</div>
   <h1>Les erreurs de tajwid fréquentes<br><em>sourate par sourate</em></h1>
   <p class="hero-sub">Choisissez une sourate pour voir les erreurs de tajwid les plus fréquentes chez les apprenants, avec la correction de chacune : makharij, ghunna, madd et plus encore. Entièrement gratuit. Pour faire vérifier votre propre récitation, utilisez l’application QariAI.</p>
 </div>
@@ -456,7 +456,7 @@ footer a:hover { text-decoration: underline; }
     <div class="mistakes-list" id="mistakes-list"></div>
 
     <div class="internal-links">
-    <h4>📚 Pages liées</h4>
+    <h4><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg> Pages liées</h4>
     <ul>
       <li><a href="/fr/meilleure-appli-coran-ia">→ Meilleures applis Coran IA 2026</a></li>
       <li><a href="/compare/qari-ai-vs-tarteel">→ Qari AI ou Tarteel</a></li>
@@ -499,32 +499,32 @@ footer a:hover { text-decoration: underline; }
   <p class="section-sub">Les erreurs présentées ici portent sur ces règles de tajwid.</p>
   <div class="rules-grid">
     <div class="rule-card">
-      <div class="rule-emoji">🗣️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg></div>
       <div class="rule-name">Makharij al-huruf</div>
       <div class="rule-desc">Les bons points d'articulation de chaque lettre : gorge, langue, lèvres et nez.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">〰️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-wave"/></svg></div>
       <div class="rule-name">Ghunna</div>
       <div class="rule-desc">La nasalisation du noun et du mim : durée, qualité et régularité.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">⏱️</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-clock"/></svg></div>
       <div class="rule-name">Madd (allongement)</div>
       <div class="rule-desc">La bonne durée des allongements : madd naturel, madd lié et madd obligatoire.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔔</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bell"/></svg></div>
       <div class="rule-name">Qalqala</div>
       <div class="rule-desc">Le rebond « en écho » des cinq lettres de qalqala en soukoun.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔇</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mute"/></svg></div>
       <div class="rule-name">Ikhfa</div>
       <div class="rule-desc">La dissimulation partielle du noun sakin et du tanwin devant 15 lettres précises.</div>
     </div>
     <div class="rule-card">
-      <div class="rule-emoji">🔗</div>
+      <div class="rule-emoji"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-link"/></svg></div>
       <div class="rule-name">Idgham</div>
       <div class="rule-desc">La fusion du noun sakin ou du tanwin dans la lettre suivante.</div>
     </div>
@@ -604,7 +604,7 @@ function resetRecordBtn() {
   const btn = document.getElementById('record-btn');
   if (!btn) return;
   btn.classList.remove('recording');
-  btn.textContent = '🎙️';
+  btn.textContent = '';
   document.getElementById('record-hint').innerHTML = '<strong>Touchez pour réciter</strong> — ou cliquez sur Analyser ci-dessous pour voir un exemple';
   isRecording = false;
   clearTimeout(recordTimer);
@@ -615,16 +615,16 @@ function toggleRecord() {
   if (!selectedSurah) { alert('Veuillez d\'abord choisir une sourate !'); return; }
   if (isRecording) {
     resetRecordBtn();
-    document.getElementById('record-hint').innerHTML = '✅ <strong>Récitation enregistrée</strong> — cliquez sur Analyser pour voir les résultats';
+    document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg> <strong>Récitation enregistrée</strong> — cliquez sur Analyser pour voir les résultats';
   } else {
     isRecording = true;
     const btn = document.getElementById('record-btn');
     btn.classList.add('recording');
-    btn.textContent = '⏹️';
-    document.getElementById('record-hint').innerHTML = '🔴 <strong>Enregistrement…</strong> touchez à nouveau pour arrêter';
+    btn.textContent = '';
+    document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg> <strong>Enregistrement…</strong> touchez à nouveau pour arrêter';
     recordTimer = setTimeout(() => {
       resetRecordBtn();
-      document.getElementById('record-hint').innerHTML = '✅ <strong>Récitation enregistrée</strong> — cliquez sur Analyser pour voir les résultats';
+      document.getElementById('record-hint').innerHTML = '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg> <strong>Récitation enregistrée</strong> — cliquez sur Analyser pour voir les résultats';
     }, 5000);
   }
 }
@@ -632,35 +632,35 @@ function toggleRecord() {
 // ── Analysis ──
 const MISTAKE_POOLS = {
   'Al-Fatiha': [
-    { type:'error', icon:'🔴', rule:'Makharij — ح ou ه', desc:'Le ح de « الرَّحْمَٰنِ » sort du milieu de la gorge. Le remplacer par un ه doux fait perdre la friction nécessaire.', fix:'Correction : poussez l\'air depuis le milieu de la gorge avec une légère constriction.' },
-    { type:'warning', icon:'🟡', rule:'Madd naturel — الرَّحْمَٰنِ', desc:'L\'alif après le mim de « الرَّحْمَٰنِ » est un madd naturel d\'exactement 2 temps. L\'erreur courante est de le raccourcir à 1 temps.', fix:'Correction : tenez la voyelle sur 2 temps réguliers.' },
-    { type:'warning', icon:'🟡', rule:'Izhar — أَنْعَمْتَ', desc:'Le noun sakin de « أَنْعَمْتَ » précède le ع, une lettre de la gorge : il se prononce donc clairement (izhar halqi), sans ghunna. L\'erreur courante est de le nasaliser ou de le cacher.', fix:'Correction : prononcez pleinement le noun, puis passez directement au ʿayn.' },
-    { type:'tip', icon:'🟢', rule:'Position du waqf', desc:'« الْعَالَمِينَ » termine un verset : c\'est un bon endroit pour s\'arrêter. Respirez là, jamais au milieu d\'un mot.', fix:'Astuce : repérez vos points de respiration avant de réciter.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — ح ou ه', desc:'Le ح de « الرَّحْمَٰنِ » sort du milieu de la gorge. Le remplacer par un ه doux fait perdre la friction nécessaire.', fix:'Correction : poussez l\'air depuis le milieu de la gorge avec une légère constriction.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Madd naturel — الرَّحْمَٰنِ', desc:'L\'alif après le mim de « الرَّحْمَٰنِ » est un madd naturel d\'exactement 2 temps. L\'erreur courante est de le raccourcir à 1 temps.', fix:'Correction : tenez la voyelle sur 2 temps réguliers.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Izhar — أَنْعَمْتَ', desc:'Le noun sakin de « أَنْعَمْتَ » précède le ع, une lettre de la gorge : il se prononce donc clairement (izhar halqi), sans ghunna. L\'erreur courante est de le nasaliser ou de le cacher.', fix:'Correction : prononcez pleinement le noun, puis passez directement au ʿayn.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Position du waqf', desc:'« الْعَالَمِينَ » termine un verset : c\'est un bon endroit pour s\'arrêter. Respirez là, jamais au milieu d\'un mot.', fix:'Astuce : repérez vos points de respiration avant de réciter.' },
   ],
   'Al-Ikhlas': [
-    { type:'error', icon:'🔴', rule:'Qalqala — الدَّال', desc:'Quand vous vous arrêtez sur « أَحَدٌ », le dal (د) prend un soukoun. C\'est une lettre de qalqala : il lui faut un écho net.', fix:'Correction : laissez la lettre « rebondir », un bref relâchement après l\'arrêt.' },
-    { type:'warning', icon:'🟡', rule:'Tanwin devant une hamzat al-wasl', desc:'Si vous liez « أَحَدٌ » à « اللَّهُ الصَّمَدُ », le tanwin rencontre une hamzat al-wasl : le noun prend alors une courte kasra, « aḥadunil-lāh ».', fix:'Correction : arrêtez-vous sur أَحَدْ, ou liez avec une courte kasra sur le noun.' },
-    { type:'tip', icon:'🟢', rule:'Sifat — الصَّمَد', desc:'« الصَّمَدُ » contient le sad (ص), une lettre lourde (isti\'la) : les voyelles doivent être pleines et emphatiques.', fix:'Astuce : relevez légèrement l\'arrière de la langue pour le sad.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Qalqala — الدَّال', desc:'Quand vous vous arrêtez sur « أَحَدٌ », le dal (د) prend un soukoun. C\'est une lettre de qalqala : il lui faut un écho net.', fix:'Correction : laissez la lettre « rebondir », un bref relâchement après l\'arrêt.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Tanwin devant une hamzat al-wasl', desc:'Si vous liez « أَحَدٌ » à « اللَّهُ الصَّمَدُ », le tanwin rencontre une hamzat al-wasl : le noun prend alors une courte kasra, « aḥadunil-lāh ».', fix:'Correction : arrêtez-vous sur أَحَدْ, ou liez avec une courte kasra sur le noun.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Sifat — الصَّمَد', desc:'« الصَّمَدُ » contient le sad (ص), une lettre lourde (isti\'la) : les voyelles doivent être pleines et emphatiques.', fix:'Astuce : relevez légèrement l\'arrière de la langue pour le sad.' },
   ],
   'Al-Falaq': [
-    { type:'error', icon:'🔴', rule:'Makharij — الْعَيْن', desc:'Le \'ayn (ع) de « أَعُوذُ » sort du milieu de la gorge, l\'une des lettres les plus mal prononcées par les non-arabophones.', fix:'Correction : resserrez le milieu de la gorge, pas le haut.' },
-    { type:'warning', icon:'🟡', rule:'Madd naturel — أَعُوذُ', desc:'Le waw de « أَعُوذُ » est un madd naturel de 2 temps. Il précède un ذ, pas une hamza : il ne faut donc pas l\'allonger davantage.', fix:'Correction : tenez le « ou » sur 2 temps réguliers, pas plus.' },
-    { type:'tip', icon:'🟢', rule:'Ikhfa — النُّون', desc:'Le noun de « مِن شَرِّ » demande l\'ikhfa, un son nasal caché (ni idgham complet, ni izhar complet).', fix:'Astuce : gardez le passage nasal ouvert en approchant le shin.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — الْعَيْن', desc:'Le \'ayn (ع) de « أَعُوذُ » sort du milieu de la gorge, l\'une des lettres les plus mal prononcées par les non-arabophones.', fix:'Correction : resserrez le milieu de la gorge, pas le haut.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Madd naturel — أَعُوذُ', desc:'Le waw de « أَعُوذُ » est un madd naturel de 2 temps. Il précède un ذ, pas une hamza : il ne faut donc pas l\'allonger davantage.', fix:'Correction : tenez le « ou » sur 2 temps réguliers, pas plus.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ikhfa — النُّون', desc:'Le noun de « مِن شَرِّ » demande l\'ikhfa, un son nasal caché (ni idgham complet, ni izhar complet).', fix:'Astuce : gardez le passage nasal ouvert en approchant le shin.' },
   ],
   'An-Nas': [
-    { type:'error', icon:'🔴', rule:'Ghunna — النَّاس', desc:'Le noun (ن) de « النَّاس » porte une chadda : il est doublé et nasalisé. Beaucoup de récitants oublient le doublement.', fix:'Correction : tenez la position du noun avec une vibration nasale pendant 2 temps complets.' },
-    { type:'warning', icon:'🟡', rule:'Lettre solaire — النَّاس', desc:'Le lam de « النَّاسِ » ne se prononce pas : il se fond dans le noun, une lettre solaire. L\'erreur courante est de dire « al-nās ».', fix:'Correction : passez directement de l\'alif à un noun doublé : « an-nās ».' },
-    { type:'tip', icon:'🟢', rule:'Ra emphatique — بِرَبِّ', desc:'Le ra de « بِرَبِّ » porte une fatha : il est donc emphatique (tafkhim), même si le ba qui le précède porte une kasra.', fix:'Astuce : relevez légèrement l\'arrière de la langue sur le ra.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ghunna — النَّاس', desc:'Le noun (ن) de « النَّاس » porte une chadda : il est doublé et nasalisé. Beaucoup de récitants oublient le doublement.', fix:'Correction : tenez la position du noun avec une vibration nasale pendant 2 temps complets.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Lettre solaire — النَّاس', desc:'Le lam de « النَّاسِ » ne se prononce pas : il se fond dans le noun, une lettre solaire. L\'erreur courante est de dire « al-nās ».', fix:'Correction : passez directement de l\'alif à un noun doublé : « an-nās ».' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ra emphatique — بِرَبِّ', desc:'Le ra de « بِرَبِّ » porte une fatha : il est donc emphatique (tafkhim), même si le ba qui le précède porte une kasra.', fix:'Astuce : relevez légèrement l\'arrière de la langue sur le ra.' },
   ],
   'Al-Kawthar': [
-    { type:'error', icon:'🔴', rule:'Ghunna — إِنَّا', desc:'Le noun de « إِنَّا » porte une chadda : il lui faut une ghunna complète de 2 temps. L\'erreur courante est de passer trop vite.', fix:'Correction : tenez la résonance nasale du noun pendant 2 temps réguliers.' },
-    { type:'warning', icon:'🟡', rule:'Lin — الْكَوْثَرَ', desc:'Le waw de « الْكَوْثَرَ » porte un soukoun après une fatha. C\'est une lettre douce (lin), pas un madd : ne l\'allongez pas.', fix:'Correction : dites « kaw » brièvement et en douceur, puis passez au tha.' },
-    { type:'tip', icon:'🟢', rule:'S\'arrêter sur le ra', desc:'Le ra (ر) de « وَانْحَرْ » à l\'arrêt n\'a pas de qalqala : le ra n\'est pas une lettre de qalqala. Terminez proprement.', fix:'Astuce : arrêtez simplement le ra, sans rebond ni écho.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Ghunna — إِنَّا', desc:'Le noun de « إِنَّا » porte une chadda : il lui faut une ghunna complète de 2 temps. L\'erreur courante est de passer trop vite.', fix:'Correction : tenez la résonance nasale du noun pendant 2 temps réguliers.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Lin — الْكَوْثَرَ', desc:'Le waw de « الْكَوْثَرَ » porte un soukoun après une fatha. C\'est une lettre douce (lin), pas un madd : ne l\'allongez pas.', fix:'Correction : dites « kaw » brièvement et en douceur, puis passez au tha.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'S\'arrêter sur le ra', desc:'Le ra (ر) de « وَانْحَرْ » à l\'arrêt n\'a pas de qalqala : le ra n\'est pas une lettre de qalqala. Terminez proprement.', fix:'Astuce : arrêtez simplement le ra, sans rebond ni écho.' },
   ],
   'Al-Asr': [
-    { type:'error', icon:'🔴', rule:'Makharij — الْعَصْر', desc:'Le \'ayn (ع) de « الْعَصْرِ » demande une constriction au milieu de la gorge, une lettre propre à l\'arabe sans équivalent en français.', fix:'Correction : partez du bas de la gorge et resserrez doucement à mi-hauteur.' },
-    { type:'warning', icon:'🟡', rule:'Sifat — الصَّاد', desc:'Le sad (ص) de « الْعَصْرِ » est emphatique et sifflant (safir). L\'erreur courante est de dire un sin (س) léger à la place.', fix:'Correction : gardez le sad plein et emphatique, sans le laisser devenir un sin.' },
-    { type:'tip', icon:'🟢', rule:'S\'arrêter sur un tanwin — خُسْرٍ', desc:'Quand vous vous arrêtez sur « خُسْرٍ », le tanwin tombe et le ra prend un soukoun : « khusr ».', fix:'Astuce : n\'ajoutez pas de son noun quand vous vous arrêtez ici.' },
+    { type:'error', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Makharij — الْعَصْر', desc:'Le \'ayn (ع) de « الْعَصْرِ » demande une constriction au milieu de la gorge, une lettre propre à l\'arabe sans équivalent en français.', fix:'Correction : partez du bas de la gorge et resserrez doucement à mi-hauteur.' },
+    { type:'warning', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#d97706" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'Sifat — الصَّاد', desc:'Le sad (ص) de « الْعَصْرِ » est emphatique et sifflant (safir). L\'erreur courante est de dire un sin (س) léger à la place.', fix:'Correction : gardez le sad plein et emphatique, sans le laisser devenir un sin.' },
+    { type:'tip', icon:'<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-dot"/></svg>', rule:'S\'arrêter sur un tanwin — خُسْرٍ', desc:'Quand vous vous arrêtez sur « خُسْرٍ », le tanwin tombe et le ra prend un soukoun : « khusr ».', fix:'Astuce : n\'ajoutez pas de son noun quand vous vous arrêtez ici.' },
   ],
 };
 
