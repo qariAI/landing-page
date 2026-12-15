@@ -806,7 +806,7 @@ html{scroll-padding-top:76px}
 .lx-tutor__name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin-bottom:2px}.lx-tutor__bub .lx-tutor__name b{margin:0;white-space:nowrap}
 [dir=rtl] .lx-tutor__bub{border-radius:18px 18px 6px 18px}[dir=rtl] .lx-tutor__bub b{margin:0 0 0 6px}
 @media(min-width:980px){.lx-tutor{position:absolute;z-index:3;left:-64px;bottom:-34px;margin:0;max-width:300px}[dir=rtl] .lx-tutor{left:auto;right:-64px}}
-.lx-tutor__av{transition:transform .25s ease-out;will-change:transform}
+.lx-tutor__av{transition:transform .18s ease-out;will-change:transform;transform-origin:50% 60%}
 .lx-tutor__float{flex:none;animation:lx-bob 3.6s ease-in-out infinite}
 @keyframes lx-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .lx-tutor__msgs{display:grid}.lx-tutor__msgs>span{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .45s,transform .45s,visibility 0s .45s}
@@ -1309,9 +1309,10 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 var ms=t.querySelectorAll('.lx-tutor__msgs>span'),i=0,paused=false;
 if(!rm&&ms.length>1){t.addEventListener('mouseenter',function(){paused=true});t.addEventListener('mouseleave',function(){paused=false});
 setInterval(function(){if(paused||document.hidden)return;ms[i].classList.remove('is-on');ms[i].setAttribute('aria-hidden','true');i=(i+1)%ms.length;ms[i].classList.add('is-on');ms[i].removeAttribute('aria-hidden');},4500);}
-var av=t.querySelector('.lx-tutor__av');if(rm||!av||!window.matchMedia('(hover: hover)').matches)return;var raf=0,x=0,y=0;
-window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=av.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.max(1,Math.hypot(dx,dy)),k=Math.min(1,d/400);
-av.style.transform='translate('+(dx/d*6*k).toFixed(1)+'px,'+(dy/d*6*k).toFixed(1)+'px) rotate('+(dx/d*12*k).toFixed(1)+'deg)';});},{passive:true});
+var av=t.querySelector('.lx-tutor__av');if(rm||!av)return;var raf=0,x=0,y=0;
+function look(){raf=0;var r=av.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.max(1,Math.hypot(dx,dy)),k=Math.min(1,d/260),ux=dx/d*k,uy=dy/d*k;
+av.style.transform='perspective(320px) translate('+(ux*16).toFixed(1)+'px,'+(uy*12).toFixed(1)+'px) rotateY('+(ux*28).toFixed(1)+'deg) rotateX('+(-uy*22).toFixed(1)+'deg) rotate('+(ux*8).toFixed(1)+'deg) scale('+(1+.06*(1-k)).toFixed(3)+')';}
+window.addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;if(!raf)raf=requestAnimationFrame(look);},{passive:true});
 document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
         <div id="demo" class="lx-device" aria-label="Pratonton interaktif QariAI">
           <div class="lx-screen">
