@@ -1093,6 +1093,99 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(prefers-reduced-motion:reduce){.lx-sb{transition:none}}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
+/* ── Card elevation (2026-12-15): 1-2-3 hierarchy, game tabs, bigger Arabic, pill actions ── */
+/* 1. Primary card: soft emerald wash + layered shadow */
+.lx-b--hero{background:linear-gradient(165deg,#F0FDF4 0%,#ECFDF5 52%,#FFFFFF 100%);color:var(--lx-navy);box-shadow:0 0 0 1px rgba(5,150,105,.24),0 1px 2px rgba(6,78,59,.06),0 14px 34px -14px rgba(6,78,59,.26),0 32px 64px -36px rgba(6,78,59,.3)}
+.lx-b--hero h3{font-size:1.4rem;color:var(--lx-em9)}
+.lx-b--hero p{color:#334155}
+.lx-b--hero .lx-ic{background:#059669;color:#fff;box-shadow:0 6px 14px -6px rgba(5,150,105,.6)}
+.lx-b--hero .lx-cmp{background:#fff;box-shadow:0 0 0 1px rgba(5,150,105,.16),0 4px 14px -8px rgba(6,78,59,.2);padding:14px 16px;gap:8px 12px;font-size:13.5px}
+.lx-b--hero .lx-cmp .h{color:#64748B}
+.lx-b--hero .lx-cmp .lx-ar{color:var(--lx-navy);font-size:1.7rem;line-height:1.6}
+.lx-b--hero .lx-cmp .ok{background:#D1FAE5;color:#065F46}
+.lx-b--hero .lx-cmp .near{background:#FEF3C7;color:#92400E}
+.lx-b--hero .lx-cmp .miss{background:#FEE2E2;color:#991B1B}
+/* 4. Card actions: tactile pill buttons */
+.lx-b a.lx-more{align-self:flex-start;min-height:48px;padding:0 20px;border-radius:999px;background:#fff;color:var(--lx-em9);font-size:.95rem;text-decoration:none;box-shadow:inset 0 0 0 1.5px rgba(6,78,59,.2),0 1px 2px rgba(15,23,42,.06);transition:background .18s,color .18s,box-shadow .18s,transform .18s}
+.lx-b a.lx-more:hover{text-decoration:none;background:var(--lx-em9);color:#fff;box-shadow:0 8px 18px -8px rgba(6,78,59,.55);transform:translateY(-1px)}
+.lx-b a.lx-more:active{transform:translateY(0) scale(.98)}
+.lx-b a.lx-more:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lx-b--hero a.lx-more{background:#059669;color:#fff;box-shadow:0 8px 18px -8px rgba(5,150,105,.6)}
+.lx-b--hero a.lx-more:hover{background:var(--lx-em9)}
+/* 3. Tarakeeb: larger Arabic with room for harakat */
+.lx-rootpick{gap:8px}
+.lx-rootpick button{min-height:58px;min-width:84px;padding:2px 14px;font-size:1.6rem;line-height:1.7;border-radius:14px}
+.lx-derived{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;min-height:0}
+.lx-derived span{flex-direction:column;align-items:center;justify-content:center;gap:0;padding:10px 10px 9px;border-radius:14px;font-size:12px;text-align:center;line-height:1.3}
+.lx-derived span b{font-size:1.85rem;line-height:1.75}
+/* 2. Games: tabs + one live board */
+.lx-gtabs{display:flex;gap:6px;padding:5px;border-radius:999px;background:var(--lx-cream2);overflow-x:auto;scrollbar-width:none}
+.lx-gtabs::-webkit-scrollbar{display:none}
+.lx-gtab{flex:0 0 auto;display:inline-flex;align-items:center;gap:0;min-height:46px;padding:4px;border:0;border-radius:999px;background:transparent;color:var(--lx-navy);font:600 13.5px var(--lx-sans);cursor:pointer;transition:background .2s,color .2s,gap .2s,padding .2s}
+.lx-gtab img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.14)}
+.lx-gtab span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .25s}
+.lx-gtab:hover{background:rgba(6,78,59,.08)}
+.lx-gtab[aria-selected="true"]{background:var(--lx-em9);color:#fff;gap:8px;padding:4px 16px 4px 4px}
+[dir=rtl] .lx-gtab[aria-selected="true"]{padding:4px 4px 4px 16px}
+.lx-gtab[aria-selected="true"] span{max-width:13em}
+.lx-gtab:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:1px}
+.lx-gboard{position:relative;height:214px;border-radius:18px;overflow:hidden;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(15,23,42,.06)}
+.lx-gboard button{font:inherit;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lx-gboard .ar{font-family:var(--lx-ar)}
+/* Qur'an Quest: maze path to a question */
+.g-quest{background:#e1f3e8}
+.lx-maze{display:grid;grid-template-columns:repeat(5,34px);grid-auto-rows:34px;gap:5px}
+.lx-maze i{border-radius:9px;background:rgba(6,78,59,.1)}
+.lx-maze i.p{background:#fff;box-shadow:0 1px 2px rgba(6,78,59,.15)}
+.lx-maze i.s{background:var(--lx-em9)}
+.lx-maze i.q{background:var(--lx-gold4);display:grid;place-items:center;color:#fff;font:800 17px var(--lx-sans);font-style:normal}
+.lx-maze i.p{animation:lxStep 4s infinite}
+.lx-cite{position:absolute;top:14px;right:14px;padding:5px 10px;border-radius:999px;background:#fff;font:700 11.5px var(--lx-sans);color:var(--lx-em9);box-shadow:0 1px 3px rgba(6,78,59,.15)}
+@keyframes lxStep{0%,8%{background:#fff}12%,40%{background:#A7F3D0}60%,100%{background:#fff}}
+/* Tajweed Quest: stepping stones of rules */
+.g-taj{background:linear-gradient(180deg,#EFF6FF,#DBEAFE)}
+.lx-stones{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lx-stones b{display:block;padding:6px 18px;border-radius:999px;background:#fff;font:700 1.25rem/1.5 var(--lx-ar);box-shadow:0 2px 0 rgba(15,23,42,.08)}
+.lx-stones b:nth-child(1){color:#1D4ED8;transform:translateX(34px)}
+.lx-stones b:nth-child(2){color:#B45309;transform:translateX(-26px)}
+.lx-stones b:nth-child(3){color:#047857;transform:translateX(22px);box-shadow:0 0 0 3px #A7F3D0}
+.lx-stones b:nth-child(4){color:#BE185D;transform:translateX(-30px);opacity:.55}
+/* Harf Writer: tracing */
+.g-harf{background:#fff0d5}
+.lx-trace{position:relative;font:400 132px/1 var(--lx-ar);height:150px;display:grid;place-items:center}
+.lx-trace span{grid-area:1/1;color:transparent;-webkit-text-stroke:2px rgba(124,45,18,.35)}
+.lx-trace span+span{color:var(--lx-em9);-webkit-text-stroke:0;clip-path:inset(0 0 0 100%);animation:lxTrace 3.2s ease-in-out infinite}
+@keyframes lxTrace{0%{clip-path:inset(0 0 0 100%)}55%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}
+/* Qur'an Connect: crossword */
+.g-connect{background:#e7effb}
+.lx-xw{display:grid;grid-template-columns:repeat(3,46px);grid-auto-rows:46px;gap:5px;direction:rtl}
+.lx-xw i,.lx-xw b,.lx-xw button{border-radius:10px;display:grid;place-items:center;font:700 1.45rem/1 var(--lx-ar);font-style:normal}
+.lx-xw i{visibility:hidden}
+.lx-xw .c{background:#fff;color:var(--lx-navy);box-shadow:0 2px 0 rgba(30,64,175,.15)}
+.lx-xw button.c{color:transparent;background:#fff;box-shadow:inset 0 0 0 2px #93C5FD}
+.lx-xw button.c.on{color:#1D4ED8;box-shadow:0 2px 0 rgba(30,64,175,.15);background:#DBEAFE}
+/* Wasl: join letters */
+.g-wasl{background:linear-gradient(160deg,#152b50,#087458)}
+.lx-wasl{display:grid;justify-items:center;gap:14px}
+.lx-slots{display:flex;gap:6px;direction:rtl}
+.lx-slots i{width:44px;height:44px;border-radius:11px;background:rgba(255,255,255,.14);display:grid;place-items:center;font:700 1.5rem/1 var(--lx-ar);font-style:normal;color:#fff;transition:background .2s}
+.lx-slots.done i{background:#F59E0B;color:#152b50}
+.lx-wheel{position:relative;width:132px;height:132px;border-radius:50%;background:rgba(255,255,255,.12);direction:rtl}
+.lx-wheel button{position:absolute;width:46px;height:46px;border-radius:50%;background:#fff;color:#152b50;font:700 1.45rem/1 var(--lx-ar);box-shadow:0 3px 0 rgba(0,0,0,.18);transition:background .15s,transform .15s}
+.lx-wheel button:nth-child(1){top:4px;left:43px}.lx-wheel button:nth-child(2){top:43px;right:4px}.lx-wheel button:nth-child(3){bottom:4px;left:43px}.lx-wheel button:nth-child(4){top:43px;left:4px}
+.lx-wheel button.on{background:#F59E0B}
+.lx-wheel button.no{animation:lxNo .3s}
+@keyframes lxNo{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+/* Cryptogram: symbols hide letters */
+.g-crypto{background:#e2e8f0}
+.lx-cipher{display:flex;gap:6px;direction:rtl}
+.lx-cipher i,.lx-cipher button{width:44px;height:58px;border-radius:10px;display:grid;place-items:center;font-style:normal;background:#fff;box-shadow:0 2px 0 rgba(15,23,42,.1)}
+.lx-cipher i{font:700 1.5rem/1 var(--lx-ar);color:var(--lx-navy)}
+.lx-cipher button{background:#0F2A5C;color:#FCD34D;font:700 1.25rem/1 var(--lx-sans);transition:background .2s}
+.lx-cipher button.on{background:#fff;color:var(--lx-em9);font:700 1.5rem/1 var(--lx-ar)}
+.lx-b--hero .lx-cmp code{justify-self:start}
+@media(max-width:479px){.lx-rootpick{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.lx-rootpick button{min-width:0;padding:2px 0;font-size:1.3rem;white-space:nowrap;word-spacing:-.1em}.lx-gtabs{justify-content:space-between}.lx-gtab[aria-selected="true"],[dir=rtl] .lx-gtab[aria-selected="true"]{gap:0;padding:4px}.lx-gtab[aria-selected="true"] span{max-width:0}}
+@media(prefers-reduced-motion:reduce){.lx-maze i.p,.lx-trace span+span{animation:none}.lx-trace span+span{clip-path:none}.lx-gtab,.lx-gtab span,.lx-b a.lx-more{transition:none}}
 </style>
 
 </head>
@@ -1289,7 +1382,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
           </div>
           <p style="font-size:.85rem">Plus Makharij guidance on where the tongue and lips should be for each letter.</p>
-          <a class="lx-more" href="/academy/how-ai-detects-tajweed-mistakes" style="color:#FCD34D">How the analysis works →</a>
+          <a class="lx-more" href="/academy/how-ai-detects-tajweed-mistakes">How the analysis works →</a>
         </article>
 
         <article class="lx-b lx-b--side">
@@ -1326,14 +1419,34 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
           <h3>Six calm Qur’an games</h3>
           <p>A few minutes a day of purposeful practice: a daily Qur’an Quest challenge, Connect crosswords, Cryptogram verses, letter tracing and more.</p>
-          <div class="lx-games">
-            <a href="/quran-games"><img src="/images/games/quran-quest.webp" alt="" width="40" height="40" loading="lazy">Qur’an Quest</a>
-            <a href="/quran-games"><img src="/images/games/tajweed-quest.webp" alt="" width="40" height="40" loading="lazy">Tajweed Quest</a>
-            <a href="/quran-games"><img src="/images/games/harf-writer.webp" alt="" width="40" height="40" loading="lazy">Harf Writer</a>
-            <a href="/quran-games"><img class="wide" src="/images/games/connect-logo.webp" alt="" width="64" height="38" loading="lazy">Qur’an Connect</a>
-            <a href="/quran-games"><img src="/images/games/wasl.webp" alt="" width="40" height="40" loading="lazy">Wasl</a>
-            <a href="/quran-games"><img src="/images/games/cryptogram.webp" alt="" width="40" height="40" loading="lazy">Cryptogram</a>
+          <div class="lx-gtabs" role="tablist">
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-quest" aria-controls="lx-gp-quest" aria-selected="true" tabindex="0"><img src="/images/games/quran-quest.webp" alt="" width="38" height="38" loading="lazy"><span>Qur’an Quest</span></button>
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-taj" aria-controls="lx-gp-taj" aria-selected="false" tabindex="-1"><img src="/images/games/tajweed-quest.webp" alt="" width="38" height="38" loading="lazy"><span>Tajweed Quest</span></button>
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-harf" aria-controls="lx-gp-harf" aria-selected="false" tabindex="-1"><img src="/images/games/harf-writer.webp" alt="" width="38" height="38" loading="lazy"><span>Harf Writer</span></button>
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-connect" aria-controls="lx-gp-connect" aria-selected="false" tabindex="-1"><img src="/images/games/connect.webp" alt="" width="38" height="38" loading="lazy"><span>Qur’an Connect</span></button>
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-wasl" aria-controls="lx-gp-wasl" aria-selected="false" tabindex="-1"><img src="/images/games/wasl.webp" alt="" width="38" height="38" loading="lazy"><span>Wasl</span></button>
+            <button type="button" role="tab" class="lx-gtab" id="lx-gt-crypto" aria-controls="lx-gp-crypto" aria-selected="false" tabindex="-1"><img src="/images/games/cryptogram.webp" alt="" width="38" height="38" loading="lazy"><span>Cryptogram</span></button>
           </div>
+            <div class="lx-gboard g-quest" role="tabpanel" id="lx-gp-quest" aria-labelledby="lx-gt-quest">
+              <span class="lx-cite" aria-hidden="true">2:255</span>
+              <div class="lx-maze" aria-hidden="true"><i class="s"></i><i class="p" style="animation-delay:.2s"></i><i></i><i></i><i></i><i></i><i class="p" style="animation-delay:.4s"></i><i class="p" style="animation-delay:.6s"></i><i></i><i></i><i></i><i></i><i class="p" style="animation-delay:.8s"></i><i></i><i></i><i></i><i></i><i class="p" style="animation-delay:1s"></i><i class="p" style="animation-delay:1.2s"></i><i class="q">?</i></div>
+            </div>
+            <div class="lx-gboard g-taj" role="tabpanel" id="lx-gp-taj" aria-labelledby="lx-gt-taj" hidden>
+              <div class="lx-stones" lang="ar" dir="rtl" aria-hidden="true"><b>إظهار</b><b>إخفاء</b><b>إدغام</b><b>قلقلة</b></div>
+            </div>
+            <div class="lx-gboard g-harf" role="tabpanel" id="lx-gp-harf" aria-labelledby="lx-gt-harf" hidden>
+              <div class="lx-trace" lang="ar" aria-hidden="true"><span>ع</span><span>ع</span></div>
+            </div>
+            <div class="lx-gboard g-connect" role="tabpanel" id="lx-gp-connect" aria-labelledby="lx-gt-connect" hidden>
+              <div class="lx-xw" lang="ar"><i></i><b class="c">ق</b><i></i><b class="c">ع</b><b class="c">ل</b><button type="button" class="c" data-l="م" aria-label="?">م</button><i></i><button type="button" class="c" data-l="ب" aria-label="?">ب</button><i></i></div>
+            </div>
+            <div class="lx-gboard g-wasl" role="tabpanel" id="lx-gp-wasl" aria-labelledby="lx-gt-wasl" hidden>
+              <div class="lx-wasl" lang="ar"><div class="lx-slots" aria-live="polite"><i></i><i></i><i></i></div><div class="lx-wheel"><button type="button">ن</button><button type="button">و</button><button type="button">ر</button><button type="button">ب</button></div></div>
+            </div>
+            <div class="lx-gboard g-crypto" role="tabpanel" id="lx-gp-crypto" aria-labelledby="lx-gt-crypto" hidden>
+              <div class="lx-cipher" lang="ar"><i>ا</i><i>ل</i><button type="button" data-l="ر" aria-label="◇">◇</button><button type="button" data-l="ح" aria-label="△">△</button><button type="button" data-l="م" aria-label="○">○</button><button type="button" data-l="ن" aria-label="□">□</button></div>
+            </div>
+          <a class="lx-more" id="lx-glink" href="/quran-games">Qur’an Quest →</a>
         </article>
 
         <article class="lx-b lx-b--sm">
@@ -1936,6 +2049,22 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     b.addEventListener('click',function(){[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');showRoot(b.dataset.root);});
   });
   showRoot('ktb');
+})();
+</script>
+<script>
+/* Games card: tabs with one live board */
+(function(){var tl=document.querySelector('.lx-gtabs');if(!tl)return;var tabs=[].slice.call(tl.querySelectorAll('[role=tab]')),link=document.getElementById('lx-glink'),arr=link?link.textContent.trim().slice(-1):'';
+function sel(t,f){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+if(link)link.textContent=t.querySelector('span').textContent+' '+arr;if(f)t.focus();t.scrollIntoView({block:'nearest',inline:'nearest'});}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){var k=e.key,rtl=document.dir==='rtl',n=null;
+if(k==='ArrowRight')n=rtl?i-1:i+1;else if(k==='ArrowLeft')n=rtl?i+1:i-1;else if(k==='Home')n=0;else if(k==='End')n=tabs.length-1;
+if(n!==null){e.preventDefault();sel(tabs[(n+tabs.length)%tabs.length],true);}});});
+/* tap to reveal (Connect, Cryptogram) */
+[].forEach.call(document.querySelectorAll('.lx-xw button,.lx-cipher button'),function(b){b.addEventListener('click',function(){var on=b.classList.toggle('on');if(b.parentNode.classList.contains('lx-cipher'))b.textContent=on?b.dataset.l:b.getAttribute('aria-label');});});
+/* Wasl: join ن و ر */
+var w=document.querySelector('.lx-wheel');if(w){var want='نور',got='',slots=[].slice.call(document.querySelectorAll('.lx-slots i')),box=slots[0].parentNode;
+[].forEach.call(w.children,function(b){b.addEventListener('click',function(){if(got===want){got='';box.classList.remove('done');slots.forEach(function(s){s.textContent=''});[].forEach.call(w.children,function(x){x.classList.remove('on')});return;}
+var l=b.textContent;if(l===want[got.length]){slots[got.length].textContent=l;b.classList.add('on');got+=l;if(got===want)box.classList.add('done');}else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');}});});}
 })();
 </script>
 <div class="lx-sb" id="lx-sb" aria-hidden="true">
