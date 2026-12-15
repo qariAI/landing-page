@@ -58,7 +58,7 @@ function check(t, d) {
   const w = AYAH.map((x, i) => `<button type="button" class="lc-w" data-i="${i}" disabled>${x}</button>`).join(' ');
   return `<div id="demo" class="lx-device lc" data-state="idle" aria-label="${t.top}">
           <div class="lx-screen">
-            <div class="lx-screen__top"><span class="lx-pill"><i></i>${d.pill}</span><span>${t.top}</span></div>
+            <div class="lx-screen__top"><span class="lx-pill lc-pill">${t.pill}</span><span>${t.top}</span></div>
             <div class="lc-body">
               <div class="lx-rc lc-stage">
                 <span class="lx-rc__ref">${t.ref}</span>
@@ -202,7 +202,7 @@ function refresh(L, html) {
   html = putMark(html, 'loophead', loopHead(t, d));
   html = putMark(html, 'more', `<h3 class="lc-more__t">${t.more}</h3>`);
   for (const n of [2, 3]) html = putMark(html, `next${n}`, nextBtn(t, n).replace(/^<!-- lc:next\d -->|<!-- \/lc:next\d -->$/g, ''));
-  const strs = Object.fromEntries(Object.entries(t).filter(([k]) => !/^(eyebrow|lede|privacy|loop|s\d|d\d|next|more)/.test(k)));
+  const strs = Object.fromEntries(Object.entries(t).filter(([k]) => !/^(pill|eyebrow|lede|privacy|loop|s\d|d\d|next|more)/.test(k)));
   html = html.replace(/<style id="lc-css">[\s\S]*?<\/style>/, () => `<style id="lc-css">\n${CSS}</style>`);
   html = html.replace(/<script id="lc-js">[\s\S]*?<\/script>/, () => `<script id="lc-js">\nwindow.LC_T=${JSON.stringify(strs)};\n${JS}</script>`);
   return html;

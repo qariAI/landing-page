@@ -141,3 +141,12 @@
 /* Phones: one-line swipeable trust row so the check starts higher */
 .lx-hero__grid>*{min-width:0}
 @media(max-width:760px){.lc-trust{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px;mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent)}.lc-trust::-webkit-scrollbar{display:none}.lc-trust li{flex:none;white-space:nowrap}.lc-plat{display:none}.lx-hero__grid{gap:22px}}
+/* Dec 15 tweaks: honest "preview" pill, tighter āyah spacing, one clear tap target */
+.lc-pill{background:rgba(245,158,11,.16);color:#92400E}
+.lc-ayah{gap:0 2px}
+.lc-w{padding:0 3px}
+.lc[data-state=result] .lc-w{padding:0 6px}
+.lc-sample{min-height:44px;width:auto;align-self:center;padding:0 14px;background:transparent;box-shadow:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px}
+.lc-sample:hover{box-shadow:none;color:var(--lx-em9)}
+.lc-sample .lc-play{width:22px;height:22px;background:rgba(245,158,11,.22);color:#92400E}
+@media(max-width:767px){.lx-ctas #qdemo-open{flex:0 0 auto;min-height:44px;padding:0 6px;background:none;box-shadow:none;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin:0 auto}.lx-ctas{gap:4px}}

@@ -1276,6 +1276,15 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 /* Phones: one-line swipeable trust row so the check starts higher */
 .lx-hero__grid>*{min-width:0}
 @media(max-width:760px){.lc-trust{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px;mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent)}.lc-trust::-webkit-scrollbar{display:none}.lc-trust li{flex:none;white-space:nowrap}.lc-plat{display:none}.lx-hero__grid{gap:22px}}
+/* Dec 15 tweaks: honest "preview" pill, tighter āyah spacing, one clear tap target */
+.lc-pill{background:rgba(245,158,11,.16);color:#92400E}
+.lc-ayah{gap:0 2px}
+.lc-w{padding:0 3px}
+.lc[data-state=result] .lc-w{padding:0 6px}
+.lc-sample{min-height:44px;width:auto;align-self:center;padding:0 14px;background:transparent;box-shadow:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px}
+.lc-sample:hover{box-shadow:none;color:var(--lx-em9)}
+.lc-sample .lc-play{width:22px;height:22px;background:rgba(245,158,11,.22);color:#92400E}
+@media(max-width:767px){.lx-ctas #qdemo-open{flex:0 0 auto;min-height:44px;padding:0 6px;background:none;box-shadow:none;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin:0 auto}.lx-ctas{gap:4px}}
 </style>
 <!-- lc:data {"lang":"ur","idris":"<b class=\"lx-who\">ادریس</b>","plat":"اینڈرائیڈ ایپ · iOS جلد آ رہی ہے · شروع کرنا مفت","rating":"Google Play پر 4.3 ریٹنگ","qfSvg":"<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/></svg>","qf":"<b dir=\"ltr\">Quran.com</b> سے سائن اِن · تصدیق شدہ ایپ","pill":"ابھی آزمائیں"} -->
 </head>
@@ -1371,7 +1380,7 @@ av.style.transform='translate('+(dx/d*6*k).toFixed(1)+'px,'+(dy/d*6*k).toFixed(1
 document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
         <!-- lc:check --><div id="demo" class="lx-device lc" data-state="idle" aria-label="10 سیکنڈ کا تجوید ٹیسٹ">
           <div class="lx-screen">
-            <div class="lx-screen__top"><span class="lx-pill"><i></i>ابھی آزمائیں</span><span>10 سیکنڈ کا تجوید ٹیسٹ</span></div>
+            <div class="lx-screen__top"><span class="lx-pill lc-pill">انٹرایکٹو جھلک</span><span>10 سیکنڈ کا تجوید ٹیسٹ</span></div>
             <div class="lc-body">
               <div class="lx-rc lc-stage">
                 <span class="lx-rc__ref">الفاتحہ 1:6</span>
