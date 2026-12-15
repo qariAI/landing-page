@@ -1132,6 +1132,161 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
+<style id="lc-css">
+/* ══ Live coach homepage (2026-12-15): hero 10-second check, trust strip, daily loop ══
+   Source: scripts/live-coach/lc.css, inlined by scripts/live-coach/build.mjs */
+
+/* Trust strip under the hero CTA */
+.lc-trust{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.lc-trust li{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px 8px 10px;border-radius:999px;background:#fff;border:1px solid rgba(6,78,59,.14);box-shadow:0 2px 8px rgba(6,78,59,.05);font:600 13px/1.25 var(--lx-sans);color:var(--lx-navy)}
+[dir=rtl] .lc-trust li{padding:8px 10px 8px 14px}
+.lc-trust svg{flex:none;color:var(--lx-em7)}
+.lc-trust b{font-weight:800;color:var(--lx-em9)}
+.lc-trust .lc-star{color:var(--lx-gold4)}
+.lc-plat{margin:12px 0 0;font-size:13px;color:var(--lx-muted)}
+
+/* Hero check widget */
+.lc .lx-screen{min-height:0}
+.lc-body{flex:1;display:flex;flex-direction:column;gap:12px;padding:6px 12px 14px}
+.lc-stage{padding:16px 14px 14px;transition:padding .35s}
+.lc-ayah{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px;font-size:clamp(1.55rem,6.6vw,1.95rem);line-height:1.9;margin:10px 0 6px}
+.lc-w{font:inherit;color:inherit;background:none;border:0;border-radius:12px;padding:0 8px;min-height:48px;cursor:default;position:relative;transition:background .25s,color .25s,transform .15s}
+.lc-w::after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:3px;border-radius:3px;background:transparent;transition:background .25s}
+.lc-w.is-now{color:#FDE68A}.lc-w.is-now::after{background:#FCD34D}
+.lc-w.is-done{color:#fff}
+.lc[data-state=result] .lc-w{cursor:pointer}
+.lc[data-state=result] .lc-w.lx-k-ok{background:rgba(209,250,229,.16);color:#A7F3D0}
+.lc[data-state=result] .lc-w.lx-k-sifa{background:#EDE9FE;color:#6D28D9}
+.lc[data-state=result] .lc-w.lx-k-madd{background:#DBEAFE;color:#1D4ED8}
+.lc[data-state=result] .lc-w[aria-pressed=true]{box-shadow:0 0 0 2px #FCD34D;transform:translateY(-2px)}
+.lc-w:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lc-wave{height:40px;gap:3px}
+.lc-wave span{width:3px;height:4px;border-radius:3px;background:rgba(236,253,245,.28)}
+.lc[data-state=listening] .lc-wave span{background:#6EE7B7}
+.lc[data-state=analysing] .lc-wave span{background:#FCD34D;animation:lcShim 1s ease-in-out infinite}
+.lc-wave span:nth-child(3n){animation-delay:.12s}.lc-wave span:nth-child(3n+1){animation-delay:.24s}
+@keyframes lcShim{50%{height:14px}}
+.lc-mic{position:relative;width:76px;height:76px;margin:8px auto 6px}
+.lc-mic .lc-ring{position:absolute;inset:-8px;width:92px;height:92px;transform:rotate(-90deg);pointer-events:none;opacity:0}
+.lc-mic[aria-pressed=true] .lc-ring{opacity:1}
+.lc-mic .lc-ring circle{fill:none;stroke:#FCD34D;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:0}
+.lc-mic .lc-stop{display:none}.lc-mic[aria-pressed=true] .lc-stop{display:block}.lc-mic[aria-pressed=true] .lc-mi{display:none}
+.lc-mic[disabled]{opacity:.5;cursor:default;animation:none}
+.lc[data-state=result] .lc-wave,.lc[data-state=result] .lc-mic{display:none}
+.lc[data-state=result] .lc-stage{padding:12px 12px 10px}
+.lc-sample{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;width:100%;border:0;border-radius:16px;background:#fff;box-shadow:0 0 0 1.5px rgba(6,78,59,.2);font:700 14px var(--lx-sans);color:var(--lx-em9);cursor:pointer;transition:box-shadow .15s,transform .15s}
+.lc-sample:hover{box-shadow:0 0 0 1.5px var(--lx-em7)}
+.lc-sample:active{transform:scale(.98)}
+.lc-sample:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lc-sample[disabled]{opacity:.5;cursor:default}
+.lc-sample .lc-play{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--lx-gold4);color:var(--lx-navy)}
+[dir=rtl] .lc-sample .lc-play svg{transform:scaleX(-1)}
+.lc-sample.is-nudge{animation:lcNudge .9s 2}
+@keyframes lcNudge{50%{box-shadow:0 0 0 4px rgba(245,158,11,.45)}}
+.lc[data-state=result] .lc-sample{display:none}
+
+/* Result detail */
+.lc-res{padding:14px 14px 12px}
+.lc-res .lx-res__head{margin-bottom:8px}
+.lc-d{display:flex;flex-direction:column;gap:10px}
+.lc-d.is-in{animation:lcIn .35s both}
+@keyframes lcIn{from{opacity:0;transform:translateY(6px)}}
+.lc-cat{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:700 11px var(--lx-sans);letter-spacing:.04em;text-transform:uppercase}
+.lc-d__head{font:800 15.5px/1.3 var(--lx-sans);color:var(--lx-navy)}
+.lc-d__body{margin:0;font-size:13.5px;line-height:1.5;color:var(--lx-navy2)}
+.lc-eh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.lc-eh__c{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 6px 10px;border-radius:16px;background:#ECFDF5;box-shadow:inset 0 0 0 1.5px #A7F3D0}
+.lc-eh__c.is-heard{background:#FEF2F2;box-shadow:inset 0 0 0 1.5px #FECACA}
+.lc-eh__c small,.lc-bar small,.lc-fix small{font:700 10.5px var(--lx-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--lx-muted)}
+.lc-eh__c .lx-ar{font-size:2.1rem;line-height:1.5;color:var(--lx-em9)}
+.lc-eh__c.is-heard .lx-ar{color:#B91C1C}
+.lc-eh__c code{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;padding:2px 8px;border-radius:7px;background:rgba(6,78,59,.1);color:var(--lx-em9)}
+.lc-eh__c.is-heard code{background:rgba(185,28,28,.1);color:#B91C1C}
+.lc-eh__vs{font:800 18px var(--lx-sans);color:var(--lx-muted)}
+.lc-bars{display:grid;gap:8px}
+.lc-bar{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:10px}
+.lc-bar em{font:700 12.5px var(--lx-sans);font-style:normal;color:var(--lx-em9);white-space:nowrap}
+.lc-bar.is-heard em{color:#1D4ED8}
+.lc-seg{display:grid;grid-template-columns:repeat(6,1fr);gap:3px}
+.lc-seg i{height:12px;border-radius:4px;background:#E2E8F0}
+.lc-seg i.on{background:var(--lx-em7)}
+.lc-bar.is-heard .lc-seg i.on{background:#3B82F6}
+.lc-seg i.on{transform-origin:left;animation:lcGrow .4s both}
+[dir=rtl] .lc-seg i.on{transform-origin:right}
+.lc-seg i.on:nth-child(2){animation-delay:.1s}.lc-seg i.on:nth-child(3){animation-delay:.2s}.lc-seg i.on:nth-child(4){animation-delay:.3s}
+@keyframes lcGrow{from{transform:scaleX(0)}}
+.lc-fix{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--lx-cream2)}
+.lc-fix svg{flex:none}
+.lc-fix p{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--lx-navy2)}
+.lc-glow{animation:lcGlow 1.6s ease-in-out infinite}
+@keyframes lcGlow{50%{opacity:.35}}
+.lc-after{display:flex;flex-direction:column;gap:2px}
+.lc-after .lx-btn{width:100%}
+.lc .lx-note{margin:0}
+
+/* Daily loop */
+.lc-steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px;padding:6px;border-radius:22px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04),0 0 0 1px rgba(167,130,70,.22)}
+.lc-step{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 12px;border:0;border-radius:16px;background:transparent;text-align:start;cursor:pointer;color:var(--lx-navy);font-family:var(--lx-sans);transition:background .2s,color .2s}
+.lc-step:hover{background:rgba(6,78,59,.05)}
+.lc-step:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lc-step>b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px var(--lx-sans);background:rgba(6,78,59,.08);color:var(--lx-em9)}
+.lc-step strong{display:block;font:700 15px/1.2 var(--lx-sans)}
+.lc-step small{display:block;margin-top:3px;font:500 12.5px/1.3 var(--lx-sans);color:var(--lx-muted)}
+.lc-step[aria-selected=true]{background:var(--lx-em9);color:#fff}
+.lc-step[aria-selected=true]>b{background:var(--lx-gold4);color:var(--lx-navy)}
+.lc-step[aria-selected=true] small{color:rgba(236,253,245,.75)}
+@media(max-width:640px){.lc-step{flex-direction:column;justify-content:center;gap:6px;padding:10px 4px;text-align:center}.lc-step small{display:none}.lc-step strong{font-size:13px}}
+.lc-panel{animation:lcIn .35s both}
+.lc-panel:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:4px;border-radius:24px}
+.lc-g1,.lc-g2{display:grid;gap:14px}
+.lc-col{display:grid;gap:14px}
+@media(min-width:900px){.lc-g1{grid-template-columns:1.35fr 1fr}.lc-g2{grid-template-columns:1fr 1fr;align-items:start}}
+.lc-panel .lx-b{height:100%}
+.lc-mini .lx-device{max-width:none}
+.lc-mini .lx-screen{min-height:470px}
+.lc-mini .lx-tabs{grid-template-columns:1fr 1fr;margin-top:10px}
+.lc-panel--3 .lx-games{grid-template-columns:1fr 1fr}
+@media(min-width:760px){.lc-panel--3 .lx-games{grid-template-columns:repeat(3,1fr)}}
+.lc-next{display:inline-flex;align-items:center;gap:8px;min-height:48px;margin:14px 0 0;padding:0 18px;border:0;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1.5px rgba(6,78,59,.22);font:700 14px var(--lx-sans);color:var(--lx-em9);cursor:pointer}
+.lc-next:hover{box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
+.lc-next:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+[dir=rtl] .lc-next svg{transform:scaleX(-1)}
+
+/* Also in QariAI: compact tabs */
+.lc-more{margin-top:40px;display:grid;gap:12px}
+.lc-more__t{margin:0;font:700 12px/1 var(--lx-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lx-em7)}
+.lc-more__tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.lc-more__tabs::-webkit-scrollbar{display:none}
+.lc-mt{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(167,130,70,.3);background:#fff;font:600 13.5px var(--lx-sans);color:var(--lx-navy2);cursor:pointer}
+.lc-mt[aria-selected=true]{background:var(--lx-navy);border-color:var(--lx-navy);color:#fff}
+.lc-mt:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+.lc-mt i{font-style:normal;font:700 10px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:999px;background:rgba(245,158,11,.2);color:#92400E}
+.lc-mt[aria-selected=true] i{background:rgba(245,158,11,.3);color:#FDE68A}
+.lc-mp .lx-b{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:18px 20px}
+.lc-mp .lx-b .lx-tag,.lc-mp .lx-b h3{display:none}
+.lc-mp .lx-b p{flex:1 1 280px}
+.lc-mp .lx-b a.lx-more{margin:0;align-self:center}
+@media(prefers-reduced-motion:reduce){.lc *{animation:none!important;transition:none!important}}
+/* Idris bubble: off on phones (the check is the hero), parked under the device on desktop */
+@media(max-width:979px){.lx-stage .lx-tutor{display:none}}
+@media(min-width:980px){.lx-stage .lx-tutor{bottom:-104px;left:-48px}[dir=rtl] .lx-stage .lx-tutor{left:auto;right:-48px}.lx-hero{padding-bottom:128px}}
+.lc-panel .lx-b,.lc-mp .lx-b{grid-column:auto!important;grid-row:auto!important}
+.lc .lx-screen__top{gap:10px}.lc .lx-pill{flex:none;white-space:nowrap}.lc .lx-screen__top>span:last-child{text-align:end}
+.lc-after .lx-btn{padding:12px 18px;line-height:1.25;text-align:center}
+/* Phones: one-line swipeable trust row so the check starts higher */
+.lx-hero__grid>*{min-width:0}
+@media(max-width:760px){.lc-trust{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px;mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent)}.lc-trust::-webkit-scrollbar{display:none}.lc-trust li{flex:none;white-space:nowrap}.lc-plat{display:none}.lx-hero__grid{gap:22px}}
+/* Dec 15 tweaks: honest "preview" pill, tighter āyah spacing, one clear tap target */
+.lc-pill{background:rgba(245,158,11,.16);color:#92400E}
+.lc-ayah{gap:0 2px}
+.lc-w{padding:0 3px}
+.lc[data-state=result] .lc-w{padding:0 6px}
+.lc-sample{min-height:44px;width:auto;align-self:center;padding:0 14px;background:transparent;box-shadow:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px}
+.lc-sample:hover{box-shadow:none;color:var(--lx-em9)}
+.lc-sample .lc-play{width:22px;height:22px;background:rgba(245,158,11,.22);color:#92400E}
+@media(max-width:767px){.lx-ctas #qdemo-open{flex:0 0 auto;min-height:44px;padding:0 6px;background:none;box-shadow:none;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin:0 auto}.lx-ctas{gap:4px}}
+</style>
+<!-- lc:data {"lang":"tr","idris":"<b class=\"lx-who\">İdris</b>","plat":"Android uygulaması · iOS yakında · Başlamak ücretsiz","rating":"Google Play’de 4,3 puan","qfSvg":"<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/></svg>","qf":"<b>Quran.com</b> ile giriş · doğrulanmış uygulama","pill":"Canlı deneyin"} -->
 </head>
 <body>
 
@@ -1186,9 +1341,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       </nav>
       <div class="lx-hero__grid">
         <div class="lx-hero__copy">
-          <span class="lx-eyebrow">Yapay zekâ Kur’an tilaveti koçu</span>
+          <!-- lc:eyebrow --><span class="lx-eyebrow">Canlı tecvid koçunuz</span><!-- /lc:eyebrow -->
           <h1 id="hero-title" class="lx-h1">Kur’an’ı güvenle okuyun, <em>harf harf.</em></h1>
-          <p class="lx-lede">Yapay zekâ öğretmeniniz <b class="lx-who">İdris</b> okuyuşunuzu dinler ve düzeltmeniz gereken harfi ve harekeyi tam olarak gösterir. Ardından Tedebbür ile her gün bir ayet üzerinde düşünün, hafızlığınızı tekrar edin ve sakin kelime oyunları oynayın.</p>
+          <!-- lc:lede --><p class="lx-lede">Bir ayet okuyun. <b class="lx-who">İdris</b> her harfi ve harekeyi duyar, düzeltmeniz gereken sesi tam olarak gösterir ve oturana kadar tekrar karşınıza çıkarır.</p><!-- /lc:lede -->
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_tr%26utm_content%3Dhero" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1200,12 +1355,14 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
             </button>
           </div>
           <p class="lx-platform"><span class="lx-platform__ios">iPhone mu kullanıyorsunuz? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Arapça Kökler’i tarayıcınızda ücretsiz deneyin</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
-          <ul class="lx-micro">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Android uygulaması · iOS yakında</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Başlamak ücretsiz</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Google Play’de 4,3 puan</li>
+          <!-- lc:trust -->
+          <ul class="lc-trust">
+            <li><svg class="lc-star" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="currentColor"/></svg><span>Google Play’de 4,3 puan</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Quran.com</b> ile giriş · doğrulanmış uygulama</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 018 0v3.5"/></svg><span>Kayıtlar, siz kaydetmedikçe saklanmaz</span></li>
           </ul>
-          <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Quran.com</b> ile giriş · doğrulanmış uygulama</span></p>
+          <p class="lc-plat">Android uygulaması · iOS yakında · Başlamak ücretsiz</p>
+          <!-- /lc:trust -->
         </div>
 
         <div class="lx-stage">
@@ -1221,37 +1378,103 @@ var av=t.querySelector('.lx-tutor__av');if(rm||!av||!window.matchMedia('(hover: 
 window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=av.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.max(1,Math.hypot(dx,dy)),k=Math.min(1,d/400);
 av.style.transform='translate('+(dx/d*6*k).toFixed(1)+'px,'+(dy/d*6*k).toFixed(1)+'px) rotate('+(dx/d*12*k).toFixed(1)+'deg)';});},{passive:true});
 document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
-        <div id="demo" class="lx-device" aria-label="Etkileşimli QariAI önizlemesi">
+        <!-- lc:check --><div id="demo" class="lx-device lc" data-state="idle" aria-label="10 saniyelik tecvid testi">
           <div class="lx-screen">
-            <div class="lx-screen__top"><span class="lx-pill"><i></i>Canlı deneyin</span><span>Etkileşimli önizleme</span></div>
-            <div class="lx-tabs" role="tablist" aria-label="Demo">
-              <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>Oku</button>
-              <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
+            <div class="lx-screen__top"><span class="lx-pill lc-pill">Etkileşimli önizleme</span><span>10 saniyelik tecvid testi</span></div>
+            <div class="lc-body">
+              <div class="lx-rc lc-stage">
+                <span class="lx-rc__ref">Fâtiha 1:6</span>
+                <p class="lx-ar lc-ayah" lang="ar" dir="rtl"><button type="button" class="lc-w" data-i="0" disabled>ٱهْدِنَا</button> <button type="button" class="lc-w" data-i="1" disabled>ٱلصِّرَٰطَ</button> <button type="button" class="lc-w" data-i="2" disabled>ٱلْمُسْتَقِيمَ</button></p>
+                <div class="lx-wave lc-wave" id="lc-wave" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                <button type="button" class="lx-mic lc-mic" id="lc-mic" aria-pressed="false" aria-label="Bu ayeti oku"><svg class="lc-ring" viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="44"/></svg><svg class="lc-mi" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg><svg class="lc-stop" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></svg></button>
+                <p class="lx-rc__hint" id="lc-hint" aria-live="polite">Mikrofona dokunun ve bu ayeti okuyun</p>
+              </div>
+              <button type="button" class="lc-sample" id="lc-sample"><span class="lc-play"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></span>Örnek bir hatayı dinle</button>
+              <div class="lx-card lc-res" id="lc-res" hidden>
+                <div class="lx-res__head"><b>Örnek analiz</b><span>Örnek</span></div>
+                <div id="lc-detail" aria-live="polite"></div>
+              </div>
+              <div class="lc-after" id="lc-after" hidden>
+                <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_tr%26utm_content%3Dhero_check" data-ga-event="hero_check_play_store_click">Kendi sonucunuzu uygulamada alın</a>
+                <button type="button" class="lx-link" id="lc-again">Tekrar dene</button>
+              </div>
+              <p class="lx-note">Hiçbir şey yüklenmez. Bu önizleme örnek bir sonuç gösterir; uygulama gerçek okuyuşunuzu kontrol eder.</p>
+            </div>
+          </div>
+        </div><!-- /lc:check -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ DAILY LOOP (live coach, 2026-12-15) ══ -->
+  <section id="whats-new" class="lx lx-sec lx-pattern lc-loop" aria-labelledby="new-title">
+    <div class="lx-wrap">
+      <!-- lc:loophead -->
+      <div class="lx-head">
+        <span class="lx-eyebrow">Günlük döngünüz</span>
+        <h2 id="new-title" class="lx-h2">Oku. Anla. Pekiştir.</h2>
+        <p class="lx-sub">Günde birkaç odaklı dakika. Her adım bir sonrakini besler; her hata bir sonraki çalışmanız olur.</p>
+      </div>
+      <div class="lc-steps" id="features" role="tablist" aria-label="Günlük döngü adımları"><button type="button" class="lc-step" role="tab" id="lc-s1" aria-controls="lc-p1" aria-selected="true"><b>1</b><span><strong>Oku ve düzelt</strong><small>Tecvid ve hafızlık, harf harf</small></span></button><button type="button" class="lc-step" role="tab" id="lc-s2" aria-controls="lc-p2" aria-selected="false" tabindex="-1"><b>2</b><span><strong>Anla</strong><small>Idris ile Arapça kökler</small></span></button><button type="button" class="lc-step" role="tab" id="lc-s3" aria-controls="lc-p3" aria-selected="false" tabindex="-1"><b>3</b><span><strong>Pekiştir</strong><small>Altı sakin Kur’an oyunu</small></span></button></div>
+      <!-- /lc:loophead -->
+      <div class="lc-panel lc-panel--1" role="tabpanel" id="lc-p1" aria-labelledby="lc-s1" tabindex="0">
+        <div class="lc-g1">
+        <article class="lx-b lx-b--hero">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
+          <h3>Ses düzeyinde geri bildirim</h3>
+          <p>QariAI, çıkarmanız gereken sesle gerçekten çıkardığınız sesi her harf ve hareke için karşılaştırır. Sadece puan değil, neyi düzelteceğinizi görürsünüz.</p>
+          <div class="lx-cmp" aria-label="Beklenen ve duyulan ses örneği">
+            <span class="h">Harf</span><span class="h">Beklenen</span><span class="h">Duyulan</span>
+            <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
+            <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
+            <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
+          </div>
+          <p style="font-size:.85rem">Ayrıca her harf için dil ve dudakların nerede olması gerektiğine dair mahreç rehberliği.</p>
+          <a class="lx-more" href="/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur" style="color:#FCD34D">Analiz nasıl çalışır →</a>
+        </article>
+        <div class="lc-col">
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Sizi hatırlayan bir koç</h3>
+          <p>Tekrarlayan hatalar, oturana kadar sonraki çalışmalarınıza taşınır.</p>
+          <div class="lx-days" aria-hidden="true"><div class="d1"><b>Pzt</b>Gunne kaçtı</div><div class="d2"><b>Çar</b>Yaklaştı</div><div class="d3"><b>Cum</b>Oturdu</div></div>
+        </article>
+        <article class="lx-b lx-b--side">
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
+          <h3>Tecvid dersleri ve hafızlık</h3>
+          <p>Düzenli tecvid temelleri: <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">Kalkale</a> kuralından medde kadar; takıldığınız kelimeleri izleyen ezber çalışmasıyla.</p>
+          <a class="lx-more" href="/tr/hafizlik">Hafızlık çalışması →</a>
+        </article>
+        </div>
+        </div>
+        <!-- lc:next2 --><button type="button" class="lc-next" data-go="lc-s2">Sonraki: Anla<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><!-- /lc:next2 -->
+      </div>
+      <div class="lc-panel lc-panel--2" role="tabpanel" id="lc-p2" aria-labelledby="lc-s2" tabindex="0" hidden>
+        <div class="lc-g2">
+        <article class="lx-b lx-b--wide">
+          <span class="lx-tag">Yeni</span>
+          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
+          <h3>Tarakeeb: Arapça kökler ve vezinler</h3>
+          <p>Kur’an kelimelerinin çoğu üç harfli bir kökten doğar. Kökü öğrenin, bir vezin ekleyin; koca bir kelime ailesi açılsın. Yanınızda <b>İdris</b>, Arapça ve kök rehberiniz.</p>
+          <div class="lx-rootpick" role="group" aria-label="Bir kök seçin">
+            <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
+            <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
+            <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
+            <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
+          </div>
+          <p class="lx-rootmeta" id="lx-rootmeta"></p>
+          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
+          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Bu kökü aç →</a>
+        </article>
+        <div class="lc-mini"><div class="lx-device"><div class="lx-screen">
+              <div class="lx-tabs" role="tablist" aria-label="Demo">
+              <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5h6a4 4 0 014 4V20a3 3 0 00-3-3H2z"/><path d="M22 4.5h-6a4 4 0 00-4 4V20a3 3 0 013-3h7z"/></svg>İdris’e sor</button>
               <button class="lx-tab" role="tab" id="lx-t3" aria-controls="lx-p3" aria-selected="false" tabindex="-1">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Kelime kur</button>
-            </div>
-
-            <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
-            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
-              <div class="lx-card lx-res" id="lx-fb">
-                <div class="lx-res__head"><b>Analiz sonucu</b><span>Örnek</span></div>
-                <div class="lx-words" id="lx-phones" lang="ar" aria-label="Kelime kelime sonuç. İpucu için bir kelimeye dokunun."></div>
-                <ul class="lx-legend" aria-label="Açıklama">
-                  <li data-k="ok"><i>✓</i>Doğru</li><li data-k="makh"><i>✗</i>Mahreç</li><li data-k="madd"><i>↔</i>Med uzunluğu</li>
-                  <li data-k="sifa"><i>♪</i>Harf sıfatı</li><li data-k="mem"><i>?</i>Kelime ezberi</li><li data-k="oth"><i>!</i>Diğer</li>
-                </ul>
-                <div class="lx-tip" id="lx-tip" aria-live="polite"></div>
-                <div class="lx-diff">
-                  <span>Farkı dinleyin</span>
-                  <div><button type="button" class="lx-btn lx-btn--ref" id="lx-ref">▶ Referans</button></div>
-                </div>
               </div>
-            </div>
-
-            <!-- Tab 2: Idris, the Arabic & roots guide (mirrors the Idris sheet in Tarakeeb) -->
-            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
+            <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2">
               <div class="lx-idris">
                 <div class="lx-idris__id">
                   <span class="lx-gem" aria-hidden="true"><i></i></span>
@@ -1274,8 +1497,6 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
               </form>
               <p class="lx-note">QariAI kök kataloğundan yanıtlarla önizleme. İdris ile tam sohbet uygulamada.</p>
             </div>
-
-            <!-- Tab 3: Build the word (mirrors Tarakeeb: root + pattern = word) -->
             <div class="lx-panel" role="tabpanel" id="lx-p3" aria-labelledby="lx-t3" hidden>
               <div class="lx-card lx-rotd">
                 <div class="lx-rotd__lbl">Günün kökü · <span lang="ar">جذر اليوم</span></div>
@@ -1300,66 +1521,11 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
               <button type="button" class="lx-btn lx-btn--primary" id="lx-start" style="width:100%">15 saniyelik tur başlat</button>
               <p class="lx-note">Kök + vezin = kelime; işte <a href="/tr/arabic-roots">Arapça kökler</a> böyle işler.</p>
             </div>
-          </div>
+          </div></div></div>
         </div>
-        </div>
+        <!-- lc:next3 --><button type="button" class="lc-next" data-go="lc-s3">Sonraki: Pekiştir<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><!-- /lc:next3 -->
       </div>
-    </div>
-  </section>
-
-  <!-- ══ WHAT'S NEW ══ -->
-  <section id="whats-new" class="lx lx-sec lx-pattern" aria-labelledby="new-title">
-    <div class="lx-wrap">
-      <div class="lx-head">
-        <span class="lx-eyebrow">QariAI’de yenilikler</span>
-        <h2 id="new-title" class="lx-h2">Doğru ya da yanlıştan fazlası.</h2>
-        <p class="lx-sub">Çıkardığınız sesin kendisi hakkında geri bildirim, zorlandıklarınızı hatırlayan bir koç ve gerçek Kur’an kelime hazinesi kazandıran kısa günlük çalışmalar.</p>
-      </div>
-      <div class="lx-bento" id="features">
-        <article class="lx-b lx-b--hero">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
-          <h3>Ses düzeyinde geri bildirim</h3>
-          <p>QariAI, çıkarmanız gereken sesle gerçekten çıkardığınız sesi her harf ve hareke için karşılaştırır. Sadece puan değil, neyi düzelteceğinizi görürsünüz.</p>
-          <div class="lx-cmp" aria-label="Beklenen ve duyulan ses örneği">
-            <span class="h">Harf</span><span class="h">Beklenen</span><span class="h">Duyulan</span>
-            <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
-            <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
-            <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
-          </div>
-          <p style="font-size:.85rem">Ayrıca her harf için dil ve dudakların nerede olması gerektiğine dair mahreç rehberliği.</p>
-          <a class="lx-more" href="/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur" style="color:#FCD34D">Analiz nasıl çalışır →</a>
-        </article>
-
-        <article class="lx-b lx-b--side">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Sizi hatırlayan bir koç</h3>
-          <p>Tekrarlayan hatalar, oturana kadar sonraki çalışmalarınıza taşınır.</p>
-          <div class="lx-days" aria-hidden="true"><div class="d1"><b>Pzt</b>Gunne kaçtı</div><div class="d2"><b>Çar</b>Yaklaştı</div><div class="d3"><b>Cum</b>Oturdu</div></div>
-        </article>
-
-        <article class="lx-b lx-b--side">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
-          <h3>Tecvid dersleri ve hafızlık</h3>
-          <p>Düzenli tecvid temelleri: <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">Kalkale</a> kuralından medde kadar; takıldığınız kelimeleri izleyen ezber çalışmasıyla.</p>
-          <a class="lx-more" href="/tr/hafizlik">Hafızlık çalışması →</a>
-        </article>
-
-        <article class="lx-b lx-b--wide">
-          <span class="lx-tag">Yeni</span>
-          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
-          <h3>Tarakeeb: Arapça kökler ve vezinler</h3>
-          <p>Kur’an kelimelerinin çoğu üç harfli bir kökten doğar. Kökü öğrenin, bir vezin ekleyin; koca bir kelime ailesi açılsın. Yanınızda <b>İdris</b>, Arapça ve kök rehberiniz.</p>
-          <div class="lx-rootpick" role="group" aria-label="Bir kök seçin">
-            <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
-            <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
-            <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
-            <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
-          </div>
-          <p class="lx-rootmeta" id="lx-rootmeta"></p>
-          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
-          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Bu kökü aç →</a>
-        </article>
-
+      <div class="lc-panel lc-panel--3" role="tabpanel" id="lc-p3" aria-labelledby="lc-s3" tabindex="0" hidden>
         <article class="lx-b lx-b--wide">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
           <h3>Altı sakin Kur’an oyunu</h3>
@@ -1373,66 +1539,33 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             <a href="/tr/quran-games"><img src="/images/games/cryptogram.webp" alt="" width="40" height="40" loading="lazy">Cryptogram</a>
           </div>
         </article>
-
-        <article class="lx-b lx-b--sm">
+      </div>
+      <div class="lc-more">
+        <!-- lc:more --><h3 class="lc-more__t">QariAI’de ayrıca</h3><!-- /lc:more -->
+        <div class="lc-more__tabs" role="tablist" aria-label="QariAI’de ayrıca"><button type="button" class="lc-mt" role="tab" id="lc-mt1" aria-controls="lc-m1" aria-selected="true">Tedebbür: 30 gün <i>Yeni</i></button><button type="button" class="lc-mt" role="tab" id="lc-mt2" aria-controls="lc-m2" aria-selected="false" tabindex="-1">Öğretmen Sınıfı <i>Yakında</i></button><button type="button" class="lc-mt" role="tab" id="lc-mt3" aria-controls="lc-m3" aria-selected="false" tabindex="-1">Ücretsiz tecvid kontrolü</button></div>
+        <div class="lc-mp" role="tabpanel" id="lc-m1" aria-labelledby="lc-mt1"><article class="lx-b lx-b--sm">
           <span class="lx-tag">Yeni</span>
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 014 4v11a3 3 0 00-3-3H2z"/><path d="M22 5h-6a4 4 0 00-4 4v11a3 3 0 013-3h7z"/></svg></div>
           <h3>Tedebbür: 30 gün</h3>
           <p>Her gün üzerinde düşünülecek bir ayet, kök kelimesi ve 20 saniyelik tecvid klibi. Ailenizle paylaşın.</p>
           <a class="lx-more" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_tr%26utm_content%3Dtadabbur_card" data-ga-event="tadabbur_card_play_store_click">Tedebbür’e başla →</a>
-        </article>
-        <article class="lx-b lx-b--sm">
+        </article></div>
+        <div class="lc-mp" role="tabpanel" id="lc-m2" aria-labelledby="lc-mt2" hidden><article class="lx-b lx-b--sm">
           <span class="lx-tag">Yakında</span>
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
           <h3>Öğretmen Sınıfı</h3>
           <p>Tek sınıf kodu. Öğrenciler katılır, siz çalışmalarını görür ve sıradaki ayetleri belirlersiniz.</p>
           <a class="lx-more" href="/tr/ogretmenler-icin" data-ga-event="teacher_classroom_click">Öğretmenler için →</a>
-        </article>
-        <article class="lx-b lx-b--sm">
+        </article></div>
+        <div class="lc-mp" role="tabpanel" id="lc-m3" aria-labelledby="lc-mt3" hidden><article class="lx-b lx-b--sm">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
           <h3>Ücretsiz tecvid kontrolü</h3>
           <p>Hiçbir şey kurmadan en yaygın tecvid hatalarını tarayıcınızda kontrol edin.</p>
           <a class="lx-more" href="/tr/tecvid-kontrol">Kontrolü aç →</a>
-        </article>
+        </article></div>
       </div>
     </div>
   </section>
-
-  <!-- ══ HOW IT WORKS ══ -->
-  <section id="how" class="lx lx-sec lx-sec--dark" aria-labelledby="how-title">
-    <div class="lx-wrap">
-      <div class="lx-head">
-        <span class="lx-eyebrow" style="color:#FCD34D">Nasıl çalışır</span>
-        <h2 id="how-title" class="lx-h2" style="color:#fff">Basit bir günlük öğrenme döngüsü.</h2>
-        <p class="lx-sub">Her hatayı bir sonraki çalışmanıza dönüştüren kısa, odaklı oturumlar.</p>
-      </div>
-      <ol class="lx-steps">
-        <li class="lx-step">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></div>
-          <h3>Oku ya da oyna</h3>
-          <p>Bir ayet okuyun ya da iki dakikalık bir Kur’an kelime oyunu oynayın.</p>
-        </li>
-        <li class="lx-step">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></div>
-          <h3>Sorunu tam bulun</h3>
-          <p>Hangi harfin, harekenin ya da tecvid kuralının kaçtığını, ağızda nerede çıktığını ve kelimenin hangi kökten geldiğini görün.</p>
-        </li>
-        <li class="lx-step">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
-          <h3>Her gün ustalaşın</h3>
-          <p>Koçunuz zorlandığınız şeyleri oturana kadar geri getirir; günde kısa bir oturum.</p>
-          <div class="lx-hud"><img src="/uploads/hudhud-avatar.webp" alt="" width="40" height="40" loading="lazy"><span><small>HudHud</small>5 gün üst üste! Devam, her seferinde bir ayet.</span></div>
-        </li>
-      </ol>
-      <div class="lx-trust">
-        <div><b>4.3 ★</b><span>Google Play puanı</span></div>
-        <div><b>Harf düzeyinde</b><span>her okuyuşa geri bildirim</span></div>
-        <div><b>Android + web</b><span>Google Play’de uygulama, tarayıcıda ücretsiz araçlar</span></div>
-        <div><b>6 dil</b><span>İngilizce, Arapça, Fransızca, Malayca, Türkçe ve Urduca rehberler</span></div>
-      </div>
-    </div>
-  </section>
-
 
   <!-- ══ TESTIMONIALS ══ -->
   <section id="reviews" style="background:#efe8d9; padding:96px max(24px,4vw);">
@@ -1830,58 +1963,6 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true);});
   });
 
-  /* ---- Tab 1: analysis result (example) ---- */
-  var refBtn=$('lx-ref');
-  function say(){}
-  // Reference recitation of 1:5 then 1:6 (Mishary Alafasy via EveryAyah).
-  var REF=['https://everyayah.com/data/Alafasy_128kbps/001005.mp3','https://everyayah.com/data/Alafasy_128kbps/001006.mp3'];
-  var audio=null,refIdx=0,playing=false;
-  function stopAudio(){if(audio)audio.pause();playing=false;refBtn.setAttribute('aria-pressed','false');}
-  refBtn.addEventListener('click',function(){
-    if(playing){stopAudio();return;}
-    stopAudio();playing=true;refIdx=0;refBtn.setAttribute('aria-pressed','true');
-    (function next(){audio=new Audio(REF[refIdx]);
-      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing)next();else stopAudio();});
-      audio.addEventListener('error',stopAudio);
-      var p=audio.play();if(p&&p.catch)p.catch(stopAudio);})();
-    track('demo_listen');
-  });
-
-  // Example result for 1:5–6, using the app's six result categories.
-  var CAT={ok:t('Correct'),makh:t('Articulation (makhraj)'),madd:t('Madd length'),sifa:t('Letter quality (ṣifah)'),mem:t('Word memory'),oth:t('Other')};
-  var W=[
-    ['إِيَّاكَ','iyyāka','ok'],
-    ['نَعْبُدُ','naʿbudu','makh',t('ع came out like a glottal stop (ء)'),t('ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.')],
-    ['وَإِيَّاكَ','wa-iyyāka','ok'],
-    ['نَسْتَعِينُ','nastaʿīn','madd',t('The madd on ī was cut short'),t('Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.')],
-    ['ٱهْدِنَا','ihdinā','ok'],
-    ['ٱلصِّرَٰطَ','aṣ-ṣirāṭa','sifa',t('ص sounded light, like س'),t('ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.')],
-    ['ٱلْمُسْتَقِيمَ','al-mustaqīm','makh',t('ق came out like ك'),t('ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.')]
-  ];
-  var words=$('lx-phones'),tip=$('lx-tip');
-  function setTip(w){
-    if(w[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic lx-k-ok">✓</span><div><b>'+t('{w}: correct',{w:w[1]})+'</b>'+t('Clear articulation and the right vowel lengths.')+'</div>';return;}
-    var ic={makh:'✗',madd:'↔',sifa:'♪'}[w[2]];
-    tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
-  }
-  function showResult(src){
-    var fb=$('lx-fb');words.innerHTML='';
-    W.forEach(function(w,k){
-      var b=document.createElement('button');b.type='button';b.className='lx-w lx-k-'+w[2];b.setAttribute('aria-pressed','false');
-      b.setAttribute('aria-label',w[1]+': '+CAT[w[2]]);
-      b.innerHTML=w[0]+'<i aria-hidden="true">'+({ok:'✓',makh:'✗',madd:'↔',sifa:'♪'}[w[2]])+'</i>';
-      if(!reduce){b.classList.add('is-in');b.style.animationDelay=(k*70)+'ms';}
-      b.addEventListener('click',function(){[].forEach.call(words.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');setTip(w);});
-      words.appendChild(b);
-    });
-    words.children[6].setAttribute('aria-pressed','true');setTip(W[6]);
-    say(src==='rec'?t('Done. Here’s the kind of result the app gives (example)'):t('Example result: tap any word for its tip'));
-    if(src==='init')return;
-    if(fb.getBoundingClientRect().bottom>innerHeight&&fb.scrollIntoView)fb.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
-    track('demo_feedback',{source:src});
-  }
-  showResult('init');
-
   /* ---- Roots catalogue (QariAI catalogue + Quranic Arabic Corpus counts) ---- */
   var ROOTS={
     ktb:{ar:'ك ت ب',tr:'k-t-b',slug:'k-t-b',mean:'writing',n:319,ay:279,su:61,top:'Al-Baqarah (48×)',
@@ -1974,6 +2055,106 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     b.addEventListener('click',function(){[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');showRoot(b.dataset.root);});
   });
   showRoot('ktb');
+})();
+</script>
+<script id="lc-js">
+window.LC_T={"top":"10 saniyelik tecvid testi","ref":"Fâtiha 1:6","hint0":"Mikrofona dokunun ve bu ayeti okuyun","sample":"Örnek bir hatayı dinle","hintSample":"Bir öğrenci dinleniyor…","hintRec":"Dinliyorum… bitirince mikrofona dokunun","analysing":"Her harf ve hareke kontrol ediliyor…","doneSample":"Idris’in ne duyduğunu görmek için bir kelimeye dokunun","doneMic":"Bu ayette en sık duyduğumuz hatalardan örnek bir analiz","denied":"Mikrofon erişimi yok. Bunun yerine örnek hatayı dinleyin.","resHead":"Örnek analiz","badge":"Örnek","expected":"Beklenen","heard":"Duyulan","count4":"4 hareke","count1":"1 hareke","cta":"Kendi sonucunuzu uygulamada alın","again":"Tekrar dene","note":"Hiçbir şey yüklenmez. Bu önizleme örnek bir sonuç gösterir; uygulama gerçek okuyuşunuzu kontrol eder.","micLabel":"Bu ayeti oku","stopLabel":"Durdur","fix":"Nasıl düzeltilir","catSifa":"Harf sıfatı (ṣifah)","catMadd":"Med uzunluğu","catOk":"Doğru","sifaHead":"ص ince okundu, س gibi","sifaTip":"ص kalın (tefhim) bir harftir. Dilin arkasını damağa doğru kaldırın ki ardından gelen hareke dolgun ve derin çıksın.","maddHead":"ī üzerindeki med kısa kesildi","maddTip":"ٱلْمُسْتَقِيمَ üzerinde durmak bunu med-i ârız yapar: ī’yi 2, 4 veya 6 hareke uzatın ve her durduğunuzda aynı uzunlukta tutun.","okWord":"ihdinā","okHead":"{w}: doğru","okTip":"Net mahreç ve doğru hareke uzunlukları."};
+/* ══ Live coach homepage (2026-12-15): hero 10-second check + daily loop tabs ══
+   Source: scripts/live-coach/lc.js, inlined by scripts/live-coach/build.mjs.
+   Honesty rules: the check never uploads or scores audio. The mic only drives the
+   on-screen waveform; the breakdown is a fixed example and is labelled as one. */
+(function(){
+  "use strict";
+  var T=window.LC_T||{},$=function(id){return document.getElementById(id);};
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function track(n,p){try{if(window.gtag)window.gtag('event',n,p||{});}catch(e){}}
+  function tabs(list,onSel){
+    var ts=[].slice.call(list.querySelectorAll('[role=tab]'));
+    function sel(t,focus){ts.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();if(onSel)onSel(t);}
+    ts.forEach(function(t,i){t.addEventListener('click',function(){sel(t);});
+      t.addEventListener('keydown',function(e){var rtl=document.dir==='rtl',d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(rtl)d=-d;if(!d)return;e.preventDefault();sel(ts[(i+d+ts.length)%ts.length],true);});});
+    return sel;
+  }
+
+  /* ---- Daily loop + "Also in QariAI" ---- */
+  var steps=document.querySelector('.lc-steps');
+  if(steps){var go=tabs(steps,function(t){track('loop_step',{step:t.id});});
+    [].forEach.call(document.querySelectorAll('.lc-next'),function(b){b.addEventListener('click',function(){var t=$(b.getAttribute('data-go'));go(t);var top=steps.getBoundingClientRect().top;if(top<0||top>innerHeight*.6)steps.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});t.focus({preventScroll:true});});});}
+  var more=document.querySelector('.lc-more__tabs');if(more)tabs(more,function(t){track('more_tab',{tab:t.id});});
+
+  /* ---- Hero: 10-second Tajweed check ---- */
+  var box=$('demo');if(!box||!box.classList.contains('lc'))return;
+  var mic=$('lc-mic'),smp=$('lc-sample'),hint=$('lc-hint'),wave=$('lc-wave'),res=$('lc-res'),det=$('lc-detail'),after=$('lc-after'),ring=box.querySelector('.lc-ring circle');
+  var words=[].slice.call(box.querySelectorAll('.lc-w')),bars=[].slice.call(wave.children);
+  var KIND=['ok','sifa','madd'],timers=[],raf=0,stream=null,actx=null,an=null,buf=null,t0=0,LEN=10000,C=276.5;
+  function later(f,ms){timers.push(setTimeout(f,reduce?0:ms));}
+  function clear(){timers.forEach(clearTimeout);timers=[];cancelAnimationFrame(raf);raf=0;}
+  function state(s){box.setAttribute('data-state',s);}
+  function say(k){hint.textContent=T[k]||'';}
+  function flat(){bars.forEach(function(b){b.style.height='';});}
+  function draw(level){var n=bars.length,now=performance.now();bars.forEach(function(b,i){var c=Math.abs(i-(n-1)/2)/(n/2),j=.55+.45*Math.sin(now/90+i*1.7);b.style.height=Math.max(4,Math.round(4+36*level*(1-c*.65)*j))+'px';});}
+  function idle(){clear();stopMic();state('idle');say('hint0');flat();res.hidden=true;after.hidden=true;smp.disabled=false;mic.disabled=false;
+    words.forEach(function(w){w.className='lc-w';w.disabled=true;w.removeAttribute('aria-pressed');});}
+
+  // A learner's take, word by word: the madd on the last word is cut short.
+  function sample(){if(box.getAttribute('data-state')!=='idle'&&box.getAttribute('data-state')!=='result')return;
+    idle();state('listening');say('hintSample');smp.disabled=true;mic.disabled=true;track('check_sample');
+    var plan=[[0,950],[1050,1050],[2200,700]],end=3000;t0=performance.now();
+    if(reduce){analyse('sample');return;}
+    (function loop(){var t=performance.now()-t0,lv=0;
+      plan.forEach(function(p,i){var on=t>=p[0]&&t<p[0]+p[1];if(on){var x=(t-p[0])/p[1];lv=Math.sin(Math.PI*x)*.85+.15;}words[i].classList.toggle('is-now',on);if(t>=p[0]+p[1])words[i].classList.add('is-done');});
+      draw(lv);if(t<end)raf=requestAnimationFrame(loop);else analyse('sample');})();
+  }
+
+  function stopMic(){if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}if(actx){try{actx.close();}catch(e){}actx=null;}
+    mic.setAttribute('aria-pressed','false');mic.setAttribute('aria-label',T.micLabel||'');if(ring)ring.style.strokeDashoffset='0';}
+  function record(){
+    if(mic.getAttribute('aria-pressed')==='true'){clear();stopMic();analyse('mic');return;}
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){denied();return;}
+    idle();mic.disabled=true;track('check_mic');
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+      stream=s;mic.disabled=false;smp.disabled=true;state('listening');say('hintRec');
+      mic.setAttribute('aria-pressed','true');mic.setAttribute('aria-label',T.stopLabel||'');
+      try{var AC=window.AudioContext||window.webkitAudioContext;actx=new AC();an=actx.createAnalyser();an.fftSize=512;actx.createMediaStreamSource(s).connect(an);buf=new Uint8Array(an.fftSize);}catch(e){an=null;}
+      t0=performance.now();
+      (function loop(){var t=performance.now()-t0,lv=0;
+        if(an){an.getByteTimeDomainData(buf);var sum=0;for(var i=0;i<buf.length;i++){var v=(buf[i]-128)/128;sum+=v*v;}lv=Math.min(1,Math.sqrt(sum/buf.length)*5);}
+        draw(lv);if(ring)ring.style.strokeDashoffset=(C*Math.min(1,t/LEN)).toFixed(1);
+        if(t>=LEN){stopMic();analyse('mic');return;}raf=requestAnimationFrame(loop);})();
+    }).catch(denied);
+  }
+  function denied(){stopMic();idle();say('denied');smp.classList.remove('is-nudge');void smp.offsetWidth;smp.classList.add('is-nudge');track('check_mic_denied');}
+
+  function analyse(src){clear();state('analysing');say('analysing');words.forEach(function(w){w.classList.remove('is-now');});
+    var t=performance.now();(function loop(){draw(.12);if(performance.now()-t<900)raf=requestAnimationFrame(loop);})();
+    later(function(){result(src);},reduce?0:900);}
+
+  var MOUTH='<svg width="92" height="58" viewBox="0 0 120 76" aria-hidden="true"><path d="M8 30c4-10 14-16 26-17 28-2 52 1 74 15" fill="none" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/><path d="M12 31h7v7h-7z" fill="#fff" stroke="#94A3B8" stroke-width="2"/><path d="M14 56c8-9 20-11 32-10 14 1 24-7 34-15 9-7 20-8 28-2v29H14z" fill="#A7F3D0" stroke="#047857" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="49" r="3.5" fill="#047857"/><circle class="lc-glow" cx="90" cy="27" r="11" fill="#F59E0B" opacity=".55"/><path d="M90 40V22m-5 5l5-5 5 5" fill="none" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var CLOCK='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2c0 5 10 7 10 10S7 17 7 22M17 2c0 5-10 7-10 10s10 5 10 10"/></svg>';
+  function seg(n){var s='';for(var i=0;i<6;i++)s+='<i'+(i<n?' class="on"':'')+'></i>';return s;}
+  function detail(k){
+    var h;
+    if(k==='sifa')h='<span class="lc-cat lx-k-sifa">♪ '+T.catSifa+'</span><b class="lc-d__head">'+T.sifaHead+'</b>'+
+      '<div class="lc-eh"><div class="lc-eh__c"><small>'+T.expected+'</small><span class="lx-ar" lang="ar">صِ</span><code dir="ltr">sˤi</code></div><span class="lc-eh__vs" aria-hidden="true">≠</span>'+
+      '<div class="lc-eh__c is-heard"><small>'+T.heard+'</small><span class="lx-ar" lang="ar">سِ</span><code dir="ltr">si</code></div></div>'+
+      '<div class="lc-fix">'+MOUTH+'<div><small>'+T.fix+'</small><p>'+T.sifaTip+'</p></div></div>';
+    else if(k==='madd')h='<span class="lc-cat lx-k-madd">↔ '+T.catMadd+'</span><b class="lc-d__head">'+T.maddHead+'</b>'+
+      '<div class="lc-bars"><div class="lc-bar"><small>'+T.expected+'</small><div class="lc-seg">'+seg(4)+'</div><em>'+T.count4+'</em></div>'+
+      '<div class="lc-bar is-heard"><small>'+T.heard+'</small><div class="lc-seg">'+seg(1)+'</div><em>'+T.count1+'</em></div></div>'+
+      '<div class="lc-fix">'+CLOCK+'<div><small>'+T.fix+'</small><p>'+T.maddTip+'</p></div></div>';
+    else h='<span class="lc-cat lx-k-ok">✓ '+T.catOk+'</span><b class="lc-d__head">'+(T.okHead||'').replace('{w}',T.okWord||'')+'</b><p class="lc-d__body">'+T.okTip+'</p>';
+    det.innerHTML='<div class="lc-d'+(reduce?'':' is-in')+'">'+h+'</div>';
+  }
+  function pick(i){words.forEach(function(w,j){w.setAttribute('aria-pressed',i===j?'true':'false');});detail(KIND[i]);}
+  function result(src){clear();state('result');say(src==='mic'?'doneMic':'doneSample');flat();
+    words.forEach(function(w,i){w.className='lc-w lx-k-'+KIND[i];w.disabled=false;});
+    res.hidden=false;after.hidden=false;pick(1);track('check_result',{source:src});}
+
+  words.forEach(function(w,i){w.addEventListener('click',function(){if(box.getAttribute('data-state')==='result'){pick(i);track('check_word',{w:i});}});});
+  smp.addEventListener('click',sample);mic.addEventListener('click',record);
+  $('lc-again').addEventListener('click',function(){idle();track('check_again');});
+  document.addEventListener('visibilitychange',function(){if(document.hidden&&stream){clear();stopMic();idle();}});
+  idle();
 })();
 </script>
 <div class="lx-sb" id="lx-sb" aria-hidden="true">
