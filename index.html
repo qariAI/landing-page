@@ -1343,6 +1343,22 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:767px){.lx-ctas #qdemo-open{flex:0 0 auto;min-height:44px;padding:0 6px;background:none;box-shadow:none;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin:0 auto}.lx-ctas{gap:4px}}
 </style>
 <!-- lc:data {"lang":"en","idris":"<b class=\"lx-who\">Idris</b>","plat":"Android app · iOS coming soon · Free to start","rating":"Rated 4.3 on Google Play","qfSvg":"<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/></svg>","qf":"Sign in with <b>Quran.com</b> · verified app","pill":"Try it live"} -->
+<style id="hero-simple">
+/* Simpler hero (eevi-style): pill badge, big headline, one-line lede, one trust line */
+.lx-hero .hs-badge{padding:9px 16px 9px 14px;border-radius:999px;background:#fff;border:1px solid rgba(6,78,59,.14);box-shadow:0 2px 10px rgba(6,78,59,.06);font:600 14px/1 var(--lx-sans);letter-spacing:0;text-transform:none;color:var(--lx-navy)}
+.lx-hero .hs-badge::before{background:#10B981;box-shadow:none}
+.lx-hero .lx-h1{font-size:clamp(2.4rem,8.6vw,4.4rem);line-height:1.02;margin:22px 0 18px}
+.lx-hero .lx-h1 .hs-name{background:linear-gradient(90deg,#F59E0B,#047857);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lx-hero .lx-lede{font-size:clamp(1.05rem,4vw,1.3rem);max-width:28em;margin-bottom:28px}
+.lx-hero .hs-hl{color:var(--lx-em7);font-weight:700}
+.hs-trust{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font:600 13.5px/1.3 var(--lx-sans);color:var(--lx-muted)}
+.hs-trust span{display:inline-flex;align-items:center;white-space:nowrap}.hs-trust svg{margin-inline-end:5px}.hs-trust b{margin-inline-start:.3em}
+.hs-trust span+span::before{content:"";width:4px;height:4px;border-radius:50%;background:rgba(15,23,42,.25);margin-inline-end:12px}
+.hs-trust b{color:var(--lx-em9)}
+@media(max-width:980px){.hs-trust{justify-content:center}}
+@media(max-width:760px){.lx-hero .hs-badge{margin-top:14px}.hs-trust{gap:6px 10px;font-size:12.5px;flex-wrap:nowrap}.hs-trust span+span::before{margin-inline-end:8px}}
+@media(max-width:420px){.hs-trust span:nth-child(3){display:none}}
+</style>
 </head>
 <body>
 
@@ -1396,9 +1412,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       </nav>
       <div class="lx-hero__grid">
         <div class="lx-hero__copy">
-          <!-- lc:eyebrow --><span class="lx-eyebrow">Your live Tajweed coach</span><!-- /lc:eyebrow -->
-          <h1 id="hero-title" class="lx-h1">Recite the Qur’an with confidence, <em>letter by letter.</em></h1>
-          <!-- lc:lede --><p class="lx-lede">Recite one āyah. <b class="lx-who">Idris</b> hears every letter and vowel, shows you the exact sound to fix, and brings it back until it sticks.</p><!-- /lc:lede -->
+          <!-- lc:eyebrow --><span class="lx-eyebrow hs-badge">AI Tajweed coach</span><!-- /lc:eyebrow -->
+          <h1 id="hero-title" class="lx-h1">Perfect your recitation with <em class="hs-name">Idris</em></h1>
+          <!-- lc:lede --><p class="lx-lede"><b class="hs-hl">Your personal Qur’an tutor</b> that hears every letter and shows you exactly what to fix.</p><!-- /lc:lede -->
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dhero" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1406,17 +1422,12 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
             </a>
             <button type="button" id="qdemo-open" class="lx-btn lx-btn--ghost" aria-haspopup="dialog">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>
-              Watch the 30-sec demo
+              Watch demo
             </button>
           </div>
           <p class="lx-platform"><span class="lx-platform__ios">On iPhone? <a href="/arabic-roots/app" data-ga-event="hero_ios_roots_click">Try Arabic Roots free in your browser</a></span></p><script>(function(){var u=navigator.userAgent;if(!(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)))return;document.documentElement.classList.add('is-ios');var n=document.querySelector('[data-ga-event="nav_play_store_click"]');if(n){n.href='/arabic-roots/app';n.setAttribute('data-ga-event','nav_ios_roots_click');}})();</script>
           <!-- lc:trust -->
-          <ul class="lc-trust">
-            <li><svg class="lc-star" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="currentColor"/></svg><span>Rated 4.3 on Google Play</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Sign in with <b>Quran.com</b> · verified app</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 018 0v3.5"/></svg><span>Recordings aren’t kept unless you save them</span></li>
-          </ul>
-          <p class="lc-plat">Android app · iOS coming soon · Free to start</p>
+          <p class="hs-trust"><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="#F59E0B"/></svg>4.3 on Google Play</span><span>Verified app on <b>Quran.com</b></span><span>Free to start</span></p>
           <!-- /lc:trust -->
         </div>
 
@@ -1436,7 +1447,7 @@ window.addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;if(!ra
 document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
         <!-- lc:check --><div id="demo" class="lx-device lc" data-state="idle" aria-label="10-second Tajweed check">
           <div class="lx-screen">
-            <div class="lx-screen__top"><span class="lx-pill lc-pill">Interactive preview</span><span>10-second Tajweed check</span></div>
+            <div class="lx-screen__top"><span class="lx-pill lc-pill">Try it</span></div>
             <div class="lc-body">
               <div class="lx-rc lc-stage">
                 <span class="lx-rc__ref">Al-Fātiḥah 1:6</span>
@@ -1454,7 +1465,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
                 <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dhero_check" data-ga-event="hero_check_play_store_click">Get your own result in the app</a>
                 <button type="button" class="lx-link" id="lc-again">Try again</button>
               </div>
-              <p class="lx-note">Nothing is uploaded. This preview shows a sample result; the app checks your real recitation.</p>
+              <p class="lx-note">Sample result. Nothing is uploaded.</p>
             </div>
           </div>
         </div><!-- /lc:check -->
