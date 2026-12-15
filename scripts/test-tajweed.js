@@ -33,16 +33,11 @@ test('invalid email, malformed JSON and non-boolean consent are rejected', async
   assert.equal(state.confirmations.length, 0);
 });
 
-test('PDFs require valid signup access, and signup sends no email', async (t) => {
-  const { api, signup, state } = await setup(t);
-  assert.equal((await fetch(api + '?pdf=guide')).status, 403);
+test('PDFs download without signup and send no email', async (t) => {
+  const { api, state } = await setup(t);
   assert.equal((await fetch(api + '?pdf=constructor')).status, 404);
-  const response = await signup('reader@example.test');
-  assert.equal(response.status, 200);
-  const cookie = response.headers.get('set-cookie').split(';')[0];
-  assert.equal((await fetch(api + '?pdf=guide', { headers: { Cookie: cookie + '0' } })).status, 403);
   for (const file of ['guide', 'planner']) {
-    const pdf = await fetch(api + '?pdf=' + file, { headers: { Cookie: cookie } });
+    const pdf = await fetch(api + '?pdf=' + file);
     assert.equal(pdf.status, 200);
     assert.equal(pdf.headers.get('content-type'), 'application/pdf');
     assert.match(await pdf.text(), new RegExp('Preview fixture: Tajweed ' + file));
@@ -50,7 +45,7 @@ test('PDFs require valid signup access, and signup sends no email', async (t) =>
   assert.equal(state.confirmations.length, 0);
 });
 
-test('Preview serves private SDK release PDFs only after signup and rejects public blobs', async (t) => {
+test('Preview serves private SDK release PDFs and rejects public blobs', async (t) => {
   let downloads = 0;
   let publicUrl;
   const { api, signup } = await setup(t, {
@@ -68,8 +63,6 @@ test('Preview serves private SDK release PDFs only after signup and rejects publ
       } };
     },
   });
-  assert.equal((await fetch(api + '?pdf=guide')).status, 403);
-  assert.equal(downloads, 0);
   const response = await signup('reader@example.test');
   assert.equal(response.status, 200);
   const cookie = response.headers.get('set-cookie').split(';')[0];
@@ -247,7 +240,7 @@ test('unapproved assets keep signup closed', async (t) => {
   assert.equal((await fetch(api + '?pdf=guide', { headers: { Cookie: cookie } })).status, 503);
 });
 
-test('protected local review serves supplied PDF bytes only after auth and signup', async (t) => {
+test('protected local review serves supplied PDF bytes only after auth', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'tajweed-review-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
   const guide = '%PDF-1.4\nChecklist review test';
@@ -266,9 +259,7 @@ test('protected local review serves supplied PDF bytes only after auth and signu
   assert.equal((await fetch(base + '/tajweed-challenge')).status, 401);
   assert.equal((await fetch(base + '/tajweed-challenge', { headers })).status, 200);
   assert.equal((await signup('reader@example.test')).status, 401);
-  assert.equal((await fetch(api + '?pdf=guide', { headers })).status, 403);
-  const response = await signup('reader@example.test', false, headers);
-  headers.Cookie = response.headers.get('set-cookie').split(';')[0];
+  assert.equal((await fetch(api + '?pdf=guide')).status, 401);
   for (const [file, expected] of Object.entries({ guide, planner })) {
     assert.equal(await (await fetch(api + '?pdf=' + file, { headers })).text(), expected);
   }

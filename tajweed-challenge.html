@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Build a Tajweed practice habit in seven days with two free QariAI downloads.">
+  <meta name="description" content="Seven short Al-Fātiḥah sessions in the free QariAI app, with a printable Tajweed checklist and planner.">
   <title>7 Days to Better Tajweed | QariAI</title>
   <link rel="canonical" href="https://qariai.app/tajweed-challenge">
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Spectral:wght@600;700&amp;display=swap">
-  <link rel="stylesheet" href="/tajweed-challenge.css?v=course-1">
-  <script defer src="/tajweed-challenge.js?v=course-1"></script>
+  <link rel="stylesheet" href="/tajweed-challenge.css?v=install-1">
+  <script defer src="/tajweed-challenge.js?v=install-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -26,7 +26,16 @@
     <section class="intro" aria-labelledby="headline">
       <p class="eyebrow">Free Tajweed challenge</p>
       <h1 id="headline">7 Days to Better Tajweed</h1>
-      <p class="lede">Build a stronger Al-Fātiḥah recitation habit in five minutes a day. Download two free practice PDFs and practise with QariAI.</p>
+      <p class="lede">Seven short sessions with Al-Fātiḥah. Recite in QariAI, see which words to work on, and track your score.</p>
+      <div class="cta">
+        <a class="primary play" data-position="hero" href="https://play.google.com/store/apps/details?id=app.qari.ai">Start free on Google Play</a>
+        <p class="small">Android app · iOS coming soon</p>
+      </div>
+      <ul class="shots" aria-label="QariAI app screens">
+        <li><img src="/images/tajweed-challenge-coach.webp" width="480" height="912" alt="QariAI Tajweed Coach: pick a level and a sūrah to recite" loading="lazy"></li>
+        <li><img src="/images/tajweed-challenge-recite.webp" width="480" height="910" alt="QariAI marks words in colour while you recite" loading="lazy"></li>
+        <li><img src="/images/tajweed-challenge-score.webp" width="480" height="910" alt="QariAI score, XP and daily streak after a session" loading="lazy"></li>
+      </ul>
       <!-- Lesson colours identify whole examples. This new visual treatment needs teacher approval before release. -->
       <figure class="verse-strip">
         <figcaption>Practise with Al-Fātiḥah</figcaption>
@@ -78,15 +87,20 @@
           </li>
         </ul>
       </figure>
-      <ol class="steps">
-        <li><strong>Start with the guide</strong><span>Keep a printable reference close as you practise.</span></li>
-        <li><strong>Make a seven-day plan</strong><span>Use the practice planner to set aside time and track your progress.</span></li>
-        <li><strong>Practise with QariAI</strong><span>Try real-time Tajweed feedback in the Android app.</span></li>
+      <h2 class="days-title" id="days-title">Your 7 days in QariAI</h2>
+      <ol class="steps" aria-labelledby="days-title">
+        <li><strong>Day 1 · First recitation</strong><span>Open Tajweed Coach, recite Al-Fātiḥah and note your first score.</span></li>
+        <li><strong>Day 2 · Fix the marked words</strong><span>Look at the words QariAI marked, then recite those āyāt again.</span></li>
+        <li><strong>Day 3 · Heavy letters</strong><span>Listen for the heavy ṣād in الصِّرَاطَ, then recite 1:6–7.</span></li>
+        <li><strong>Day 4 · Madd</strong><span>Hold مَالِكِ for two counts and الضَّالِّينَ for six. Recite 1:4 and 1:7.</span></li>
+        <li><strong>Day 5 · Compare</strong><span>Recite the whole sūrah and compare your score with Day 1.</span></li>
+        <li><strong>Day 6 · Level up</strong><span>Switch Tajweed Coach to Intermediate and recite again.</span></li>
+        <li><strong>Day 7 · Keep your streak</strong><span>Recite once more, keep your streak and choose your next sūrah.</span></li>
       </ol>
     </section>
-    <section class="card" id="signup" aria-labelledby="signup-title">
-      <h2 id="signup-title">Get the free PDFs</h2>
-      <p>Unlock the guide and practice planner.</p>
+    <section class="card" id="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Free printable PDFs</h2>
+      <p>Keep the Tajweed checklist and 7-day planner next to you while you practise in the app.</p>
       <div class="language-options">
         <label for="pdf-language">PDF language</label>
         <select id="pdf-language">
@@ -105,28 +119,12 @@
           <p id="language-status" class="small" role="status"></p>
         </div>
       </div>
-      <form id="challenge-form" method="post" action="/api/tajweed-challenge">
-        <label for="email">Email address</label>
-        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
-        <div hidden><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-        <label class="check" id="course-option" hidden><input type="checkbox" name="marketing" value="yes"> <span>Send me QariAI’s five-day Tajweed email course (optional). I can unsubscribe in any lesson.</span></label>
-        <button class="primary" type="submit">Get my free PDFs</button>
-        <p class="error" role="alert" id="signup-error"></p>
-        <p class="small"><span id="email-note">Your email unlocks the downloads. This challenge does not send email.</span> Read our <a href="/privacy">privacy notice</a>.</p>
-      </form>
-    </section>
-    <section class="card" id="thanks" aria-labelledby="thanks-title" hidden>
-      <p class="eyebrow">Your challenge starts here</p>
-      <h2 id="thanks-title" tabindex="-1">You’re ready to practise</h2>
-      <p id="course-note" hidden>If you’re new to the course, check your inbox for a confirmation email. You can unsubscribe in any lesson.</p>
-      <p>Download both PDFs to get started.</p>
       <ul class="downloads">
         <li><a href="/api/tajweed-challenge?pdf=guide" data-pdf="guide">Download Tajweed Checklist <span>PDF</span></a></li>
         <li><a href="/api/tajweed-challenge?pdf=planner" data-pdf="planner">Download 7-Day Challenge <span>PDF</span></a></li>
       </ul>
       <p class="error" role="alert" id="download-error"></p>
-      <a class="primary" id="play" href="https://play.google.com/store/apps/details?id=app.qari.ai">Get QariAI on Google Play</a>
-      <a class="restart" href="/tajweed-challenge">Back to sign-up</a>
+      <a class="primary play" data-position="downloads" href="https://play.google.com/store/apps/details?id=app.qari.ai">Get QariAI on Google Play</a>
     </section>
     <aside class="studio" aria-labelledby="studio-title">
       <div>
@@ -142,8 +140,7 @@
         </div>
       </div>
     </aside>
-    <noscript><p>Enable JavaScript to sign up and download the PDFs.</p></noscript>
-  </main>
+      </main>
   <footer class="footer"><div class="wrap footer-links">
     <a href="/privacy">Privacy</a>
     <div class="analytics-control">
