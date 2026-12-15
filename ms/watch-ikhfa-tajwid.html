@@ -63,10 +63,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg:#080e12; --bg2:#0d1820; --bg3:#111f2a;
-  --emerald:#10b981; --emerald2:#059669; --emerald3:#047857;
-  --gold:#d4af37; --text:#e8f0eb; --muted:#6b8a7a;
-  --border:rgba(16,185,129,0.15); --card:rgba(13,24,32,0.85);
+  --bg:#FBF8F1; --bg2:#F3ECDF; --bg3:#ECE3D2;
+  --emerald:#047857; --emerald2:#059669; --emerald3:#065f46;
+  --gold:#8a6a35; --text:#1c2b24; --muted:#4f6158;
+  --border:rgba(12,59,46,0.14); --card:#ffffff;
 }
 *,::before,::after{box-sizing:border-box;margin:0;padding:0}
 html{line-height:1.6;scroll-behavior:smooth}
@@ -79,7 +79,7 @@ nav{position:fixed;top:0;width:100%;z-index:100;background:#ffffff;backdrop-filt
 .nav-logo{display:flex;align-items:center;gap:10px}
 .nav-right{display:flex;align-items:center;gap:1rem}
 .nav-link{color:#0f172a;font-size:0.85rem;transition:color 0.2s}
-.nav-link:hover{color:#34d399}
+.nav-link:hover{color:#047857}
 .nav-cta{background:#059669;color:#fff;padding:8px 18px;border-radius:100px;font-size:0.82rem;font-weight:600;transition:background 0.2s}
 .nav-cta:hover{background:#047857}
 .page-wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:130px 2rem 80px 80px}
@@ -89,28 +89,28 @@ h1 em{font-style:normal;color:var(--emerald)}
 .lead{color:var(--muted);font-size:1.05rem;line-height:1.75;margin-bottom:48px;max-width:600px}
 h2{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;margin:48px 0 16px;color:var(--text)}
 h2::before{content:'';display:block;width:40px;height:2px;background:var(--emerald2);margin-bottom:12px;border-radius:2px}
-p{color:#a8c0b0;line-height:1.8;margin-bottom:16px;font-size:0.95rem}
+p{color:#4f6158;line-height:1.8;margin-bottom:16px;font-size:0.95rem}
 p:last-child{margin-bottom:0}
 strong{color:var(--text);font-weight:600}
 .mistake-grid{display:flex;flex-direction:column;gap:10px;margin:20px 0}
-.mistake-item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid rgba(255,255,255,0.06);border-left:3px solid;border-radius:10px;padding:14px 16px}
+.mistake-item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid rgba(12,59,46,0.09);border-left:3px solid;border-radius:10px;padding:14px 16px}
 .mistake-item.bad{border-left-color:#ef4444}
 .mistake-item.good{border-left-color:var(--emerald)}
 .mistake-item.tip{border-left-color:var(--gold)}
 .m-icon{font-size:1.1rem;flex-shrink:0;margin-top:2px}
 .m-text .m-title{font-size:0.78rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
-.m-text p{font-size:0.88rem;margin:0;color:#a8c0b0}
+.m-text p{font-size:0.88rem;margin:0;color:#4f6158}
 .highlight-box{background:rgba(16,185,129,0.06);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin:24px 0}
 .highlight-box p{margin:0;font-size:0.92rem}
 .word-grid{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .word-pill{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 18px;font-family:'Cormorant Garamond',serif;font-size:1.4rem;direction:rtl;color:var(--text)}
 .letter-table-wrap{overflow-x:auto;margin:22px 0}
 .letter-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.letter-table th,.letter-table td{padding:12px 14px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.88rem;color:#a8c0b0;vertical-align:middle}
+.letter-table th,.letter-table td{padding:12px 14px;text-align:left;border-bottom:1px solid rgba(12,59,46,0.09);font-size:0.88rem;color:#4f6158;vertical-align:middle}
 .letter-table th{background:rgba(16,185,129,0.08);color:var(--text);font-size:0.76rem;letter-spacing:0.04em;text-transform:uppercase}
 .letter-table tr:last-child td{border-bottom:0}
 .letter-table .arabic{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--text);direction:rtl;white-space:nowrap}
-.faq-list details{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:14px 16px;margin:10px 0}
+.faq-list details{background:var(--card);border:1px solid rgba(12,59,46,0.09);border-radius:10px;padding:14px 16px;margin:10px 0}
 .faq-list summary{cursor:pointer;color:var(--text);font-weight:600}
 .faq-list details p{margin-top:10px;margin-bottom:0}
 .internal-links{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:20px 24px;margin:40px 0}
@@ -135,16 +135,17 @@ footer a:hover{text-decoration:underline}
 .video-wrap iframe,.video-wrap video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-meta{font-size:0.8rem;color:var(--muted);margin-bottom:40px}
 .chapters{list-style:none;margin:16px 0}
-.chapters li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06);color:#a8c0b0;font-size:0.92rem}
+.chapters li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid rgba(12,59,46,0.09);color:#4f6158;font-size:0.92rem}
 .chapters .num{color:var(--gold);font-weight:700;min-width:84px}
 .ar{font-family:'Amiri','Cormorant Garamond',serif;font-size:1.35rem;color:var(--text);direction:rtl}
+footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{color:#cbd5e1}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=3"/>
 </head>
 <body>
-<nav class="sn sn--dark" aria-label="QariAI">
+<nav class="sn" aria-label="QariAI">
   <div class="sn-inner">
     <a class="qa-brand" href="/ms" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
     <div class="sn-links"><a href="/ms/kesilapan-tajwid">Tajwid</a><a href="/ms/aplikasi-al-quran-ai-terbaik">Bandingkan</a></div>
