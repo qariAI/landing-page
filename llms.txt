@@ -45,6 +45,7 @@ complements — but does not replace — a qualified human teacher.
 ## Links
 - Home: https://qariai.app/
 - Hifz practice: https://qariai.app/hifz
+- For teachers (Teacher Classroom pilot, not yet available: class code, student progress, weekly tasks): https://qariai.app/for-teachers
 - Quran learning games (six games for Tajweed, Arabic letters and Quranic vocabulary): https://qariai.app/quran-games
 - Quranic Cryptogram, a free two-minute web game where players decode Surah al-Fatihah by matching symbols to Arabic letters: https://cryptogram.qariai.app/
 - Connect, a free Quran crossword web game (fill missing letters, connect Qur’anic words through shared letters, 10 levels): https://cryptogram.qariai.app/connect
