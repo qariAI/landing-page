@@ -99,7 +99,12 @@
         "Makharij guidance",
         "Personalised recitation drills",
         "Quranic learning games",
-        "Recitation progress tracking"
+        "Recitation progress tracking",
+        "Tadabbur: a 30-day āyah reflection journey with root words and 20-second Tajweed clips",
+        "Tarakeeb: Arabic roots and word patterns with Idris, an Arabic roots guide",
+        "Harf Writer: Arabic letter tracing",
+        "Sign in with Quran.com (Quran Foundation verified connected app)",
+        "Weekly Qur'an game rankings and a daily challenge"
       ],
       "audience": {
         "@type": "EducationalAudience",
@@ -119,7 +124,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700&family=Inter:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;700;800&family=Inter:wght@400..900&family=Amiri:wght@400;700&display=swap" rel="stylesheet"/>
   <style>
     *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
     html{ scroll-behavior:smooth; }
@@ -1106,6 +1111,19 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
 /* result-only Recite tab (2026-12-09) */
 .lx-legend li{white-space:nowrap}@media(max-width:480px){.lx-legend{grid-template-columns:repeat(2,auto);gap:6px 18px}}
+
+/* 2026-12 audit: sticky install bar (mobile), footer grid, pricing order */
+.lx-sb{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:95;display:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 12px;background:rgba(255,253,248,.96);border:1px solid rgba(18,56,41,.12);border-radius:20px;box-shadow:0 12px 34px rgba(18,56,41,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transform:translateY(140%);transition:transform .35s ease}
+.lx-sb.is-on{transform:none}
+.lx-sb__id{display:flex;align-items:center;gap:10px;min-width:0}
+.lx-sb__id img{width:34px;height:34px;border-radius:9px;flex:0 0 34px}
+.lx-sb__id b{display:block;font:700 14px/1.15 Inter,system-ui,sans-serif;color:#123829}
+.lx-sb__id small{display:block;font:500 11.5px/1.2 Inter,system-ui,sans-serif;color:#5b6660;white-space:nowrap}
+.lx-sb__cta{flex:0 0 auto;background:#0c4a33;color:#fff;font:700 14px/1 Inter,system-ui,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none}
+@media(max-width:760px){.lx-sb{display:flex}}
+@media(prefers-reduced-motion:reduce){.lx-sb{transition:none}}
+@media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
+@media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 </head>
 <body>
@@ -1149,7 +1167,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <a href="/ar/arabic-roots">الجذور العربية</a>
       </nav>
       <select class="lx-lang" aria-label="اختر اللغة" onchange="if(this.value)location.href=this.value"><option value="/">EN</option><option value="/ar" selected>AR</option><option value="/fr">FR</option><option value="/ms">MS</option><option value="/tr">TR</option><option value="/ur">UR</option></select>
-      <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="nav_play_store_click">ابدأ مجانًا</a>
+      <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dnav" data-ga-event="nav_play_store_click">ابدأ مجانًا</a>
     </div>
   </header>
 
@@ -1163,9 +1181,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-hero__copy">
           <span class="lx-eyebrow">مدرّب تلاوة القرآن بالذكاء الاصطناعي</span>
           <h1 id="hero-title" class="lx-h1">اقرأ القرآن بثقة، <em>حرفًا حرفًا.</em></h1>
-          <p class="lx-lede">يستمع معلّمك الذكي <b class="lx-who">إدريس</b> إلى تلاوتك ويحدّد الحرف والحركة التي تحتاج إلى تصحيح بدقة. ثم تابع مع دروس التجويد ومراجعة الحفظ وألعاب الكلمات اليومية الهادئة.</p>
+          <p class="lx-lede">يستمع معلّمك الذكي <b class="lx-who">إدريس</b> إلى تلاوتك ويحدّد الحرف والحركة التي تحتاج إلى تصحيح بدقة. ثم تدبّر آية كل يوم، وراجع حفظك، والعب ألعاب كلمات هادئة.</p>
           <div class="lx-ctas">
-            <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
+            <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dhero" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
               حمّله من Google Play
             </a>
@@ -1180,7 +1198,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>البداية مجانية</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم 4.3 على Google Play</li>
           </ul>
-          <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>تطبيق متصل موثَّق على <b dir="ltr">Quran.com</b></span></p>
+          <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>سجّل الدخول بحساب <b dir="ltr">Quran.com</b> · تطبيق موثَّق</span></p>
         </div>
 
         <div class="lx-stage">
@@ -1343,16 +1361,17 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
         <article class="lx-b lx-b--sm">
           <span class="lx-tag">جديد</span>
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
-          <h3>خطّي للخط العربي</h3>
-          <p>تعلّم الخط العربي كما يُكتب: باليد، ضربةً ضربة.</p>
-          <a class="lx-more" href="/khatti/">جرّب خطّي ←</a>
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 014 4v11a3 3 0 00-3-3H2z"/><path d="M22 5h-6a4 4 0 00-4 4v11a3 3 0 013-3h7z"/></svg></div>
+          <h3>تدبّر: 30 يومًا</h3>
+          <p>آية كل يوم للتدبّر، مع جذر كلمتها ومقطع تجويد في 20 ثانية. شاركها مع عائلتك.</p>
+          <a class="lx-more" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dtadabbur_card" data-ga-event="tadabbur_card_play_store_click">ابدأ التدبّر ←</a>
         </article>
         <article class="lx-b lx-b--sm">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div>
-          <h3>مجموعات المساجد</h3>
-          <p>ترتيب أسبوعي للتلاوة لمسجدك أو صفّك، لتتدرّبوا معًا.</p>
-          <a class="lx-more" href="mailto:salam@qariai.app?subject=Mosque%20groups%20pilot">اطلب تجربة ←</a>
+          <span class="lx-tag">قريبًا</span>
+          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+          <h3>صفّ المعلّم</h3>
+          <p>رمز صفّ واحد. ينضمّ طلابك، فترى تدرّبهم وتحدّد الآيات التالية.</p>
+          <a class="lx-more" href="/ar/lil-muallimin" data-ga-event="teacher_classroom_click">للمعلّمين ←</a>
         </article>
         <article class="lx-b lx-b--sm">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
@@ -1489,20 +1508,20 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <h3 class="price-name">شهري</h3>
         <div class="price-value"><strong>£1.99</strong><span>/ شهريًا</span></div>
         <p class="price-copy">طريقة مرنة لاستخدام QariAI Pro، مع حرية الإلغاء وقتما تشاء.</p>
-        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="pricing_monthly_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر الشهري</a>
+        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dpricing_monthly" data-ga-event="pricing_monthly_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر الشهري</a>
       </article>
       <article class="price-card price-card--featured">
         <span class="price-badge">الأفضل قيمة</span>
         <h3 class="price-name">سنوي</h3>
         <div class="price-value"><strong>£19.99</strong><span>/ سنويًا</span></div>
         <p class="price-copy">سنة كاملة من QariAI Pro مقابل نحو ١.٦٧ جنيه إسترليني شهريًا — مثالية لبناء تدريب منتظم.</p>
-        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="pricing_annual_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر السنوي</a>
+        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dpricing_annual" data-ga-event="pricing_annual_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر السنوي</a>
       </article>
       <article class="price-card">
         <h3 class="price-name">مدى الحياة</h3>
         <div class="price-value"><strong>£71.99</strong><span>دفعة واحدة</span></div>
         <p class="price-copy">ادفع مرة واحدة للحصول على وصول دائم لـ QariAI Pro، دون اشتراك متكرر.</p>
-        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="pricing_lifetime_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر مدى الحياة</a>
+        <a class="price-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dpricing_lifetime" data-ga-event="pricing_lifetime_click"><svg class="google-play-mark" width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>اختر مدى الحياة</a>
       </article>
     </div>
     <p class="pricing-note">تتم عمليات الشراء بأمان عبر Google Play. الأسعار المعروضة بالجنيه الإسترليني؛ قد يختلف السعر المحلي. يمكن إلغاء الاشتراكات عبر Google Play.</p>
@@ -1552,7 +1571,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       <h2 id="final-title" class="lx-h2">قد تكون تلاوتك القادمة أفضل تلاواتك.</h2>
       <p class="lx-sub">ابدأ مجانًا على أندرويد، وارتقِ بالاشتراك حين تكون مستعدًا.</p>
       <div class="lx-ctas">
-        <a class="lx-btn lx-btn--gold" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="final_cta_play_store_click">
+        <a class="lx-btn lx-btn--gold" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dfinal_cta" data-ga-event="final_cta_play_store_click">
           <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
           حمّله من Google Play
         </a>
@@ -1564,7 +1583,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
   <!-- ══ FOOTER ══ -->
   <footer style="background:#0f1512; padding:72px max(24px,4vw) 34px; border-top:1px solid rgba(253,248,238,0.08);">
-    <div style="max-width:1120px; margin:0 auto; display:grid; grid-template-columns:1.4fr repeat(4, 1fr); gap:32px;">
+    <div class="lx-footgrid" style="max-width:1120px; margin:0 auto; display:grid; grid-template-columns:1.4fr repeat(4, 1fr); gap:32px;">
       <div>
         <div style="display:flex; align-items:center; gap:0; margin-bottom:16px;">
           <span class="qbrand__wordmark qbrand__wordmark--footer" dir="ltr"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span>
@@ -1620,7 +1639,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       <div>
         <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.35); margin-bottom:16px;">تواصل</span>
         <div style="display:flex; flex-direction:column; gap:14px;">
-          <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="footer_connect_play_store_click" style="display:flex; align-items:center; gap:10px; padding:9px 14px; border:1px solid rgba(253,248,238,0.18); border-radius:10px; text-decoration:none; width:fit-content;" style-hover="border-color:#12925e;">
+          <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dfooter_connect" data-ga-event="footer_connect_play_store_click" style="display:flex; align-items:center; gap:10px; padding:9px 14px; border:1px solid rgba(253,248,238,0.18); border-radius:10px; text-decoration:none; width:fit-content;" style-hover="border-color:#12925e;">
             <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
             <span>
               <span style="display:block; font-size:9.5px; color:rgba(253,248,238,0.5); line-height:1.2;">حمّله من</span>
@@ -1636,14 +1655,6 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
       <span style="font-family:'Amiri',serif; font-size:13.5px; color:rgba(253,248,238,0.4);">تقبّل الله هذا العمل وجعله نافعًا • إن شاء الله</span>
     </div>
   </footer>
-
-  <!-- sticky CTA -->
-  <div id="qsticky" hidden>
-    <div style="position:fixed; left:0; right:0; bottom:0; z-index:110; background:rgba(15,21,18,0.95); backdrop-filter:blur(12px); border-top:1px solid rgba(253,248,238,0.1); padding:12px max(24px,4vw) calc(12px + env(safe-area-inset-bottom)); display:flex; align-items:center; justify-content:space-between; gap:16px; animation:qRise .35s ease both;">
-      <span style="font-size:14.5px; font-weight:600; color:#fdf8ee;">مدرّبك جاهز متى كنت مستعدًا.</span>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="sticky_play_store_click" style="display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:700; color:#0f1512; text-decoration:none; padding:11px 24px; background:#fdf8ee; border-radius:40px; white-space:nowrap;" style-hover="background:#fff;"><svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>حمّل من Google Play</a>
-    </div>
-  </div>
 
   <!-- Demo modal — vanilla JS.
        Trigger button (#qdemo-open) is hidden by default in the hero until a real video ID is confirmed. -->
@@ -1775,43 +1786,8 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
     sections.forEach(function (section) { observer.observe(section); });
   }());
 </script>
-<script>
-(function(){
-  var s=document.getElementById('qsticky'); if(!s) return;
-  function u(){ var on=(window.scrollY||document.documentElement.scrollTop||0)>780; if(s.hidden===on) s.hidden=!on; }
-  window.addEventListener('scroll',u,{passive:true}); u();
-})();
-</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<aside class="kt" id="khatti-teaser" role="complementary" aria-label="قريباً: خطّي" hidden>
-  <button class="kt-x" type="button" aria-label="إغلاق">×</button>
-  <div class="kt-art" aria-hidden="true">
-    <svg viewBox="0 0 400 230" focusable="false" style="direction:ltr">
-      <text class="kw-text" x="200" y="160" text-anchor="middle" font-size="120">خطّي</text>
-      <path class="kw-swash" d="M70 200 C150 225 250 175 335 198"/>
-    </svg>
-  </div>
-  <div class="kt-copy">
-    <span class="kt-eyebrow">قريباً</span>
-    <h2>Khatti</h2>
-    <p>تعلّم الخط العربي كما يُكتب: باليد.</p>
-  </div>
-  <div class="kt-beta">
-    <strong>النسخة التجريبية لأندرويد: انضم كمختبِر</strong>
-    <ol>
-      <li><a href="https://groups.google.com/g/khatti-testers" target="_blank" rel="noopener">انضم إلى مجموعة المختبِرين</a></li>
-      <li><a href="https://play.google.com/apps/testing/khatti.app" target="_blank" rel="noopener">كن مختبِراً</a></li>
-      <li><a href="https://play.google.com/store/apps/details?id=khatti.app" target="_blank" rel="noopener">ثبّت التطبيق من Google Play</a></li>
-    </ol>
-    <small>لأندرويد فقط. أبقِ التطبيق مثبّتاً لمدة 14 يوماً.</small>
-  </div>
-</aside>
-<script>(function(){var el=document.getElementById('khatti-teaser');if(!el)return;var K='khattiTeaserClosed';try{if(localStorage.getItem(K))return}catch(e){}
-function close(){el.classList.remove('is-open');setTimeout(function(){el.hidden=true},500);try{localStorage.setItem(K,'1')}catch(e){}}
-el.querySelector('.kt-x').addEventListener('click',close);
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&el.classList.contains('is-open'))close()});
-if(window.IntersectionObserver)new IntersectionObserver(function(e){el.style.setProperty('--kt-state',e[0].isIntersecting?'running':'paused')},{threshold:.05}).observe(el);
-setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('is-open')})})},60000)})();</script>
+
 <script>window.LX_T={"Features": "المزايا", "Live Demo": "جرّبه الآن", "Games": "الألعاب", "Arabic Roots": "الجذور العربية", "Start free": "ابدأ مجانًا", "AI Quran recitation coach": "مدرّب تلاوة القرآن بالذكاء الاصطناعي", "Recite the Qur’an with confidence,": "اقرأ القرآن بثقة،", "letter by letter.": "حرفًا حرفًا.", "QariAI listens as you recite and pinpoints the exact letter and vowel to fix, with Makharij tips, Tajweed lessons, Hifz practice, Idris your Arabic roots guide, and calm daily word games. Try it right here, no sign-up.": "يستمع القارئ الذكي إلى تلاوتك ويحدّد الحرف والحركة اللذين يحتاجان إلى تصحيح، مع إرشادات المخارج ودروس التجويد وتمارين الحفظ، وإدريس مرشدك في الجذور العربية، وألعاب كلمات يومية هادئة. جرّبه هنا دون تسجيل.", "Get it on Google Play": "حمّله من Google Play", "Watch the 30-sec demo": "شاهد العرض (30 ثانية)", "Free to start": "البداية مجانية", "Rated 4.3 on Google Play": "تقييم 4.3 على Google Play", "Beginner friendly": "مناسب للمبتدئين", "Try it live": "جرّبه مباشرة", "Interactive preview": "معاينة تفاعلية", "Recite": "تلاوة", "Ask Idris": "اسأل إدريس", "Build a word": "ابنِ كلمة", "Recitation of Al-Fātiḥah 1:5–6": "تلاوة الفاتحة ١:٥–٦", "Tap the mic and recite these two verses": "اضغط على الميكروفون واقرأ هاتين الآيتين", "Listen first": "استمع أولًا", "See a sample result": "اعرض نتيجة نموذجية", "Analysis result": "نتيجة التحليل", "Example": "مثال", "Correct": "صحيح", "Articulation": "مخرج الحرف", "Madd length": "مقدار المدّ", "Letter quality": "صفة الحرف", "Word memory": "حفظ الكلمة", "Other": "أخرى", "Listen to the difference": "استمع للفرق", "▶ Reference": "▶ المرجع", "▶ Your recitation": "▶ تلاوتك", "Your voice stays on this device: the preview plays it back but doesn’t score it. Results shown are an example;": "يبقى صوتك على جهازك: تعيد المعاينة تشغيله ولا تقيّمه. النتيجة المعروضة مثال؛", "the app": "التطبيق", "analyses your real recitation.": "يحلّل تلاوتك الحقيقية.", "Arabic &amp; roots guide": "مرشد العربية والجذور", "Ahlan! I’m Idris. Pick a root, then tap a chip: I’ll show its patterns, how often it appears in the Qur’an, or quiz you.": "أهلًا! أنا إدريس. اختر جذرًا ثم اضغط على أحد الأزرار: أعرض لك أوزانه، وعدد مرات وروده في القرآن، أو أختبرك.", "Quiz me": "اختبرني", "Patterns": "الأوزان", "In the Qur’an": "في القرآن", "Preview with answers from the QariAI roots catalogue. The full Idris chat is in the app.": "معاينة بإجابات من فهرس الجذور في القارئ الذكي. المحادثة الكاملة مع إدريس داخل التطبيق.", "Root of the day ·": "جذر اليوم ·", "ROOT": "جذر", "knowledge": "العلم", "Qur’an · 854× · 7 words": "القرآن · ٨٥٤ مرة · ٧ كلمات", "PATTERN": "وزن", "Start a 15-second round": "ابدأ جولة من 15 ثانية", "Root + pattern = word, the way": "جذر + وزن = كلمة، هكذا تعمل", "work.": ".", "What’s new in QariAI": "الجديد في القارئ الذكي", "Beyond pass or fail.": "أبعد من صحّ أو خطأ.", "Feedback on the exact sound you made, a coach that remembers what you struggle with, and short daily practice that builds real Qur’anic vocabulary.": "ملاحظات على الصوت الذي نطقته بالضبط، ومدرّب يتذكّر ما يصعب عليك، وتمارين يومية قصيرة تبني مفردات قرآنية حقيقية.", "Phoneme-level feedback": "تصحيح على مستوى الصوت", "QariAI compares the sound you were meant to make with the sound you actually made, for every letter and vowel. You see what to fix, not just a score.": "يقارن القارئ الذكي بين الصوت المطلوب والصوت الذي نطقته فعلًا، لكل حرف وحركة. ترى ما يجب تصحيحه، لا مجرد درجة.", "Letter": "الحرف", "Expected": "المطلوب", "Heard": "المسموع", "Plus Makharij guidance on where the tongue and lips should be for each letter.": "مع إرشادات المخارج: أين يكون اللسان والشفتان لكل حرف.", "How the analysis works →": "كيف يعمل التحليل ←", "A coach that remembers you": "مدرّب يتذكّرك", "Recurring mistakes are carried into your next practice until they stick.": "تعود الأخطاء المتكرّرة في تمارينك القادمة حتى تتقنها.", "Mon": "الإثنين", "Ghunnah missed": "فاتتك الغنّة", "Wed": "الأربعاء", "Closer": "اقتربت", "Fri": "الجمعة", "Mastered": "أتقنتها", "Tajweed lessons &amp; Hifz": "دروس التجويد والحفظ", "Structured Tajweed foundations, from": "أسس التجويد بترتيب واضح، من", "to Madd, and memorisation practice that tracks the words you keep slipping on.": "إلى المدّ، وتمارين حفظ تتابع الكلمات التي تتعثّر فيها.", "Hifz practice →": "تمارين الحفظ ←", "New": "جديد", "Tarakeeb: Arabic roots &amp; patterns": "تراكيب: الجذور والأوزان العربية", "Most Qur’anic words grow from a three-letter root. Learn the root, add a pattern, and a whole family of words opens up. With": "تنبع معظم كلمات القرآن من جذر ثلاثي. تعلّم الجذر وأضف الوزن، فتنفتح لك عائلة كاملة من الكلمات. مع", ", your Arabic &amp; roots guide.": "، مرشدك في العربية والجذور.", "Open this root →": "افتح هذا الجذر ←", "Six calm Qur’an games": "ست ألعاب قرآنية هادئة", "A few minutes a day of purposeful practice: a daily Qur’an Quest challenge, Connect crosswords, Cryptogram verses, letter tracing and more.": "دقائق يومية من التدريب الهادف: تحدّي رحلة القرآن اليومي، وكلمات روابط المتقاطعة، وآيات شفرة القرآن، وكتابة الحروف وغير ذلك.", "Qur’an Quest": "رحلة القرآن", "Tajweed Quest": "مغامرة التجويد", "Harf Writer": "كاتب الحروف", "Qur’an Connect": "روابط القرآن", "Cryptogram": "شفرة القرآن", "Khatti calligraphy": "خطّي للخط العربي", "Learn Arabic calligraphy the way it’s written: by hand, stroke by stroke.": "تعلّم الخط العربي كما يُكتب: باليد، ضربةً ضربة.", "Try Khatti →": "جرّب خطّي ←", "Mosque groups": "مجموعات المساجد", "A weekly recitation ranking for your mosque or class, so you practise together.": "ترتيب أسبوعي للتلاوة لمسجدك أو صفّك، لتتدرّبوا معًا.", "Ask about a pilot →": "اطلب تجربة ←", "Free Tajweed checker": "فاحص التجويد المجاني", "Check the most common Tajweed mistakes in your browser before you install anything.": "اكتشف أشهر أخطاء التجويد من متصفحك قبل تثبيت أي شيء.", "Open the checker →": "افتح الفاحص ←", "How it works": "كيف يعمل", "A simple daily learning loop.": "حلقة تعلّم يومية بسيطة.", "Short, focused sessions that turn each mistake into the next thing you practise.": "جلسات قصيرة مركّزة تحوّل كل خطأ إلى تمرينك التالي.", "Speak or play": "اقرأ أو العب", "Recite an ayah, or play a two-minute round of a Qur’an word game.": "اقرأ آية، أو العب جولة من دقيقتين في لعبة كلمات قرآنية.", "Pinpoint the mechanics": "حدّد موضع الخلل", "See which letter, vowel or Tajweed rule slipped, where it’s made in the mouth, and which root a word comes from.": "اعرف أيّ حرف أو حركة أو حكم تجويد أخطأت فيه، ومخرجه من الفم، ومن أيّ جذر جاءت الكلمة.", "Build daily mastery": "أتقن يومًا بعد يوم", "Your coach brings back what you struggled with until it sticks, one short session a day.": "يعيد إليك مدرّبك ما صعب عليك حتى تتقنه، بجلسة قصيرة كل يوم.", "5-day streak! Keep going, one ayah at a time.": "5 أيام متتالية! واصل، آيةً بعد آية.", "Google Play rating": "تقييم Google Play", "Letter-level": "على مستوى الحرف", "feedback on every recitation": "ملاحظات على كل تلاوة", "Android + web": "أندرويد + الويب", "app on Google Play, free tools in your browser": "تطبيق على Google Play وأدوات مجانية في المتصفح", "6 languages": "6 لغات", "guides in English, Arabic, French, Malay, Turkish and Urdu": "أدلّة بالإنجليزية والعربية والفرنسية والملايوية والتركية والأردية", "Your next recitation can be your best yet.": "قد تكون تلاوتك القادمة أفضل تلاواتك.", "Start free on Android and upgrade only when you’re ready.": "ابدأ مجانًا على أندرويد، وارتقِ بالاشتراك حين تكون مستعدًا.", "Try the live demo again": "جرّب العرض مرة أخرى", "QariAI home": "الصفحة الرئيسية للقارئ الذكي", "Main": "القائمة الرئيسية", "Choose language": "اختر اللغة", "Sections": "الأقسام", "Interactive QariAI preview": "معاينة تفاعلية للقارئ الذكي", "Demo": "العرض", "Record yourself reciting": "سجّل تلاوتك", "Word by word result. Tap a word for its tip.": "النتيجة كلمةً كلمة. اضغط على كلمة لترى الإرشاد.", "Legend": "دليل الألوان", "Change root": "غيّر الجذر", "Ask Idris about roots or patterns…": "اسأل إدريس عن الجذور أو الأوزان…", "Send": "إرسال", "Time left": "الوقت المتبقي", "Example of expected versus heard sounds": "مثال على الصوت المطلوب والصوت المسموع", "Pick a root": "اختر جذرًا", "Idris": "إدريس", "Stop": "إيقاف", "Playing the reference recitation…": "تشغيل التلاوة المرجعية…", "Now tap the mic and recite it yourself": "اضغط الآن على الميكروفون واقرأ بنفسك", "Reference audio is unavailable right now. The app has full recitations.": "الصوت المرجعي غير متاح الآن. في التطبيق تلاوات كاملة.", "Allow the microphone, then recite…": "اسمح باستخدام الميكروفون ثم اقرأ…", "Stop recording": "أوقف التسجيل", "Listening… tap the mic again when you finish": "أستمع… اضغط على الميكروفون مرة أخرى عند الانتهاء", "No microphone access. Tap “See a sample result” instead.": "لا يمكن الوصول إلى الميكروفون. اضغط «اعرض نتيجة نموذجية».", "Articulation (makhraj)": "مخرج الحرف", "Letter quality (ṣifah)": "صفة الحرف", "ع came out like a glottal stop (ء)": "خرجت العين قريبة من الهمزة (ء)", "ع comes from the middle of the throat. Squeeze the throat slightly so the sound is voiced and pressed, not a clean catch like ء.": "تخرج العين من وسط الحلق. ضيّق الحلق قليلًا ليخرج الصوت مجهورًا مضغوطًا، لا وقفة خفيفة كالهمزة.", "The madd on ī was cut short": "قصّرت المدّ على الياء", "Stopping on نَسْتَعِينُ makes this a madd ʿāriḍ: hold the ī for 2, 4 or 6 counts, and keep the same length every time you stop.": "الوقف على نَسْتَعِينُ يجعله مدًّا عارضًا للسكون: مدّه حركتين أو أربعًا أو ستًّا، والتزم المقدار نفسه في كل وقف.", "ص sounded light, like س": "خرجت الصاد مرقّقة كالسين", "ص is a heavy letter (tafkhīm). Lift the back of the tongue towards the roof of the mouth so the vowel after it sounds full and deep.": "الصاد حرف مفخّم. ارفع أقصى اللسان نحو الحنك الأعلى لتخرج الحركة بعدها ممتلئة عميقة.", "ق came out like ك": "خرجت القاف قريبة من الكاف", "ق is made at the very back of the tongue against the soft palate, further back than ك. Keep it deep and full.": "مخرج القاف أقصى اللسان مع ما يحاذيه من الحنك الأعلى، وهو أبعد من مخرج الكاف. اجعلها عميقة ممتلئة.", "{w}: correct": "{w}: صحيح", "Clear articulation and the right vowel lengths.": "مخارج واضحة ومقادير حركات صحيحة.", "Done. Here’s the kind of result the app gives (example)": "انتهى. هذا نوع النتيجة التي يقدّمها التطبيق (مثال)", "Example result: tap any word for its tip": "نتيجة نموذجية: اضغط على أي كلمة لترى الإرشاد", "Idris is typing": "إدريس يكتب", "Patterns of {r} ({tr}, “{m}”):": "أوزان {r} («{m}»):", "Same root, different pattern, new meaning.": "الجذر نفسه، وزن مختلف، معنى جديد.", "All {n} words →": "الكلمات كلها ({n}) ←", "The root {r} appears {n}× in the Qur’an, in {ay} verses across {su} surahs. It’s most frequent in {top}.": "ورد الجذر {r} في القرآن {n} مرة، في {ay} آية من {su} سورة، وأكثر وروده في {top}.", "Words you’ll meet:": "كلمات ستلقاها:", "See where it appears →": "اعرف أين ورد ←", "Quick recall (10 seconds): what is the pattern of {w}?": "سؤال التذكّر السريع (١٠ ثوانٍ): ما وزن {w}؟", "Correct! {a} it is. Want another root? Tap the root chip at the top.": "أحسنت! إنه {a}. تريد جذرًا آخر؟ اضغط على زر الجذر في الأعلى.", "Not quite: it’s {a}. Tap “Patterns” to see the whole family.": "ليس تمامًا: الجواب {a}. اضغط «الأوزان» لترى العائلة كاملة.", "Root switched to {r} (“{m}”).": "تمّ التبديل إلى الجذر {r} («{m}»).", "In this preview I can break down four roots (ك ت ب, ع ل م, ر ح م, ص ب ر): their patterns, where they appear in the Qur’an, or a quick quiz. In the app you can ask Idris anything about Arabic.": "في هذه المعاينة أشرح أربعة جذور (ك ت ب، ع ل م، ر ح م، ص ب ر): أوزانها، ومواضعها في القرآن، أو اختبارًا سريعًا. وفي التطبيق تسأل إدريس عن أي شيء في العربية.", "5 words in {s}s": "5 كلمات في {s} ثانية", "One root, five patterns, five meanings.": "جذر واحد، خمسة أوزان، خمسة معانٍ.", "{n} of 5 built": "بنيت {n} من 5", "Each pattern gives the root a new role. Try again?": "كل وزن يعطي الجذر دورًا جديدًا. تحاول مرة أخرى؟", "Play again": "العب مرة أخرى", "“{m}” · Qur’an {n}× · {w} words": "«{m}» · القرآن {n} مرة · {w} كلمات", "writing": "الكتابة", "mercy; womb": "الرحمة؛ الرَّحِم", "patience": "الصبر", "Al-Baqarah (48×)": "البقرة (٤٨ مرة)", "Al-Baqarah (102×)": "البقرة (١٠٢ مرة)", "Al-Baqarah and Maryam (20× each)": "البقرة ومريم (٢٠ مرة لكلٍّ منهما)", "Al-Baqarah (9×)": "البقرة (٩ مرات)", "book, scripture": "كتاب", "he wrote": "كتب", "writer": "من يكتب", "written": "مكتوب", "library, bookshop": "مكتبة", "he knew": "علِم", "all-knowing": "كثير العلم", "known": "معروف", "teacher": "معلّم", "teaching": "تعليم", "mercy": "رحمة", "merciful": "كثير الرحمة", "he showed mercy": "رحِم", "wombs, kinship ties": "الأرحام، القرابة", "shown mercy": "من نال الرحمة", "he was patient": "صبر", "patient one": "الصابر", "very patient": "كثير الصبر", "Qalqalah": "القلقلة", "Wasl": "وصل", "Tajweed": "تجويد", "Hifz": "حفظ", "HudHud": "الهدهد", "VERB": "فعل", "ADJECTIVE": "صفة", "PASSIVE": "اسم مفعول", "DOER": "اسم فاعل", "MASDAR": "مصدر"};</script>
 <script>
 /* ══ 2026-12 homepage revamp: live demo sandbox (vanilla JS, no deps) ══
@@ -1984,6 +1960,18 @@ setTimeout(function(){el.hidden=false;requestAnimationFrame(function(){requestAn
   });
   showRoot('ktb');
 })();
+</script>
+<div class="lx-sb" id="lx-sb" aria-hidden="true">
+  <div class="lx-sb__id"><img src="/images/qariai-logo-mark.webp" alt="" width="34" height="34"><div><b>QariAI</b><small>مجاني · 4.3 على Google Play</small></div></div>
+  <a class="lx-sb__cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_ar%26utm_content%3Dsticky_bar" data-ga-event="sticky_bar_play_store_click" aria-label="حمّل القارئ الذكي من Google Play">حمّل التطبيق</a>
+</div>
+<script>
+/* sticky install bar: mobile only, after the hero CTA scrolls away, hidden near the final CTA and footer */
+(function(){var b=document.getElementById('lx-sb');if(!b||!window.IntersectionObserver)return;
+var hero=document.querySelector('.lx-ctas'),end=[].slice.call(document.querySelectorAll('.lx-final,footer')),past=false,near=false;
+function u(){b.classList.toggle('is-on',past&&!near);b.setAttribute('aria-hidden',past&&!near?'false':'true')}
+if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
+var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
 </body>
 </html>
