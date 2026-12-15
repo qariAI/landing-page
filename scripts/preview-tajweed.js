@@ -23,6 +23,8 @@ const assets = new Map([
   ['/tajweed-challenge.js', ['tajweed-challenge.js', 'text/javascript']],
   ['/tajweed-challenge.css', ['tajweed-challenge.css', 'text/css']],
   ['/qariai-logo-mark.webp', ['qariai-logo-mark.webp', 'image/webp']],
+  ...['coach', 'recite', 'score'].map((name) => ['/images/tajweed-challenge-' + name + '.webp',
+    ['images/tajweed-challenge-' + name + '.webp', 'image/webp']]),
   ['/favicon.png', ['favicon.png', 'image/png']],
   ['/privacy', ['privacy.html', 'text/html']],
   ['/academy', ['academy/index.html', 'text/html']],

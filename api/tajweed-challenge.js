@@ -1,10 +1,12 @@
-const { createHmac, timingSafeEqual } = require('node:crypto');
+const { createHmac, randomUUID } = require('node:crypto');
 const { isIP } = require('node:net');
 const { openBucket, readStagingPdf, releasePaths } = require('../lib/tajweed-staging-pdfs');
 
 const cookieName = 'qari_tajweed_access';
 const files = { guide: 'TAJWEED_GUIDE_URL', planner: 'TAJWEED_PLANNER_URL' };
 const rateScript = "local n = redis.call('INCR', KEYS[1]); if n == 1 then redis.call('EXPIRE', KEYS[1], ARGV[1]) end; return n";
+const unlockScript = "if redis.call('GET', KEYS[1]) == ARGV[1] then return redis.call('DEL', KEYS[1]) end; return 0";
+const doneScript = "if redis.call('GET', KEYS[1]) == ARGV[1] then return redis.call('SET', KEYS[1], 'done', 'EX', 86400) end; return 0";
 
 module.exports = function handler(req, res) {
   return handle(req, res, process.env, fetch);
@@ -32,15 +34,20 @@ async function handle(req, res, env, request, local = false, createBucket = open
     ? Boolean(env.UPSTASH_BLOB_TOKEN)
     : env.VERCEL_ENV !== 'production' && Boolean(env.TAJWEED_GUIDE_URL && env.TAJWEED_PLANNER_URL && env.TAJWEED_PDF_TOKEN));
 
+  // The five-day course stays off until TAJWEED_EMAIL_COURSE=true and Brevo is configured.
+  const list = Number(env.BREVO_TAJWEED_LIST_ID);
+  const template = Number(env.BREVO_TAJWEED_DOI_TEMPLATE_ID);
+  const courseOn = env.TAJWEED_EMAIL_COURSE === 'true' && Boolean(env.BREVO_API_KEY) &&
+    Number.isSafeInteger(list) && list > 0 && Number.isSafeInteger(template) && template > 0 &&
+    Boolean(env.TAJWEED_PUBLIC_ORIGIN);
+
   try {
     if (req.method === 'GET') {
-      const file = new URL(req.url, 'http://localhost').searchParams.get('pdf');
+      const params = new URL(req.url, 'http://localhost').searchParams;
+      if (params.has('status')) return res.status(200).json({ ok: true, course: courseOn });
+      const file = params.get('pdf');
       if (!Object.hasOwn(files, file)) return reply(404, 'missing');
-      const access = (req.headers.cookie || '').match(new RegExp('(?:^|; )' + cookieName + '=(\\d+)\\.([a-f0-9]{64})(?:;|$)'));
-      if (!access || Number(access[1]) < Date.now() ||
-          !timingSafeEqual(Buffer.from(access[2]), Buffer.from(mac('access:' + access[1])))) {
-        return reply(403, 'signup_required');
-      }
+      // PDFs are free downloads: the page no longer asks for an email first.
       if (!materialsReady()) {
         return reply(503, 'materials_unavailable');
       }
@@ -100,7 +107,43 @@ async function handle(req, res, env, request, local = false, createBucket = open
         email.startsWith('.') || email.includes('..') || email.includes('.@') ||
         typeof body.marketing !== 'boolean' || body.website) return reply(400, 'invalid');
 
-    if (body.marketing) return reply(403, 'email_course_disabled');
+    if (body.marketing) {
+      if (!courseOn) return reply(403, 'email_course_disabled');
+      // Hosted previews can send confirmation only to the nominated test inbox.
+      const staging = env.VERCEL_ENV === 'preview' || (!local && env.VERCEL_ENV !== 'production');
+      if (staging && email !== env.TAJWEED_STAGING_TEST_EMAIL?.trim().toLowerCase()) {
+        return reply(403, 'preview_inbox_required');
+      }
+      if (staging && (list !== 45 || template !== 57)) return reply(503, 'unavailable');
+      const redirectionUrl = new URL('/tajweed-challenge?confirmed=1', env.TAJWEED_PUBLIC_ORIGIN).href;
+      const key = 'tajweed:doi:' + mac(email);
+      const lock = randomUUID();
+      if (await redis('SET', key, lock, 'NX', 'EX', 30) === 'OK') {
+        const headers = { 'api-key': env.BREVO_API_KEY, 'content-type': 'application/json' };
+        try {
+          const existing = await request('https://api.brevo.com/v3/contacts/' + encodeURIComponent(email), {
+            headers, signal: AbortSignal.timeout(5000),
+          });
+          if (!existing.ok && existing.status !== 404) throw new Error('Brevo lookup failed');
+          const contact = existing.ok ? await existing.json() : {};
+          // Unsubscribed or already enrolled contacts get no new confirmation.
+          // Preview may create only a new test contact, even if the inbox was nominated by mistake.
+          if (!(staging && existing.ok) && !contact.emailBlacklisted && !contact.listIds?.includes(list)) {
+            const confirmation = await request('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
+              method: 'POST', headers, signal: AbortSignal.timeout(5000),
+              body: JSON.stringify({ email, includeListIds: [list], templateId: template, redirectionUrl, contactPixelTrackingConsent: false }),
+            });
+            if (!confirmation.ok) throw new Error('Brevo confirmation failed');
+          }
+        } catch {
+          await redis('EVAL', unlockScript, 1, key, lock);
+          return reply(502, 'unavailable');
+        }
+        await redis('EVAL', doneScript, 1, key, lock);
+      } else if (await redis('GET', key) !== 'done') {
+        return reply(409, 'pending');
+      }
+    }
 
     const expiry = Date.now() + 86400000;
     res.setHeader('Set-Cookie', cookieName + '=' + expiry + '.' + mac('access:' + expiry) +
