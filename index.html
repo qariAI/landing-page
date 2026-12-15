@@ -1356,6 +1356,8 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .hs-trust span+span::before{content:"";width:4px;height:4px;border-radius:50%;background:rgba(15,23,42,.25);margin-inline-end:12px}
 .hs-trust b{color:var(--lx-em9)}
 @media(max-width:980px){.hs-trust{justify-content:center}}
+/* tighter mushaf-like word spacing in the demo āyah */
+.lx-hero .lc-ayah{gap:0 2px}.lx-hero .lc-w{padding:0 2px}.lx-hero .lc-w::after{left:4px;right:4px}
 @media(max-width:760px){.lx-hero .hs-badge{margin-top:14px}.hs-trust{gap:6px 10px;font-size:12.5px;flex-wrap:nowrap}.hs-trust span+span::before{margin-inline-end:8px}}
 @media(max-width:420px){.hs-trust span:nth-child(3){display:none}}
 </style>
@@ -1414,7 +1416,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-hero__copy">
           <!-- lc:eyebrow --><span class="lx-eyebrow hs-badge">AI Tajweed coach</span><!-- /lc:eyebrow -->
           <h1 id="hero-title" class="lx-h1">Perfect your recitation with <em class="hs-name">Idris</em></h1>
-          <!-- lc:lede --><p class="lx-lede"><b class="hs-hl">Your personal Qur’an tutor</b> that hears every letter and shows you exactly what to fix.</p><!-- /lc:lede -->
+          <!-- lc:lede --><p class="lx-lede"><b class="hs-hl">Meet Idris, your AI Qur’an tutor.</b> It hears every letter and shows you what to fix.</p><!-- /lc:lede -->
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dhero" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1447,7 +1449,7 @@ window.addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;if(!ra
 document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
         <!-- lc:check --><div id="demo" class="lx-device lc" data-state="idle" aria-label="10-second Tajweed check">
           <div class="lx-screen">
-            <div class="lx-screen__top"><span class="lx-pill lc-pill">Try it</span></div>
+            <div class="lx-screen__top"><span class="lx-pill lc-pill">Interactive preview</span><span>10-second Tajweed check</span></div>
             <div class="lc-body">
               <div class="lx-rc lc-stage">
                 <span class="lx-rc__ref">Al-Fātiḥah 1:6</span>
@@ -1465,7 +1467,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
                 <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dhero_check" data-ga-event="hero_check_play_store_click">Get your own result in the app</a>
                 <button type="button" class="lx-link" id="lc-again">Try again</button>
               </div>
-              <p class="lx-note">Sample result. Nothing is uploaded.</p>
+              <p class="lx-note">Nothing is uploaded. This preview shows a sample result; the app checks your real recitation.</p>
             </div>
           </div>
         </div><!-- /lc:check -->
