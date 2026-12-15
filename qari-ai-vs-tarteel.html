@@ -52,11 +52,11 @@
 </script>
 <style>
 :root {
-  --bg:#080e12; --bg2:#0d1820; --bg3:#111f2a;
-  --emerald:#10b981; --emerald2:#059669; --emerald3:#047857;
-  --gold:#d4af37; --text:#e8f0eb; --muted:#6b8a7a;
-  --border:rgba(16,185,129,0.15); --card:rgba(13,24,32,0.85);
-  --red:#ef4444; --amber:#f59e0b;
+  --bg:#FBF8F1; --bg2:#F3ECDF; --bg3:#ECE3D2;
+  --emerald:#047857; --emerald2:#059669; --emerald3:#065f46;
+  --gold:#8a6a35; --text:#1c2b24; --muted:#4f6158;
+  --border:rgba(12,59,46,0.14); --card:#ffffff;
+  --red:#b91c1c; --amber:#b45309;
 }
 *,::before,::after{box-sizing:border-box;margin:0;padding:0}
 html{line-height:1.6;scroll-behavior:smooth}
@@ -70,7 +70,7 @@ a{color:inherit;text-decoration:none}
 nav{position:fixed;top:0;width:100%;z-index:100;background:#ffffff;backdrop-filter:blur(16px);border-bottom:1px solid rgba(0,0,0,0.08);padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between}
 .nav-right{display:flex;align-items:center;gap:1rem}
 .nav-link{color:#0f172a;font-size:0.85rem;transition:color 0.2s;font-weight:500}
-.nav-link:hover{color:#34d399}
+.nav-link:hover{color:#047857}
 .nav-cta{background:#059669;color:#fff;padding:8px 18px;border-radius:100px;font-size:0.82rem;font-weight:600;transition:background 0.2s}
 .nav-cta:hover{background:#047857}
 
@@ -86,20 +86,20 @@ h1 em{font-style:normal;color:var(--emerald)}
 /* VERDICT BADGE */
 .verdict-banner{background:linear-gradient(135deg,rgba(16,185,129,0.1),rgba(5,150,105,0.15));border:1px solid var(--border);border-radius:14px;padding:20px 24px;margin-bottom:48px;display:flex;align-items:center;gap:16px}
 .verdict-icon{font-size:2rem;flex-shrink:0}
-.verdict-text{font-size:0.95rem;color:#a8c0b0;line-height:1.6}
+.verdict-text{font-size:0.95rem;color:#4f6158;line-height:1.6}
 .verdict-text strong{color:var(--text)}
 
 /* COMPARISON TABLE */
 .compare-table{width:100%;border-collapse:collapse;margin:24px 0 40px;border-radius:14px;overflow:hidden}
 .compare-table th{padding:14px 18px;font-size:0.78rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase}
 .compare-table th:first-child{background:var(--bg2);color:var(--muted);text-align:left;width:38%}
-.compare-table th.col-tarteel{background:rgba(255,255,255,0.04);color:#94a3b8;text-align:center}
+.compare-table th.col-tarteel{background:rgba(12,59,46,0.06);color:#5b6b62;text-align:center}
 .compare-table th.col-qari{background:rgba(16,185,129,0.12);color:var(--emerald);text-align:center}
-.compare-table td{padding:13px 18px;font-size:0.875rem;border-top:1px solid rgba(255,255,255,0.05)}
+.compare-table td{padding:13px 18px;font-size:0.875rem;border-top:1px solid rgba(12,59,46,0.08)}
 .compare-table td:first-child{color:var(--muted);font-weight:500}
-.compare-table td.col-tarteel{background:rgba(255,255,255,0.02);text-align:center;color:#94a3b8}
-.compare-table td.col-qari{background:rgba(16,185,129,0.05);text-align:center;color:#34d399;font-weight:600}
-.compare-table tr:hover td{background:rgba(255,255,255,0.03)}
+.compare-table td.col-tarteel{background:rgba(12,59,46,0.03);text-align:center;color:#5b6b62}
+.compare-table td.col-qari{background:rgba(16,185,129,0.05);text-align:center;color:#047857;font-weight:600}
+.compare-table tr:hover td{background:rgba(12,59,46,0.04)}
 .win{color:var(--emerald)}
 .lose{color:#64748b}
 .check{color:var(--emerald);font-size:1.1rem}
@@ -109,20 +109,20 @@ h1 em{font-style:normal;color:var(--emerald)}
 h2{font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:700;margin:48px 0 16px;color:var(--text)}
 h2::before{content:'';display:block;width:40px;height:2px;background:var(--emerald2);margin-bottom:12px;border-radius:2px}
 h3{font-size:1rem;font-weight:700;color:var(--text);margin:24px 0 10px}
-p{color:#a8c0b0;line-height:1.8;margin-bottom:14px;font-size:0.93rem}
+p{color:#4f6158;line-height:1.8;margin-bottom:14px;font-size:0.93rem}
 p:last-child{margin-bottom:0}
 strong{color:var(--text);font-weight:600}
 
 /* CARDS */
 .card-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.card{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:18px 20px}
+.card{background:var(--card);border:1px solid rgba(12,59,46,0.09);border-radius:12px;padding:18px 20px}
 .card.qari{border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.05)}
-.card.tarteel{border-color:rgba(255,255,255,0.08)}
+.card.tarteel{border-color:rgba(12,59,46,0.12)}
 .card-label{font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px}
 .card.qari .card-label{color:var(--emerald)}
 .card.tarteel .card-label{color:#64748b}
 .card ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.card ul li{font-size:0.85rem;color:#a8c0b0;display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.card ul li{font-size:0.85rem;color:#4f6158;display:flex;align-items:flex-start;gap:8px;line-height:1.5}
 .card ul li::before{content:'→';color:var(--emerald);flex-shrink:0;margin-top:1px}
 .card.tarteel ul li::before{color:#475569}
 
@@ -132,29 +132,29 @@ strong{color:var(--text);font-weight:600}
 
 /* FEEDBACK EXAMPLE */
 .feedback-compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.feedback-box{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid rgba(255,255,255,0.06)}
+.feedback-box{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid rgba(12,59,46,0.09)}
 .feedback-box.bad{border-left:3px solid #ef4444}
 .feedback-box.good{border-left:3px solid var(--emerald)}
 .fb-label{font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px}
 .feedback-box.bad .fb-label{color:#ef4444}
 .feedback-box.good .fb-label{color:var(--emerald)}
-.fb-text{font-size:0.88rem;color:#a8c0b0;line-height:1.5;font-style:italic}
+.fb-text{font-size:0.88rem;color:#4f6158;line-height:1.5;font-style:italic}
 
 /* USE CASE TABLE */
 .use-table{width:100%;border-collapse:collapse;margin:20px 0}
 .use-table th{background:var(--bg2);padding:12px 16px;font-size:0.75rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);text-align:left}
-.use-table td{padding:12px 16px;font-size:0.875rem;border-top:1px solid rgba(255,255,255,0.05);color:#a8c0b0}
+.use-table td{padding:12px 16px;font-size:0.875rem;border-top:1px solid rgba(12,59,46,0.08);color:#4f6158}
 .use-table td:last-child{font-weight:600;color:var(--emerald)}
 
 /* CHOOSE BOXES */
 .choose-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.choose-box{background:var(--card);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:20px}
+.choose-box{background:var(--card);border:1px solid rgba(12,59,46,0.11);border-radius:12px;padding:20px}
 .choose-box.recommended{border-color:rgba(16,185,129,0.3);background:rgba(16,185,129,0.06)}
 .choose-title{font-size:0.78rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:12px}
 .choose-box.recommended .choose-title{color:var(--emerald)}
 .choose-box:not(.recommended) .choose-title{color:#64748b}
 .choose-box ul{list-style:none;display:flex;flex-direction:column;gap:7px}
-.choose-box ul li{font-size:0.85rem;color:#a8c0b0;display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.choose-box ul li{font-size:0.85rem;color:#4f6158;display:flex;align-items:flex-start;gap:8px;line-height:1.5}
 
 /* FAQ */
 .faq-item{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:12px}
@@ -175,7 +175,7 @@ strong{color:var(--text);font-weight:600}
 .cta-box p{color:var(--muted);font-size:0.88rem;margin-bottom:20px}
 .cta-primary{display:inline-flex;align-items:center;gap:8px;background:var(--emerald2);color:#fff;padding:13px 26px;border-radius:100px;font-weight:700;font-size:0.9rem;transition:all 0.2s}
 .cta-primary:hover{background:var(--emerald3);transform:translateY(-1px)}
-.cta-secondary{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:0.82rem;margin-top:12px;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:2px}
+.cta-secondary{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:0.82rem;margin-top:12px;border-bottom:1px solid rgba(12,59,46,0.15);padding-bottom:2px}
 .cta-secondary:hover{color:var(--text)}
 
 /* FOOTER */
@@ -188,22 +188,23 @@ footer a:hover{text-decoration:underline}
   .nav-right .nav-link{display:none}
   h1{font-size:1.7rem}
 }
+footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{color:#cbd5e1}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=3"/>
 </head>
 <body>
 
 <!-- NAV -->
-<nav style="background:rgba(255,255,255,1);backdrop-filter:blur(12px);box-shadow:0 1px 3px rgba(0,0,0,0.08);z-index:100;height:116px;display:flex;align-items:center;padding:0 2rem;">
-  <div style="max-width:80rem;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;">
+<nav class="sn" aria-label="QariAI">
+  <div class="sn-inner">
     <a class="qa-brand" href="/" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-    <div style="display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;">
-      <a href="/academy" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Academy</a>
-      <a href="/tajweed-mistakes-checker" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Free Checker</a>
-      <a href="/best-ai-quran-app" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">Compare Apps</a>
-      <a href="/ar" style="border:1.5px solid #059669;color:#34d399;padding:5px 12px;border-radius:9999px;font-size:0.8rem;font-weight:700;text-decoration:none;">AR</a>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="background:#059669;color:#fff;padding:8px 18px;border-radius:9999px;font-size:0.82rem;font-weight:600;text-decoration:none;" onmouseover="this.style.background='#047857'" onmouseout="this.style.background='#059669'">Download Free</a>
+    <div class="sn-links"><a href="/academy">Academy</a><a href="/tajweed-mistakes-checker">Free Checker</a><a href="/best-ai-quran-app">Compare Apps</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="Language"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>EN</span></summary><div class="sn-drop"><a href="/compare/qari-ai-vs-tarteel" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar" hreflang="ar" lang="ar">العربية</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Download Free</span><span class="sn-cta__short">Download</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/academy">Academy</a><a href="/tajweed-mistakes-checker">Free Checker</a><a href="/best-ai-quran-app">Compare Apps</a></div></details>
     </div>
   </div>
 </nav>
@@ -211,7 +212,7 @@ footer a:hover{text-decoration:underline}
 <div class="page-wrap">
 
   <div style="font-size:0.82rem;color:#6b8a7a;margin-bottom:14px;">
-    <a href="/academy" style="color:#10b981;">Academy</a> <span style="opacity:.5;">›</span> Compare <span style="opacity:.5;">›</span> QariAI vs Tarteel
+    <a href="/academy" style="color:#047857;">Academy</a> <span style="opacity:.5;">›</span> Compare <span style="opacity:.5;">›</span> QariAI vs Tarteel
   </div>
 
   <!-- HERO -->
@@ -488,5 +489,6 @@ footer a:hover{text-decoration:underline}
     </div>
   </div>
 </footer>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.sn-dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 </body>
 </html>

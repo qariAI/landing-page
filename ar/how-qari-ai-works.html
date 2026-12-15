@@ -41,7 +41,7 @@
 }
 </script>
 <style>
-:root{--bg:#080e12;--bg2:#0d1820;--emerald:#10b981;--emerald2:#059669;--emerald3:#047857;--gold:#d4af37;--text:#e8f0eb;--muted:#6b8a7a;--border:rgba(16,185,129,0.15);--card:rgba(13,24,32,0.85)}
+:root{--bg:#FBF8F1;--bg2:#F3ECDF;--emerald:#047857;--emerald2:#059669;--emerald3:#065f46;--gold:#8a6a35;--text:#1c2b24;--muted:#4f6158;--border:rgba(12,59,46,0.14);--card:#ffffff}
 *,::before,::after{box-sizing:border-box;margin:0;padding:0}
 html{line-height:1.6;scroll-behavior:smooth}
 body{font-family:'Noto Naskh Arabic','DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 nav{position:fixed;top:0;width:100%;z-index:100;background:#ffffff;backdrop-filter:blur(16px);border-bottom:1px solid rgba(0,0,0,0.08);padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between}
 .nav-right{display:flex;align-items:center;gap:1rem}
 .nav-link{color:#0f172a;font-size:0.85rem;transition:color 0.2s;font-weight:500}
-.nav-link:hover{color:#34d399}
+.nav-link:hover{color:#047857}
 .nav-cta{background:#059669;color:#fff;padding:8px 18px;border-radius:100px;font-size:0.82rem;font-weight:600;transition:background 0.2s}
 .nav-cta:hover{background:#047857}
 .page-wrap{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:130px 2rem 80px 2rem}
@@ -61,7 +61,7 @@ h1 em{font-style:normal;color:var(--emerald)}
 h2{font-family:'Noto Naskh Arabic',serif;font-size:1.55rem;font-weight:700;margin:48px 0 16px;color:var(--text)}
 h2::after{content:'';display:block;width:40px;height:2px;background:var(--emerald2);margin-top:10px;border-radius:2px}
 h3{font-size:1rem;font-weight:700;color:var(--text);margin:20px 0 8px}
-p{color:#a8c0b0;line-height:2;margin-bottom:14px;font-size:0.97rem}
+p{color:#4f6158;line-height:2;margin-bottom:14px;font-size:0.97rem}
 p:last-child{margin-bottom:0}
 strong{color:var(--text);font-weight:700}
 
@@ -73,30 +73,30 @@ strong{color:var(--text);font-weight:700}
 .step-body{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;flex:1;margin-bottom:16px}
 .step-title{font-weight:700;font-size:1.05rem;color:var(--text);margin-bottom:8px}
 .step-body ul{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px}
-.step-body ul li{font-size:0.9rem;color:#a8c0b0;display:flex;align-items:flex-start;gap:8px;line-height:1.7;flex-direction:row-reverse}
+.step-body ul li{font-size:0.9rem;color:#4f6158;display:flex;align-items:flex-start;gap:8px;line-height:1.7;flex-direction:row-reverse}
 .step-body ul li::after{content:'←';color:var(--emerald);flex-shrink:0}
 
 /* Cards */
 .card-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.card{background:var(--card);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:18px 20px}
+.card{background:var(--card);border:1px solid rgba(12,59,46,0.11);border-radius:12px;padding:18px 20px}
 .card.green{border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.05)}
 .card.gold{border-color:rgba(212,175,55,0.25);background:rgba(212,175,55,0.04)}
 .card-label{font-size:0.75rem;font-weight:700;letter-spacing:0.04em;margin-bottom:10px;color:var(--muted)}
 .card.green .card-label{color:var(--emerald)}
 .card.gold .card-label{color:var(--gold)}
 .card ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.card ul li{font-size:0.9rem;color:#a8c0b0;display:flex;align-items:flex-start;gap:8px;line-height:1.7;flex-direction:row-reverse}
+.card ul li{font-size:0.9rem;color:#4f6158;display:flex;align-items:flex-start;gap:8px;line-height:1.7;flex-direction:row-reverse}
 .card ul li::after{content:'←';color:var(--emerald);flex-shrink:0}
 
 /* Feedback example */
 .feedback-compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.fb{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid rgba(255,255,255,0.06)}
+.fb{background:var(--card);border-radius:12px;padding:16px 18px;border:1px solid rgba(12,59,46,0.09)}
 .fb.bad{border-right:3px solid #ef4444}
 .fb.good{border-right:3px solid var(--emerald)}
 .fb-label{font-size:0.72rem;font-weight:700;letter-spacing:0.04em;margin-bottom:8px}
 .fb.bad .fb-label{color:#ef4444}
 .fb.good .fb-label{color:var(--emerald)}
-.fb p{font-size:0.9rem;color:#a8c0b0;margin:0;line-height:1.8}
+.fb p{font-size:0.9rem;color:#4f6158;margin:0;line-height:1.8}
 
 /* Highlight */
 .highlight{background:rgba(16,185,129,0.06);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin:20px 0}
@@ -105,7 +105,7 @@ strong{color:var(--text);font-weight:700}
 /* Important box — for "AI doesn't replace teachers" */
 .important-box{background:rgba(212,175,55,0.06);border:1px solid rgba(212,175,55,0.3);border-radius:14px;padding:22px 26px;margin:24px 0;position:relative}
 .important-box::before{content:'تنبيه مهم';position:absolute;top:-12px;right:20px;background:var(--bg);padding:2px 12px;font-size:0.7rem;font-weight:700;color:var(--gold);letter-spacing:0.05em;border:1px solid rgba(212,175,55,0.3);border-radius:100px}
-.important-box p{margin:0;font-size:0.95rem;color:#c8b870;line-height:2}
+.important-box p{margin:0;font-size:0.95rem;color:#8a6a35;line-height:2}
 .important-box strong{color:var(--gold)}
 
 /* Privacy box */
@@ -120,7 +120,7 @@ strong{color:var(--text);font-weight:700}
 
 /* Severity bar */
 .severity-row{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}
-.sev{flex:1;min-width:120px;background:var(--card);border-radius:10px;padding:12px 16px;border:1px solid rgba(255,255,255,0.06);text-align:center}
+.sev{flex:1;min-width:120px;background:var(--card);border-radius:10px;padding:12px 16px;border:1px solid rgba(12,59,46,0.09);text-align:center}
 .sev-dot{width:10px;height:10px;border-radius:50%;margin:0 auto 8px;display:block}
 .sev-label{font-size:0.78rem;font-weight:700;color:var(--text);margin-bottom:4px}
 .sev-desc{font-size:0.75rem;color:var(--muted)}
@@ -128,7 +128,7 @@ strong{color:var(--text);font-weight:700}
 /* Summary box */
 .summary{background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(5,150,105,0.12));border:1px solid var(--border);border-radius:14px;padding:24px;margin:32px 0}
 .summary ol{list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:sum}
-.summary ol li{display:flex;align-items:flex-start;gap:12px;font-size:0.93rem;color:#a8c0b0;counter-increment:sum;flex-direction:row-reverse}
+.summary ol li{display:flex;align-items:flex-start;gap:12px;font-size:0.93rem;color:#4f6158;counter-increment:sum;flex-direction:row-reverse}
 .summary ol li::after{content:counter(sum);background:var(--emerald2);color:white;width:24px;height:24px;min-width:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;margin-top:1px;font-family:'DM Sans',sans-serif}
 
 /* Internal links */
@@ -146,7 +146,7 @@ strong{color:var(--text);font-weight:700}
 .cta-primary:hover{background:var(--emerald3);transform:translateY(-1px)}
 
 footer{position:relative;z-index:1;background:#064e3b;color:#e2e8f0;padding:3rem 1.5rem 2rem}
-footer a{color:#34d399}
+footer a{color:#047857}
 footer a:hover{text-decoration:underline}
 
 @media(max-width:640px){
@@ -155,6 +155,7 @@ footer a:hover{text-decoration:underline}
   .nav-right .nav-link{display:none}
   h1{font-size:1.7rem}
 }
+footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{color:#cbd5e1}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 <!-- Google tag (gtag.js) -->
@@ -166,17 +167,18 @@ footer a:hover{text-decoration:underline}
   gtag('config', 'G-XXXXXXXXXX');
 </script>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=3"/>
 </head>
 <body>
 
-<nav style="background:rgba(255,255,255,1);backdrop-filter:blur(12px);box-shadow:0 1px 3px rgba(0,0,0,0.08);z-index:100;height:116px;display:flex;align-items:center;padding:0 2rem;">
-  <div style="max-width:80rem;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;">
+<nav class="sn" aria-label="QariAI">
+  <div class="sn-inner">
     <a class="qa-brand" href="/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-    <div style="display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;">
-      <a href="/ar/tajweed-rules" style="color:#0f172a;font-size:0.9rem;font-weight:600;text-decoration:none;font-family:'Noto Naskh Arabic',sans-serif;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">أحكام التجويد</a>
-      <a href="/ar/fahs-akhta-al-tajweed" style="color:#0f172a;font-size:0.9rem;font-weight:600;text-decoration:none;font-family:'Noto Naskh Arabic',sans-serif;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">اختبر تلاوتك</a>
-      <a href="/how-qari-ai-works" style="border:1.5px solid #059669;color:#059669;padding:5px 12px;border-radius:9999px;font-size:0.82rem;font-weight:700;text-decoration:none;font-family:'DM Sans',sans-serif;">EN</a>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="background:#059669;color:#fff;padding:10px 20px;border-radius:9999px;font-size:0.9rem;font-weight:700;text-decoration:none;font-family:'Noto Naskh Arabic',sans-serif;" onmouseover="this.style.background='#047857'" onmouseout="this.style.background='#059669'">ابدأ التلاوة مجاناً</a>
+    <div class="sn-links"><a href="/ar/tajweed-rules">أحكام التجويد</a><a href="/ar/fahs-akhta-al-tajweed">اختبر تلاوتك</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="اللغة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>AR</span></summary><div class="sn-drop"><a href="/how-qari-ai-works" hreflang="en" lang="en">English</a><a href="/ar/how-qari-ai-works" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="/fr/comment-fonctionne-qariai" hreflang="fr" lang="fr">Français</a><a href="/ms/bagaimana-qariai-berfungsi" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/qariai-nasil-calisir" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/qariai-kaise-kaam-karta-hai" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">ابدأ التلاوة مجاناً</span><span class="sn-cta__short">حمّل</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="القائمة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ar/tajweed-rules">أحكام التجويد</a><a href="/ar/fahs-akhta-al-tajweed">اختبر تلاوتك</a></div></details>
     </div>
   </div>
 </nav>
@@ -357,7 +359,7 @@ footer a:hover{text-decoration:underline}
       <div class="sev-desc">يُغيّر المعنى أو يُخلّ بالتلاوة تماماً</div>
     </div>
     <div class="sev">
-      <span class="sev-dot" style="background:#f59e0b;"></span>
+      <span class="sev-dot" style="background:#b45309;"></span>
       <div class="sev-label">يحتاج مراجعة</div>
       <div class="sev-desc">انتهاك قاعدة تجويدية واضحة</div>
     </div>
@@ -529,5 +531,6 @@ footer a:hover{text-decoration:underline}
   </div>
 </footer>
 
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.sn-dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 </body>
 </html>
