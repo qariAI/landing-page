@@ -1,4 +1,4 @@
-const { createHmac, randomUUID, timingSafeEqual } = require('node:crypto');
+const { createHmac, randomUUID } = require('node:crypto');
 const { isIP } = require('node:net');
 const { openBucket, readStagingPdf, releasePaths } = require('../lib/tajweed-staging-pdfs');
 
@@ -47,11 +47,7 @@ async function handle(req, res, env, request, local = false, createBucket = open
       if (params.has('status')) return res.status(200).json({ ok: true, course: courseOn });
       const file = params.get('pdf');
       if (!Object.hasOwn(files, file)) return reply(404, 'missing');
-      const access = (req.headers.cookie || '').match(new RegExp('(?:^|; )' + cookieName + '=(\\d+)\\.([a-f0-9]{64})(?:;|$)'));
-      if (!access || Number(access[1]) < Date.now() ||
-          !timingSafeEqual(Buffer.from(access[2]), Buffer.from(mac('access:' + access[1])))) {
-        return reply(403, 'signup_required');
-      }
+      // PDFs are free downloads: the page no longer asks for an email first.
       if (!materialsReady()) {
         return reply(503, 'materials_unavailable');
       }
