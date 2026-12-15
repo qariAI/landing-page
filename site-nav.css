@@ -1,6 +1,8 @@
 /* Shared compact site header: links, language menu, CTA, and a mobile menu.
    Markup: <nav class="sn"><div class="sn-inner">brand · .sn-links · .sn-right(details.sn-lang, a.sn-cta, details.sn-menu)</div></nav> */
-nav.sn{position:fixed;top:0;inset-inline:0;width:100%;z-index:100;height:auto;padding:0}
+nav.sn{height:auto !important;min-height:0;padding:0 !important;display:block !important;z-index:100}
+/* Pages whose own CSS doesn't fix the header still get a sticky bar. */
+nav.sn:not([style]){position:fixed;top:0;left:0;right:0;width:100%}
 .sn-inner{max-width:80rem;margin:0 auto;min-height:68px;display:flex;align-items:center;gap:16px;padding:0 24px}
 .sn-links{display:flex;align-items:center;gap:22px;margin-inline-start:auto}
 .sn-links a{color:#1f2a24;text-decoration:none;font:600 14.5px/1.2 Inter,system-ui,sans-serif;white-space:nowrap}
@@ -24,3 +26,16 @@ nav.sn{position:fixed;top:0;inset-inline:0;width:100%;z-index:100;height:auto;pa
 [dir=rtl] .sn-links a{font-family:'Noto Naskh Arabic',Inter,serif}
 @media(max-width:900px){.sn-links{display:none}.sn-menu{display:block}.sn-right{margin-inline-start:auto}}
 @media(max-width:600px){.sn-inner{padding:0 14px;gap:8px;min-height:64px}.sn-right{gap:8px}.sn-cta{padding:0 14px;font-size:13px}.sn-cta__long{display:none}.sn-cta__short{display:inline}}
+/* Dark pages: header matches the page instead of the cream bar. */
+nav.sn.sn--dark{background:rgba(9,20,22,.94) !important;border-bottom:1px solid rgba(255,255,255,.08) !important;backdrop-filter:blur(12px)}
+.sn--dark .qa-brand{color:#f1f5f9 !important}
+.sn--dark .qa-brand img{border-color:rgba(255,255,255,.18)}
+.sn--dark .sn-links a{color:#e2e8f0}
+.sn--dark .sn-links a:hover{color:#34d399}
+.sn--dark .sn-dd summary{background:transparent;border-color:rgba(255,255,255,.2);color:#f1f5f9}
+.sn--dark .sn-dd[open] summary{background:rgba(255,255,255,.08)}
+.sn--dark .sn-drop{background:#0f1f22;border-color:rgba(255,255,255,.12);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.sn--dark .sn-drop a{color:#e2e8f0}
+.sn--dark .sn-drop a:hover,.sn--dark .sn-drop a[aria-current]{background:rgba(255,255,255,.07);color:#34d399}
+nav.sn.sn--dark .sn-cta{background:#059669 !important;border-color:#059669 !important}
+nav.sn.sn--dark .sn-cta:hover{background:#047857 !important}
