@@ -124,7 +124,7 @@
     <nav class="breadcrumb"><a href="https://qariai.app/academy">Academy</a><span>›</span><a href="https://qariai.app/academy/how-ai-detects-tajweed-mistakes">How AI Detects Mistakes</a></nav>
     <span class="article-tag" style="background:rgba(139,92,246,.1);color:#5b21b6;">Technical Deep Dive</span>
     <h1>How AI Detects Tajweed Mistakes<br/><em>in Real Time</em></h1>
-    <div class="article-meta"><span>📖 13 min read</span><span>·</span><span>Updated June 2026</span></div>
+    <div class="article-meta"><span><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-quran"/></svg> 13 min read</span><span>·</span><span>Updated June 2026</span></div>
     <p class="article-lede">When you recite into an AI Tajweed app, what's actually happening? This guide walks through the full process — from audio waveform to rule-specific correction — explaining the technology plainly and honestly, including where it works well and where it still falls short.</p>
   </div>
 </header>
@@ -157,7 +157,7 @@
 <p>A neural network trained on large amounts of labelled audio learns to map spectrograms to phoneme probabilities. Given a slice of audio, it outputs something like: "this is probably a <em>qāf</em> (80% confidence), possibly a <em>kāf</em> (15%), unlikely anything else (5%)." The model doesn't produce a single answer — it produces a probability distribution.</p>
 
 <div class="stage">
-  <div class="stage-icon">🎙️</div>
+  <div class="stage-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg></div>
   <div class="stage-body">
     <h3>The Arabic Phoneme Challenge</h3>
     <p>General Arabic speech recognition is trained on Modern Standard Arabic and dialects. Quranic Arabic requires distinctions that everyday speech has collapsed: the difference between an emphatic and non-emphatic consonant, the precise quality of long vowels, the articulation points of letters like <em>ḥā'</em>, <em>ʿayn</em>, and <em>ḫā'</em>. Quranic-specific models must be trained on Quranic recitation data — not just Arabic conversation — to capture these distinctions reliably.</p>
@@ -169,7 +169,7 @@
 <p>For each position in a given verse, the system knows two things: what phoneme (or phoneme sequence) <em>should</em> appear according to the Tajweed rules, and which rule governs that expectation. If the observed phoneme diverges from the expected one, the system can attribute that divergence to a specific rule violation.</p>
 
 <div class="stage">
-  <div class="stage-icon">📋</div>
+  <div class="stage-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-note"/></svg></div>
   <div class="stage-body">
     <h3>Example: Noon Sakinah before Bā'</h3>
     <p>The Noon Sakinah (نْ) before a Bā' (ب) must become an Iqlab — the noon transforms into a mīm sound with ghunna. The rule-set encodes this: at this specific position in this specific verse, the expected output is a nasalised bilabial sound, not a noon. If the phoneme extractor identifies a noon, the system flags an Iqlab violation. If it identifies the correct mīm-like sound, it marks the rule as applied correctly.</p>
@@ -177,7 +177,7 @@
 </div>
 
 <div class="stage">
-  <div class="stage-icon">⏱️</div>
+  <div class="stage-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-clock"/></svg></div>
   <div class="stage-body">
     <h3>Duration-Based Rules: Madd</h3>
     <p>Madd rules require a different detection approach — not phoneme identity but phoneme duration. The system measures how long the long vowel was held and compares it to the expected count for that Madd type. A Madd ṭabīʿī should be 2 counts; a Madd muttaṣil should be 4–5. Duration detection is less precise than phoneme identity detection — a count is a fuzzy target, not a binary — which is why Madd corrections from AI systems should be treated as directional guidance rather than exact verdicts.</p>
@@ -261,7 +261,7 @@
     <a href="https://qariai.app/about">About</a><a href="mailto:salam@qariai.app">Contact</a>
     <a href="https://qariai.app/privacy">Privacy</a><a href="https://qariai.app/terms">Terms</a>
   </div>
-  <p>© 2026 QariAI · Built with ❤️ for the Ummah · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">Download on Android</a></p>
+  <p>© 2026 QariAI · Built with <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#be123c" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-heart"/></svg> for the Ummah · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">Download on Android</a></p>
   <p style="margin-top:6px;opacity:.6;">May Allah accept this work and make it beneficial · إن شاء الله</p>
 </footer>
 <script defer src="/_vercel/insights/script.js"></script>

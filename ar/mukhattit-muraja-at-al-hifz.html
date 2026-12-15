@@ -263,7 +263,7 @@
 <div class="app-wrap">
 
   <div class="today-card">
-    <div class="today-label">📅 مراجعة اليوم</div>
+    <div class="today-label"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-calendar"/></svg> مراجعة اليوم</div>
     <div class="today-date" id="todayDate"></div>
     <div id="todayContent">
       <div class="today-empty">أضف سورة أو جزءًا أدناه لتبدأ جدول مراجعتك.</div>
@@ -340,7 +340,7 @@
     <a href="https://qariai.app/ar/about">من نحن</a>
     <a href="mailto:salam@qariai.app">تواصل</a>
   </div>
-  <p>© 2026 QariAI · صُنع بـ❤️ للأمة · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">حمّله على Android</a></p>
+  <p>© 2026 QariAI · صُنع بـ<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#be123c" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-heart"/></svg> للأمة · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">حمّله على Android</a></p>
   <p style="margin-top:6px;opacity:0.6;">نسأل الله أن يتقبّل هذا العمل وينفع به · إن شاء الله</p>
 </footer>
 
@@ -349,7 +349,7 @@
   const STORAGE_KEY = 'qariai_hifz_portions_v1';
   const INTERVALS = { new: 1, building: 3, solid: 7 };
   const LABELS = { new: 'جديد', building: 'قيد التثبيت', solid: 'متقن' };
-  const ICONS = { new: '🌱', building: '🌿', solid: '🌳' };
+  const ICONS = { new: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>', building: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>', solid: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>' };
 
   function loadPortions() {
     try {
