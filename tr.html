@@ -802,6 +802,12 @@ html{scroll-padding-top:76px}
 .lx-tutor__name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin-bottom:2px}.lx-tutor__bub .lx-tutor__name b{margin:0;white-space:nowrap}
 [dir=rtl] .lx-tutor__bub{border-radius:18px 18px 6px 18px}[dir=rtl] .lx-tutor__bub b{margin:0 0 0 6px}
 @media(min-width:980px){.lx-tutor{position:absolute;z-index:3;left:-64px;bottom:-34px;margin:0;max-width:300px}[dir=rtl] .lx-tutor{left:auto;right:-64px}}
+.lx-tutor__av{transition:transform .25s ease-out;will-change:transform}
+.lx-tutor__float{flex:none;animation:lx-bob 3.6s ease-in-out infinite}
+@keyframes lx-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.lx-tutor__msgs{display:grid}.lx-tutor__msgs>span{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .45s,transform .45s,visibility 0s .45s}
+.lx-tutor__msgs>span.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .45s,transform .45s}
+@media(prefers-reduced-motion:reduce){.lx-tutor__float{animation:none}.lx-tutor__av{transition:none}.lx-tutor__msgs>span{transition:none}}
 .lx-device{position:relative;margin:0 auto;width:100%;max-width:440px;background:var(--lx-navy);border-radius:34px;padding:10px;box-shadow:0 30px 70px rgba(15,23,42,.25),0 0 0 1px rgba(255,255,255,.06) inset}
 .lx-device::after{content:"";position:absolute;inset:-40px -30px auto auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.28),transparent 70%);z-index:-1}
 .lx-screen{background:var(--lx-cream);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;min-height:540px}
@@ -1186,9 +1192,17 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
         <div class="lx-stage">
         <div class="lx-tutor">
-          <img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async">
-          <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>İdris <span lang="ar">إدريس</span></b><small>Yapay zekâ öğretmeniniz</small></span>Okuyun, düzeltmeniz gereken harfi tam olarak göstereyim.</span>
+          <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
+          <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>İdris <span lang="ar">إدريس</span></b><small>Yapay zekâ öğretmeniniz</small></span><span class="lx-tutor__msgs"><span class="is-on">Okuyun, düzeltmeniz gereken harfi tam olarak göstereyim.</span><span aria-hidden="true">Kur’an Arapçasını küçük ve kolay adımlarla öğretirim.</span><span aria-hidden="true">Bir kök, birçok kelime: <span lang="ar" dir="rtl">ع ل م</span> kökünden <span lang="ar" dir="rtl">عِلْم</span> (ilim) ve <span lang="ar" dir="rtl">عَلِيم</span> (her şeyi bilen) gelir.</span><span aria-hidden="true">Tek bir kök öğrenin, Kur’an’da 854 kez karşınıza çıksın.</span></span></span>
         </div>
+        <script>(function(){var t=document.querySelector('.lx-tutor');if(!t)return;var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var ms=t.querySelectorAll('.lx-tutor__msgs>span'),i=0,paused=false;
+if(!rm&&ms.length>1){t.addEventListener('mouseenter',function(){paused=true});t.addEventListener('mouseleave',function(){paused=false});
+setInterval(function(){if(paused||document.hidden)return;ms[i].classList.remove('is-on');ms[i].setAttribute('aria-hidden','true');i=(i+1)%ms.length;ms[i].classList.add('is-on');ms[i].removeAttribute('aria-hidden');},4500);}
+var av=t.querySelector('.lx-tutor__av');if(rm||!av||!window.matchMedia('(hover: hover)').matches)return;var raf=0,x=0,y=0;
+window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=av.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.max(1,Math.hypot(dx,dy)),k=Math.min(1,d/400);
+av.style.transform='translate('+(dx/d*6*k).toFixed(1)+'px,'+(dy/d*6*k).toFixed(1)+'px) rotate('+(dx/d*12*k).toFixed(1)+'deg)';});},{passive:true});
+document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
         <div id="demo" class="lx-device" aria-label="Etkileşimli QariAI önizlemesi">
           <div class="lx-screen">
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Canlı deneyin</span><span>Etkileşimli önizleme</span></div>
