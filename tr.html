@@ -792,6 +792,16 @@ html{scroll-padding-top:76px}
 .lx-qf{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;padding:7px 14px 7px 10px;border-radius:999px;background:#fff;border:1px solid rgba(6,78,59,.16);box-shadow:0 2px 8px rgba(6,78,59,.06);font-size:13px;font-weight:600;color:#0F172A;line-height:1.3}.lx-qf svg{flex:none;color:#047857}.lx-qf b{font-weight:800;color:#064E3B}[dir=rtl] .lx-qf{padding:7px 10px 7px 14px}@media(max-width:980px){.lx-hero__copy .lx-qf{margin-left:auto;margin-right:auto}}
 @media(min-width:980px){.lx-hero{padding:56px 0 88px}.lx-hero__grid{grid-template-columns:1.02fr .98fr;gap:56px}.lx-ctas .lx-btn{flex:0 0 auto}}
 /* Demo device */
+.lx-who{color:var(--lx-em9);font-weight:800}
+.lx-stage{position:relative}
+.lx-tutor{display:flex;align-items:flex-end;gap:10px;max-width:440px;margin:0 auto 14px}
+.lx-tutor__av{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid rgba(6,78,59,.16);box-shadow:0 8px 20px rgba(6,78,59,.12)}
+.lx-tutor__bub{position:relative;background:#fff;border:1px solid rgba(6,78,59,.14);border-radius:18px 18px 18px 6px;padding:10px 14px;font-size:14px;line-height:1.4;color:#0F172A;box-shadow:0 10px 24px rgba(15,23,42,.08)}
+.lx-tutor__bub b{font-weight:800;color:#064E3B;margin-right:6px}.lx-tutor__bub b span{font-family:var(--lx-ar);font-weight:700;margin-left:2px}
+.lx-tutor__bub small{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#B45309}
+.lx-tutor__name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin-bottom:2px}.lx-tutor__bub .lx-tutor__name b{margin:0;white-space:nowrap}
+[dir=rtl] .lx-tutor__bub{border-radius:18px 18px 6px 18px}[dir=rtl] .lx-tutor__bub b{margin:0 0 0 6px}
+@media(min-width:980px){.lx-tutor{position:absolute;z-index:3;left:-64px;bottom:-34px;margin:0;max-width:300px}[dir=rtl] .lx-tutor{left:auto;right:-64px}}
 .lx-device{position:relative;margin:0 auto;width:100%;max-width:440px;background:var(--lx-navy);border-radius:34px;padding:10px;box-shadow:0 30px 70px rgba(15,23,42,.25),0 0 0 1px rgba(255,255,255,.06) inset}
 .lx-device::after{content:"";position:absolute;inset:-40px -30px auto auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.28),transparent 70%);z-index:-1}
 .lx-screen{background:var(--lx-cream);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;min-height:540px}
@@ -1154,7 +1164,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-hero__copy">
           <span class="lx-eyebrow">Yapay zekâ Kur’an tilaveti koçu</span>
           <h1 id="hero-title" class="lx-h1">Kur’an’ı güvenle okuyun, <em>harf harf.</em></h1>
-          <p class="lx-lede">QariAI okuyuşunuzu dinler ve düzeltmeniz gereken harfi ve harekeyi tam olarak gösterir. Ardından tecvid dersleri, hafızlık tekrarı ve sakin günlük kelime oyunlarıyla devam edin.</p>
+          <p class="lx-lede">Yapay zekâ öğretmeniniz <b class="lx-who">İdris</b> okuyuşunuzu dinler ve düzeltmeniz gereken harfi ve harekeyi tam olarak gösterir. Ardından tecvid dersleri, hafızlık tekrarı ve sakin günlük kelime oyunlarıyla devam edin.</p>
           <div class="lx-ctas">
             <a class="lx-btn lx-btn--primary" href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="hero_play_store_click">
               <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1174,6 +1184,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <p class="lx-qf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Quran.com</b>’da doğrulanmış bağlı uygulama</span></p>
         </div>
 
+        <div class="lx-stage">
+        <div class="lx-tutor">
+          <span class="lx-tutor__av" aria-hidden="true"><span class="lx-gem"><i></i></span></span>
+          <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>İdris <span lang="ar">إدريس</span></b><small>Yapay zekâ öğretmeniniz</small></span>Okuyun, düzeltmeniz gereken harfi tam olarak göstereyim.</span>
+        </div>
         <div id="demo" class="lx-device" aria-label="Etkileşimli QariAI önizlemesi">
           <div class="lx-screen">
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Canlı deneyin</span><span>Etkileşimli önizleme</span></div>
@@ -1254,6 +1269,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               <p class="lx-note">Kök + vezin = kelime; işte <a href="/tr/arabic-roots">Arapça kökler</a> böyle işler.</p>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
