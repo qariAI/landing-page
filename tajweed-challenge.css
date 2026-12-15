@@ -58,6 +58,8 @@ input[type=email], .language-options select { width: 100%; border: 1px solid #7d
 .language-options select { display: block; }
 .primary { display: block; width: 100%; text-align: center; padding: 13px 14px; font-weight: 750; color: white; background: var(--emerald); border: 0; border-radius: 10px; text-decoration: none; box-shadow: 0 3px 0 #0a3428; }
 form .primary { margin-top: 16px; }
+.card label.check { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 0; font-weight: 500; font-size: .92rem; line-height: 1.45; }
+.check input { width: 20px; height: 20px; margin: 2px 0 0; flex: none; accent-color: var(--dark); }
 .primary:hover:not(:disabled) { background: #103c30; }
 .primary:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #0a3428; }
 .primary:disabled { opacity: .7; cursor: wait; }

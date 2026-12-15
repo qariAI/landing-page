@@ -117,6 +117,71 @@ test('Direct email course requests are denied and receive no access cookie', asy
   assert.equal(state.confirmations.length, 0);
 });
 
+const courseEnv = { TAJWEED_EMAIL_COURSE: 'true' };
+
+test('Course status is off unless the switch and Brevo config are set', async (t) => {
+  const off = await setup(t);
+  assert.deepEqual(await (await fetch(off.api + '?status=1')).json(), { ok: true, course: false });
+  const noKey = await setup(t, { ...courseEnv, BREVO_API_KEY: '' });
+  assert.deepEqual(await (await fetch(noKey.api + '?status=1')).json(), { ok: true, course: false });
+  const on = await setup(t, courseEnv);
+  assert.deepEqual(await (await fetch(on.api + '?status=1')).json(), { ok: true, course: true });
+});
+
+test('normalised concurrent duplicates request one confirmation', async (t) => {
+  const { signup, state } = await setup(t, courseEnv);
+  const responses = await Promise.all([signup(' Reader@Example.Test ', true), signup('reader@example.test', true)]);
+  assert.ok(responses.some((response) => response.status === 200));
+  assert.ok(responses.every((response) => [200, 409].includes(response.status)));
+  assert.equal((await signup('reader@example.test', true)).status, 200);
+  assert.deepEqual(state.confirmations, [{
+    email: 'reader@example.test', includeListIds: [17], templateId: 23,
+    redirectionUrl: 'https://mock.test/tajweed-challenge?confirmed=1', contactPixelTrackingConsent: false,
+  }]);
+});
+
+test('unsubscribed and enrolled contacts remain suppressed', async (t) => {
+  const { signup, state } = await setup(t, courseEnv);
+  state.contacts.set('unsubscribed@example.test', { emailBlacklisted: true });
+  state.contacts.set('enrolled@example.test', { listIds: [17] });
+  assert.equal((await signup('unsubscribed@example.test', true)).status, 200);
+  assert.equal((await signup('enrolled@example.test', true)).status, 200);
+  assert.equal(state.confirmations.length, 0);
+});
+
+test('Brevo failure returns a retryable error without unlocking PDFs', async (t) => {
+  const { signup, state } = await setup(t, courseEnv);
+  state.brevoFailure = true;
+  const failure = await signup('reader@example.test', true);
+  assert.equal(failure.status, 502);
+  assert.equal(failure.headers.get('set-cookie'), null);
+  state.brevoFailure = false;
+  assert.equal((await signup('reader@example.test', true)).status, 200);
+  assert.equal(state.confirmations.length, 1);
+});
+
+test('Vercel preview cannot request confirmation for anyone outside the test inbox', async (t) => {
+  const { signup, state } = await setup(t, {
+    ...courseEnv, VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
+    BREVO_TAJWEED_LIST_ID: '45', BREVO_TAJWEED_DOI_TEMPLATE_ID: '57',
+  });
+  assert.equal((await signup('existing@example.test', true)).status, 403);
+  assert.equal((await signup('existing@example.test', false)).status, 200);
+  assert.equal((await signup('qa@example.test', true)).status, 200);
+  assert.deepEqual(state.confirmations.map(({ email }) => email), ['qa@example.test']);
+});
+
+test('Vercel preview rejects a production list or unintended confirmation template', async (t) => {
+  for (const [list, template] of [[44, 57], [45, 58]]) {
+    const { signup, state } = await setup(t, {
+      ...courseEnv, VERCEL_ENV: 'preview', TAJWEED_STAGING_TEST_EMAIL: 'qa@example.test',
+      BREVO_TAJWEED_LIST_ID: String(list), BREVO_TAJWEED_DOI_TEMPLATE_ID: String(template),
+    });
+    assert.equal((await signup('qa@example.test', true)).status, 503);
+    assert.equal(state.confirmations.length, 0);
+  }
+});
+
 test('Blob privacy probe proves both signed objects work and accepts only a specific R2 authorization 400', async () => {
   const r2Error = (code, message) => '<?xml version="1.0"?><Error><Code>' + code +
     '</Code><Message>' + message + '</Message></Error>';
