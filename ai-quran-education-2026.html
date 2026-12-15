@@ -7,7 +7,6 @@
 <!-- Favicon -->
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 
 <!-- Title & Meta -->
 <title>AI Quran Learning in 2026: Benefits, Limits &amp; Safety | QariAI</title>
@@ -559,19 +558,14 @@ footer a:hover { color: var(--green); }
   .case-study { padding: 20px; }
 }
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
   <div class="nav-left">
-    <a href="/">
-      <img src="/logo.png?v=20260923" alt="QariAI logo" width="76" height="76">
-    </a>
-    <div class="nav-tagline">
-      <strong>QariAI</strong>
-      AI-powered Quran recitation coach
-    </div>
+    <a class="qa-brand" href="/" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
   </div>
   <div class="nav-right">
     <a href="/learn/common-tajweed-mistakes" class="nav-link">Learn Tajweed</a>
@@ -634,10 +628,6 @@ footer a:hover { color: var(--green); }
       <span class="stat-num">~5 min</span>
       <span class="stat-label">Average recitation time per student in a group class</span>
     </div>
-    <div class="stat-chip">
-      <span class="stat-num">24</span>
-      <span class="stat-label">Tajweed rules that govern correct recitation</span>
-    </div>
   </div>
 
   <!-- Section 3 -->
@@ -678,13 +668,13 @@ footer a:hover { color: var(--green); }
 
   <div class="case-study">
     <div class="case-study-label">Case Study — QariAI</div>
-    <h3>24 Rules, Hifz Mode, and the Word Heatmap</h3>
-    <p>QariAI is an AI recitation coach built specifically for tajweed correction and hifz memorization. When a student opens the app and begins reciting, the system listens in real time and evaluates the recitation against all <strong>24 active Tajweed rules</strong> simultaneously — not as a post-hoc analysis, but as a live overlay on the Quranic text.</p>
+    <h3>Tajweed Feedback, Hifz Mode, and the Word Heatmap</h3>
+    <p>QariAI is an AI recitation coach built specifically for tajweed correction and hifz memorization. When a student opens the app and begins reciting, the system listens in real time and evaluates the recitation against <strong>the Tajweed rules</strong> simultaneously — not as a post-hoc analysis, but as a live overlay on the Quranic text.</p>
     <p>Errors are surfaced at the word level. The student sees which word triggered a rule violation, which rule was violated, and — critically — what the correct application should sound like. The system doesn't just say "wrong"; it explains the rule and offers a model pronunciation.</p>
     <p>In <strong>Hifz mode</strong>, the interface shifts to support memorization: the text gradually fades or is hidden, the student recites from memory, and any deviation from the memorized text is flagged in real time. Progress is tracked across sessions, with the system surfacing ayat (verses) that are approaching the forgetting threshold based on each student's retention curve.</p>
     <p>The <strong>word heatmap</strong> shows, at a glance, which words in a surah have been recited incorrectly most frequently over time. Red words need attention; green words have been consistently correct. This gives the student a visual map of their personal strengths and weaknesses — something that would require a teacher to maintain manually across dozens of sessions.</p>
     <div class="feature-chips">
-      <span class="chip green">24 Tajweed rules</span>
+      <span class="chip green">Tajweed feedback</span>
       <span class="chip green">Hifz mode</span>
       <span class="chip green">Word heatmap</span>
       <span class="chip">Real-time correction</span>
@@ -749,22 +739,22 @@ footer a:hover { color: var(--green); }
 
   <div class="future-grid">
     <div class="future-card">
-      <span class="future-icon">🗺️</span>
+      <span class="future-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-globe"/></svg></span>
       <h4>Adaptive Learning Paths</h4>
       <p>Rather than a fixed curriculum, the system generates a personalized sequence — which rules to study, in what order, at what depth — based on the student's demonstrated weaknesses and learning pace.</p>
     </div>
     <div class="future-card">
-      <span class="future-icon">🔁</span>
+      <span class="future-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-repeat"/></svg></span>
       <h4>Spaced Repetition for Hifz</h4>
       <p>Algorithmic scheduling of review sessions at the exact moment before forgetting, rather than arbitrary daily repetition — extending retention while reducing study time.</p>
     </div>
     <div class="future-card">
-      <span class="future-icon">👥</span>
+      <span class="future-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-users"/></svg></span>
       <h4>Community &amp; Peer Learning</h4>
       <p>Group recitation features where students listen to and respond to each other's recitations, with AI moderating accuracy — recreating the halaqah dynamic in digital form.</p>
     </div>
     <div class="future-card">
-      <span class="future-icon">📊</span>
+      <span class="future-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-chart"/></svg></span>
       <h4>Teacher Dashboards</h4>
       <p>Structured data exports that give teachers visibility into every student's practice — turning the AI tool into a bridge between solo practice and classroom instruction.</p>
     </div>

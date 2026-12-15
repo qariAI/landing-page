@@ -15,6 +15,13 @@
 <meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png" />
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="canonical" href="https://qariai.app/academy/hifz-planner"/>
+<link rel="alternate" hreflang="en" href="https://qariai.app/academy/hifz-planner">
+<link rel="alternate" hreflang="ar" href="https://qariai.app/ar/mukhattit-muraja-at-al-hifz">
+<link rel="alternate" hreflang="fr" href="https://qariai.app/fr/planificateur-de-revision-hifz">
+<link rel="alternate" hreflang="ms" href="https://qariai.app/ms/perancang-ulangkaji-hafazan">
+<link rel="alternate" hreflang="tr" href="https://qariai.app/tr/hafizlik-tekrar-planlayici">
+<link rel="alternate" hreflang="ur" href="https://qariai.app/ur/hifz-dohrai-planner">
+<link rel="alternate" hreflang="x-default" href="https://qariai.app/academy/hifz-planner">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet"/>
@@ -185,12 +192,14 @@
     .add-form { grid-template-columns: 1fr; }
     .portion-card { flex-wrap: wrap; }
   }
+  .add-form > * { min-width: 0; } .form-group input, .form-group select { min-width: 0; max-width: 100%; box-sizing: border-box; }
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
 </head>
 <body>
 
 <nav>
-  <a class="nav-logo" href="https://qariai.app"><img src="/logo.png?v=20260923" alt="QariAI"/></a>
+  <a class="qa-brand" href="https://qariai.app" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
   <ul class="nav-links">
     <li><a href="https://qariai.app/#features">Features</a></li>
     <li><a href="https://qariai.app/academy" class="active">Academy</a></li>
@@ -211,7 +220,7 @@
 <div class="app-wrap">
 
   <div class="today-card">
-    <div class="today-label">📅 Due Today</div>
+    <div class="today-label"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-calendar"/></svg> Due Today</div>
     <div class="today-date" id="todayDate"></div>
     <div id="todayContent">
       <div class="today-empty">Add a Surah or portion below to start your revision schedule.</div>
@@ -288,7 +297,7 @@
     <a href="https://qariai.app/about">About</a>
     <a href="mailto:salam@qariai.app">Contact</a>
   </div>
-  <p>© 2026 QariAI · Built with ❤️ for the Ummah · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">Download on Android</a></p>
+  <p>© 2026 QariAI · Built with <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#be123c" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-heart"/></svg> for the Ummah · <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank">Download on Android</a></p>
   <p style="margin-top:6px;opacity:0.6;">May Allah accept this work and make it beneficial · إن شاء الله</p>
 </footer>
 
@@ -297,7 +306,7 @@
   const STORAGE_KEY = 'qariai_hifz_portions_v1';
   const INTERVALS = { new: 1, building: 3, solid: 7 };
   const LABELS = { new: 'New', building: 'Building', solid: 'Solid' };
-  const ICONS = { new: '🌱', building: '🌿', solid: '🌳' };
+  const ICONS = { new: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>', building: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>', solid: '<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg>' };
 
   function loadPortions() {
     try {

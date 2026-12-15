@@ -196,7 +196,6 @@
 
 <!-- Favicon -->
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -314,15 +313,13 @@
   .callout{border-left:0;border-right:4px solid #059669}
   .nav-brand .brand-tagline{letter-spacing:0;text-transform:none}
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a href="/ur" class="nav-brand">
-      <img src="/logo.png?v=20260923" alt="QariAI logo">
-      <div class="brand-tagline">تجوید + حفظ کوچ</div>
-    </a>
+    <a class="qa-brand" href="/ur" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">ایپ حاصل کریں</a>
   </div>
 </nav>
@@ -341,7 +338,7 @@
     <li><strong>عربی حروف پڑھیں۔</strong> روانی ضروری نہیں، صرف حروفِ تہجی اور مختصر حرکات کافی ہیں۔</li>
     <li><strong>تھوڑی مگر مسلسل مشق کریں۔</strong> زیادہ تر دن 15 سے 20 منٹ ہفتے میں ایک لمبے سیشن سے بہتر ہیں۔</li>
     <li><strong>پہلے سنیں۔</strong> کسی ماہر قاری سے آیت سنیں، پھر آہستہ آہستہ دہرائیں۔</li>
-    <li><strong>رائے حاصل کریں۔</strong> آپ ہمیشہ اپنی غلطیاں نہیں سن سکتے۔ استاد یا <a href="/tajweed-mistakes-checker">ہمارا مفت تجوید چیکر</a> جیسا AI ٹول بتاتا ہے کہ کیا درست کرنا ہے۔</li>
+    <li><strong>رائے حاصل کریں۔</strong> آپ ہمیشہ اپنی غلطیاں نہیں سن سکتے۔ استاد یا <a href="/ur/tajweed-checker">ہمارا مفت تجوید چیکر</a> جیسا AI ٹول بتاتا ہے کہ کیا درست کرنا ہے۔</li>
   </ul>
 
   <h2>درجہ 1: مخارج اور صفات</h2>
@@ -405,18 +402,18 @@
   <h2>مبتدیوں کے لیے 8 ہفتے کا سادہ منصوبہ</h2>
   <table class="plan">
     <thead><tr><th>ہفتے</th><th>توجہ</th><th>مشق</th></tr></thead>
-    <tbody><tr><td>1–2</td><td>مخارج اور موٹے/باریک حروف (<a href="/academy/makharij-chart">مخارج کا چارٹ</a>)</td><td>ہر حرف کو حرکت کے ساتھ بولیں، پھر آسانی سے گڈمڈ ہونے والے جوڑوں میں۔</td></tr><tr><td>3–4</td><td>نون ساکن اور تنوین</td><td>ہر قاعدے کے لیے مختصر آیات: اظہار، ادغام، اقلاب، اخفا۔</td></tr><tr><td>5</td><td>میم ساکن اور <a href="/ur/qalqalah-kya-hai">قلقلہ</a></td><td>وقف پر ق ط ب ج د پر ختم ہونے والے الفاظ۔</td></tr><tr><td>6</td><td>مد (طوالت)</td><td>2، 4 اور 6 حرکات بلند آواز سے گنیں۔</td></tr><tr><td>7–8</td><td>مختصر سورتوں میں سب کچھ ملائیں</td><td>الفاتحہ، الاخلاص، الفلق، الناس؛ ریکارڈ کریں اور دوبارہ سنیں۔</td></tr></tbody>
+    <tbody><tr><td>1–2</td><td>مخارج اور موٹے/باریک حروف (<a href="/ur/makharij-chart">مخارج کا چارٹ</a>)</td><td>ہر حرف کو حرکت کے ساتھ بولیں، پھر آسانی سے گڈمڈ ہونے والے جوڑوں میں۔</td></tr><tr><td>3–4</td><td>نون ساکن اور تنوین</td><td>ہر قاعدے کے لیے مختصر آیات: اظہار، ادغام، اقلاب، اخفا۔</td></tr><tr><td>5</td><td>میم ساکن اور <a href="/ur/qalqalah-kya-hai">قلقلہ</a></td><td>وقف پر ق ط ب ج د پر ختم ہونے والے الفاظ۔</td></tr><tr><td>6</td><td>مد (طوالت)</td><td>2، 4 اور 6 حرکات بلند آواز سے گنیں۔</td></tr><tr><td>7–8</td><td>مختصر سورتوں میں سب کچھ ملائیں</td><td>الفاتحہ، الاخلاص، الفلق، الناس؛ ریکارڈ کریں اور دوبارہ سنیں۔</td></tr></tbody>
   </table>
   <p>ہفتوں کو رہنمائی سمجھیں، آخری تاریخ نہیں۔ جب کوئی درجہ آرام دہ لگے تو آگے بڑھیں۔</p>
 
   <h2>مبتدیوں کی عام غلطیاں</h2>
   <ul>
-    <li>ح کو ه سے، یا ع کو ا سے گڈمڈ کرنا (دیکھیں <a href="/learn/pronounce-ayn">عین کا تلفظ کیسے کریں</a>)۔</li>
+    <li>ح کو ه سے، یا ع کو ا سے گڈمڈ کرنا (دیکھیں <a href="/ur/ain-ka-talaffuz">عین کا تلفظ کیسے کریں</a>)۔</li>
     <li>نون اور میم پر غنہ چھوڑ دینا، یا اسے بہت لمبا کھینچنا۔</li>
     <li>مد کو چھوٹا کر دینا یا ہر حرکت کو لمبا کر دینا۔</li>
     <li>قلقلہ کے حرف پر ہلکی رہائی کے بجائے حرکت لگا دینا۔</li>
   </ul>
-  <p>مزید <a href="/learn/common-tajweed-mistakes">تجوید کی دس عام ترین غلطیوں</a> میں دیکھیں۔</p>
+  <p>مزید <a href="/ur/tajweed-ki-ghaltiyan">تجوید کی دس عام ترین غلطیوں</a> میں دیکھیں۔</p>
 
   <h2>مبتدیوں کے لیے تجوید کے عمومی سوالات</h2>
   <div class="faq">
@@ -435,10 +432,10 @@
   <p style="font-size:14px; color:#78716c; margin-top: 8px;">
     مزید مطالعہ:
     <a href="/tajweed-rules">تجوید کے قواعد کا مکمل حوالہ</a> ·
-    <a href="/learn/common-tajweed-mistakes">تجوید کی دس عام ترین غلطیاں</a> ·
-    <a href="/learn/pronounce-ayn">عین کا تلفظ کیسے کریں</a>
+    <a href="/ur/tajweed-ki-ghaltiyan">تجوید کی دس عام ترین غلطیاں</a> ·
+    <a href="/ur/ain-ka-talaffuz">عین کا تلفظ کیسے کریں</a>
   </p>
-  <p style="font-size:14px;margin-top:8px"><a href="https://qariai.app/learn/beginner-tajweed-curriculum" hreflang="en">🇬🇧 English</a></p>
+  <p style="font-size:14px;margin-top:8px"><a href="https://qariai.app/learn/beginner-tajweed-curriculum" hreflang="en">English</a></p>
 
 </article>
 
@@ -446,11 +443,11 @@
   <p>
     © 2026 QariAI ·
     <a href="/ur">ہوم</a> ·
-    <a href="/about">ہمارے بارے میں</a> ·
+    <a href="/ur/about">ہمارے بارے میں</a> ·
     <a href="/privacy">رازداری</a> ·
     <a href="/terms">شرائط</a> ·
     <a href="/tajweed-rules">تجوید کے قواعد</a> ·
-    <a href="/learn/common-tajweed-mistakes">تجوید کی عام غلطیاں</a>
+    <a href="/ur/tajweed-ki-ghaltiyan">تجوید کی عام غلطیاں</a>
   </p>
 </footer>
 

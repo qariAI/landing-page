@@ -1,0 +1,7 @@
+{
+  "name": "qariai-landing-page",
+  "private": true,
+  "dependencies": {
+    "@upstash/blob": "0.0.14"
+  }
+}

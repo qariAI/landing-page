@@ -2,13 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url><loc>https://qariai.app/</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://qariai.app/for-teachers</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://qariai.app/ar/lil-muallimin</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/pour-les-enseignants</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/untuk-guru</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/ogretmenler-icin</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/asatiza-ke-liye</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/hifz</loc><lastmod>2026-09-21</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://qariai.app/ar/hifz-al-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/memoriser-le-coran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/hafazan-al-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/hafizlik</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/hifz-e-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/qaf</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://qariai.app/khatti/</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://qariai.app/how-qari-ai-works</loc><lastmod>2026-07-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://qariai.app/about</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ar/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/fr/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ms/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/fr/comment-fonctionne-qariai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/bagaimana-qariai-berfungsi</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/qariai-nasil-calisir</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/qariai-kaise-kaam-karta-hai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/about</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ar/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/fr/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ms/about</loc><lastmod>2026-09-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/tr/about</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url><url><loc>https://qariai.app/ur/about</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/faq</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://qariai.app/ar/faq</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/faq</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/faq</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/faq</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/faq</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/qaef</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://qariai.app/privacy</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 <url><loc>https://qariai.app/terms</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
@@ -17,6 +37,18 @@
 <url><loc>https://qariai.app/al-nabr-tajweed</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/maqamat-quran-guide</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/learn/qalqalah-explained</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/watch/qalqalah-tajweed</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/ar/watch/al-qalqala</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/watch/qalqalah-tajwid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/watch/qalqalah-tajwid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/watch/kalkale-tecvid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/watch/qalqalah-tajweed</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/watch/ikhfa-tajweed</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/ar/watch/al-ikhfa</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/watch/ikhfa-tajwid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/watch/ikhfa-tajwid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/watch/ihfa-tecvid</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/watch/ikhfa-tajweed</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/learn/ghunnah-explained</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/learn/madd-explained</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/learn/idgham-explained</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -65,7 +97,7 @@
 <url><loc>https://qariai.app/academy/ai-tajweed</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://qariai.app/academy/ai-quran</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://qariai.app/academy/ai-quran-app</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://qariai.app/academy/how-ai-detects-tajweed-mistakes</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://qariai.app/academy/how-ai-detects-tajweed-mistakes</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/academy/can-ai-teach-tajweed</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/academy/ai-vs-human-quran-teacher</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/academy/ai-hifz</loc><lastmod>2026-07-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -89,6 +121,161 @@
 <url><loc>https://qariai.app/best-ai-quran-app</loc><lastmod>2026-09-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 <url><loc>https://qariai.app/tajweed-mistakes-checker</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/fahs-akhta-al-tajweed</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/verificateur-tajwid</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/penyemak-tajwid</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/tecvid-kontrol</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/tajweed-checker</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/ahkam-an-noon-as-sakinah</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/noun-sakin-et-tanwin</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/hukum-nun-sakinah-dan-tanwin</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/sakin-nun-ve-tenvin</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/noon-sakin-aur-tanween</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-ghunnah</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/ghunna</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/dengung</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/gunne</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ghunnah</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-ikhfa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/ikhfa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/ikhfa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/ihfa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ikhfa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-idgham</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/idgham</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/idgham</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/idgam</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/idgham</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-izhar</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/izhar</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/izhar</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/izhar</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/izhar</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-iqlab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/iqlab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/iqlab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/iklab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/iqlab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-madd</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/madd</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/mad</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/med</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/madd</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-huruf-ash-shamsiyya-wal-qamariyya</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/lettres-solaires-et-lunaires</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/huruf-syamsiah-dan-qamariah</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/semsi-ve-kameri-harfler</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/huroof-e-shamsi-o-qamari</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/nutq-harf-al-ayn</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/prononcer-le-ayn</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/sebutan-huruf-ain</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/ayn-harfi-telaffuzu</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ain-ka-talaffuz</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/makharij-al-huruf</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/tableau-des-makharij</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/carta-makhraj</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/mahrec-tablosu</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/makharij-chart</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-quran-bil-dhakaa-al-istinai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/tashih-at-tajweed-bil-dhakaa-al-istinai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/al-hifz-bil-dhakaa-al-istinai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/hifz-al-quran-fil-bayt</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/khittat-al-hifz-adh-dhati</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/mukhattit-muraja-at-al-hifz</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/at-tajweed-lil-atfal</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/manhaj-taallum-al-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/coran-et-ia</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/tajwid-et-ia</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/hifz-et-ia</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/memoriser-le-coran-a-la-maison</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/feuille-de-route-hifz-autonome</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/planificateur-de-revision-hifz</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/tajwid-pour-enfants</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/programme-coran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/al-quran-dan-ai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/tajwid-dan-ai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/hafazan-dan-ai</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/menghafal-al-quran-di-rumah</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/pelan-hafazan-kendiri</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/perancang-ulangkaji-hafazan</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/tajwid-untuk-kanak-kanak</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/kurikulum-al-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/yapay-zeka-ile-kuran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/yapay-zeka-ile-tecvid</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/yapay-zeka-ile-hafizlik</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/evde-kuran-ezberleme</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/kendi-kendine-hafizlik-yol-haritasi</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/hafizlik-tekrar-planlayici</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/cocuklar-icin-tecvid</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/tr/kuran-mufredati</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ai-aur-quran</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ai-se-tajweed</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ai-se-hifz</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/ghar-par-quran-hifz</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/khud-hifz-ka-roadmap</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/hifz-dohrai-planner</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/bachon-ke-liye-tajweed</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ur/quran-nisab</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url>
+    <loc>https://qariai.app/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/fr/meilleure-appli-coran-ia</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/ms/aplikasi-al-quran-ai-terbaik</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/tr/en-iyi-yapay-zeka-kuran-uygulamasi</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/ur/behtareen-ai-quran-app</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/ar/tatbiqat-mithl-tarteel</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/fr/applis-comme-tarteel</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/ms/aplikasi-seperti-tarteel</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/tr/tarteel-benzeri-uygulamalar</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://qariai.app/ur/tarteel-jaisi-apps</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 <url><loc>https://qariai.app/tajweed-app-evaluation</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/teachers-guide-ai-tajweed</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ai-quran-education-2026</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -98,11 +285,11 @@
 
 <url><loc>https://qariai.app/ar</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/ar/tajweed-rules</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/ar/kashf-akhta-al-tajweed</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/fr/comment-ia-detecte-erreurs-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ar/kashf-akhta-al-tajweed</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/fr/comment-ia-detecte-erreurs-tajwid</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/bagaimana-ai-mengesan-kesilapan-tajwid</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/fr/erreurs-de-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/ms/kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/ms/kesilapan-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/tr/tecvid-hatalari</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url><url><loc>https://qariai.app/ur/tajweed-ki-ghaltiyan</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ms/jenis-jenis-tajwid</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/fr/types-de-tajwid</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://qariai.app/ar/anwa-al-tajweed</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -117,7 +304,7 @@
 
 <url><loc>https://qariai.app/fr/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
-<url><loc>https://qariai.app/ms/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://qariai.app/ms/quran-games</loc><lastmod>2026-07-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://qariai.app/tr/quran-games</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url><url><loc>https://qariai.app/ur/quran-games</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 <url><loc>https://qariai.app/ar/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/fr/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -125,144 +312,144 @@
 <url><loc>https://qariai.app/tr/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/ur/academy</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://qariai.app/partners</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/roots</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-l-h</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-w-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-w-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-b-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-m-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-l-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-w-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-t-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-f-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-y-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/sh-y-a</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-s-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/y-w-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-r-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-m-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-dh-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-m-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-e-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-h-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-n-s</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-a-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-t-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-d-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/z-l-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-f-s</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-b-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-z-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/dh-k-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-q-q</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-dh-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-y-a</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-b-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-kh-dh</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-l-q</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-q-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-kh-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-m-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-e-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/gh-f-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-l-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-e-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-k-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/m-l-k</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-n-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-y-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-w-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-s-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-l-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-y-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-m-e</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-n-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-r-j</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-l-h</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-b-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/t-b-e</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-t-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/m-th-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-l-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/sh-r-k</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-th-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-w-a</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/m-w-t</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-b-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/sh-h-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-b-a</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-s-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-d-q</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-e-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-s-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-w-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/l-q-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-e-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-l-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-n-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-d-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-dh-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-m-e</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-z-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-a-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/t-w-e</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-z-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-l-f</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-h-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-kh-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-w-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-w-f</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-z-q</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-sh-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/y-d-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-z-z</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-m-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-z-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-b-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-h-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-f-q</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-k-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-s-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/f-e-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-j-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-j-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-d-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/r-j-e</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/f-d-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-b-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-dh-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/sh-d-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-l-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-y-n</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-l-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-h-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-r-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/b-gh-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/a-kh-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-b-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-b-h</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-j-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/l-y-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/q-r-a</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/kh-l-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/t-w-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/n-j-w</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-w-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-r-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/z-w-j</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-q-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-r-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-j-h</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/w-h-y</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-w-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/sh-k-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/h-m-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/e-q-l</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/k-r-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/j-h-d</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/f-t-h</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/s-f-r</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/d-r-s</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/t-l-b</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://qariai.app/arabic-roots/root/f-h-m</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/roots</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-l-h</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-w-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-w-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-b-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-m-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-l-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-w-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-t-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-f-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-y-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/sh-y-a</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-s-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/y-w-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-r-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-m-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-dh-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-m-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-e-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-h-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-n-s</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-a-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-t-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-d-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/z-l-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-f-s</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-b-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-z-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/dh-k-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-q-q</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-dh-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-y-a</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-b-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-kh-dh</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-l-q</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-q-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-kh-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-m-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-e-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/gh-f-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-l-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-e-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-k-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/m-l-k</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-n-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-y-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-w-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-s-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-l-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-y-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-m-e</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-n-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-r-j</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-l-h</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-b-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/t-b-e</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-t-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/m-th-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-l-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/sh-r-k</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-th-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-w-a</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/m-w-t</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-b-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/sh-h-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-b-a</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-s-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-d-q</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-e-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-s-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-w-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/l-q-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-e-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-l-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-n-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-d-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-dh-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-m-e</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-z-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-a-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/t-w-e</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-z-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-l-f</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-h-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-kh-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-w-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-w-f</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-z-q</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-sh-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/y-d-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-z-z</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-m-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-z-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-b-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-h-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-f-q</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-k-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-s-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/f-e-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-j-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-j-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-d-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/r-j-e</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/f-d-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-b-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-dh-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/sh-d-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-l-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-y-n</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-l-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-h-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-r-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/b-gh-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/a-kh-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-b-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-b-h</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-j-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/l-y-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/q-r-a</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/kh-l-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/t-w-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/n-j-w</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-w-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-r-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/z-w-j</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-q-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-r-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-j-h</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/w-h-y</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-w-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/sh-k-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/h-m-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/e-q-l</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/k-r-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/j-h-d</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/f-t-h</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/s-f-r</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/d-r-s</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/t-l-b</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://qariai.app/arabic-roots/root/f-h-m</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

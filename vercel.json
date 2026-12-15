@@ -353,6 +353,14 @@
   ],
   "rewrites": [
     {
+      "source": "/tajweed-challenge",
+      "destination": "/tajweed-challenge.html"
+    },
+    {
+      "source": "/tajweed-challenge/thank-you",
+      "destination": "/tajweed-challenge.html"
+    },
+    {
       "source": "/feedback",
       "destination": "/feedback.html"
     },
@@ -379,6 +387,30 @@
     {
       "source": "/hifz",
       "destination": "/hifz.html"
+    },
+    {
+      "source": "/for-teachers",
+      "destination": "/for-teachers.html"
+    },
+    {
+      "source": "/ar/lil-muallimin",
+      "destination": "/ar/lil-muallimin.html"
+    },
+    {
+      "source": "/fr/pour-les-enseignants",
+      "destination": "/fr/pour-les-enseignants.html"
+    },
+    {
+      "source": "/ms/untuk-guru",
+      "destination": "/ms/untuk-guru.html"
+    },
+    {
+      "source": "/tr/ogretmenler-icin",
+      "destination": "/tr/ogretmenler-icin.html"
+    },
+    {
+      "source": "/ur/asatiza-ke-liye",
+      "destination": "/ur/asatiza-ke-liye.html"
     },
     {
       "source": "/faq",
@@ -503,6 +535,54 @@
     {
       "source": "/learn/pronounce-ayn",
       "destination": "/pronounce-ayn.html"
+    },
+    {
+      "source": "/watch/qalqalah-tajweed",
+      "destination": "/qalqalah-tajweed-video.html"
+    },
+    {
+      "source": "/ar/watch/al-qalqala",
+      "destination": "/ar/watch-al-qalqala.html"
+    },
+    {
+      "source": "/fr/watch/qalqalah-tajwid",
+      "destination": "/fr/watch-qalqalah-tajwid.html"
+    },
+    {
+      "source": "/ms/watch/qalqalah-tajwid",
+      "destination": "/ms/watch-qalqalah-tajwid.html"
+    },
+    {
+      "source": "/tr/watch/kalkale-tecvid",
+      "destination": "/tr/watch-kalkale-tecvid.html"
+    },
+    {
+      "source": "/ur/watch/qalqalah-tajweed",
+      "destination": "/ur/watch-qalqalah-tajweed.html"
+    },
+    {
+      "source": "/watch/ikhfa-tajweed",
+      "destination": "/ikhfa-tajweed-video.html"
+    },
+    {
+      "source": "/ar/watch/al-ikhfa",
+      "destination": "/ar/watch-al-ikhfa.html"
+    },
+    {
+      "source": "/fr/watch/ikhfa-tajwid",
+      "destination": "/fr/watch-ikhfa-tajwid.html"
+    },
+    {
+      "source": "/ms/watch/ikhfa-tajwid",
+      "destination": "/ms/watch-ikhfa-tajwid.html"
+    },
+    {
+      "source": "/tr/watch/ihfa-tecvid",
+      "destination": "/tr/watch-ihfa-tecvid.html"
+    },
+    {
+      "source": "/ur/watch/ikhfa-tajweed",
+      "destination": "/ur/watch-ikhfa-tajweed.html"
     },
     {
       "source": "/learn/qalqalah-explained",
@@ -661,6 +741,14 @@
       "destination": "/ms/quran-games/index.html"
     },
     {
+      "source": "/tr/quran-games",
+      "destination": "/tr/quran-games/index.html"
+    },
+    {
+      "source": "/ur/quran-games",
+      "destination": "/ur/quran-games/index.html"
+    },
+    {
       "source": "/academy/ai-quran",
       "destination": "/academy/ai-quran.html"
     },
@@ -761,12 +849,474 @@
       "destination": "/ms/bagaimana-ai-mengesan-kesilapan-tajwid.html"
     },
     {
+      "source": "/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur",
+      "destination": "/tr/yapay-zeka-tecvid-hatalarini-nasil-bulur.html"
+    },
+    {
+      "source": "/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai",
+      "destination": "/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai.html"
+    },
+    {
       "source": "/fr/erreurs-de-tajwid",
       "destination": "/fr/erreurs-de-tajwid.html"
     },
     {
       "source": "/ms/kesilapan-tajwid",
       "destination": "/ms/kesilapan-tajwid.html"
+    },
+    {
+      "source": "/tr/tecvid-hatalari",
+      "destination": "/tr/tecvid-hatalari.html"
+    },
+    {
+      "source": "/fr/comment-fonctionne-qariai",
+      "destination": "/fr/comment-fonctionne-qariai.html"
+    },
+    {
+      "source": "/ms/bagaimana-qariai-berfungsi",
+      "destination": "/ms/bagaimana-qariai-berfungsi.html"
+    },
+    {
+      "source": "/tr/qariai-nasil-calisir",
+      "destination": "/tr/qariai-nasil-calisir.html"
+    },
+    {
+      "source": "/ur/qariai-kaise-kaam-karta-hai",
+      "destination": "/ur/qariai-kaise-kaam-karta-hai.html"
+    },
+    {
+      "source": "/ar/hifz-al-quran",
+      "destination": "/ar/hifz-al-quran.html"
+    },
+    {
+      "source": "/fr/memoriser-le-coran",
+      "destination": "/fr/memoriser-le-coran.html"
+    },
+    {
+      "source": "/ms/hafazan-al-quran",
+      "destination": "/ms/hafazan-al-quran.html"
+    },
+    {
+      "source": "/tr/hafizlik",
+      "destination": "/tr/hafizlik.html"
+    },
+    {
+      "source": "/ur/hifz-e-quran",
+      "destination": "/ur/hifz-e-quran.html"
+    },
+    {
+      "source": "/ar/faq",
+      "destination": "/ar/faq.html"
+    },
+    {
+      "source": "/fr/faq",
+      "destination": "/fr/faq.html"
+    },
+    {
+      "source": "/ms/faq",
+      "destination": "/ms/faq.html"
+    },
+    {
+      "source": "/tr/faq",
+      "destination": "/tr/faq.html"
+    },
+    {
+      "source": "/ur/faq",
+      "destination": "/ur/faq.html"
+    },
+    {
+      "source": "/ar/fahs-akhta-al-tajweed",
+      "destination": "/ar/fahs-akhta-al-tajweed.html"
+    },
+    {
+      "source": "/fr/verificateur-tajwid",
+      "destination": "/fr/verificateur-tajwid.html"
+    },
+    {
+      "source": "/ms/penyemak-tajwid",
+      "destination": "/ms/penyemak-tajwid.html"
+    },
+    {
+      "source": "/tr/tecvid-kontrol",
+      "destination": "/tr/tecvid-kontrol.html"
+    },
+    {
+      "source": "/ur/tajweed-checker",
+      "destination": "/ur/tajweed-checker.html"
+    },
+    {
+      "source": "/ar/ahkam-an-noon-as-sakinah",
+      "destination": "/ar/ahkam-an-noon-as-sakinah.html"
+    },
+    {
+      "source": "/fr/noun-sakin-et-tanwin",
+      "destination": "/fr/noun-sakin-et-tanwin.html"
+    },
+    {
+      "source": "/ms/hukum-nun-sakinah-dan-tanwin",
+      "destination": "/ms/hukum-nun-sakinah-dan-tanwin.html"
+    },
+    {
+      "source": "/tr/sakin-nun-ve-tenvin",
+      "destination": "/tr/sakin-nun-ve-tenvin.html"
+    },
+    {
+      "source": "/ur/noon-sakin-aur-tanween",
+      "destination": "/ur/noon-sakin-aur-tanween.html"
+    },
+    {
+      "source": "/ar/al-ghunnah",
+      "destination": "/ar/al-ghunnah.html"
+    },
+    {
+      "source": "/fr/ghunna",
+      "destination": "/fr/ghunna.html"
+    },
+    {
+      "source": "/ms/dengung",
+      "destination": "/ms/dengung.html"
+    },
+    {
+      "source": "/tr/gunne",
+      "destination": "/tr/gunne.html"
+    },
+    {
+      "source": "/ur/ghunnah",
+      "destination": "/ur/ghunnah.html"
+    },
+    {
+      "source": "/ar/al-ikhfa",
+      "destination": "/ar/al-ikhfa.html"
+    },
+    {
+      "source": "/fr/ikhfa",
+      "destination": "/fr/ikhfa.html"
+    },
+    {
+      "source": "/ms/ikhfa",
+      "destination": "/ms/ikhfa.html"
+    },
+    {
+      "source": "/tr/ihfa",
+      "destination": "/tr/ihfa.html"
+    },
+    {
+      "source": "/ur/ikhfa",
+      "destination": "/ur/ikhfa.html"
+    },
+    {
+      "source": "/ar/al-idgham",
+      "destination": "/ar/al-idgham.html"
+    },
+    {
+      "source": "/fr/idgham",
+      "destination": "/fr/idgham.html"
+    },
+    {
+      "source": "/ms/idgham",
+      "destination": "/ms/idgham.html"
+    },
+    {
+      "source": "/tr/idgam",
+      "destination": "/tr/idgam.html"
+    },
+    {
+      "source": "/ur/idgham",
+      "destination": "/ur/idgham.html"
+    },
+    {
+      "source": "/ar/al-izhar",
+      "destination": "/ar/al-izhar.html"
+    },
+    {
+      "source": "/fr/izhar",
+      "destination": "/fr/izhar.html"
+    },
+    {
+      "source": "/ms/izhar",
+      "destination": "/ms/izhar.html"
+    },
+    {
+      "source": "/tr/izhar",
+      "destination": "/tr/izhar.html"
+    },
+    {
+      "source": "/ur/izhar",
+      "destination": "/ur/izhar.html"
+    },
+    {
+      "source": "/ar/al-iqlab",
+      "destination": "/ar/al-iqlab.html"
+    },
+    {
+      "source": "/fr/iqlab",
+      "destination": "/fr/iqlab.html"
+    },
+    {
+      "source": "/ms/iqlab",
+      "destination": "/ms/iqlab.html"
+    },
+    {
+      "source": "/tr/iklab",
+      "destination": "/tr/iklab.html"
+    },
+    {
+      "source": "/ur/iqlab",
+      "destination": "/ur/iqlab.html"
+    },
+    {
+      "source": "/ar/al-madd",
+      "destination": "/ar/al-madd.html"
+    },
+    {
+      "source": "/fr/madd",
+      "destination": "/fr/madd.html"
+    },
+    {
+      "source": "/ms/mad",
+      "destination": "/ms/mad.html"
+    },
+    {
+      "source": "/tr/med",
+      "destination": "/tr/med.html"
+    },
+    {
+      "source": "/ur/madd",
+      "destination": "/ur/madd.html"
+    },
+    {
+      "source": "/ar/al-huruf-ash-shamsiyya-wal-qamariyya",
+      "destination": "/ar/al-huruf-ash-shamsiyya-wal-qamariyya.html"
+    },
+    {
+      "source": "/fr/lettres-solaires-et-lunaires",
+      "destination": "/fr/lettres-solaires-et-lunaires.html"
+    },
+    {
+      "source": "/ms/huruf-syamsiah-dan-qamariah",
+      "destination": "/ms/huruf-syamsiah-dan-qamariah.html"
+    },
+    {
+      "source": "/tr/semsi-ve-kameri-harfler",
+      "destination": "/tr/semsi-ve-kameri-harfler.html"
+    },
+    {
+      "source": "/ur/huroof-e-shamsi-o-qamari",
+      "destination": "/ur/huroof-e-shamsi-o-qamari.html"
+    },
+    {
+      "source": "/ar/nutq-harf-al-ayn",
+      "destination": "/ar/nutq-harf-al-ayn.html"
+    },
+    {
+      "source": "/fr/prononcer-le-ayn",
+      "destination": "/fr/prononcer-le-ayn.html"
+    },
+    {
+      "source": "/ms/sebutan-huruf-ain",
+      "destination": "/ms/sebutan-huruf-ain.html"
+    },
+    {
+      "source": "/tr/ayn-harfi-telaffuzu",
+      "destination": "/tr/ayn-harfi-telaffuzu.html"
+    },
+    {
+      "source": "/ur/ain-ka-talaffuz",
+      "destination": "/ur/ain-ka-talaffuz.html"
+    },
+    {
+      "source": "/ar/makharij-al-huruf",
+      "destination": "/ar/makharij-al-huruf.html"
+    },
+    {
+      "source": "/fr/tableau-des-makharij",
+      "destination": "/fr/tableau-des-makharij.html"
+    },
+    {
+      "source": "/ms/carta-makhraj",
+      "destination": "/ms/carta-makhraj.html"
+    },
+    {
+      "source": "/tr/mahrec-tablosu",
+      "destination": "/tr/mahrec-tablosu.html"
+    },
+    {
+      "source": "/ur/makharij-chart",
+      "destination": "/ur/makharij-chart.html"
+    },
+    {
+      "source": "/ar/al-quran-bil-dhakaa-al-istinai",
+      "destination": "/ar/al-quran-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/tashih-at-tajweed-bil-dhakaa-al-istinai",
+      "destination": "/ar/tashih-at-tajweed-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/al-hifz-bil-dhakaa-al-istinai",
+      "destination": "/ar/al-hifz-bil-dhakaa-al-istinai.html"
+    },
+    {
+      "source": "/ar/hifz-al-quran-fil-bayt",
+      "destination": "/ar/hifz-al-quran-fil-bayt.html"
+    },
+    {
+      "source": "/ar/khittat-al-hifz-adh-dhati",
+      "destination": "/ar/khittat-al-hifz-adh-dhati.html"
+    },
+    {
+      "source": "/ar/mukhattit-muraja-at-al-hifz",
+      "destination": "/ar/mukhattit-muraja-at-al-hifz.html"
+    },
+    {
+      "source": "/ar/at-tajweed-lil-atfal",
+      "destination": "/ar/at-tajweed-lil-atfal.html"
+    },
+    {
+      "source": "/ar/manhaj-taallum-al-quran",
+      "destination": "/ar/manhaj-taallum-al-quran.html"
+    },
+    {
+      "source": "/fr/coran-et-ia",
+      "destination": "/fr/coran-et-ia.html"
+    },
+    {
+      "source": "/fr/tajwid-et-ia",
+      "destination": "/fr/tajwid-et-ia.html"
+    },
+    {
+      "source": "/fr/hifz-et-ia",
+      "destination": "/fr/hifz-et-ia.html"
+    },
+    {
+      "source": "/fr/memoriser-le-coran-a-la-maison",
+      "destination": "/fr/memoriser-le-coran-a-la-maison.html"
+    },
+    {
+      "source": "/fr/feuille-de-route-hifz-autonome",
+      "destination": "/fr/feuille-de-route-hifz-autonome.html"
+    },
+    {
+      "source": "/fr/planificateur-de-revision-hifz",
+      "destination": "/fr/planificateur-de-revision-hifz.html"
+    },
+    {
+      "source": "/fr/tajwid-pour-enfants",
+      "destination": "/fr/tajwid-pour-enfants.html"
+    },
+    {
+      "source": "/fr/programme-coran",
+      "destination": "/fr/programme-coran.html"
+    },
+    {
+      "source": "/ms/al-quran-dan-ai",
+      "destination": "/ms/al-quran-dan-ai.html"
+    },
+    {
+      "source": "/ms/tajwid-dan-ai",
+      "destination": "/ms/tajwid-dan-ai.html"
+    },
+    {
+      "source": "/ms/hafazan-dan-ai",
+      "destination": "/ms/hafazan-dan-ai.html"
+    },
+    {
+      "source": "/ms/menghafal-al-quran-di-rumah",
+      "destination": "/ms/menghafal-al-quran-di-rumah.html"
+    },
+    {
+      "source": "/ms/pelan-hafazan-kendiri",
+      "destination": "/ms/pelan-hafazan-kendiri.html"
+    },
+    {
+      "source": "/ms/perancang-ulangkaji-hafazan",
+      "destination": "/ms/perancang-ulangkaji-hafazan.html"
+    },
+    {
+      "source": "/ms/tajwid-untuk-kanak-kanak",
+      "destination": "/ms/tajwid-untuk-kanak-kanak.html"
+    },
+    {
+      "source": "/ms/kurikulum-al-quran",
+      "destination": "/ms/kurikulum-al-quran.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-kuran",
+      "destination": "/tr/yapay-zeka-ile-kuran.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-tecvid",
+      "destination": "/tr/yapay-zeka-ile-tecvid.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-ile-hafizlik",
+      "destination": "/tr/yapay-zeka-ile-hafizlik.html"
+    },
+    {
+      "source": "/tr/evde-kuran-ezberleme",
+      "destination": "/tr/evde-kuran-ezberleme.html"
+    },
+    {
+      "source": "/tr/kendi-kendine-hafizlik-yol-haritasi",
+      "destination": "/tr/kendi-kendine-hafizlik-yol-haritasi.html"
+    },
+    {
+      "source": "/tr/hafizlik-tekrar-planlayici",
+      "destination": "/tr/hafizlik-tekrar-planlayici.html"
+    },
+    {
+      "source": "/tr/cocuklar-icin-tecvid",
+      "destination": "/tr/cocuklar-icin-tecvid.html"
+    },
+    {
+      "source": "/tr/kuran-mufredati",
+      "destination": "/tr/kuran-mufredati.html"
+    },
+    {
+      "source": "/ur/ai-aur-quran",
+      "destination": "/ur/ai-aur-quran.html"
+    },
+    {
+      "source": "/ur/ai-se-tajweed",
+      "destination": "/ur/ai-se-tajweed.html"
+    },
+    {
+      "source": "/ur/ai-se-hifz",
+      "destination": "/ur/ai-se-hifz.html"
+    },
+    {
+      "source": "/ur/ghar-par-quran-hifz",
+      "destination": "/ur/ghar-par-quran-hifz.html"
+    },
+    {
+      "source": "/ur/khud-hifz-ka-roadmap",
+      "destination": "/ur/khud-hifz-ka-roadmap.html"
+    },
+    {
+      "source": "/ur/hifz-dohrai-planner",
+      "destination": "/ur/hifz-dohrai-planner.html"
+    },
+    {
+      "source": "/ur/bachon-ke-liye-tajweed",
+      "destination": "/ur/bachon-ke-liye-tajweed.html"
+    },
+    {
+      "source": "/ur/quran-nisab",
+      "destination": "/ur/quran-nisab.html"
+    },
+    { "source": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai", "destination": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai.html" },
+    { "source": "/fr/meilleure-appli-coran-ia", "destination": "/fr/meilleure-appli-coran-ia.html" },
+    { "source": "/ms/aplikasi-al-quran-ai-terbaik", "destination": "/ms/aplikasi-al-quran-ai-terbaik.html" },
+    { "source": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi", "destination": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi.html" },
+    { "source": "/ur/behtareen-ai-quran-app", "destination": "/ur/behtareen-ai-quran-app.html" },
+    { "source": "/ar/tatbiqat-mithl-tarteel", "destination": "/ar/tatbiqat-mithl-tarteel.html" },
+    { "source": "/fr/applis-comme-tarteel", "destination": "/fr/applis-comme-tarteel.html" },
+    { "source": "/ms/aplikasi-seperti-tarteel", "destination": "/ms/aplikasi-seperti-tarteel.html" },
+    { "source": "/tr/tarteel-benzeri-uygulamalar", "destination": "/tr/tarteel-benzeri-uygulamalar.html" },
+    { "source": "/ur/tarteel-jaisi-apps", "destination": "/ur/tarteel-jaisi-apps.html" },
+    {
+      "source": "/ur/tajweed-ki-ghaltiyan",
+      "destination": "/ur/tajweed-ki-ghaltiyan.html"
     },
     {
       "source": "/ms/jenis-jenis-tajwid",
@@ -779,6 +1329,14 @@
     {
       "source": "/ms/about",
       "destination": "/ms/about.html"
+    },
+    {
+      "source": "/tr/about",
+      "destination": "/tr/about.html"
+    },
+    {
+      "source": "/ur/about",
+      "destination": "/ur/about.html"
     },
     {
       "source": "/ar/academy",

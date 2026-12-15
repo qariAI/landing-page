@@ -6,9 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
     <title>عن QariAI — منصة تعلّم القرآن بالذكاء الاصطناعي</title>
     <link rel="canonical" href="https://qariai.app/ar/about">
     <meta property="og:title" content="عن QariAI — منصة تعلّم القرآن بالذكاء الاصطناعي">
@@ -22,12 +20,13 @@
     <link rel="alternate" hreflang="ar" href="https://qariai.app/ar/about">
     <link rel="alternate" hreflang="fr" href="https://qariai.app/fr/about">
     <link rel="alternate" hreflang="ms" href="https://qariai.app/ms/about">
+    <link rel="alternate" hreflang="tr" href="https://qariai.app/tr/about">
+    <link rel="alternate" hreflang="ur" href="https://qariai.app/ur/about">
     <link rel="alternate" hreflang="x-default" href="https://qariai.app/about">
     <meta name="description" content="QariAI منصة تعلّم قرآني بالذكاء الاصطناعي تجمع بين دروس التجويد، وتدريب الحفظ، والألعاب القرآنية، والتغذية الراجعة الشخصية للتلاوة.">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://qariai.app/#organization","name":"QariAI","alternateName":"Qari AI","url":"https://qariai.app/","description":"QariAI is an AI-powered Quran learning platform for Tajweed, Hifz and guided recitation practice.","logo":"https://qariai.app/logo.png","email":"salam@qariai.app"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qariai.app"},{"@type":"ListItem","position":2,"name":"About","item":"https://qariai.app/about"}]}]}
     </script>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
     <style>
         *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
         html { line-height: 1.5; scroll-behavior: smooth; }
@@ -204,22 +203,36 @@
             .nav-links { display: none; }
             .values-grid { grid-template-columns: 1fr; }
         }
+
+        /* Line icons (replace emoji) */
+        .ab-ic { width: 1.15rem; height: 1.15rem; color: #0C3B2E; --qi-accent: #A78246; flex: none; }
+        .ab-ic--dark { color: #6ee7b7; --qi-accent: #d4b483; width: 1rem; height: 1rem; }
+        .page-tag { display: inline-flex; align-items: center; gap: 0.4rem; }
+        .page-tag .ab-ic { width: 1rem; height: 1rem; }
+        .section-icon { width: 2rem; height: 2rem; background: #FBF8F1; border: 1px solid #ead9b9; }
+        .value-card .v-icon { width: 2.5rem; height: 2.5rem; border-radius: 0.65rem; background: #FBF8F1; border: 1px solid #ead9b9; display: flex; align-items: center; justify-content: center; margin-bottom: 0.6rem; }
+        .value-card .v-icon .ab-ic { width: 1.4rem; height: 1.4rem; }
+        .cta-btn { display: inline-flex; align-items: center; gap: 0.5rem; }
+        .ab-play { width: 1rem; height: 1rem; fill: #059669; }
+        .lang-row { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+        .lang-row a { font-size: 0.82rem; color: #94a3b8; }
+        .lang-row a[aria-current] { color: #fff; font-weight: 700; }
     </style>
 <script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=3"/>
 </head>
 <body>
 
 <!-- Navigation -->
-<nav style="background:rgba(255,255,255,1);backdrop-filter:blur(12px);box-shadow:0 1px 3px rgba(0,0,0,0.08);z-index:100;height:116px;display:flex;align-items:center;padding:0 2rem;">
-  <div style="max-width:80rem;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;">
-    <a href="/ar"><img src="/logo.png?v=20260923" style="width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply;" alt="QariAI" style="height:88px;width:auto;object-fit:contain;"></a>
-    <div style="display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;">
-      <a href="/academy" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">الأكاديمية</a>
-      <a href="/tajweed-mistakes-checker" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">المدقّق المجاني</a>
-      <a href="/learn/common-tajweed-mistakes" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">تعلّم التجويد</a>
-      <a href="/best-ai-quran-app" style="color:#0f172a;font-size:0.85rem;font-weight:500;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#475569'">قارن التطبيقات</a>
-      <a href="/about" style="border:1.5px solid #059669;color:#34d399;padding:5px 12px;border-radius:9999px;font-size:0.8rem;font-weight:700;text-decoration:none;">EN</a>
-      <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="background:#059669;color:#fff;padding:8px 18px;border-radius:9999px;font-size:0.82rem;font-weight:600;text-decoration:none;" onmouseover="this.style.background='#047857'" onmouseout="this.style.background='#059669'">حمّل مجانًا</a>
+<nav class="sn" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ar/academy">الأكاديمية</a><a href="/ar/fahs-akhta-al-tajweed">المدقّق المجاني</a><a href="/ar/tajweed-mistakes">تعلّم التجويد</a><a href="/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai">قارن التطبيقات</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="اللغة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>AR</span></summary><div class="sn-drop"><a href="/ar/about" hreflang="en" lang="en">English</a><a href="/ar/about" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="/fr/about" hreflang="fr" lang="fr">Français</a><a href="/ms/about" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/about" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/about" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">حمّل مجانًا</span><span class="sn-cta__short">حمّل</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="القائمة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ar/academy">الأكاديمية</a><a href="/ar/fahs-akhta-al-tajweed">المدقّق المجاني</a><a href="/ar/tajweed-mistakes">تعلّم التجويد</a><a href="/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai">قارن التطبيقات</a></div></details>
     </div>
   </div>
 </nav>
@@ -228,7 +241,7 @@
 <div class="page-wrapper">
 
     <div class="page-header">
-        <span class="page-tag">🕌 قصتنا</span>
+        <span class="page-tag"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mosque"/></svg>قصتنا</span>
         <h1 class="page-title">عن <span class="gradient-text">QariAI</span></h1>
         <p class="page-subtitle">منصة تعلّم قرآني بُنيت للدراسة والممارسة والتحسّن المستمر</p>
     </div>
@@ -238,7 +251,7 @@
         <!-- Mission -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon">🎯</span> رسالتنا
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-target"/></svg></span> رسالتنا
             </h2>
             <p>توجد QariAI لغرض واحد: <strong>جعل التعلّم القرآني المنظّم وممارسة التلاوة الهادفة في متناول الجميع.</strong></p>
             <p>نجمع بين أساسيات التجويد وتدريب الحفظ والألعاب القرآنية التعليمية والتغذية الراجعة الشخصية بالذكاء الاصطناعي في رحلة تعلّم واحدة. سواء كنت مبتدئًا، أو عائدًا بعد سنوات، أو تحفظ مقاطع جديدة، أو تقوّي تلاوتك اليومية، تساعدك QariAI على الدراسة والممارسة والتحسّن بخطوة تالية واضحة.</p>
@@ -252,7 +265,7 @@
         <!-- Why we built it -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon">💡</span> لماذا بنينا QariAI
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bulb"/></svg></span> لماذا بنينا QariAI
             </h2>
             <p>المشكلة حقيقية وواسعة الانتشار. يرغب كثير من المسلمين في تحسين تلاوتهم أو تقوية حفظهم، لكن الطريق بين فهم الحكم وتطبيقه باستمرار غالبًا ما يكون غير واضح.</p>
             <p>يظل المعلّم المؤهّل ضروريًا للنقل والتصحيح الخبير والعلاقة الإنسانية التي تقوم عليها دراسة القرآن. لكن المتعلّمين يحتاجون أيضًا إلى بنية وتكرار بين الدروس: طريقة لمراجعة الأساسيات، والتدرّب بخصوصية، والتعرّف على نقاط الضعف المتكررة، والعودة بأسئلة أفضل.</p>
@@ -265,26 +278,26 @@
         <!-- Values -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon">🌿</span> ما الذي نؤمن به
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg></span> ما الذي نؤمن به
             </h2>
             <div class="values-grid">
                 <div class="value-card">
-                    <div class="v-icon">🤲</div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-hands"/></svg></div>
                     <div class="v-title">الإخلاص</div>
                     <div class="v-desc">بدأ هذا المشروع بنية خالصة. نسأل الله أن يبقيه كذلك.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon">🌍</div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-globe"/></svg></div>
                     <div class="v-title">الوصول للجميع</div>
                     <div class="v-desc">كل متعلّم، بغض النظر عن موقعه أو جدوله، يستحق طريقًا واضحًا للدراسة والممارسة.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon">📖</div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-quran"/></svg></div>
                     <div class="v-title">احترام القرآن</div>
                     <div class="v-desc">التقنية في خدمة القرآن — لا العكس أبدًا.</div>
                 </div>
                 <div class="value-card">
-                    <div class="v-icon">🔒</div>
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-lock"/></svg></div>
                     <div class="v-title">الخصوصية أولًا</div>
                     <div class="v-desc">تلاوتك مقدّسة. نتعامل مع بياناتك بالاحترام نفسه.</div>
                 </div>
@@ -294,7 +307,7 @@
         <!-- Vision -->
         <div class="section">
             <h2 class="section-title">
-                <span class="section-icon">🚀</span> رؤيتنا
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-rocket"/></svg></span> رؤيتنا
             </h2>
             <p>QariAI متاح اليوم على أندرويد مع وضعي التجويد والحفظ، ودروس منظّمة، وتغذية راجعة شخصية للتلاوة، وأدوات لتتبع التقدّم، وألعاب قرآنية تعليمية. نواصل تعميق رحلة التعلّم المترابطة هذه مع العمل على نسخة iOS وميزات مجتمعية مدروسة بعناية.</p>
             <p>رؤيتنا عالم حيث <strong>يمكن لكل مسلم أن يدرس ويمارس ويقوّي علاقته بالقرآن باستمرار</strong>— مدعومًا بتقنية مفيدة، ومتجذّرًا في القيم الإسلامية، ومتوافقًا مع المعلّمين المؤهلين.</p>
@@ -308,7 +321,7 @@
         <h3>مستعد لخطوتك التالية؟</h3>
         <p>ادرس التجويد ومارس الحفظ واحصل على تغذية راجعة شخصية لتلاوتك مع QariAI. مجاني للبدء على أندرويد.</p>
         <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener" class="cta-btn">
-            🤖 حمّل مجانًا من Google Play
+            <svg class="ab-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4a.8.8 0 0 0 1.2.7l13.4-8.2a.8.8 0 0 0 0-1.4L7.2 3.1A.8.8 0 0 0 6 3.8z"/></svg>حمّل مجانًا من Google Play
         </a>
     </div>
 
@@ -317,11 +330,11 @@
 <!-- Footer -->
 <div style="max-width:760px;margin:40px auto 0;padding:0 2rem">
   <div style="background:#0d1820;border:1px solid rgba(16,185,129,0.15);border-radius:14px;padding:20px 24px">
-    <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6b8a7a;margin-bottom:12px">📚 استكشف</p>
+    <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6b8a7a;margin-bottom:12px;display:flex;align-items:center;gap:8px"><svg class="ab-ic ab-ic--dark" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg>استكشف</p>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
-      <a href='/best-ai-quran-app' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>← أفضل تطبيقات القرآن بالذكاء الاصطناعي ٢٠٢٦</a>
+      <a href='/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>← أفضل تطبيقات القرآن بالذكاء الاصطناعي ٢٠٢٦</a>
       <a href='/compare/qari-ai-vs-tarteel' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>← Qari AI مقابل Tarteel</a>
-      <a href='/tajweed-mistakes-checker' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>← مدقّق التجويد المجاني</a>
+      <a href='/ar/fahs-akhta-al-tajweed' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>← مدقّق التجويد المجاني</a>
     </div>
   </div>
 </div>
@@ -335,27 +348,27 @@
       <div>
         <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">المنتج</p>
         <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/tajweed-mistakes-checker" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">مدقّق التجويد المجاني</a>
-          <a href="/how-qari-ai-works" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">كيف يعمل</a>
+          <a href="/ar/fahs-akhta-al-tajweed" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">مدقّق التجويد المجاني</a>
+          <a href="/ar/how-qari-ai-works" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">كيف يعمل</a>
           <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">حمّل مجانًا</a>
         </div>
       </div>
       <div>
         <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">تعلّم</p>
         <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/hifz" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">تدريب الحفظ</a>
-          <a href="/learn/common-tajweed-mistakes" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">أخطاء التجويد الشائعة</a>
-          <a href="/learn/pronounce-ayn" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">نطق العين (ع)</a>
+          <a href="/ar/hifz-al-quran" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">تدريب الحفظ</a>
+          <a href="/ar/tajweed-mistakes" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">أخطاء التجويد الشائعة</a>
+          <a href="/ar/nutq-harf-al-ayn" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">نطق العين (ع)</a>
           <a href="/learn/qalqalah-explained" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">شرح القلقلة</a>
         </div>
       </div>
       <div>
         <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">قارن</p>
         <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/best-ai-quran-app" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">أفضل تطبيق قرآن بالذكاء الاصطناعي</a>
+          <a href="/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">أفضل تطبيق قرآن بالذكاء الاصطناعي</a>
           <a href="/compare/qari-ai-vs-tarteel" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Qari AI مقابل Tarteel</a>
           <a href="/compare/qari-ai-vs-tajweedmate" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Qari AI مقابل TajweedMate</a>
-          <a href="/apps-like-tarteel" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">تطبيقات مشابهة لـ Tarteel</a>
+          <a href="/ar/tatbiqat-mithl-tarteel" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">تطبيقات مشابهة لـ Tarteel</a>
         </div>
       </div>
       <div>
@@ -370,9 +383,10 @@
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;">
       <p style="font-size:0.82rem;color:#94a3b8;">© 2026 QariAI · Built by <a href="/qaf" style="color:#94a3b8;">Qaf Studio</a> من أجل الأمة</p>
-      <a href="/about" style="border:1.5px solid #475569;color:#94a3b8;padding:5px 12px;border-radius:9999px;font-size:0.8rem;font-weight:700;text-decoration:none;">🇬🇧 English</a>
+      <div class="lang-row" aria-label="اللغة"><a href="/ar/about" hreflang="en" lang="en">English</a><a href="/ar/about" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="/fr/about" hreflang="fr" lang="fr">Français</a><a href="/ms/about" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/about" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/about" hreflang="ur" lang="ur">اردو</a></div>
     </div>
   </div>
 </footer>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.sn-dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 </body>
 </html>

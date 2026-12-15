@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="Apprenez les racines arabes du Coran : 139 racines et 799 mots, avec cartes mémoire, quiz et un jeu « construis le mot ». Une racine apprise, toute une famille de mots comprise.">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "Article", "image": "https://qariai.app/screenshots/og-image.png",
   "headline": "Racines arabes du Coran : apprendre le vocabulaire par la racine",
   "description": "Apprenez les racines arabes du Coran : 139 racines et 799 mots, avec cartes mémoire, quiz et un jeu « construis le mot ». Une racine apprise, toute une famille de mots comprise.",
   "inLanguage": "fr",
@@ -131,7 +131,6 @@
 
 <!-- Favicon -->
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -360,17 +359,12 @@
   .bw-m{font-size:18px;font-weight:700}.bw-s{font-size:14px;color:#78716c;margin-top:2px}
   @media(max-width:700px){.steps,.bw{grid-template-columns:1fr}.bw-w{font-size:52px}}
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/arabic-roots/roots-nav.css?v=1">
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a href="/fr" class="nav-brand">
-      <img src="/logo.png?v=20260923" alt="QariAI logo">
-    </a>
-    <a href="/arabic-roots/app" class="nav-cta">Ouvrir l'application</a>
-  </div>
-</nav>
+<nav class="rn" aria-label="Navigation principale"><div class="nav-inner"><a class="qa-brand" href="/fr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><div class="rn-links"><a href="/fr/academy">Académie</a><a href="/fr/quran-games">Jeux</a><a href="/fr/arabic-roots" aria-current="page">Racines arabes</a></div><div class="rn-right"><select class="rn-lang" aria-label="Choisir la langue" onchange="if(this.value)location.href=this.value"><option value="/arabic-roots">EN</option><option value="/ar/arabic-roots">AR</option><option value="/fr/arabic-roots" selected>FR</option><option value="/ms/arabic-roots">MS</option><option value="/tr/arabic-roots">TR</option><option value="/ur/arabic-roots">UR</option></select><a href="/arabic-roots/app" class="nav-cta">Ouvrir l'application</a><details class="rn-menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="rn-drop"><a href="/fr/academy">Académie</a><a href="/fr/quran-games">Jeux</a><a href="/fr/arabic-roots" aria-current="page">Racines arabes</a><a href="/arabic-roots/roots">Toutes les racines</a></div></details></div></div></nav>
 
 <article class="article">
 

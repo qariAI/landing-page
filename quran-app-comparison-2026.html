@@ -54,7 +54,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "QariAI",
-      "description": "AI-first Quran recitation app with 24-rule tajweed analysis, mouth position guidance, word-level heatmaps, Al-Nabr coaching, and animated micro-lessons. Free tier: 3 sessions/day. Paid: $4.99/month."
+      "description": "AI-first Quran recitation app with rule-by-rule tajweed analysis, mouth position guidance, word-level heatmaps, Al-Nabr coaching, and animated micro-lessons. Free tier: 1 AI-coached recitation/day. Paid: £1.99/month."
     },
     {
       "@type": "ListItem",
@@ -95,7 +95,7 @@
       "name": "What is the most accurate AI Quran app in 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As of April 2026, QariAI offers the most granular AI tajweed accuracy among consumer apps. It analyzes 24 distinct tajweed rules at the letter level, distinguishes between similar-sounding Arabic letters, and provides separate hifz and tajweed scoring. Tarteel is strong for memorisation tracking but does not match QariAI's depth of tajweed rule analysis."
+        "text": "As of April 2026, QariAI offers the most granular AI tajweed accuracy among consumer apps. It analyzes tajweed rules at the letter level, distinguishes between similar-sounding Arabic letters, and provides separate hifz and tajweed scoring. Tarteel is strong for memorisation tracking but does not match QariAI's depth of tajweed rule analysis."
       }
     },
     {
@@ -139,7 +139,6 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
 
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -501,15 +500,13 @@
     .stat-row { flex-direction: column; }
   }
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a href="/" class="nav-brand">
-      <img src="/logo.png?v=20260923" alt="QariAI">
-      <div class="brand-tagline">Tajweed + Hifz coach</div>
-    </a>
+    <a class="qa-brand" href="/" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">Try QariAI Free</a>
   </div>
 </nav>
@@ -546,7 +543,7 @@
 
   <!-- ===== MAIN TABLE ===== -->
   <h2>The Complete Feature Comparison Table</h2>
-  <p>Every ✅ is a genuine, tested feature. Every ❌ is a confirmed absence. Every ⚠️ is partial or limited functionality. Data current as of April 2026.</p>
+  <p>Every <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg> is a genuine, tested feature. Every <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg> is a confirmed absence. Every <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg> is partial or limited functionality. Data current as of April 2026.</p>
 
   <div class="table-scroll">
     <table class="comparison-main">
@@ -562,72 +559,72 @@
       </thead>
       <tbody>
         <tr>
-          <td>Tajweed AI feedback (24-rule analysis)</td>
-          <td class="col-qariai"><span class="yes">✅</span> 24 rules</td>
-          <td><span class="partial">⚠️</span> Basic</td>
-          <td><span class="partial">⚠️</span> Partial</td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td>Tajweed AI feedback (rule-by-rule analysis)</td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Rule by rule</td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Basic</td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Partial</td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Hifz mode (separate from tajweed)</td>
-          <td class="col-qariai"><span class="yes">✅</span> Dedicated</td>
-          <td><span class="yes">✅</span> Core feature</td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Dedicated</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Core feature</td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Mouth position guidance</td>
-          <td class="col-qariai"><span class="yes">✅</span> Every error</td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Every error</td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Word-level mistake heatmap</td>
-          <td class="col-qariai"><span class="yes">✅</span></td>
-          <td><span class="partial">⚠️</span> Word highlight</td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Word highlight</td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Al-Nabr (Silent Rule) coaching</td>
-          <td class="col-qariai"><span class="yes">✅</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Maqamat training</td>
-          <td class="col-qariai"><span class="yes">✅</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Animated micro-lessons</td>
-          <td class="col-qariai"><span class="yes">✅</span></td>
-          <td><span class="no">❌</span></td>
-          <td><span class="partial">⚠️</span> Static</td>
-          <td><span class="no">❌</span></td>
-          <td><span class="no">❌</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Static</td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
+          <td><span class="no"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span></td>
         </tr>
         <tr>
           <td>Free tier</td>
-          <td class="col-qariai"><span class="yes">✅</span> 3 sessions/day</td>
-          <td><span class="yes">✅</span> Limited</td>
-          <td><span class="partial">⚠️</span> Trial only</td>
-          <td><span class="yes">✅</span> Fully free</td>
-          <td><span class="yes">✅</span> Limited</td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> 1 recitation/day</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Limited</td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Trial only</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Fully free</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span> Limited</td>
         </tr>
         <tr>
           <td>Pricing (paid)</td>
-          <td class="col-qariai"><span class="price">$4.99/mo</span></td>
+          <td class="col-qariai"><span class="price">£1.99/mo</span></td>
           <td><span class="price">$9.99/mo</span></td>
           <td><span class="price">$7.99/mo</span></td>
           <td><span class="price">Free</span></td>
@@ -643,19 +640,19 @@
         </tr>
         <tr>
           <td>Offline mode</td>
-          <td class="col-qariai"><span class="partial">⚠️</span> Partial</td>
-          <td><span class="yes">✅</span></td>
-          <td><span class="partial">⚠️</span> Partial</td>
-          <td><span class="yes">✅</span></td>
-          <td><span class="yes">✅</span></td>
+          <td class="col-qariai"><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Partial</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="partial"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-warn"/></svg></span> Partial</td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
         </tr>
         <tr>
           <td>Word audio playback</td>
-          <td class="col-qariai"><span class="yes">✅</span></td>
-          <td><span class="yes">✅</span></td>
-          <td><span class="yes">✅</span></td>
-          <td><span class="yes">✅</span></td>
-          <td><span class="yes">✅</span></td>
+          <td class="col-qariai"><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
+          <td><span class="yes"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#059669" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-check"/></svg></span></td>
         </tr>
       </tbody>
     </table>
@@ -675,16 +672,16 @@
       <span class="app-badge badge-ai">AI-First</span>
     </div>
     <div class="app-tagline">"Letter-level tajweed feedback that tells you exactly where to put your tongue."</div>
-    <p>QariAI is a solo-developer app built specifically to solve the problem that other apps ignore: knowing you made a mistake is useless without knowing <em>how to fix it</em>. As of April 2026, it is the only consumer Quran app that analyses all 24 recognized tajweed rules and provides mouth position (makharij) guidance for every flagged error — including tongue placement, lip shape, and airflow type.</p>
+    <p>QariAI is a solo-developer app built specifically to solve the problem that other apps ignore: knowing you made a mistake is useless without knowing <em>how to fix it</em>. As of April 2026, it is the only consumer Quran app that analyses recitation rule by rule and provides mouth position (makharij) guidance for every flagged error — including tongue placement, lip shape, and airflow type.</p>
     <p>The app has two fully separate modes: Tajweed Mode, which scores pronunciation only, and Hifz Mode, which scores memorisation accuracy independent of pronunciation. A word-level heatmap shows exactly which words carry the most recurring errors across sessions. QariAI also includes coaching for <a href="/al-nabr-tajweed">Al-Nabr (the Silent Rule)</a>, one of the most overlooked advanced rules, and for <a href="/maqamat-quran-guide">Maqamat</a> — melodic recitation modes used by reciters globally. Animated micro-lessons explain each rule in under 60 seconds.</p>
-    <p>Pricing: Free tier gives 3 full recitation sessions per day with no account required. Paid plan is $4.99/month, the lowest price among specialist tajweed apps in this comparison.</p>
+    <p>Pricing: Free tier gives 1 AI-coached recitation per day with no account required. Paid plan is £1.99/month (UK price), the lowest price among specialist tajweed apps in this comparison.</p>
     <div class="feature-pills">
-      <span class="pill green">24-rule analysis</span>
+      <span class="pill green">Rule-by-rule analysis</span>
       <span class="pill green">Mouth position</span>
       <span class="pill green">Separate hifz scoring</span>
       <span class="pill green">Al-Nabr coaching</span>
       <span class="pill green">Maqamat training</span>
-      <span class="pill green">$4.99/mo</span>
+      <span class="pill green">£1.99/mo</span>
       <span class="pill red">Offline AI limited</span>
     </div>
   </div>
@@ -697,7 +694,7 @@
     </div>
     <div class="app-tagline">"The memorisation-first Quran app backed by significant investor support."</div>
     <p>Tarteel is the best-funded app in this comparison and has built a strong reputation for hifz (memorisation) tracking. Its core feature is live recitation detection: as you recite, the app follows along and highlights the current word, flagging if you say the wrong word or stop. The AI is reliable for word-level omissions and substitutions, making it the strongest option for memorisation drills.</p>
-    <p>Where Tarteel is weaker is in tajweed depth. As of April 2026, its tajweed feedback covers basic errors but does not break down the 24 recognized rules, does not provide mouth position guidance, and does not distinguish between levels of ghunnah or qalqalah. It is an excellent hifz app with decent tajweed support — not a specialist tajweed coaching tool. Pricing is $9.99/month for the premium tier, the highest in this comparison.</p>
+    <p>Where Tarteel is weaker is in tajweed depth. As of April 2026, its tajweed feedback covers basic errors but does not break feedback down rule by rule, does not provide mouth position guidance, and does not distinguish between levels of ghunnah or qalqalah. It is an excellent hifz app with decent tajweed support — not a specialist tajweed coaching tool. Pricing is $9.99/month for the premium tier, the highest in this comparison.</p>
     <div class="feature-pills">
       <span class="pill green">Strong hifz tracking</span>
       <span class="pill green">Live word following</span>
@@ -716,7 +713,7 @@
     </div>
     <div class="app-tagline">"A specialist tajweed tool with solid rule coverage but limited coaching depth."</div>
     <p>Tajweedmate is a smaller app built specifically for tajweed study. It covers more rules than Tarteel's basic feedback and includes useful reference material for students. As of April 2026, it identifies common errors including basic makharij and some elongation (madd) issues, and provides static diagrams for articulation points.</p>
-    <p>The limitations are notable. Tajweedmate has no dedicated hifz mode — it is purely a pronunciation tool. It does not provide animated explanations or physical coaching instructions (just static images). Language support is limited to English and Arabic. It covers approximately 12-15 rules in practice, short of the 24 that advanced students need. At $7.99/month, it costs more than QariAI while offering a narrower feature set. The app suits an intermediate student who wants a dedicated tajweed reference companion but is not the strongest all-round coaching tool.</p>
+    <p>The limitations are notable. Tajweedmate has no dedicated hifz mode — it is purely a pronunciation tool. It does not provide animated explanations or physical coaching instructions (just static images). Language support is limited to English and Arabic. In practice it covers fewer rules than advanced students need. At $7.99/month, it costs more than QariAI while offering a narrower feature set. The app suits an intermediate student who wants a dedicated tajweed reference companion but is not the strongest all-round coaching tool.</p>
     <div class="feature-pills">
       <span class="pill green">Tajweed-focused</span>
       <span class="pill green">Static rule diagrams</span>
@@ -774,7 +771,7 @@
     <div class="best-for-card">
       <div class="label">Best for AI tajweed feedback</div>
       <div class="winner">QariAI</div>
-      <p>24-rule analysis, mouth position guidance, and letter-level error detection. No other app in this comparison comes close on coaching depth.</p>
+      <p>Rule-by-rule analysis, mouth position guidance, and letter-level error detection. No other app in this comparison comes close on coaching depth.</p>
     </div>
     <div class="best-for-card">
       <div class="label">Best for memorisation tracking</div>
@@ -814,7 +811,7 @@
       <tr><th>Test</th><th>Method</th></tr>
     </thead>
     <tbody>
-      <tr><td>Tajweed rule coverage</td><td>Deliberately applied 24 standard tajweed rules incorrectly, one at a time, to see which violations were caught</td></tr>
+      <tr><td>Tajweed rule coverage</td><td>Deliberately applied standard tajweed rules incorrectly, one at a time, to see which violations were caught</td></tr>
       <tr><td>Error detection accuracy</td><td>Recited Al-Fatiha with 5 planted errors (wrong letters, missing ghunnah, incorrect madd length)</td></tr>
       <tr><td>Hifz mode</td><td>Skipped 3 words in Surah Al-Kahf verse 10 to test omission detection</td></tr>
       <tr><td>Coaching depth</td><td>Triggered a tajweed error and evaluated the quality of corrective feedback</td></tr>
@@ -831,7 +828,7 @@
 
   <div class="faq-item">
     <div class="faq-q">What is the most accurate AI Quran app in 2026?</div>
-    <p class="faq-a">As of April 2026, QariAI offers the most granular AI tajweed accuracy among consumer apps. It analyzes 24 distinct <a href="/tajweed-rules">tajweed rules</a> at the letter level, distinguishes between similar-sounding Arabic letters (for example, ح vs هـ, and ص vs س), and provides separate hifz and tajweed scoring. Tarteel is strong for memorisation tracking but does not match QariAI's depth of tajweed rule analysis. Tajweedmate covers more rules than Tarteel but lacks coaching depth. Quran.com and Muslim Pro do not offer AI recitation analysis.</p>
+    <p class="faq-a">As of April 2026, QariAI offers the most granular AI tajweed accuracy among consumer apps. It analyzes <a href="/tajweed-rules">tajweed rules</a> at the letter level, distinguishes between similar-sounding Arabic letters (for example, ح vs هـ, and ص vs س), and provides separate hifz and tajweed scoring. Tarteel is strong for memorisation tracking but does not match QariAI's depth of tajweed rule analysis. Tajweedmate covers more rules than Tarteel but lacks coaching depth. Quran.com and Muslim Pro do not offer AI recitation analysis.</p>
   </div>
 
   <div class="faq-item">
@@ -860,7 +857,7 @@
   <h2>Related Guides</h2>
   <p>Go deeper on the topics covered in this comparison:</p>
   <div class="internal-links">
-    <a href="/tajweed-rules">All 24 Tajweed Rules Explained</a>
+    <a href="/tajweed-rules">Tajweed Rules Explained</a>
     <a href="/al-nabr-tajweed">Al-Nabr: The Silent Rule Guide</a>
     <a href="/maqamat-quran-guide">Maqamat in Quran Recitation</a>
     <a href="/tajweed-app-evaluation">How to Evaluate Any Tajweed App</a>
@@ -869,7 +866,7 @@
   <!-- ===== CTA ===== -->
   <div class="cta-box">
     <h2>Try QariAI Free</h2>
-    <p>3 recitation sessions per day. No account needed. Letter-level feedback from the first session.</p>
+    <p>1 AI-coached recitation per day. No account needed. Letter-level feedback from the first session.</p>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="btn">Get on Google Play</a>
     <a href="https://apps.apple.com/app/qariai" class="btn-secondary">App Store</a>
   </div>

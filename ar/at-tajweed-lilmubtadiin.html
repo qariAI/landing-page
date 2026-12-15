@@ -196,7 +196,6 @@
 
 <!-- Favicon -->
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -314,15 +313,13 @@
   .callout{border-left:0;border-right:4px solid #059669}
   .nav-brand .brand-tagline{letter-spacing:0;text-transform:none}
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a href="/ar" class="nav-brand">
-      <img src="/logo.png?v=20260923" alt="QariAI logo">
-      <div class="brand-tagline">مدرّب التجويد والحفظ</div>
-    </a>
+    <a class="qa-brand" href="/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">حمّل التطبيق</a>
   </div>
 </nav>
@@ -341,7 +338,7 @@
     <li><strong>اقرأ الحروف العربية.</strong> لا تحتاج إلى طلاقة، يكفي الأبجدية والحركات القصيرة.</li>
     <li><strong>تدرّب قليلًا وباستمرار.</strong> 15 إلى 20 دقيقة في معظم الأيام أفضل من جلسة طويلة واحدة في الأسبوع.</li>
     <li><strong>استمع أولًا.</strong> اسمع قارئًا متقنًا يقرأ الآية ثم كرّرها ببطء.</li>
-    <li><strong>احصل على تصحيح.</strong> لا تسمع أخطاءك دائمًا. المعلّم أو أداة فحص بالذكاء الاصطناعي مثل <a href="/tajweed-mistakes-checker">فاحص التجويد المجاني</a> يريك ما ينبغي إصلاحه.</li>
+    <li><strong>احصل على تصحيح.</strong> لا تسمع أخطاءك دائمًا. المعلّم أو أداة فحص بالذكاء الاصطناعي مثل <a href="/ar/fahs-akhta-al-tajweed">فاحص التجويد المجاني</a> يريك ما ينبغي إصلاحه.</li>
   </ul>
 
   <h2>المستوى 1: المخارج والصفات</h2>
@@ -405,13 +402,13 @@
   <h2>خطة بسيطة من 8 أسابيع للمبتدئين</h2>
   <table class="plan">
     <thead><tr><th>الأسابيع</th><th>التركيز</th><th>التدريب</th></tr></thead>
-    <tbody><tr><td>1–2</td><td>المخارج والحروف المفخّمة والمرقّقة (<a href="/academy/makharij-chart">جدول المخارج</a>)</td><td>انطق كل حرف بحركة، ثم في أزواج يسهل الخلط بينها.</td></tr><tr><td>3–4</td><td>النون الساكنة والتنوين</td><td>آيات قصيرة لكل حكم: الإظهار والإدغام والإقلاب والإخفاء.</td></tr><tr><td>5</td><td>الميم الساكنة و<a href="/ar/ma-hiya-al-qalqala">القلقلة</a></td><td>كلمات تنتهي بـ ق ط ب ج د عند الوقف.</td></tr><tr><td>6</td><td>المد</td><td>عدّ حركتين وأربعًا وستًا بصوت مسموع.</td></tr><tr><td>7–8</td><td>الجمع في سور قصيرة</td><td>الفاتحة والإخلاص والفلق والناس، مع التسجيل والمراجعة.</td></tr></tbody>
+    <tbody><tr><td>1–2</td><td>المخارج والحروف المفخّمة والمرقّقة (<a href="/ar/makharij-al-huruf">جدول المخارج</a>)</td><td>انطق كل حرف بحركة، ثم في أزواج يسهل الخلط بينها.</td></tr><tr><td>3–4</td><td>النون الساكنة والتنوين</td><td>آيات قصيرة لكل حكم: الإظهار والإدغام والإقلاب والإخفاء.</td></tr><tr><td>5</td><td>الميم الساكنة و<a href="/ar/ma-hiya-al-qalqala">القلقلة</a></td><td>كلمات تنتهي بـ ق ط ب ج د عند الوقف.</td></tr><tr><td>6</td><td>المد</td><td>عدّ حركتين وأربعًا وستًا بصوت مسموع.</td></tr><tr><td>7–8</td><td>الجمع في سور قصيرة</td><td>الفاتحة والإخلاص والفلق والناس، مع التسجيل والمراجعة.</td></tr></tbody>
   </table>
   <p>اعتبر الأسابيع إرشادًا لا موعدًا نهائيًا. انتقل عندما يصبح المستوى مريحًا.</p>
 
   <h2>أخطاء شائعة عند المبتدئين</h2>
   <ul>
-    <li>الخلط بين ح وه، أو بين ع وا (انظر <a href="/learn/pronounce-ayn">كيف تنطق العين</a>).</li>
+    <li>الخلط بين ح وه، أو بين ع وا (انظر <a href="/ar/nutq-harf-al-ayn">كيف تنطق العين</a>).</li>
     <li>ترك الغنّة في النون والميم، أو إطالتها أكثر من اللازم.</li>
     <li>قصر المد أو مدّ كل الحركات.</li>
     <li>إضافة حركة على حرف القلقلة بدل الانفكاك الخفيف.</li>
@@ -436,9 +433,9 @@
     للمزيد:
     <a href="/ar/tajweed-rules">المرجع الكامل لأحكام التجويد</a> ·
     <a href="/ar/tajweed-mistakes">أكثر أخطاء التجويد شيوعًا</a> ·
-    <a href="/learn/pronounce-ayn">كيف تنطق العين</a>
+    <a href="/ar/nutq-harf-al-ayn">كيف تنطق العين</a>
   </p>
-  <p style="font-size:14px;margin-top:8px"><a href="https://qariai.app/learn/beginner-tajweed-curriculum" hreflang="en">🇬🇧 English</a></p>
+  <p style="font-size:14px;margin-top:8px"><a href="https://qariai.app/learn/beginner-tajweed-curriculum" hreflang="en">English</a></p>
 
 </article>
 

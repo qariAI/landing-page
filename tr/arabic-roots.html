@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="Kur'an'daki Arapça kökleri öğrenin: 139 kök ve 799 kelime; kartlar, testler ve «kelimeyi kur» oyunuyla. Bir kök öğrenin, bir kelime ailesini anlayın.">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "Article", "image": "https://qariai.app/screenshots/og-image.png",
   "headline": "Kur'an'da Arapça Kökler: Kelimeleri Kökleriyle Öğrenin",
   "description": "Kur'an'daki Arapça kökleri öğrenin: 139 kök ve 799 kelime; kartlar, testler ve «kelimeyi kur» oyunuyla. Bir kök öğrenin, bir kelime ailesini anlayın.",
   "inLanguage": "tr",
@@ -131,7 +131,6 @@
 
 <!-- Favicon -->
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -360,17 +359,12 @@
   .bw-m{font-size:18px;font-weight:700}.bw-s{font-size:14px;color:#78716c;margin-top:2px}
   @media(max-width:700px){.steps,.bw{grid-template-columns:1fr}.bw-w{font-size:52px}}
 </style>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/arabic-roots/roots-nav.css?v=1">
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a href="/tr" class="nav-brand">
-      <img src="/logo.png?v=20260923" alt="QariAI logo">
-    </a>
-    <a href="/arabic-roots/app" class="nav-cta">Uygulamayı aç</a>
-  </div>
-</nav>
+<nav class="rn" aria-label="Ana menü"><div class="nav-inner"><a class="qa-brand" href="/tr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><div class="rn-links"><a href="/tr/academy">Akademi</a><a href="/tr/quran-games">Oyunlar</a><a href="/tr/arabic-roots" aria-current="page">Arapça kökler</a></div><div class="rn-right"><select class="rn-lang" aria-label="Dil seçin" onchange="if(this.value)location.href=this.value"><option value="/arabic-roots">EN</option><option value="/ar/arabic-roots">AR</option><option value="/fr/arabic-roots">FR</option><option value="/ms/arabic-roots">MS</option><option value="/tr/arabic-roots" selected>TR</option><option value="/ur/arabic-roots">UR</option></select><a href="/arabic-roots/app" class="nav-cta">Uygulamayı aç</a><details class="rn-menu"><summary aria-label="Menü"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="rn-drop"><a href="/tr/academy">Akademi</a><a href="/tr/quran-games">Oyunlar</a><a href="/tr/arabic-roots" aria-current="page">Arapça kökler</a><a href="/arabic-roots/roots">Tüm kökler</a></div></details></div></div></nav>
 
 <article class="article">
 
@@ -440,7 +434,7 @@
   <p>
     © 2026 QariAI ·
     <a href="/tr">Ana sayfa</a> ·
-    <a href="/about">Hakkında</a> ·
+    <a href="/tr/about">Hakkında</a> ·
     <a href="/partners">Ortaklar</a> ·
     <a href="/privacy">Gizlilik</a> ·
     <a href="/terms">Şartlar</a> ·
