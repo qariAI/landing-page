@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="{{description}}">
+  <title>{{title}}</title>
+  <link rel="canonical" href="https://qariai.app{{path}}">
+{{hreflang}}
+  <link rel="icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Spectral:wght@600;700{{fontExtra}}&amp;display=swap">
+  <link rel="stylesheet" href="/tajweed-challenge.css?v=lang-1">
+  <script defer src="/tajweed-challenge.js?v=lang-1"></script>
+  <script type="application/json" id="tc-i18n">{{i18n}}</script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="{{home}}" aria-label="{{homeLabel}}"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40">QariAI</a>
+      <a class="academy" href="{{academyHref}}">{{academy}} <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap layout">
+    <section class="intro" aria-labelledby="headline">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="headline">{{h1}}</h1>
+      <p class="lede">{{lede}}</p>
+      <div class="cta">
+        <a class="primary play" data-position="hero" href="https://play.google.com/store/apps/details?id=app.qari.ai">{{play1}}</a>
+        <p class="small">{{platform}}</p>
+      </div>
+      <ul class="shots" aria-label="{{shotsLabel}}">
+        <li><img src="/images/tajweed-challenge-coach.webp" width="480" height="912" alt="{{alt1}}" loading="lazy"></li>
+        <li><img src="/images/tajweed-challenge-recite.webp" width="480" height="910" alt="{{alt2}}" loading="lazy"></li>
+        <li><img src="/images/tajweed-challenge-feedback.webp" width="480" height="910" alt="{{alt3}}" loading="lazy"></li>
+      </ul>
+      <!-- Lesson colours identify whole examples. This new visual treatment needs teacher approval before release. -->
+      <figure class="verse-strip">
+        <figcaption>{{versesCaption}}</figcaption>
+        <ul>
+          <li class="rule-doubling">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">إِيَّاكَ</bdi><span>{{r1name}}</span></summary>
+              <div class="rule-info">
+                <p>{{r1info}}</p>
+                <a href="https://quran.com/al-fatihah/5">{{listen}} 1:5</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-heavy">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الصِّرَاطَ</bdi><span>{{r2name}}</span></summary>
+              <div class="rule-info">
+                <p>{{r2info}}</p>
+                <a href="https://quran.com/al-fatihah/6">{{listen}} 1:6</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-throat">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الْحَمْدُ</bdi><span>{{r3name}}</span></summary>
+              <div class="rule-info">
+                <p>{{r3info}}</p>
+                <a href="https://quran.com/al-fatihah/2">{{listen}} 1:2</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-madd">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">مَالِكِ</bdi><span>{{r4name}}</span></summary>
+              <div class="rule-info">
+                <p>{{r4info}}</p>
+                <a href="https://quran.com/al-fatihah/4">{{listen}} 1:4</a>
+              </div>
+            </details>
+          </li>
+          <li class="rule-madd">
+            <details>
+              <summary><bdi lang="ar" dir="rtl">الضَّالِّينَ</bdi><span>{{r5name}}</span></summary>
+              <div class="rule-info">
+                <p>{{r5info}}</p>
+                <a href="https://quran.com/al-fatihah/7">{{listen}} 1:7</a>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </figure>
+      <h2 class="days-title" id="days-title">{{daysTitle}}</h2>
+      <ol class="steps" aria-labelledby="days-title">
+        <li><strong>{{d1t}}</strong><span>{{d1}}</span></li>
+        <li><strong>{{d2t}}</strong><span>{{d2}}</span></li>
+        <li><strong>{{d3t}}</strong><span>{{d3}}</span></li>
+        <li><strong>{{d4t}}</strong><span>{{d4}}</span></li>
+        <li><strong>{{d5t}}</strong><span>{{d5}}</span></li>
+        <li><strong>{{d6t}}</strong><span>{{d6}}</span></li>
+        <li><strong>{{d7t}}</strong><span>{{d7}}</span></li>
+      </ol>
+    </section>
+    <section class="card" id="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">{{dlTitle}}</h2>
+      <p>{{dlText}}</p>
+      <div class="language-options">
+        <label for="pdf-language">{{pdfLang}}</label>
+        <select id="pdf-language">
+          <optgroup label="{{available}}"><option value="en" selected>English</option></optgroup>
+          <optgroup label="{{planned}}">
+            <option value="ar" lang="ar" dir="rtl">العربية</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="ur" lang="ur" dir="rtl">اردو</option>
+            <option value="ms" lang="ms">Bahasa Melayu</option>
+            <option value="tr" lang="tr">Türkçe</option>
+          </optgroup>
+        </select>
+        <div id="language-request-area" hidden>
+          <p class="small">{{langReqNote}}</p>
+          <button type="button" id="request-language" class="settings">{{langReqBtn}}</button>
+          <p id="language-status" class="small" role="status"></p>
+        </div>
+      </div>
+      <ul class="downloads">
+        <li><a href="/api/tajweed-challenge?pdf=guide" data-pdf="guide">{{dl1}} <span>PDF</span></a></li>
+        <li><a href="/api/tajweed-challenge?pdf=planner" data-pdf="planner">{{dl2}} <span>PDF</span></a></li>
+      </ul>
+      <p class="error" role="alert" id="download-error"></p>
+      <a class="primary play" data-position="downloads" href="https://play.google.com/store/apps/details?id=app.qari.ai">{{play2}}</a>
+    </section>
+    <aside class="studio" aria-labelledby="studio-title">
+      <div>
+        <span class="chapter">{{soon}}</span>
+        <h2 id="studio-title">QariAI Voice Studio</h2>
+        <p><strong>{{gp}}</strong> · {{gpText}}</p>
+        <p><strong>{{dq}}</strong> · {{dqText}}</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="art-inner">
+          <span class="spark one"></span><span class="spark two"></span><span class="spark three"></span>
+          <div class="headphones"></div><span class="sound"><b></b><b></b><b></b><b></b></span>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer class="footer"><div class="wrap footer-links">
+    <a href="/privacy">{{privacy}}</a>
+    <div class="analytics-control">
+      <span id="analytics-status" hidden></span>
+      <button type="button" class="settings" id="settings" aria-controls="analytics" aria-expanded="false" aria-label="{{analyticsSettings}}">{{analyticsSettings}}</button>
+    </div>
+    <section id="analytics" hidden aria-label="{{analyticsLabel}}">
+      <p class="small">{{analyticsText}}</p>
+      <div class="consent-choices">
+        <button id="allow" type="button">{{allow}}</button>
+        <button id="decline" type="button">{{decline}}</button>
+      </div>
+    </section>
+    <p class="lang-row">{{langRow}}</p>
+  </div></footer>
+</body>
+</html>

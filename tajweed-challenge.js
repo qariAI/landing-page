@@ -6,7 +6,12 @@
     try { sessionStorage.setItem(key, value); } catch { /* Optional storage. */ }
   };
   const $ = (id) => document.getElementById(id);
-  const landing = '/tajweed-challenge';
+  const text = { analytics: 'Analytics', on: 'On', off: 'Off', change: 'Change', changeLabel: 'Change analytics settings',
+    needAnalytics: 'Allow optional analytics to record your request.',
+    thanksLang: 'Thanks. Your language preference was recorded.',
+    dlError: 'The PDF couldn’t be downloaded. Please try again shortly.' };
+  try { Object.assign(text, JSON.parse($('tc-i18n')?.textContent || '{}')); } catch { /* English fallback. */ }
+  const landing = location.pathname.replace(/\/thank-you\/?$/, '').replace(/\/$/, '') || '/tajweed-challenge';
   const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'utm_source_platform'];
   const current = new URLSearchParams(location.search);
   const stored = new URLSearchParams(read('tajweed-utm'));
@@ -51,6 +56,7 @@
     }
   }
 
+  const settingsLabel = $('settings').textContent;
   function toggleSettings(show) {
     $('analytics').hidden = !show;
     $('settings').setAttribute('aria-expanded', String(show));
@@ -59,9 +65,9 @@
     const saved = analyticsChoice === 'yes' || analyticsChoice === 'no';
     const status = $('analytics-status');
     status.hidden = !saved;
-    status.textContent = saved ? 'Analytics: ' + (analyticsConsent ? 'On' : 'Off') : '';
-    $('settings').textContent = saved ? 'Change' : 'Analytics settings';
-    $('settings').setAttribute('aria-label', saved ? 'Change analytics settings' : 'Analytics settings');
+    status.textContent = saved ? text.analytics + ': ' + (analyticsConsent ? text.on : text.off) : '';
+    $('settings').textContent = saved ? text.change : settingsLabel;
+    $('settings').setAttribute('aria-label', saved ? text.changeLabel : settingsLabel);
   }
   function setAnalytics(allowed) {
     const revoke = analyticsConsent && !allowed;
@@ -96,7 +102,7 @@
     const code = language.value;
     if (!plannedLanguages.has(code)) return;
     if (!analyticsConsent) {
-      $('language-status').textContent = 'Allow optional analytics to record your request.';
+      $('language-status').textContent = text.needAnalytics;
       toggleSettings(true);
       return;
     }
@@ -104,7 +110,7 @@
       event('lead_pdf_language_request', { language_code: code });
       requestedLanguages.add(code);
     }
-    $('language-status').textContent = 'Thanks. Your language preference was recorded.';
+    $('language-status').textContent = text.thanksLang;
   });
 
   document.querySelectorAll('a.play').forEach((link) => {
@@ -130,7 +136,7 @@
         setTimeout(() => URL.revokeObjectURL(url), 1000);
         event('lead_pdf_download', { pdf_id: link.dataset.pdf });
       } catch {
-        $('download-error').textContent = 'The PDF couldn’t be downloaded. Please try again shortly.';
+        $('download-error').textContent = text.dlError;
       }
     });
   });
