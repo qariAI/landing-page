@@ -947,6 +947,26 @@ html{scroll-padding-top:76px}
 .lx-trust b{display:block;font:800 1.35rem var(--lx-sans);color:#fff;letter-spacing:-.02em}
 .lx-trust span{font-size:13px;color:rgba(236,253,245,.7);line-height:1.4}
 @media(min-width:860px){.lx-trust{grid-template-columns:repeat(4,1fr)}.lx-trust div{padding:22px}}
+.lx-step{display:flex;flex-direction:column;transition:transform .2s,border-color .2s,background .2s}
+.lx-step:hover{transform:translateY(-3px);border-color:rgba(252,211,77,.35);background:rgba(255,255,255,.08)}
+.lx-step::before{color:rgba(252,211,77,.55)!important}
+.lx-step__viz{margin-top:auto;padding-top:18px}
+.lx-viz{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 14px;border-radius:16px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.06)}
+.lx-viz__mic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F59E0B;color:#064E3B;box-shadow:0 0 0 5px rgba(245,158,11,.18)}
+.lx-viz__wave{display:flex;align-items:center;gap:3px;height:30px;flex:1}
+.lx-viz__wave i{flex:1;max-width:5px;border-radius:3px;background:#6EE7B7;opacity:.85;animation:lxBar 1.2s ease-in-out infinite}
+.lx-viz__wave i:nth-child(3n){animation-delay:-.4s}.lx-viz__wave i:nth-child(3n+1){animation-delay:-.8s}
+@keyframes lxBar{50%{transform:scaleY(.45)}}
+.lx-viz__chips{display:flex;gap:6px;flex-wrap:wrap;direction:rtl}
+.lx-viz__chips i{display:block;height:24px;border-radius:8px;background:rgba(110,231,183,.28);box-shadow:inset 0 0 0 1px rgba(110,231,183,.45)}
+.lx-viz__chips i.bad{background:rgba(245,158,11,.3);box-shadow:inset 0 0 0 1.5px #FCD34D}
+.lx-viz__mouth{flex:none;margin-inline-start:auto;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(252,211,77,.16);color:#FCD34D}
+.lx-step .lx-hud{margin-top:0;padding:10px 14px 10px 10px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.06)}
+[dir=rtl] .lx-step .lx-hud{padding:10px 10px 10px 14px}
+.lx-step .lx-hud img{width:44px;height:44px;border-radius:0;background:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25));animation:lxIdrisBob 3.2s ease-in-out infinite}
+.lx-step .lx-hud small{font-weight:700;color:#FCD34D;letter-spacing:.02em}
+@keyframes lxIdrisBob{50%{transform:translateY(-3px)}}
+.lx-qf img{flex:none;width:20px;height:20px}
 /* Final CTA */
 .lx-final{text-align:center;padding:80px 0 88px;background:var(--lx-navy);color:#fff;position:relative;overflow:hidden}
 .lx-final .lx-ar{font-size:clamp(1.5rem,6vw,2rem);color:var(--lx-gold4);margin-bottom:14px}
@@ -1411,23 +1431,25 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></div>
           <h3>Récitez ou jouez</h3>
           <p>Récitez une ayah, ou jouez deux minutes à un jeu de mots coranique.</p>
+          <div class="lx-step__viz" aria-hidden="true"><div class="lx-viz"><span class="lx-viz__mic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></span><span class="lx-viz__wave"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:25%"></i></span></div></div>
         </li>
         <li class="lx-step">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></div>
           <h3>Identifiez le mécanisme</h3>
           <p>Voyez quelle lettre, voyelle ou règle de tajwid a glissé, où elle se forme dans la bouche, et de quelle racine vient un mot.</p>
+          <div class="lx-step__viz" aria-hidden="true"><div class="lx-viz"><span class="lx-viz__chips"><i style="width:38px"></i><i style="width:52px"></i><i class="bad" style="width:30px"></i><i style="width:46px"></i><i style="width:34px"></i></span><span class="lx-viz__mouth"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span></div></div>
         </li>
         <li class="lx-step">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
           <h3>Progressez chaque jour</h3>
           <p>Votre coach fait revenir ce qui vous a posé problème jusqu’à ce que ce soit acquis, une courte séance par jour.</p>
-          <div class="lx-hud"><img src="/uploads/hudhud-avatar.webp" alt="" width="40" height="40" loading="lazy"><span><small>HudHud</small>5 jours d’affilée ! Continuez, une ayah à la fois.</span></div>
+          <div class="lx-step__viz"><div class="lx-hud lx-viz"><img src="/images/idris/idris-avatar.webp" alt="" width="44" height="44" loading="lazy"><span><small>Idris</small>5 jours d’affilée ! Continuez, une ayah à la fois.</span></div></div>
         </li>
       </ol>
       <div class="lx-trust">
         <div><b>4.3 ★</b><span>Note sur Google Play</span></div>
         <div><b>Lettre par lettre</b><span>un retour sur chaque récitation</span></div>
-        <div><b>Android + web</b><span>appli sur Google Play, outils gratuits dans le navigateur</span></div>
+        <div><b>Application Android</b><span>iOS bientôt · outils gratuits dans le navigateur</span></div>
         <div><b>6 langues</b><span>guides en anglais, arabe, français, malais, turc et ourdou</span></div>
       </div>
     </div>
@@ -1447,11 +1469,14 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     #reviews .qgrid2>div:not(.rv-hud){display:flex;flex-direction:column;}
     #reviews .qgrid2>div:not(.rv-hud)>div:last-child{margin-top:auto;}
     .rv-hud{position:absolute;inset-inline-end:30px;top:-38px;z-index:2;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:10px;pointer-events:none;}
-    .rv-hud img{width:76px;height:76px;border-radius:50%;border:4px solid #fffdf8;box-shadow:0 10px 24px rgba(18,56,41,.2);background:#fff;}
+    .rv-hud img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(18,56,41,.22));animation:rvIdris 3.4s ease-in-out infinite;}
+    .rv-hud span{margin-top:18px !important;}
+    @keyframes rvIdris{50%{transform:translateY(-5px)}}
+    @media(prefers-reduced-motion:reduce){.rv-hud img{animation:none}}
     .rv-hud span{margin-top:0;background:#fff;color:#123829;font:700 13px Inter,system-ui,sans-serif;padding:9px 14px;border-radius:14px 14px 3px 14px;box-shadow:0 6px 16px rgba(18,56,41,.12);white-space:nowrap;}
     [dir=rtl] .rv-hud span{border-radius:14px 14px 14px 3px;}
     @media(max-width:1180px){.rv-hud span{display:none}}
-    @media(max-width:640px){.rv-hud{inset-inline-end:18px;top:-30px}.rv-hud img{width:60px;height:60px}}
+    @media(max-width:640px){.rv-hud{inset-inline-end:18px;top:-30px}.rv-hud img{width:64px;height:64px}}
   </style>
   <div style="text-align:center; margin-bottom:48px;">
       <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Ce que disent les récitants</span>
@@ -1459,7 +1484,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       <div><div class="rv-stat"><b dir="ltr">10,000+</b><span>téléchargements sur Google Play</span></div></div>
     </div>
     <div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid2">
-      <div class="rv-hud"><img src="/uploads/hudhud-avatar.webp" alt="HudHud, le guide d’apprentissage de QariAI" width="300" height="300" loading="lazy"/><span>Les récitants adorent apprendre avec moi !</span></div>
+      <div class="rv-hud"><img src="/images/idris/idris-avatar.webp" alt="" width="192" height="192" loading="lazy"/><span>Les récitants adorent apprendre avec moi !</span></div>
       <div style="background:#fffdf8; border-radius:20px; padding:26px 28px; box-shadow:0 16px 40px rgba(18,56,41,0.07);">
         <span style="color:#c9973f; letter-spacing:2px; font-size:14px;">★★★★★</span>
         <p style="font-size:15px; color:#22302a; line-height:1.6; margin:12px 0 14px;">« C’est le meilleur programme »</p>
