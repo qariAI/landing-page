@@ -820,6 +820,7 @@ html{scroll-padding-top:76px}
 .lx-pill i{width:6px;height:6px;border-radius:50%;background:var(--lx-em5);animation:lxBlink 1.6s infinite}
 @keyframes lxBlink{50%{opacity:.25}}
 .lx-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 10px;padding:4px;background:#fff;border-radius:16px;box-shadow:0 1px 0 var(--lx-line)}
+.lx-tabs[hidden]{display:none}
 .lx-tab{min-height:52px;border:0;border-radius:12px;background:transparent;font:600 12.5px/1.15 var(--lx-sans);color:var(--lx-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;padding:4px}
 .lx-tab[aria-selected="true"]{background:var(--lx-em9);color:#fff}
 .lx-panel{flex:1;padding:14px 14px 16px;display:flex;flex-direction:column;gap:12px}
@@ -1257,7 +1258,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <div id="demo" class="lx-device" aria-label="معاينة تفاعلية للقارئ الذكي">
           <div class="lx-screen">
             <div class="lx-screen__top"><span class="lx-pill"><i></i>جرّبه مباشرة</span><span>معاينة تفاعلية</span></div>
-            <div class="lx-tabs" role="tablist" aria-label="العرض">
+            <!-- Parked 2026-12-19: Reflect + word tabs hidden; remove "hidden" to bring them back. -->
+            <div class="lx-tabs" role="tablist" hidden aria-label="العرض">
               <button class="lx-tab" role="tab" id="lx-t1" aria-controls="lx-p1" aria-selected="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>تلاوة</button>
               <button class="lx-tab" role="tab" id="lx-t2" aria-controls="lx-p2" aria-selected="false" tabindex="-1">
