@@ -1,0 +1,28 @@
+main>h1{font:600 18px/1.4 "Segoe UI",sans-serif;letter-spacing:0;margin:20px 0 12px}section{margin-top:0}section h2{font:normal clamp(70px,8vw,114px)/.91 Georgia;margin:22px 0;letter-spacing:-.055em}#tajweed figure img{width:245px;height:auto;border:5px solid #fff;border-radius:22px;margin-top:22px;box-shadow:0 15px 32px #07342e40}#tajweed figure{background:linear-gradient(135deg,#f6e2ae,#e6b457)}.tag{display:inline-block;font-size:12px;font-weight:650;padding:4px 10px;background:#f3ead2;border-radius:24px;color:#634717;margin-inline-start:12px}.online{background:#d6f0e2;color:#064a37}article small,.title small{color:#74511b}.grid article a+a{display:inline-block;margin:10px 8px}a:focus-visible{outline:3px solid #bd7520;outline-offset:4px}section a:focus-visible{outline-color:white}.wrap{flex-wrap:wrap}.gn-links,.lang-switcher,footer{flex-wrap:wrap}.gn-links a,.lang-switcher a{display:inline-flex;align-items:center;min-height:30px;min-width:26px}section a+a{display:inline-block;margin:10px 12px}section p{color:#fff}footer{gap:18px}.title h2{line-height:1.15}html[dir=rtl] section{direction:ltr}html[dir=rtl] section div{direction:rtl;text-align:right}html[dir=rtl] :is(h1,h2:not([dir]),small){letter-spacing:0;line-height:1.6}html[dir=rtl] h3{direction:ltr;text-align:right}html[dir=rtl] .tag{font-size:15px}html[dir=rtl] small{font-size:15px}
+@media(max-width:700px){section h2{font-size:clamp(39px,12.8vw,54px);line-height:1;margin:12px 0}section h2 br{display:none}section h2 em:before{content:' '}section a+a{margin:10px 0 0 9px}section .shot{height:330px;bottom:-117px;right:calc(50% - 79px)}section:after{background:linear-gradient(#033f35 calc(100% - 246px),transparent calc(100% - 60px))}main>h1{font-size:16px;margin:12px 0}.wrap{padding:10px 0}.lang-switcher{gap:6px}.lang-switcher a{font-size:13px}article h3{font-size:clamp(28px,8vw,36px)}.title h2{margin:12px 0}section small{letter-spacing:.08em}#tajweed figure img{margin-top:14px;width:215px}.tag{margin:4px 6px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.hero-store{display:contents}.hero-store:focus-visible img{outline:4px solid white}section .shot{z-index:0}section div{position:relative;z-index:1}.gn-links [aria-current],.lang-switcher [aria-current]{color:#00674e}
+
+/* The sample is shown only when its local fragment is requested. */
+#quest:not(:target){display:none}
+#quest{background:#fffdf6;border:1px solid #dddccf;border-radius:24px;padding:clamp(18px,4vw,40px);margin:20px 0 40px;scroll-margin:16px}
+#quest h2{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:0}
+#quest details{border-block-start:1px solid #d8d6c7;padding-block:6px}
+#quest summary{cursor:pointer;font-weight:600;padding:10px 4px}
+#quest .options{display:block;color:#365c50;font-weight:400;margin-block-start:5px}
+#quest details p{background:#e4f2e9;padding:12px;border-radius:10px;margin:0 0 8px}
+#quest small{display:inline-block;font-size:14px;letter-spacing:normal;text-transform:none;color:#534018;margin-inline:6px}
+#quest a{display:inline-block;text-decoration:underline;padding-block:10px}
+#quest:focus-visible,#quest summary:focus-visible,#quran-quest:focus-visible{outline:3px solid #075644;outline-offset:3px}
+#quran-quest a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#quran-quest .text-link{text-decoration:underline}
+#quran-quest .hero-store{display:block;position:absolute;inset:0;pointer-events:none}
+#quran-quest .hero-store img{pointer-events:auto}
+#quran-quest .hero-store:focus-visible{outline:none}
+#quran-quest a.text-link{min-height:24px;line-height:24px}
+html[dir=rtl] #quran-quest a.text-link{margin-inline:14px 0}
+footer a,.grid article a+a{min-height:24px;line-height:24px}
+@media(min-width:701px) and (max-width:1000px){#quran-quest .shot{height:min(108%,54vw);right:5%;top:auto;bottom:-13%}}
+@media(min-width:701px) and (max-width:1000px){#quran-quest:after{background:linear-gradient(90deg,#033f35 34%,#033f35ed 53%,#033f3522 80%)}}
+#quran-quest .hero-store:focus-visible img{outline:4px solid #fff;outline-offset:-7px;box-shadow:0 0 0 5px #043a30}
+@media(forced-colors:active){a:focus-visible,summary:focus-visible,#quran-quest a:focus-visible,#quran-quest .hero-store:focus-visible img{outline:3px solid Highlight!important}}
