@@ -216,6 +216,10 @@
     .hz__chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
     .hz__chips span{font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px;background:#f6efff;color:#6d28d9}
     .hz__chips span+span{background:#fef3c7;color:#92400e}
+    .soon{display:inline-flex;align-items:center;gap:7px;margin:0 0 14px;padding:6px 12px;border-radius:999px;background:#fff6e2;border:1px solid rgba(190,138,44,.35);color:#8a5d12;font-size:12px;font-weight:800}
+    .soon::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+    .hero__soon{max-width:620px;margin:-14px 0 26px;font-size:14.5px;line-height:1.65;color:#5b4a22}
+    @media(max-width:900px){.hero__soon{margin-left:auto;margin-right:auto}}
     .truth-strip{background:var(--deep);color:#fffdf8;padding:28px 0}
     .truth-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.13)}
     .truth{background:var(--deep);padding:9px 28px;display:flex;gap:14px;align-items:center}
@@ -293,9 +297,10 @@
     <section class="hero">
       <div class="shell hero__grid">
         <div>
-          <span class="eyebrow">وضع الحفظ + ملاحظات التجويد</span>
+          <span class="eyebrow">وضع الحفظ + ملاحظات التجويد</span><br><span class="soon">قريبًا: الحفظ دون استخدام اليدين</span>
           <h1>قوِّ حفظك. <em>تلاوةً بعد تلاوة.</em></h1>
           <p class="hero__lede">اتلُ من ذاكرتك، واكتشف الكلمات التي تفلت منك، وحسّن تجويدك بملاحظات شخصية بالذكاء الاصطناعي.</p>
+          <p class="hero__soon">اتلُ من ذاكرتك وهاتفك جانبًا، يتابعك QariAI كلمةً كلمة ويعطيك تلميحًا فقط حين تتوقّف.</p>
           <div class="hero__actions">
             <a class="button button--solid" href="https://play.google.com/store/apps/details?id=app.qari.ai">ابدأ تدريب الحفظ</a>
             <a class="button button--ghost" href="#how-it-works">اطّلع على طريقة العمل</a>
