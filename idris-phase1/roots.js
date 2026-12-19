@@ -1,0 +1,1 @@
+import{t as e}from"./companion.js";e(document.querySelector(`.idris-gem`),{once:!0});

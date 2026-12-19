@@ -1049,7 +1049,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-hud{display:flex;align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:16px;background:rgba(255,255,255,.08)}
 .lx-hud img{width:40px;height:40px;border-radius:50%;background:#fff}
 .lx-hud span{font-size:13px;color:#ECFDF5;line-height:1.35}
-.lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.6)}
+.lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.93)}
 .lx-rootmeta{font-size:12.5px;color:var(--lx-muted);margin-top:-4px}
 .lx-games img{flex:none;width:40px;height:40px;border-radius:11px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.12)}
 .lx-games img.wide{width:64px;height:38px;object-fit:contain;box-shadow:none;background:transparent;border-radius:0}
@@ -1095,7 +1095,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 
-</head>
+<link rel="stylesheet" href="/idris-phase1/home.css"></head>
 <body>
 
 
@@ -1173,16 +1173,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-stage">
         <div class="lx-tutor">
           <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
-          <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Your AI tutor</small></span><span class="lx-tutor__msgs"><span class="is-on">Recite, and I’ll show you the exact letter to fix.</span><span aria-hidden="true">I teach Qur’anic Arabic in small, easy steps.</span><span aria-hidden="true">One root, many words: <span lang="ar" dir="rtl">ع ل م</span> gives <span lang="ar" dir="rtl">عِلْم</span> (knowledge) and <span lang="ar" dir="rtl">عَلِيم</span> (all-knowing).</span><span aria-hidden="true">Learn one root and spot it 854 times in the Qur’an.</span></span></span>
+          <span class="lx-tutor__bub"><button aria-pressed="false" type="button" id="motion-toggle" aria-label="Reduce motion"><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause-icon" d="M5 4h3v12H5zm7 0h3v12h-3z"/><path class="play-icon" d="M5 3l12 7-12 7z"/></svg></button><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Your AI tutor</small></span><span class="lx-tutor__msgs"><span class="is-on">Recite, and I’ll show you the exact letter to fix.</span><span aria-hidden="true">I teach Qur’anic Arabic in small, easy steps.</span><span aria-hidden="true">One root, many words: <span lang="ar" dir="rtl">ع ل م</span> gives <span lang="ar" dir="rtl">عِلْم</span> (knowledge) and <span lang="ar" dir="rtl">عَلِيم</span> (all-knowing).</span><span aria-hidden="true">Learn one root and spot it 854 times in the Qur’an.</span></span></span>
         </div>
-        <script>(function(){var t=document.querySelector('.lx-tutor');if(!t)return;var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var ms=t.querySelectorAll('.lx-tutor__msgs>span'),i=0,paused=false;
-if(!rm&&ms.length>1){t.addEventListener('mouseenter',function(){paused=true});t.addEventListener('mouseleave',function(){paused=false});
-setInterval(function(){if(paused||document.hidden)return;ms[i].classList.remove('is-on');ms[i].setAttribute('aria-hidden','true');i=(i+1)%ms.length;ms[i].classList.add('is-on');ms[i].removeAttribute('aria-hidden');},4500);}
-var av=t.querySelector('.lx-tutor__av');if(rm||!av||!window.matchMedia('(hover: hover)').matches)return;var raf=0,x=0,y=0;
-window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=av.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.max(1,Math.hypot(dx,dy)),k=Math.min(1,d/400);
-av.style.transform='translate('+(dx/d*6*k).toFixed(1)+'px,'+(dy/d*6*k).toFixed(1)+'px) rotate('+(dx/d*12*k).toFixed(1)+'deg)';});},{passive:true});
-document.addEventListener('mouseleave',function(){av.style.transform='';});})();</script>
+        
         <div id="demo" class="lx-device" aria-label="Interactive QariAI preview">
           <div class="lx-screen">
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Try it live</span><span>Interactive preview</span></div>
@@ -1198,7 +1191,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
             <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
               <div class="lx-card lx-res" id="lx-fb">
-                <div class="lx-res__head"><b>Analysis result</b><span>Example</span></div>
+                <div class="lx-res__head"><b>Analysis result</b><span>Simulated feedback</span></div>
                 <div class="lx-words" id="lx-phones" lang="ar" aria-label="Word by word result. Tap a word for its tip."></div>
                 <ul class="lx-legend" aria-label="Legend">
                   <li data-k="ok"><i>✓</i>Correct</li><li data-k="makh"><i>✗</i>Articulation</li><li data-k="madd"><i>↔</i>Madd length</li>
@@ -1564,11 +1557,11 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <div style="display:flex; align-items:center; gap:0; margin-bottom:16px;">
           <span class="qbrand__wordmark qbrand__wordmark--footer"><span>QARI</span><span class="qbrand__wordmark-ai">AI</span></span>
         </div>
-        <p style="font-size:13.5px; color:rgba(253,248,238,0.45); line-height:1.6; max-width:240px;">AI-powered Quran learning for Tajweed, Hifz and recitation practice.</p>
+        <p style="font-size:13.5px; color:rgba(253,248,238,0.60); line-height:1.6; max-width:240px;">AI-powered Quran learning for Tajweed, Hifz and recitation practice.</p>
       </div>
 
       <div>
-        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.35); margin-bottom:16px;">Product</span>
+        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.60); margin-bottom:16px;">Product</span>
         <div style="display:flex; flex-direction:column; gap:12px;">
           <a href="#features" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">Features</a>
           <a href="#features" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">How It Works</a>
@@ -1582,7 +1575,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       </div>
 
       <div>
-        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.35); margin-bottom:16px;">Academy</span>
+        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.60); margin-bottom:16px;">Academy</span>
         <div style="display:flex; flex-direction:column; gap:12px;">
           <a href="https://qariai.app/learn/beginner-tajweed-curriculum" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">Tajweed for Beginners</a>
           <a href="https://qariai.app/academy/memorize-quran-at-home" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">Memorize Quran at Home</a>
@@ -1599,7 +1592,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       </div>
 
       <div>
-        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.35); margin-bottom:16px;">Company</span>
+        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.60); margin-bottom:16px;">Company</span>
         <div style="display:flex; flex-direction:column; gap:12px;">
           <a href="https://qariai.app/about" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">About Us</a>
           <a href="/faq" style="font-size:14px; color:rgba(253,248,238,0.6); text-decoration:none;" style-hover="color:#12925e;">FAQ</a>
@@ -1611,7 +1604,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       </div>
 
       <div>
-        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.35); margin-bottom:16px;">Connect</span>
+        <span style="display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:rgba(253,248,238,0.60); margin-bottom:16px;">Connect</span>
         <div style="display:flex; flex-direction:column; gap:14px;">
           <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dfooter_connect" data-ga-event="footer_connect_play_store_click" style="display:flex; align-items:center; gap:10px; padding:9px 14px; border:1px solid rgba(253,248,238,0.18); border-radius:10px; text-decoration:none; width:fit-content;" style-hover="border-color:#12925e;">
             <svg class="google-play-mark" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 2.1L11.7 10 2.6 17.9Z" fill="#34A853"/><path d="M2.6 2.1L13.2 8.2 10.2 10.8Z" fill="#4285F4"/><path d="M2.6 17.9L13.2 11.8 10.2 9.2Z" fill="#FBBC04"/><path d="M13.2 8.2L17 10.4c.7.4.7 1 0 1.4l-3.8 2.2-3-4Z" fill="#EA4335"/></svg>
@@ -1625,8 +1618,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     </div>
 
     <div style="max-width:1120px; margin:44px auto 0; padding-top:22px; border-top:1px solid rgba(253,248,238,0.08); display:flex; flex-direction:column; align-items:center; gap:6px; text-align:center;">
-      <span style="font-size:13px; color:rgba(253,248,238,0.4);">© 2026 QariAI. Built with <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#be123c" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-heart"/></svg> for the Ummah. Powered by AI.</span>
-      <span style="font-family:'Amiri',serif; font-size:13.5px; color:rgba(253,248,238,0.4);">May Allah accept this work and make it beneficial • إن شاء الله</span>
+      <span style="font-size:13px; color:rgba(253,248,238,0.60);">© 2026 QariAI. Built with <svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#be123c" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-heart"/></svg> for the Ummah. Powered by AI.</span>
+      <span style="font-family:'Amiri',serif; font-size:13.5px; color:rgba(253,248,238,0.60);">May Allah accept this work and make it beneficial • إن شاء الله</span>
     </div>
   </footer>
 
@@ -1785,7 +1778,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   var tabs=[].slice.call(document.querySelectorAll('.lx-tab'));
   function select(t,focus){
     tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});
-    if(focus)t.focus(); track('demo_tab',{tab:t.id});
+    if(t.id!=='lx-t1' && playing)stopAudio();if(focus)t.focus(); track('demo_tab',{tab:t.id});
   }
   tabs.forEach(function(t,i){
     t.addEventListener('click',function(){select(t);});
@@ -1803,7 +1796,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     if(playing){stopAudio();return;}
     stopAudio();playing=true;refIdx=0;refBtn.setAttribute('aria-pressed','true');
     (function next(){audio=new Audio(REF[refIdx]);
-      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing)next();else stopAudio();});
+      audio.addEventListener('ended',function(){refIdx++;if(refIdx<REF.length&&playing)next();else{if(playing)refBtn.dispatchEvent(new Event('referencecomplete',{bubbles:true}));stopAudio();}});
       audio.addEventListener('error',stopAudio);
       var p=audio.play();if(p&&p.catch)p.catch(stopAudio);})();
     track('demo_listen');
@@ -1938,17 +1931,25 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   showRoot('ktb');
 })();
 </script>
-<div class="lx-sb" id="lx-sb" aria-hidden="true">
+<div class="lx-sb" id="lx-sb" inert aria-hidden="true">
   <div class="lx-sb__id"><img src="/images/qariai-logo-mark.webp" alt="" width="34" height="34"><div><b>QariAI</b><small>Free · 4.3 on Google Play</small></div></div>
-  <a class="lx-sb__cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dsticky_bar" data-ga-event="sticky_bar_play_store_click" aria-label="Get QariAI on Google Play">Get the app</a>
+  <a class="lx-sb__cta" tabindex="-1" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dsticky_bar" data-ga-event="sticky_bar_play_store_click" aria-label="Get the app — QariAI on Google Play">Get the app</a>
 </div>
 <script>
 /* sticky install bar: mobile only, after the hero CTA scrolls away, hidden near the final CTA and footer */
 (function(){var b=document.getElementById('lx-sb');if(!b||!window.IntersectionObserver)return;
-var hero=document.querySelector('.lx-ctas'),end=[].slice.call(document.querySelectorAll('.lx-final,footer')),past=false,near=false;
-function u(){b.classList.toggle('is-on',past&&!near);b.setAttribute('aria-hidden',past&&!near?'false':'true')}
+var hero=document.querySelector('.lx-hero'),end=[].slice.call(document.querySelectorAll('.lx-final,footer')),past=false,near=false;
+var cta=b.querySelector('.lx-sb__cta');
+function u(){
+  var shown=past&&!near;
+  if(!shown&&document.activeElement===cta)cta.blur();
+  b.toggleAttribute('inert',!shown);
+  if(shown)cta.removeAttribute('tabindex');else cta.tabIndex=-1;
+  b.setAttribute('aria-hidden',String(!shown));
+  b.classList.toggle('is-on',shown);
+}
 if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
-</body>
+<script type="module" src="/idris-phase1/home.js"></script></body>
 </html>
