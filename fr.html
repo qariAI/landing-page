@@ -1673,11 +1673,10 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   <!-- Demo modal — vanilla JS.
        Trigger button (#qdemo-open) is hidden by default in the hero until a real video ID is confirmed. -->
   <div id="qdemo-overlay" class="qmodal-overlay" role="dialog" aria-modal="true" aria-labelledby="qdemo-title" aria-hidden="true">
-    <div id="qdemo-panel" style="background:#fffdf8; border-radius:24px; padding:20px; max-width:460px; width:100%; box-shadow:0 40px 90px rgba(0,0,0,0.4);">
+    <div id="qdemo-panel" style="background:#fffdf8; border-radius:24px; padding:20px; max-width:400px; width:100%; box-shadow:0 40px 90px rgba(0,0,0,0.4);">
       <h2 id="qdemo-title" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);">Vidéo de démonstration QariAI</h2>
-      <div style="aspect-ratio:16/9; border-radius:16px; overflow:hidden; margin-bottom:16px; background:#0f1512;">
-        <!-- Replace YOUTUBE_VIDEO_ID_HERE with a confirmed real QariAI demo video before enabling the button above. -->
-        <iframe id="qdemo-frame" width="100%" height="100%" src="" data-src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID_HERE" title="QariAI demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display:block;"></iframe>
+      <div style="aspect-ratio:9/16; width:min(100%,calc(70vh * 9 / 16)); margin:0 auto 16px; border-radius:16px; overflow:hidden; background:#0f1512;">
+        <iframe id="qdemo-frame" width="100%" height="100%" src="" data-src="https://www.youtube-nocookie.com/embed/JlgXAFsEU-s?playlist=JlgXAFsEU-s&amp;loop=1&amp;rel=0&amp;playsinline=1&amp;modestbranding=1&amp;autoplay=1" title="QariAI demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display:block;"></iframe>
       </div>
       <button type="button" id="qdemo-close" aria-label="Fermer la vidéo de démonstration" style="width:100%; font-size:14.5px; font-weight:600; color:#fffdf8; background:#0c6b48; border:none; border-radius:40px; padding:13px; cursor:pointer;">Fermer</button>
     </div>
