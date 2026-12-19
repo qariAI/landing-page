@@ -954,25 +954,40 @@ html{scroll-padding-top:76px}
 .lx-step .lx-hud small{color:#FCD34D}
 
 /* Hero fits the first screen on short laptop viewports: Quran ID pill and Idris both visible */
-@media(min-width:980px){.lx-hero{padding-top:24px}.lx-hero__grid{align-items:start}.lx-h1{font-size:clamp(2.4rem,min(4.4vw,7.4vh),3.7rem)}
-.lx-device{max-height:max(370px,calc(100vh - 225px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}}
-.lx-rf{display:grid;gap:10px;padding:4px 2px}
-.lx-rf__top{display:flex;flex-direction:column;gap:2px}.lx-rf__top b{font:800 16px var(--lx-sans);color:var(--lx-em9)}
-.lx-rf__day{font:700 11px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;color:#B45309}
-.lx-rf__ayah{margin:0;padding:14px 14px 12px;border-radius:16px;background:linear-gradient(180deg,#ECFDF5,#F7FBF8);border:1px solid #CDEBDD;text-align:center}
-.lx-rf__ayah p{margin:0;font-size:clamp(1.6rem,4.6vw,2rem);line-height:1.7;color:var(--lx-em9)}
-.lx-rf__ayah figcaption{font-size:13.5px;color:var(--lx-navy);line-height:1.45}.lx-rf__ayah figcaption span{display:block;margin-top:2px;font-size:11px;color:var(--lx-muted)}
-.lx-rf__root{padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--lx-line,#E2E8F0)}
-.lx-rf__rh{display:flex;align-items:center;gap:10px;margin-bottom:4px}.lx-rf__rh .lx-ar{font-size:1.35rem;font-weight:700;color:var(--lx-em9);background:#FEF3C7;border-radius:10px;padding:0 10px}
-.lx-rf__rh span:last-child{font-size:13px;color:var(--lx-muted)}.lx-rf__rh b{color:var(--lx-navy)}
-.lx-rf__root p{margin:0 0 8px;font-size:13px;line-height:1.45;color:var(--lx-muted)}
-.lx-rf__words{display:flex;flex-wrap:wrap;gap:6px}.lx-rf__words span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 6px;border-radius:999px;background:#F1F5F9;font-size:12px;color:var(--lx-navy)}
-.lx-rf__words i{font-style:normal;font-size:16px;color:var(--lx-em9);background:#fff;border-radius:999px;padding:0 8px}
-.lx-rf__quiz{padding:12px 14px;border-radius:16px;background:#FFFBEB;border:1px solid #FDE68A}.lx-rf__quiz>p{margin:0 0 8px;font-size:13.5px;color:var(--lx-navy)}
-.lx-rf__opts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.lx-rf__opts button{min-height:44px;border-radius:12px;border:1.5px solid #E2E8F0;background:#fff;font:600 13.5px var(--lx-sans);color:var(--lx-navy);cursor:pointer}
-.lx-rf__opts button.ok{border-color:#10B981;background:#ECFDF5;color:#065F46}.lx-rf__opts button.no{border-color:#EF4444;background:#FEF2F2;color:#991B1B}
-.lx-rf__opts button:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
-.lx-rf__fb{margin:8px 0 0!important;font-size:13px;color:#065F46}
+@media(min-width:980px){.lx-hero{padding-top:24px}.lx-hero__grid{align-items:start}.lx-h1{font-size:clamp(2.4rem,min(4.4vw,7.4vh),3.7rem)}}
+.tb{--d0:#06211a;--d1:#0b3127;--d2:#103d31;--mint:#9fe3c6;--gold:#e3b45b;--ink:#f3efe3;--ink2:#b7cbc1;background:var(--d0);color:var(--ink);border-radius:22px;padding:14px 12px 14px;min-height:392px;display:flex;flex-direction:column;gap:10px}
+.tb__head{display:flex;align-items:center;justify-content:space-between;padding:0 4px}
+.tb__title{font:900 28px/1 Fraunces,Georgia,'Times New Roman',serif;letter-spacing:-.01em;color:var(--ink)}
+.tb__day{font:700 12px var(--lx-sans);color:var(--gold);background:#2a2613;border-radius:99px;padding:6px 12px}
+.tb__pills{display:flex;gap:6px}
+.tb__pill{flex:1;min-height:40px;border:0;border-radius:99px;background:var(--d2);color:var(--ink);font:700 13.5px var(--lx-sans);cursor:pointer}
+.tb__pill[aria-pressed="true"]{background:linear-gradient(180deg,#f0c878,var(--gold));color:#1b1407}
+.tb__pill:focus-visible,.tb__words button:focus-visible,.tb__choices button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.tb__view{flex:1;border-radius:24px;padding:18px 16px}
+.tb__meta{font:700 11px var(--lx-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.tb__hero{position:relative;overflow:hidden;text-align:center;background:linear-gradient(180deg,#0e4a3a 0%,#1a6b55 52%,#2f8a6e 100%);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tb__hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23f6d58d' stroke-width='1'%3E%3Cpolygon points='28.0 14.0 32.1 18.1 37.9 18.1 37.9 23.9 42.0 28.0 37.9 32.1 37.9 37.9 32.1 37.9 28.0 42.0 23.9 37.9 18.1 37.9 18.1 32.1 14.0 28.0 18.1 23.9 18.1 18.1 23.9 18.1'/%3E%3Cpolygon points='0.0 -14.0 4.1 -9.9 9.9 -9.9 9.9 -4.1 14.0 0.0 9.9 4.1 9.9 9.9 4.1 9.9 0.0 14.0 -4.1 9.9 -9.9 9.9 -9.9 4.1 -14.0 0.0 -9.9 -4.1 -9.9 -9.9 -4.1 -9.9'/%3E%3Cpolygon points='56.0 -14.0 60.1 -9.9 65.9 -9.9 65.9 -4.1 70.0 0.0 65.9 4.1 65.9 9.9 60.1 9.9 56.0 14.0 51.9 9.9 46.1 9.9 46.1 4.1 42.0 0.0 46.1 -4.1 46.1 -9.9 51.9 -9.9'/%3E%3Cpolygon points='0.0 42.0 4.1 46.1 9.9 46.1 9.9 51.9 14.0 56.0 9.9 60.1 9.9 65.9 4.1 65.9 0.0 70.0 -4.1 65.9 -9.9 65.9 -9.9 60.1 -14.0 56.0 -9.9 51.9 -9.9 46.1 -4.1 46.1'/%3E%3Cpolygon points='56.0 42.0 60.1 46.1 65.9 46.1 65.9 51.9 70.0 56.0 65.9 60.1 65.9 65.9 60.1 65.9 56.0 70.0 51.9 65.9 46.1 65.9 46.1 60.1 42.0 56.0 46.1 51.9 46.1 46.1 51.9 46.1'/%3E%3C/g%3E%3C/svg%3E") center top / 56px 56px;-webkit-mask-image:linear-gradient(#000 0%,#000 50%,transparent 90%);mask-image:linear-gradient(#000 0%,#000 50%,transparent 90%)}
+.tb__hero>*{position:relative}.tb__hero .tb__meta{color:#cfe9dd}
+.tb__verse{margin:8px 0 2px;font:700 30px/1.75 Amiri,var(--lx-ar),serif;color:#fff}
+.tb__tr{margin:0 auto 6px;max-width:26ch;font:600 15px/1.45 var(--lx-sans);color:#e7f3ec}
+.tb__ref{font:700 13px var(--lx-sans);color:var(--mint)}
+.tb__credit{margin-top:8px;font-size:10.5px;color:rgba(231,243,236,.7)}
+.tb__card{background:var(--d1)}
+.tb__root{margin:6px 0 0;font:700 26px/1.4 Amiri,var(--lx-ar),serif;color:var(--ink);text-align:start}
+.tb__s{margin:0 0 8px;font-size:13px;color:var(--ink2)}
+.tb__thread{margin:0 0 10px;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.tb__words{display:flex;flex-wrap:wrap;gap:6px}
+.tb__words button{min-height:44px;min-width:44px;padding:0 14px;border:0;border-radius:99px;background:var(--d2);color:var(--ink);font:700 20px Amiri,var(--lx-ar),serif;cursor:pointer}
+.tb__words button[aria-pressed="true"]{background:var(--mint);color:#06211a}
+.tb__detail{margin:10px 0 0;display:flex;flex-direction:column;font-size:15px}.tb__detail b{color:var(--ink)}.tb__detail span{font-size:12px;color:var(--ink2)}
+.tb__q{margin:8px 0 12px;font:800 19px/1.3 var(--lx-sans);color:var(--ink)}.tb__q span{font-family:Amiri,var(--lx-ar),serif;font-size:1.15em}
+.tb__choices{display:grid;gap:8px}
+.tb__choices button{min-height:46px;border:0;border-radius:99px;background:var(--d2);color:var(--ink);padding:0 18px;font:700 14.5px var(--lx-sans);text-align:start;cursor:pointer}
+.tb__choices button.ok{background:var(--mint);color:#06211a}.tb__choices button.no{background:transparent;box-shadow:inset 0 0 0 2px var(--gold)}
+.tb__fb{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--ink)}
+@media(min-width:980px) and (max-height:860px){.lx-stage{zoom:.86}}
+@media(min-width:980px) and (max-height:760px){.lx-stage{zoom:.76}}
+@media(min-width:980px) and (max-height:660px){.lx-stage{zoom:.7}}
 /* Final CTA */
 .lx-final{text-align:center;padding:80px 0 88px;background:var(--lx-navy);color:#fff;position:relative;overflow:hidden}
 .lx-final .lx-ar{font-size:clamp(1.5rem,6vw,2rem);color:var(--lx-gold4);margin-bottom:14px}
@@ -1254,27 +1269,40 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               </div>
             </div>
 
-            <!-- Tab 2: Reflect (Tadabbur day 1, real content from the app's 30-day journey) -->
+            <!-- Tab 2: Reflect (mirrors the app's Tadabbur screen, day 1 content from its 30-day catalogue) -->
             <div class="lx-panel" role="tabpanel" id="lx-p2" aria-labelledby="lx-t2" hidden>
-              <div class="lx-rf">
-                <div class="lx-rf__top"><span class="lx-rf__day">Tadabbur · Day 1 of 30</span><b>Mercy in Al-Fātiḥah</b></div>
-                <figure class="lx-rf__ayah">
-                  <p class="lx-ar" lang="ar" dir="rtl">ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
-                  <figcaption>“the Most Compassionate, Most Merciful,” <span>Al-Fātiḥah 1:3 · Dr. Mustafa Khattab, The Clear Quran</span></figcaption>
-                </figure>
-                <div class="lx-rf__root">
-                  <div class="lx-rf__rh"><span class="lx-ar" lang="ar" dir="rtl">ر ح م</span><span><b>r-ḥ-m</b> · mercy</span></div>
-                  <p>Both words in 1:3 share this root. Explore how raḥma, raḥīm and raḥmān are related.</p>
-                  <div class="lx-rf__words">
-                    <span><i class="lx-ar" lang="ar">رَحْمَة</i>raḥma · mercy</span>
-                    <span><i class="lx-ar" lang="ar">رَحِيم</i>raḥīm · merciful</span>
-                    <span><i class="lx-ar" lang="ar">رَحْمٰن</i>raḥmān · the Most Merciful</span>
-                  </div>
+              <div class="tb">
+                <div class="tb__head"><b class="tb__title">Tadabbur</b><span class="tb__day">Day 1 of 30</span></div>
+                <div class="tb__pills" role="group" aria-label="Tadabbur steps">
+                  <button type="button" class="tb__pill" data-v="ayah" aria-pressed="true">Āyah</button>
+                  <button type="button" class="tb__pill" data-v="roots" aria-pressed="false">Roots</button>
+                  <button type="button" class="tb__pill" data-v="quiz" aria-pressed="false">Quiz</button>
                 </div>
-                <div class="lx-rf__quiz" id="lx-rfq">
-                  <p>Quick check: what does <b class="lx-ar" lang="ar">رَحْمَة</b> mean?</p>
-                  <div class="lx-rf__opts"><button type="button" data-ok="1">mercy</button><button type="button">book</button><button type="button">river</button></div>
-                  <p class="lx-rf__fb" id="lx-rffb" aria-live="polite" hidden>Raḥma means “mercy.” Compare it with raḥīm, “merciful,” in the same word family.</p>
+                <div class="tb__view tb__hero" data-view="ayah">
+                  <div class="tb__meta">Today’s āyah</div>
+                  <p class="tb__verse" lang="ar" dir="rtl">ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+                  <p class="tb__tr">the Most Compassionate, Most Merciful,</p>
+                  <span class="tb__ref">Al-Fātiḥah · 1:3</span>
+                  <small class="tb__credit">Dr. Mustafa Khattab, The Clear Quran</small>
+                </div>
+                <div class="tb__view tb__card" data-view="roots" hidden>
+                  <div class="tb__meta">Roots · 45 sec</div>
+                  <p class="tb__root" lang="ar">ر ح م</p>
+                  <p class="tb__s">r-ḥ-m · mercy · womb</p>
+                  <p class="tb__thread">Both words in 1:3 share this root. Explore how raḥma, raḥīm and raḥmān are related.</p>
+                  <div class="tb__words">
+                    <button type="button" lang="ar" aria-pressed="true" data-g="mercy" data-t="raḥma · noun">رَحْمَة</button>
+                    <button type="button" lang="ar" aria-pressed="false" data-g="merciful" data-t="raḥīm · adjective">رَحِيم</button>
+                    <button type="button" lang="ar" aria-pressed="false" data-g="the Most Merciful" data-t="raḥmān · noun">رَحْمٰن</button>
+                    <button type="button" lang="ar" aria-pressed="false" data-g="he showed mercy" data-t="raḥima · verb">رَحِمَ</button>
+                  </div>
+                  <p class="tb__detail" aria-live="polite"><b id="tb-g">mercy</b><span id="tb-t">raḥma · noun</span></p>
+                </div>
+                <div class="tb__view tb__card" data-view="quiz" hidden>
+                  <div class="tb__meta">Quiz · 25 sec</div>
+                  <p class="tb__q">What does <span lang="ar">رَحْمَة</span> mean?</p>
+                  <div class="tb__choices" id="tb-quiz"><button type="button" data-ok="1">mercy</button><button type="button">book</button><button type="button">river</button></div>
+                  <p class="tb__fb" id="tb-fb" aria-live="polite" hidden>Raḥma means “mercy.” Compare it with raḥīm, “merciful,” in the same word family.</p>
                 </div>
               </div>
               <p class="lx-note">Day 1 of the 30-day Tadabbur journey in the app.</p>
@@ -1908,10 +1936,14 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
   };
   var ORDER=['ktb','elm','rhm','sbr'];
 
-  /* ---- Tab 2: Reflect quiz ---- */
-  (function(){var q=$('lx-rfq');if(!q)return;var fb=$('lx-rffb');
-    [].forEach.call(q.querySelectorAll('.lx-rf__opts button'),function(o){o.addEventListener('click',function(){if(q.dataset.done)return;q.dataset.done=1;var ok=!!o.dataset.ok;
-      o.classList.add(ok?'ok':'no');if(!ok)q.querySelector('[data-ok]').classList.add('ok');fb.hidden=false;buzz(ok?15:[30,40,30]);track('demo_reflect_quiz',{ok:ok});});});})();
+  /* ---- Tab 2: Reflect (Tadabbur) ---- */
+  (function(){var root=document.querySelector('.tb');if(!root)return;
+    var pills=[].slice.call(root.querySelectorAll('.tb__pill')),views=[].slice.call(root.querySelectorAll('.tb__view'));
+    pills.forEach(function(p){p.addEventListener('click',function(){var v=p.dataset.v;pills.forEach(function(x){x.setAttribute('aria-pressed',x===p);});views.forEach(function(x){x.hidden=x.dataset.view!==v;});track('demo_reflect_step',{step:v});});});
+    var words=[].slice.call(root.querySelectorAll('.tb__words button'));
+    words.forEach(function(w){w.addEventListener('click',function(){words.forEach(function(x){x.setAttribute('aria-pressed',x===w);});$('tb-g').textContent=w.dataset.g;$('tb-t').textContent=w.dataset.t;});});
+    var q=$('tb-quiz');[].forEach.call(q.children,function(o){o.addEventListener('click',function(){if(q.dataset.done)return;q.dataset.done=1;var ok=!!o.dataset.ok;
+      o.classList.add(ok?'ok':'no');if(!ok)q.querySelector('[data-ok]').classList.add('ok');$('tb-fb').hidden=false;buzz(ok?15:[30,40,30]);track('demo_reflect_quiz',{ok:ok});});});})();
 
   /* ---- Tab 3: Build the word (15 s) ---- */
   var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعِّل','DOER','مُعَلِّم','teacher'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
