@@ -976,6 +976,10 @@ html{scroll-padding-top:76px}
 .lx-viz__chips i.bad{background:#F59E0B!important;box-shadow:none!important}
 .lx-viz__mouth{background:rgba(255,255,255,.08)!important;color:#FCD34D!important}
 .lx-step .lx-hud small{color:#FCD34D}
+
+/* Hero fits the first screen on short laptop viewports: Quran ID pill and Idris both visible */
+@media(min-width:980px){.lx-hero{padding-top:24px}.lx-hero__grid{align-items:start}.lx-h1{font-size:clamp(2.4rem,min(4.4vw,7.4vh),3.7rem)}
+.lx-device{max-height:max(370px,calc(100vh - 225px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}}
 /* Final CTA */
 .lx-final{text-align:center;padding:80px 0 88px;background:var(--lx-navy);color:#fff;position:relative;overflow:hidden}
 .lx-final .lx-ar{font-size:clamp(1.5rem,6vw,2rem);color:var(--lx-gold4);margin-bottom:14px}
