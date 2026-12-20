@@ -24,8 +24,10 @@ const assets = new Map([
   ['/tajweed-challenge.js', ['tajweed-challenge.js', 'text/javascript']],
   ['/tajweed-challenge.css', ['tajweed-challenge.css', 'text/css']],
   ['/qariai-logo-mark.webp', ['qariai-logo-mark.webp', 'image/webp']],
-  ...['coach', 'recite', 'feedback'].map((name) => ['/images/tajweed-challenge-' + name + '.webp',
-    ['images/tajweed-challenge-' + name + '.webp', 'image/webp']]),
+  ...['en', 'ar'].flatMap((lang) => ['home', 'result', 'makharij'].map((name) => {
+    const file = 'images/tajweed-challenge/' + lang + '-' + name + '.webp';
+    return ['/' + file, [file, 'image/webp']];
+  })),
   ['/favicon.png', ['favicon.png', 'image/png']],
   ['/privacy', ['privacy.html', 'text/html']],
   ['/academy', ['academy/index.html', 'text/html']],

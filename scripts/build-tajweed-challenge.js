@@ -24,7 +24,7 @@ for (const lang of langs) {
   const rtl = lang === 'ar' || lang === 'ur';
   const values = {
     ...text,
-    lang, dir: rtl ? 'rtl' : 'ltr', path: pagePath(lang), hreflang,
+    lang, dir: rtl ? 'rtl' : 'ltr', shots: rtl ? 'ar' : 'en', path: pagePath(lang), hreflang,
     home: lang === 'en' ? '/' : '/' + lang,
     academyHref: lang === 'en' ? '/academy' : '/' + lang + '/academy',
     fontExtra: rtl ? '&amp;family=Noto+Naskh+Arabic:wght@400;600;700' : '',
