@@ -4,3 +4,4 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important}section:hover .shot{transform:rotate(8deg)}article:hover img,article:focus-within img{transform:rotate(-7deg)}}
 
 .install{display:none}#wasl div a+a{display:none}#wasl figure img,#connect figure img{margin-top:-92px}#writer figure img{margin-top:-42px}#cryptogram figure img{margin-top:-38px}
+.qa-brand img{object-fit:contain}

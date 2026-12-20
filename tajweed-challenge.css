@@ -38,7 +38,7 @@ button { cursor: pointer; }
 .masthead { background: var(--paper); border-bottom: 1px solid transparent; border-image: var(--hairline) 1; }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
 .masthead .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.18rem; text-decoration: none; }
-.brand img { background: white; border: 1px solid #d8c6a6; border-radius: 9px; padding: 4px; }
+.brand img { object-fit: contain; background: white; border: 1px solid #d8c6a6; border-radius: 9px; padding: 4px; }
 .academy { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem .8rem; border: 1px solid #bfa87f; border-radius: 9px; font-size: .94rem; font-weight: 700; text-decoration: none; }
 .academy:hover { background: #efe5d0; }
 .layout { display: grid; gap: 0; padding-block: clamp(35px, 6vw, 86px) 44px; }
