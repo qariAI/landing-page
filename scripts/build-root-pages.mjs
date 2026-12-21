@@ -176,9 +176,10 @@ const rootPage = (r, i) => {
   const topList = (top.length ? top : w.slice(0, 3));
   const ayahs = r.ayahCount;
 
-  // Title: root + reading + short meaning, under ~62 characters so it shows in full.
-  let title = `Arabic root ${r.compact} (${r.translit}): ${shortCore(r.core, 26)} | QariAI`;
-  if (title.length > 66) title = `Arabic root ${r.compact} (${r.translit}): ${shortCore(r.core, 14)} | QariAI`;
+  // Title: root + reading + "Meaning" + short meaning, kept short so it shows in full.
+  // "Meaning" is in almost every query these pages get ("ajr meaning islam", "qawm meaning", "كفر meaning").
+  let title = `Arabic Root ${r.compact} (${r.translit}) Meaning: ${shortCore(r.core, 24)} | QariAI`;
+  if (title.length > 70) title = `Arabic Root ${r.compact} (${r.translit}) Meaning: ${shortCore(r.core, 12)} | QariAI`;
   // Description: unique per root (real words and counts), 150-160 characters.
   const mk = (n) => `${r.compact} (${r.translit}) means ${r.core}. Words from this root: ${topList.slice(0, n).map((x) => `${x.translit} = ${shortCore(x.meaning, 28)}`).join('; ')}. Used ${r.quranCount} times in ${plural(ayahs, 'ayah', 'ayahs')} of the Qur’an.`;
   const desc = [3, 2, 1].map(mk).find((d) => d.length <= 158) ?? clip(mk(1), 158);
