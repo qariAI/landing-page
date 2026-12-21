@@ -82,15 +82,15 @@ const LETTERS = {
   'ث': L('thāʾ', 'the tip of the tongue at the edge of the upper front teeth', 'sun'), 'ج': L('jīm', 'the middle of the tongue against the palate', 'qalqalah'),
   'ح': L('ḥāʾ', 'the middle of the throat', 'throat'), 'خ': L('khāʾ', 'the top of the throat', 'throat', 'heavy'),
   'د': L('dāl', 'the tip of the tongue against the roots of the upper front teeth', 'qalqalah', 'sun'), 'ذ': L('dhāl', 'the tip of the tongue at the edge of the upper front teeth', 'sun'),
-  'ر': L('rāʾ', 'the tip of the tongue, a little behind the lām', 'ra', 'sun'), 'ز': L('zāy', 'the tip of the tongue near the lower front teeth', 'whistle', 'sun'),
+  'ر': L('rāʾ', 'the tip of the tongue, a little behind the lām', 'ra', 'sun', 'idgham'), 'ز': L('zāy', 'the tip of the tongue near the lower front teeth', 'whistle', 'sun'),
   'س': L('sīn', 'the tip of the tongue near the lower front teeth', 'whistle', 'sun'), 'ش': L('shīn', 'the middle of the tongue against the palate', 'sun'),
   'ص': L('ṣād', 'the tip of the tongue near the lower front teeth', 'whistle', 'heavy', 'sun'), 'ض': L('ḍād', 'the side of the tongue against the upper molars', 'heavy', 'sun'),
   'ط': L('ṭāʾ', 'the tip of the tongue against the roots of the upper front teeth', 'heavy', 'qalqalah', 'sun'), 'ظ': L('ẓāʾ', 'the tip of the tongue at the edge of the upper front teeth', 'heavy', 'sun'),
   'ع': L('ʿayn', 'the middle of the throat', 'throat', 'ayn'), 'غ': L('ghayn', 'the top of the throat', 'throat', 'heavy'),
   'ف': L('fāʾ', 'the lower lip against the upper front teeth'), 'ق': L('qāf', 'the back of the tongue against the soft palate', 'heavy', 'qalqalah'),
-  'ك': L('kāf', 'the back of the tongue, a little forward of the qāf'), 'ل': L('lām', 'the edge of the tongue against the gums', 'sun'),
-  'م': L('mīm', 'the two lips', 'nasal'), 'ن': L('nūn', 'the tip of the tongue against the gums', 'nasal', 'sun'),
-  'ه': L('hāʾ', 'the deepest part of the throat', 'throat'), 'و': L('wāw', 'the rounded lips'), 'ي': L('yāʾ', 'the middle of the tongue against the palate'),
+  'ك': L('kāf', 'the back of the tongue, a little forward of the qāf'), 'ل': L('lām', 'the edge of the tongue against the gums', 'sun', 'idgham'),
+  'م': L('mīm', 'the two lips', 'nasal', 'idgham'), 'ن': L('nūn', 'the tip of the tongue against the gums', 'nasal', 'sun', 'idgham'),
+  'ه': L('hāʾ', 'the deepest part of the throat', 'throat'), 'و': L('wāw', 'the rounded lips', 'idgham', 'madd'), 'ي': L('yāʾ', 'the middle of the tongue against the palate', 'idgham', 'madd'),
 };
 const TRAIT = {
   throat: 'a throat letter, so a nūn sākinah or tanwīn before it is read clearly (<a href="/learn/izhar-explained">iẓhār</a>)',
@@ -100,6 +100,8 @@ const TRAIT = {
   whistle: 'a whistling (ṣafīr) letter',
   nasal: 'carries a <a href="/learn/ghunnah-explained">ghunnah</a> when doubled',
   ra: 'read heavy or light depending on its vowel',
+  idgham: 'one of the six <a href="/learn/idgham-explained">idghām</a> letters (yarmalūn): a nūn sākinah or tanwīn before it merges into it',
+  madd: 'a <a href="/learn/madd-explained">madd</a> letter: sākin after a matching vowel, it becomes a long vowel held for at least 2 counts',
   ayn: 'one of the hardest sounds for learners (<a href="/learn/pronounce-ayn">how to pronounce ʿayn</a>)',
 };
 // Root type from its letters: tells the learner why some forms look irregular.
