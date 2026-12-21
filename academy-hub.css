@@ -18,6 +18,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 [id]{scroll-margin-top:148px}
 
 /* Header: keep the QariAI name beside the logo on phones, spell the language out on desktop */
+nav.sn:has(.qa-brand){background:var(--paper) !important}
 .sn .sn-inner{max-width:1200px;padding-inline:var(--pad)}
 .sn .qa-brand__word{display:inline}
 .sn .sn-links a[aria-current]{color:var(--forest);box-shadow:0 2px 0 var(--gold);padding-block:4px}
@@ -67,7 +68,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 [dir=rtl] .ah-go::after{content:"\2190"}
 
 /* Topic bar */
-.ah-tabs{position:sticky;top:68px;z-index:50;background:rgba(251,248,241,.96);border-block:1px solid var(--line)}
+.ah-tabs{position:sticky;top:68px;z-index:50;background:var(--cream);border-block:1px solid var(--line)}
 .ah-tabs__in{display:flex;gap:4px;max-width:1200px;margin:0 auto;padding:8px var(--pad);overflow-x:auto;scrollbar-width:none}
 .ah-tabs__in::-webkit-scrollbar{display:none}
 .ah-tab{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:.95rem;color:var(--ink-2);text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
