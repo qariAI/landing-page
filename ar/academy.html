@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="en" href="https://qariai.app/academy"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "تعلّم القرآن: الأساسيات والتجويد والحفظ | QariAI", "description": "ابدأ بالأساسيات، وادرس التجويد، وقوّ حفظك، وتعلّم كيف تتدرّب بحكمة مع الذكاء الاصطناعي. أدلة QariAI المجانية بالعربية.", "url": "https://qariai.app/ar/academy", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": "QariAI", "url": "https://qariai.app"}}</script>
 <style>
   :root {
@@ -375,6 +375,84 @@
   .hub-note{margin:-8px 0 40px;font-size:.85rem;color:var(--text-light)}
   [dir="rtl"] .read-link::after,[dir="rtl"] .card-arrow::after{content:'←'}
   [dir="rtl"] .topic-link::before{content:'↲'}
+
+  /* ===== Arabic hub polish (Dec 2026) ===== */
+  body{font-family:'IBM Plex Sans Arabic','Inter',sans-serif}
+  .learn-hero h1,.section-title,.featured-card h2,.topics-index h3,.newsletter-text h3,.hx-preview h2{font-family:'Noto Naskh Arabic',serif}
+  .card h3,.cc h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600}
+  .card p,.featured-card p{line-height:1.85}
+
+  .learn-hero{padding:108px 5vw 44px;text-align:start}
+  .hx{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .learn-hero .badge{font-size:.82rem;font-weight:600;padding:5px 14px;margin-bottom:14px;display:inline-flex;align-items:center;gap:6px}
+  .learn-hero .badge svg{width:14px;height:14px;fill:var(--gold)}
+  .learn-hero h1{font-weight:700;font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.6;max-width:none;margin:0 0 10px;padding-top:.1em;color:#10261d}
+  .learn-hero h1 em{text-decoration:none;position:relative;display:inline-block;line-height:1.35;padding-bottom:.16em;color:var(--green)}
+  .learn-hero h1 em::after{content:"";position:absolute;inset-inline:0;bottom:0;height:4px;border-radius:4px;background:linear-gradient(90deg,#bb9b62,#dcc49a 50%,#a47f42)}
+  .learn-hero p{font-size:1.12rem;line-height:1.95;max-width:540px;margin:0}
+  .hx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn-ghost{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:50px;border:1px solid var(--line);background:var(--paper);color:var(--green);font-size:.9rem;font-weight:600;text-decoration:none;transition:border-color .2s,background .2s}
+  .btn-ghost:hover{border-color:var(--gold);background:#fff}
+  .hx-ctas .btn-primary{font-size:.92rem;padding:11px 24px;box-shadow:0 6px 18px rgba(12,59,46,.18)}
+  .hx-preview{background:var(--paper);border:1px solid rgba(167,130,70,.25);border-radius:22px;padding:22px 22px 18px;box-shadow:0 14px 40px rgba(58,42,22,.10);position:relative}
+  .hx-preview::before{content:"";position:absolute;inset-inline:22px;top:0;height:3px;border-radius:0 0 3px 3px;background:linear-gradient(90deg,var(--green),var(--gold))}
+  .hx-kicker{font-size:.78rem;font-weight:600;color:#6b4e1f}
+  .hx-preview h2{font-size:1.25rem;line-height:1.6;color:var(--text);margin:2px 0 12px}
+  .hx-steps{list-style:none;display:grid;gap:8px;counter-reset:s}
+  .hx-steps a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;border:1px solid rgba(167,130,70,.16);background:#fff;text-decoration:none;color:var(--text);transition:border-color .18s,transform .18s}
+  .hx-steps a:hover{border-color:var(--gold);transform:translateX(-2px)}
+  .hx-steps a::before{counter-increment:s;content:counter(s,arabic-indic);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(12,59,46,.08);color:var(--green);font-weight:700;font-size:.95rem}
+  .hx-steps li:first-child a::before{background:var(--green);color:#fff}
+  .hx-steps b{font-weight:600;font-size:.95rem;flex:1}
+  .hx-steps small{font-size:.78rem;color:var(--text-light);white-space:nowrap}
+  .hx-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:.8rem;color:var(--text-light)}
+  .hx-foot a{color:var(--green);font-weight:600;text-decoration:none}
+  .hx-foot a::after{content:' ←'}
+
+  /* segmented category bar */
+  .cat-wrap{position:sticky;top:68px;z-index:50;padding:14px 5vw;background:rgba(251,248,241,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(167,130,70,.12)}
+  .cat-nav{justify-content:flex-start;padding:5px;gap:2px;max-width:max-content;margin:0 auto;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;background:var(--paper);border:1px solid var(--line);border-radius:999px;box-shadow:0 2px 10px rgba(58,42,22,.06),inset 0 1px 0 #fff}
+  .cat-nav::-webkit-scrollbar{display:none}
+  .cat-pill{white-space:nowrap;border:0;background:transparent;box-shadow:none;padding:9px 18px;font-weight:500;font-size:.9rem;color:var(--text-mid);position:relative;transition:background .2s,color .2s,box-shadow .2s}
+  .cat-pill:hover{background:rgba(12,59,46,.06);color:var(--green);border-color:transparent}
+  .cat-pill:hover svg{stroke:var(--gold)}
+  .cat-pill.active{background:var(--green);color:#fff;font-weight:600;box-shadow:0 4px 12px rgba(12,59,46,.22),inset 0 -2px 0 #dcc49a}
+  .cat-pill.active svg{stroke:#dcc49a}
+  .cat-pill:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  [id]{scroll-margin-top:150px}
+
+  /* course cards */
+  .learn-main{padding-top:40px}
+  .cc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:48px}
+  .cc{display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px;border-radius:18px;background:var(--paper);border:1px solid rgba(167,130,70,.18);text-decoration:none;color:var(--text);transition:transform .2s,box-shadow .2s,border-color .2s}
+  .cc:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(58,42,22,.12);border-color:rgba(167,130,70,.45)}
+  .cc-top{display:flex;align-items:center;justify-content:space-between}
+  .cc-ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(12,59,46,.07)}
+  .cc-ico svg{width:20px;height:20px;fill:none;stroke:var(--green);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .lvl{font-size:.74rem;font-weight:600;padding:3px 10px;border-radius:50px}
+  .lvl-1{background:rgba(12,59,46,.09);color:var(--green)}
+  .lvl-2{background:rgba(167,130,70,.16);color:#6b4e1f}
+  .cc h3{font-size:1.02rem;line-height:1.6;margin:0}
+  .cc p{font-size:.86rem;line-height:1.8;color:var(--text-mid);flex:1}
+  .cc-meta{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid rgba(167,130,70,.14);font-size:.8rem;color:var(--text-light)}
+  .cc-meta span{display:inline-flex;align-items:center;gap:5px}
+  .cc-meta svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+  .dots{display:inline-flex;gap:3px;margin-inline-start:2px}
+  .dots i{width:7px;height:7px;border-radius:50%;background:#e4d6bb}
+  .dots i.on{background:var(--gold)}
+
+  @media (max-width:900px){
+    .cc-grid{grid-template-columns:repeat(2,1fr)}
+    .hx{grid-template-columns:1fr;gap:26px}
+    .learn-hero{padding:96px 5vw 32px}
+  }
+  @media (max-width:560px){.cc-grid{grid-template-columns:1fr}}
+  @media (max-width:768px){
+    .cat-wrap{top:68px;padding:10px 0}
+    .cat-nav{max-width:none;margin:0 4vw;border-radius:999px}
+    .cat-pill{padding:8px 14px;font-size:.85rem}
+  }
+  @media (prefers-reduced-motion:reduce){.cc,.hx-steps a,.cat-pill{transition:none}.cc:hover,.hx-steps a:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -396,22 +474,82 @@
 
 <!-- HERO -->
 <section class="learn-hero">
-  <span class="badge">✦ تعلّم مع QariAI</span>
-  <h1>ابدأ من <em>الأساس.</em></h1>
-  <p>ادرس التجويد، وقوِّ حفظك، وتعلّم كيف تتدرّب بحكمة مع الذكاء الاصطناعي، خطوةً واضحةً في كل مرة.</p>
+  <div class="hx">
+    <div>
+      <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>تعلّم مع QariAI</span>
+      <h1>ابدأ من <em>الأساس.</em></h1>
+      <p>ادرس التجويد، وقوِّ حفظك، وتعلّم كيف تتدرّب بحكمة مع الذكاء الاصطناعي، خطوةً واضحةً في كل مرة.</p>
+      <div class="hx-ctas">
+        <a class="btn-primary" href="/ar/at-tajweed-lilmubtadiin">ابدأ مسار المبتدئين</a>
+        <a class="btn-ghost" href="#courses">تصفّح الدروس</a>
+      </div>
+    </div>
+    <aside class="hx-preview" aria-label="مسار المبتدئين">
+      <span class="hx-kicker">مسار المبتدئين · ٣ دروس</span>
+      <h2>أول خطواتك في التلاوة</h2>
+      <ol class="hx-steps">
+        <li><a href="/ar/makharij-al-huruf"><b>مخارج الحروف</b><small>٤ دقائق</small></a></li>
+        <li><a href="/ar/ma-hiya-al-qalqala"><b>القلقلة</b><small>٥ دقائق</small></a></li>
+        <li><a href="/ar/ahkam-an-noon-as-sakinah"><b>أحكام النون الساكنة والتنوين</b><small>٤ دقائق</small></a></li>
+      </ol>
+      <div class="hx-foot"><span>مجاني · بالعربية</span><a href="/ar/manhaj-taallum-al-quran">المنهج الكامل</a></div>
+    </aside>
+  </div>
 </section>
 
-<!-- CATEGORY PILLS -->
-<div class="cat-nav">
+<!-- CATEGORY BAR -->
+<nav class="cat-wrap" aria-label="أقسام الأكاديمية"><div class="cat-nav">
   <a class="cat-pill active" href="#foundations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg>الأساسيات</a>
   <a class="cat-pill" href="#tajweed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg>التجويد</a>
   <a class="cat-pill" href="#hifz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 4.2L19 6l-1.2 4.6L22 12l-4.2 1.4L19 18l-4.6-1.2L12 21l-2.4-4.2L5 18l1.2-4.6L2 12l4.2-1.4L5 6l4.6 1.2z"/><circle cx="12" cy="12" r="3"/></svg>الحفظ</a>
   <a class="cat-pill" href="#ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg>التدرّب بالذكاء الاصطناعي</a>
   <a class="cat-pill" href="#families"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 20c.5-3.5 2.8-5.5 5.5-5.5s5 2 5.5 5.5"/><path d="M14.5 15.2c.8-.5 1.6-.7 2.5-.7 2.2 0 4 1.6 4.5 5.5"/></svg>الأسر والمعلّمون</a>
-</div>
+</div></nav>
 
 <!-- MAIN -->
 <main class="learn-main">
+
+  <p class="section-label" id="courses">دروس مختارة</p>
+  <h2 class="section-title">دروس قصيرة تبدأ بها اليوم</h2>
+  <div class="cc-grid">
+    <a class="cc" href="/ar/at-tajweed-lilmubtadiin">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 14c0-3.3-2.5-6-6-6 0 3.3 2.5 6 6 6z"/></svg></span><span class="lvl lvl-1">مبتدئ</span></div>
+      <h3>التجويد للمبتدئين</h3>
+      <p>مسار التعلّم الكامل: ماذا تتعلّم أولًا، وبأيّ ترتيب.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٦ دقائق</span><span aria-label="الصعوبة: سهل">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span></span></div>
+    </a>
+    <a class="cc" href="/ar/makharij-al-huruf">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4 15-4 18 0-3 5-15 5-18 0z"/><path d="M3 12h18"/></svg></span><span class="lvl lvl-1">مبتدئ</span></div>
+      <h3>مخارج الحروف</h3>
+      <p>سبعة عشر مخرجًا مع مخطّط مرئي لكل حرف.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٤ دقائق</span><span aria-label="الصعوبة: سهل">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span></span></div>
+    </a>
+    <a class="cc" href="/ar/ma-hiya-al-qalqala">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2l2-5 3 10 3-8 2 5 2-2h2"/></svg></span><span class="lvl lvl-1">مبتدئ</span></div>
+      <h3>القلقلة</h3>
+      <p>حروف القلقلة ومراتبها الثلاث بالأمثلة.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٥ دقائق</span><span aria-label="الصعوبة: متوسّط">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></span></div>
+    </a>
+    <a class="cc" href="/ar/nutq-harf-al-ayn">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg></span><span class="lvl lvl-2">متوسّط</span></div>
+      <h3>نطق حرف العين</h3>
+      <p>من أكثر الحروف التي يُخطأ فيها: دليل مركّز لإتقانه.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٤ دقائق</span><span aria-label="الصعوبة: متوسّط">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></span></div>
+    </a>
+    <a class="cc" href="/ar/ahkam-an-noon-as-sakinah">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10c0 5 3 8 7 8s7-3 7-8"/><circle cx="12" cy="7" r="1.2"/></svg></span><span class="lvl lvl-2">متوسّط</span></div>
+      <h3>أحكام النون الساكنة والتنوين</h3>
+      <p>الإظهار والإدغام والإقلاب والإخفاء في درس واحد.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٤ دقائق</span><span aria-label="الصعوبة: متوسّط">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></span></div>
+    </a>
+    <a class="cc" href="/ar/khittat-al-hifz-adh-dhati">
+      <div class="cc-top"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span class="lvl lvl-2">متوسّط</span></div>
+      <h3>خطة الحفظ الذاتي</h3>
+      <p>خمس مراحل لحفظ القرآن وحدك ومراجعته بانتظام.</p>
+      <div class="cc-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>٣ دقائق</span><span aria-label="الصعوبة: متوسّط">الصعوبة<span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></span></div>
+    </a>
+  </div>
+
 
   <p class="section-label" id="foundations">ابدأ هنا</p>
   <a class="featured-card" href="/ar/at-tajweed-lilmubtadiin">
@@ -715,6 +853,15 @@
   <p>© 2026 QariAI</p>
 </footer>
 
+<script>
+(function(){var pills=[].slice.call(document.querySelectorAll('.cat-pill')),items=[];
+pills.forEach(function(p){var t=document.querySelector(p.getAttribute('href'));if(t)items.push([t,p]);});
+items.sort(function(x,y){return x[0].compareDocumentPosition(y[0])&4?-1:1;});
+var cur=null,tick=false;
+function set(a){if(a===cur)return;cur=a;pills.forEach(function(p){p.classList.remove('active');p.removeAttribute('aria-current')});a.classList.add('active');a.setAttribute('aria-current','true');var n=a.parentNode;if(n.scrollWidth>n.clientWidth){n.scrollLeft+=(a.getBoundingClientRect().left-n.getBoundingClientRect().left)-(n.clientWidth-a.offsetWidth)/2;}}
+function upd(){tick=false;var best=items[0];items.forEach(function(it){if(it[0].getBoundingClientRect().top<=200)best=it;});set(best[1]);}
+window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();})();
+</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
