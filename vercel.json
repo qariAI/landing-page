@@ -361,6 +361,7 @@
       "destination": "/tajweed-challenge.html"
     },
     { "source": "/ar/tajweed-challenge", "destination": "/ar/tajweed-challenge.html" },
+    { "source": "/ru/tajweed-challenge", "destination": "/ru/tajweed-challenge.html" },
     { "source": "/fr/tajweed-challenge", "destination": "/fr/tajweed-challenge.html" },
     { "source": "/ms/tajweed-challenge", "destination": "/ms/tajweed-challenge.html" },
     { "source": "/tr/tajweed-challenge", "destination": "/tr/tajweed-challenge.html" },
@@ -400,6 +401,10 @@
     {
       "source": "/ar/lil-muallimin",
       "destination": "/ar/lil-muallimin.html"
+    },
+    {
+      "source": "/ru/dlya-uchiteley",
+      "destination": "/ru/dlya-uchiteley.html"
     },
     {
       "source": "/fr/pour-les-enseignants",
@@ -454,6 +459,10 @@
       "destination": "/ar/at-tajweed-lilmubtadiin.html"
     },
     {
+      "source": "/ru/tadzhvid-dlya-nachinayushchikh",
+      "destination": "/ru/tadzhvid-dlya-nachinayushchikh.html"
+    },
+    {
       "source": "/fr/tajwid-pour-debutants",
       "destination": "/fr/tajwid-pour-debutants.html"
     },
@@ -476,6 +485,10 @@
     {
       "source": "/ar/arabic-roots",
       "destination": "/ar/arabic-roots.html"
+    },
+    {
+      "source": "/ru/arabic-roots",
+      "destination": "/ru/arabic-roots.html"
     },
     {
       "source": "/fr/arabic-roots",
@@ -518,6 +531,10 @@
       "destination": "/ar/arabic-roots/plugin/index.html"
     },
     {
+      "source": "/ru/arabic-roots/plugin",
+      "destination": "/ru/arabic-roots/plugin/index.html"
+    },
+    {
       "source": "/fr/arabic-roots/plugin",
       "destination": "/fr/arabic-roots/plugin/index.html"
     },
@@ -550,6 +567,10 @@
       "destination": "/ar/watch-al-qalqala.html"
     },
     {
+      "source": "/ru/watch/kalkalya-tadzhvid",
+      "destination": "/ru/watch-kalkalya-tadzhvid.html"
+    },
+    {
       "source": "/fr/watch/qalqalah-tajwid",
       "destination": "/fr/watch-qalqalah-tajwid.html"
     },
@@ -572,6 +593,10 @@
     {
       "source": "/ar/watch/al-ikhfa",
       "destination": "/ar/watch-al-ikhfa.html"
+    },
+    {
+      "source": "/ru/watch/ikhfa-tadzhvid",
+      "destination": "/ru/watch-ikhfa-tadzhvid.html"
     },
     {
       "source": "/fr/watch/ikhfa-tajwid",
@@ -610,6 +635,10 @@
       "destination": "/ar/ma-hiya-al-qalqala.html"
     },
     {
+      "source": "/ru/chto-takoe-kalkalya",
+      "destination": "/ru/chto-takoe-kalkalya.html"
+    },
+    {
       "source": "/fr/qu-est-ce-que-le-qalqalah",
       "destination": "/fr/qu-est-ce-que-le-qalqalah.html"
     },
@@ -628,6 +657,10 @@
     {
       "source": "/ar/alaab-quran-lilkibar",
       "destination": "/ar/alaab-quran-lilkibar.html"
+    },
+    {
+      "source": "/ru/koranicheskie-igry-dlya-pozhilykh",
+      "destination": "/ru/koranicheskie-igry-dlya-pozhilykh.html"
     },
     {
       "source": "/fr/jeux-coraniques-pour-seniors",
@@ -710,6 +743,10 @@
       "destination": "/.well-known/security.txt"
     },
     {
+      "source": "/ru",
+      "destination": "/ru.html"
+    },
+    {
       "source": "/fr",
       "destination": "/fr.html"
     },
@@ -736,6 +773,10 @@
     {
       "source": "/ar/quran-games",
       "destination": "/ar/quran-games/index.html"
+    },
+    {
+      "source": "/ru/quran-games",
+      "destination": "/ru/quran-games/index.html"
     },
     {
       "source": "/fr/quran-games",
@@ -838,12 +879,20 @@
       "destination": "/ar/about.html"
     },
     {
+      "source": "/ru/about",
+      "destination": "/ru/about.html"
+    },
+    {
       "source": "/fr/about",
       "destination": "/fr/about.html"
     },
     {
       "source": "/ar/kashf-akhta-al-tajweed",
       "destination": "/ar/kashf-akhta-al-tajweed.html"
+    },
+    {
+      "source": "/ru/kak-ii-nakhodit-oshibki-tadzhvida",
+      "destination": "/ru/kak-ii-nakhodit-oshibki-tadzhvida.html"
     },
     {
       "source": "/fr/comment-ia-detecte-erreurs-tajwid",
@@ -862,6 +911,10 @@
       "destination": "/ur/ai-tajweed-ki-ghaltiyan-kaise-pakarta-hai.html"
     },
     {
+      "source": "/ru/oshibki-tadzhvida",
+      "destination": "/ru/oshibki-tadzhvida.html"
+    },
+    {
       "source": "/fr/erreurs-de-tajwid",
       "destination": "/fr/erreurs-de-tajwid.html"
     },
@@ -872,6 +925,10 @@
     {
       "source": "/tr/tecvid-hatalari",
       "destination": "/tr/tecvid-hatalari.html"
+    },
+    {
+      "source": "/ru/kak-rabotaet-qariai",
+      "destination": "/ru/kak-rabotaet-qariai.html"
     },
     {
       "source": "/fr/comment-fonctionne-qariai",
@@ -894,6 +951,10 @@
       "destination": "/ar/hifz-al-quran.html"
     },
     {
+      "source": "/ru/zauchivanie-korana",
+      "destination": "/ru/zauchivanie-korana.html"
+    },
+    {
       "source": "/fr/memoriser-le-coran",
       "destination": "/fr/memoriser-le-coran.html"
     },
@@ -912,6 +973,10 @@
     {
       "source": "/ar/faq",
       "destination": "/ar/faq.html"
+    },
+    {
+      "source": "/ru/faq",
+      "destination": "/ru/faq.html"
     },
     {
       "source": "/fr/faq",
@@ -934,6 +999,10 @@
       "destination": "/ar/fahs-akhta-al-tajweed.html"
     },
     {
+      "source": "/ru/proverka-tadzhvida",
+      "destination": "/ru/proverka-tadzhvida.html"
+    },
+    {
       "source": "/fr/verificateur-tajwid",
       "destination": "/fr/verificateur-tajwid.html"
     },
@@ -952,6 +1021,10 @@
     {
       "source": "/ar/ahkam-an-noon-as-sakinah",
       "destination": "/ar/ahkam-an-noon-as-sakinah.html"
+    },
+    {
+      "source": "/ru/nun-sakina-i-tanvin",
+      "destination": "/ru/nun-sakina-i-tanvin.html"
     },
     {
       "source": "/fr/noun-sakin-et-tanwin",
@@ -974,6 +1047,10 @@
       "destination": "/ar/al-ghunnah.html"
     },
     {
+      "source": "/ru/gunna",
+      "destination": "/ru/gunna.html"
+    },
+    {
       "source": "/fr/ghunna",
       "destination": "/fr/ghunna.html"
     },
@@ -992,6 +1069,10 @@
     {
       "source": "/ar/al-ikhfa",
       "destination": "/ar/al-ikhfa.html"
+    },
+    {
+      "source": "/ru/ikhfa",
+      "destination": "/ru/ikhfa.html"
     },
     {
       "source": "/fr/ikhfa",
@@ -1014,6 +1095,10 @@
       "destination": "/ar/al-idgham.html"
     },
     {
+      "source": "/ru/idgam",
+      "destination": "/ru/idgam.html"
+    },
+    {
       "source": "/fr/idgham",
       "destination": "/fr/idgham.html"
     },
@@ -1032,6 +1117,10 @@
     {
       "source": "/ar/al-izhar",
       "destination": "/ar/al-izhar.html"
+    },
+    {
+      "source": "/ru/izkhar",
+      "destination": "/ru/izkhar.html"
     },
     {
       "source": "/fr/izhar",
@@ -1054,6 +1143,10 @@
       "destination": "/ar/al-iqlab.html"
     },
     {
+      "source": "/ru/iklyab",
+      "destination": "/ru/iklyab.html"
+    },
+    {
       "source": "/fr/iqlab",
       "destination": "/fr/iqlab.html"
     },
@@ -1072,6 +1165,10 @@
     {
       "source": "/ar/al-madd",
       "destination": "/ar/al-madd.html"
+    },
+    {
+      "source": "/ru/madd",
+      "destination": "/ru/madd.html"
     },
     {
       "source": "/fr/madd",
@@ -1094,6 +1191,10 @@
       "destination": "/ar/al-huruf-ash-shamsiyya-wal-qamariyya.html"
     },
     {
+      "source": "/ru/solnechnye-i-lunnye-bukvy",
+      "destination": "/ru/solnechnye-i-lunnye-bukvy.html"
+    },
+    {
       "source": "/fr/lettres-solaires-et-lunaires",
       "destination": "/fr/lettres-solaires-et-lunaires.html"
     },
@@ -1114,6 +1215,10 @@
       "destination": "/ar/nutq-harf-al-ayn.html"
     },
     {
+      "source": "/ru/kak-proiznosit-ayn",
+      "destination": "/ru/kak-proiznosit-ayn.html"
+    },
+    {
       "source": "/fr/prononcer-le-ayn",
       "destination": "/fr/prononcer-le-ayn.html"
     },
@@ -1132,6 +1237,10 @@
     {
       "source": "/ar/makharij-al-huruf",
       "destination": "/ar/makharij-al-huruf.html"
+    },
+    {
+      "source": "/ru/tablitsa-makhradzhey",
+      "destination": "/ru/tablitsa-makhradzhey.html"
     },
     {
       "source": "/fr/tableau-des-makharij",
@@ -1182,32 +1291,64 @@
       "destination": "/ar/manhaj-taallum-al-quran.html"
     },
     {
+      "source": "/ru/koran-i-ii",
+      "destination": "/ru/koran-i-ii.html"
+    },
+    {
       "source": "/fr/coran-et-ia",
       "destination": "/fr/coran-et-ia.html"
+    },
+    {
+      "source": "/ru/tadzhvid-i-ii",
+      "destination": "/ru/tadzhvid-i-ii.html"
     },
     {
       "source": "/fr/tajwid-et-ia",
       "destination": "/fr/tajwid-et-ia.html"
     },
     {
+      "source": "/ru/khifz-i-ii",
+      "destination": "/ru/khifz-i-ii.html"
+    },
+    {
       "source": "/fr/hifz-et-ia",
       "destination": "/fr/hifz-et-ia.html"
+    },
+    {
+      "source": "/ru/zauchit-koran-doma",
+      "destination": "/ru/zauchit-koran-doma.html"
     },
     {
       "source": "/fr/memoriser-le-coran-a-la-maison",
       "destination": "/fr/memoriser-le-coran-a-la-maison.html"
     },
     {
+      "source": "/ru/plan-khifza-samostoyatelno",
+      "destination": "/ru/plan-khifza-samostoyatelno.html"
+    },
+    {
       "source": "/fr/feuille-de-route-hifz-autonome",
       "destination": "/fr/feuille-de-route-hifz-autonome.html"
+    },
+    {
+      "source": "/ru/planirovshchik-khifza",
+      "destination": "/ru/planirovshchik-khifza.html"
     },
     {
       "source": "/fr/planificateur-de-revision-hifz",
       "destination": "/fr/planificateur-de-revision-hifz.html"
     },
     {
+      "source": "/ru/tadzhvid-dlya-detey",
+      "destination": "/ru/tadzhvid-dlya-detey.html"
+    },
+    {
       "source": "/fr/tajwid-pour-enfants",
       "destination": "/fr/tajwid-pour-enfants.html"
+    },
+    {
+      "source": "/ru/programma-po-koranu",
+      "destination": "/ru/programma-po-koranu.html"
     },
     {
       "source": "/fr/programme-coran",
@@ -1310,11 +1451,13 @@
       "destination": "/ur/quran-nisab.html"
     },
     { "source": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai", "destination": "/ar/afdal-tatbiq-quran-bil-dhakaa-al-istinai.html" },
+    { "source": "/ru/luchshee-ii-prilozhenie-dlya-korana", "destination": "/ru/luchshee-ii-prilozhenie-dlya-korana.html" },
     { "source": "/fr/meilleure-appli-coran-ia", "destination": "/fr/meilleure-appli-coran-ia.html" },
     { "source": "/ms/aplikasi-al-quran-ai-terbaik", "destination": "/ms/aplikasi-al-quran-ai-terbaik.html" },
     { "source": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi", "destination": "/tr/en-iyi-yapay-zeka-kuran-uygulamasi.html" },
     { "source": "/ur/behtareen-ai-quran-app", "destination": "/ur/behtareen-ai-quran-app.html" },
     { "source": "/ar/tatbiqat-mithl-tarteel", "destination": "/ar/tatbiqat-mithl-tarteel.html" },
+    { "source": "/ru/prilozheniya-kak-tarteel", "destination": "/ru/prilozheniya-kak-tarteel.html" },
     { "source": "/fr/applis-comme-tarteel", "destination": "/fr/applis-comme-tarteel.html" },
     { "source": "/ms/aplikasi-seperti-tarteel", "destination": "/ms/aplikasi-seperti-tarteel.html" },
     { "source": "/tr/tarteel-benzeri-uygulamalar", "destination": "/tr/tarteel-benzeri-uygulamalar.html" },
@@ -1328,8 +1471,16 @@
       "destination": "/ms/jenis-jenis-tajwid.html"
     },
     {
+      "source": "/ru/vidy-tadzhvida",
+      "destination": "/ru/vidy-tadzhvida.html"
+    },
+    {
       "source": "/fr/types-de-tajwid",
       "destination": "/fr/types-de-tajwid.html"
+    },
+    {
+      "source": "/ru/pravila-tadzhvida",
+      "destination": "/ru/pravila-tadzhvida.html"
     },
     {
       "source": "/fr/regles-de-tajwid",
@@ -1374,6 +1525,10 @@
     {
       "source": "/ar/academy",
       "destination": "/ar/academy.html"
+    },
+    {
+      "source": "/ru/academy",
+      "destination": "/ru/academy.html"
     },
     {
       "source": "/fr/academy",

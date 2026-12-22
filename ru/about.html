@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D55KK2YBKH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D55KK2YBKH');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
+<link rel="apple-touch-icon" href="/favicon.png?v=2">
+    <title>О QariAI — платформа для изучения Корана с ИИ</title>
+    <link rel="canonical" href="https://qariai.app/ru/about">
+    <meta property="og:title" content="О QariAI — платформа для изучения Корана с ИИ">
+    <meta property="og:description" content="QariAI — платформа для изучения Корана с ИИ, объединяющая уроки таджвида, практику хифза, коранические игры и персональный разбор чтения.">
+    <meta property="og:url" content="https://qariai.app/ru/about">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
+    <meta name="twitter:image" content="https://qariai.app/screenshots/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" hreflang="en" href="https://qariai.app/about">
+    <link rel="alternate" hreflang="ar" href="https://qariai.app/ar/about">
+    <link rel="alternate" hreflang="fr" href="https://qariai.app/fr/about">
+    <link rel="alternate" hreflang="ms" href="https://qariai.app/ms/about">
+    <link rel="alternate" hreflang="tr" href="https://qariai.app/tr/about">
+    <link rel="alternate" hreflang="ur" href="https://qariai.app/ur/about">
+    <link rel="alternate" hreflang="ru" href="https://qariai.app/ru/about">
+    <link rel="alternate" hreflang="x-default" href="https://qariai.app/about">
+    <meta name="description" content="QariAI — платформа для изучения Корана с ИИ, объединяющая уроки таджвида, практику хифза, коранические игры и персональный разбор чтения.">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://qariai.app/#organization","name":"QariAI","alternateName":"Qari AI","url":"https://qariai.app/","description":"QariAI — платформа для изучения Корана с ИИ: таджвид, хифз и практика чтения с сопровождением.","logo":"https://qariai.app/logo.png","email":"salam@qariai.app"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://qariai.app"},{"@type":"ListItem","position":2,"name":"О нас","item":"https://qariai.app/about"}]}]}
+    </script>
+    <style>
+        *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { line-height: 1.5; scroll-behavior: smooth; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(135deg, #f8fafc 0%, #ecfdf5 100%); color: #0f172a; min-height: 100vh; }
+        a { color: inherit; text-decoration: none; }
+        img, svg { display: block; }
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap');
+
+        .gradient-text {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            z-index: 50;
+        }
+        .nav-inner {
+            max-width: 80rem; margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex; align-items: center; justify-content: space-between;
+            height: 5rem;
+        }
+        .nav-logo { display: flex; align-items: center; gap: 0.75rem; }
+        .nav-logo-icon {
+            width: 2.5rem; height: 2.5rem;
+            background: linear-gradient(135deg, #10b981, #047857);
+            border-radius: 0.75rem;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-weight: 700; font-size: 1.25rem;
+            box-shadow: 0 4px 12px rgba(16,185,129,0.3);
+        }
+        .nav-brand { font-family: 'Merriweather', Georgia, serif; font-size: 1.5rem; font-weight: 700; }
+        .nav-link { color: #475569; font-weight: 500; font-size: 0.9rem; transition: color 0.15s; }
+        .nav-link:hover { color: #059669; }
+        .nav-links { display: flex; align-items: center; gap: 1.5rem; }
+        .nav-cta {
+            background: #059669; color: white;
+            padding: 0.5rem 1.25rem; border-radius: 9999px;
+            font-weight: 700; font-size: 0.9rem; transition: background 0.15s;
+        }
+        .nav-cta:hover { background: #047857; }
+
+        /* PAGE */
+        .page-wrapper { max-width: 52rem; margin: 0 auto; padding: 8rem 1.5rem 5rem; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .page-header { text-align: center; margin-bottom: 3rem; animation: fadeInUp 0.7s ease-out; }
+        .page-tag {
+            display: inline-block; background: #d1fae5; color: #065f46;
+            font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+            padding: 0.35rem 1rem; border-radius: 9999px; margin-bottom: 1rem;
+        }
+        .page-title {
+            font-family: 'Merriweather', Georgia, serif;
+            font-size: 2.5rem; font-weight: 900; line-height: 1.2; margin-bottom: 0.75rem;
+        }
+        .page-subtitle { color: #64748b; font-size: 0.95rem; }
+
+        /* CARD */
+        .card {
+            background: white; border-radius: 1.25rem;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+            padding: 2.5rem; margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out 0.1s both;
+        }
+
+        .section { margin-bottom: 2.25rem; }
+        .section:last-child { margin-bottom: 0; }
+
+        .section-title {
+            font-size: 1.125rem; font-weight: 700; color: #065f46;
+            display: flex; align-items: center; gap: 0.6rem;
+            margin-bottom: 0.75rem; padding-bottom: 0.5rem;
+            border-bottom: 1px solid #d1fae5;
+        }
+        .section-icon {
+            width: 1.75rem; height: 1.75rem; background: #ecfdf5;
+            border-radius: 0.4rem; display: flex; align-items: center;
+            justify-content: center; font-size: 0.9rem;
+        }
+
+        .card p { color: #334155; line-height: 1.8; margin-bottom: 0.85rem; font-size: 0.95rem; }
+        .card p:last-child { margin-bottom: 0; }
+        .card a { color: #059669; text-decoration: underline; }
+        .card a:hover { color: #047857; }
+        .card strong { font-weight: 700; color: #0f172a; }
+
+        /* Highlight box */
+        .highlight-box {
+            background: #f0fdf4; border: 1px solid #bbf7d0;
+            border-radius: 0.75rem; padding: 1.25rem 1.5rem;
+            margin: 1rem 0; font-size: 0.95rem; color: #065f46; line-height: 1.7;
+        }
+        .highlight-box strong { font-weight: 700; }
+
+        /* Arabic quote */
+        .arabic-quote {
+            background: linear-gradient(135deg, #ecfdf5, #f0fdfa);
+            border-left: 4px solid #059669;
+            border-radius: 0 0.75rem 0.75rem 0;
+            padding: 1.25rem 1.5rem; margin: 1.25rem 0;
+        }
+        .arabic-quote .arabic { font-size: 1.4rem; color: #065f46; direction: rtl; text-align: right; margin-bottom: 0.5rem; font-weight: 600; }
+        .arabic-quote .translation { font-size: 0.85rem; color: #475569; font-style: italic; }
+
+        /* Values grid */
+        .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+        .value-card {
+            background: #f8fafc; border: 1px solid #e2e8f0;
+            border-radius: 0.75rem; padding: 1rem 1.25rem;
+        }
+        .value-card .v-icon { font-size: 1.5rem; margin-bottom: 0.4rem; }
+        .value-card .v-title { font-weight: 700; color: #0f172a; font-size: 0.9rem; margin-bottom: 0.3rem; }
+        .value-card .v-desc { font-size: 0.82rem; color: #64748b; line-height: 1.5; }
+
+        /* CTA section */
+        .cta-card {
+            background: linear-gradient(135deg, #059669, #047857);
+            border-radius: 1.25rem; padding: 2.5rem;
+            text-align: center; color: white;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+        .cta-card h3 { font-family: 'Merriweather', serif; font-size: 1.5rem; font-weight: 900; margin-bottom: 0.75rem; }
+        .cta-card p { color: rgba(255,255,255,0.85); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.7; }
+        .cta-btn {
+            display: inline-block; background: white; color: #059669;
+            padding: 0.75rem 2rem; border-radius: 9999px;
+            font-weight: 700; font-size: 0.95rem; transition: transform 0.15s;
+        }
+        .cta-btn:hover { transform: scale(1.04); }
+
+        /* FOOTER */
+        footer { background: #0f172a; color: #e2e8f0; padding: 3rem 1.5rem 2rem; margin-top: 4rem; }
+        .footer-inner { max-width: 80rem; margin: 0 auto; }
+        .footer-top {
+            display: flex; flex-wrap: wrap; gap: 2.5rem;
+            justify-content: space-between; margin-bottom: 2rem;
+            padding-bottom: 2rem; border-bottom: 1px solid #1e293b;
+        }
+        .footer-brand-col { max-width: 18rem; }
+        .footer-brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+        .footer-brand-icon {
+            width: 2rem; height: 2rem;
+            background: linear-gradient(135deg, #10b981, #047857);
+            border-radius: 0.5rem; display: flex; align-items: center;
+            justify-content: center; color: white; font-weight: 700; font-size: 1rem;
+        }
+        .footer-brand-name { font-family: 'Merriweather', serif; font-size: 1.25rem; font-weight: 700; }
+        .footer-tagline { font-size: 0.85rem; color: #94a3b8; line-height: 1.6; }
+        .footer-links-col h4 { font-weight: 700; margin-bottom: 0.75rem; font-size: 0.9rem; }
+        .footer-links-col ul { list-style: none; padding: 0; }
+        .footer-links-col ul li { margin-bottom: 0.4rem; }
+        .footer-links-col ul li a { font-size: 0.85rem; color: #94a3b8; transition: color 0.15s; }
+        .footer-links-col ul li a:hover { color: #34d399; }
+        .footer-bottom { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+        .footer-copy { font-size: 0.82rem; color: #94a3b8; }
+        .footer-dua { font-size: 0.75rem; color: #475569; }
+
+        @media (max-width: 640px) {
+            .page-title { font-size: 1.8rem; }
+            .card { padding: 1.5rem; }
+            .nav-links { display: none; }
+            .values-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Line icons (replace emoji) */
+        .ab-ic { width: 1.15rem; height: 1.15rem; color: #0C3B2E; --qi-accent: #A78246; flex: none; }
+        .ab-ic--dark { color: #6ee7b7; --qi-accent: #d4b483; width: 1rem; height: 1rem; }
+        .page-tag { display: inline-flex; align-items: center; gap: 0.4rem; }
+        .page-tag .ab-ic { width: 1rem; height: 1rem; }
+        .section-icon { width: 2rem; height: 2rem; background: #FBF8F1; border: 1px solid #ead9b9; }
+        .value-card .v-icon { width: 2.5rem; height: 2.5rem; border-radius: 0.65rem; background: #FBF8F1; border: 1px solid #ead9b9; display: flex; align-items: center; justify-content: center; margin-bottom: 0.6rem; }
+        .value-card .v-icon .ab-ic { width: 1.4rem; height: 1.4rem; }
+        .cta-btn { display: inline-flex; align-items: center; gap: 0.5rem; }
+        .ab-play { width: 1rem; height: 1rem; fill: #059669; }
+        .lang-row { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+        .lang-row a { font-size: 0.82rem; color: #94a3b8; }
+        .lang-row a[aria-current] { color: #fff; font-weight: 700; }
+    </style>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=3"/>
+<style>
+@media(max-width:480px){h1,h2,h3,h4,summary{overflow-wrap:break-word}th,td{hyphens:auto}.app-verdict{white-space:normal;flex-shrink:1;border-radius:14px}}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="sn" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ru" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ru/academy">Академия</a><a href="/ru/proverka-tadzhvida">Бесплатная проверка</a><a href="/ru/oshibki-tadzhvida">Изучение таджвида</a><a href="/ru/luchshee-ii-prilozhenie-dlya-korana">Сравнить приложения</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="Язык"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>RU</span></summary><div class="sn-drop"><a href="/about" hreflang="en" lang="en">English</a><a href="/ar/about" hreflang="ar" lang="ar">العربية</a><a href="/fr/about" hreflang="fr" lang="fr">Français</a><a href="/ms/about" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/about" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/about" hreflang="ur" lang="ur">اردو</a><a href="/ru/about" hreflang="ru" lang="ru" aria-current="page">Русский</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Скачать бесплатно</span><span class="sn-cta__short">Скачать</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="Меню"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ru/academy">Академия</a><a href="/ru/proverka-tadzhvida">Бесплатная проверка</a><a href="/ru/oshibki-tadzhvida">Изучение таджвида</a><a href="/ru/luchshee-ii-prilozhenie-dlya-korana">Сравнить приложения</a></div></details>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Content -->
+<div class="page-wrapper">
+
+    <div class="page-header">
+        <span class="page-tag"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mosque"/></svg>Наша история</span>
+        <h1 class="page-title">О <span class="gradient-text">QariAI</span></h1>
+        <p class="page-subtitle">Платформа для изучения Корана, созданная для учёбы, практики и постоянного роста</p>
+    </div>
+
+    <div class="card">
+
+        <!-- Mission -->
+        <div class="section">
+            <h2 class="section-title">
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-target"/></svg></span> Наша миссия
+            </h2>
+            <p>У QariAI одна цель: <strong>сделать структурированное изучение Корана и осмысленную практику чтения доступнее.</strong></p>
+            <p>Мы объединяем основы таджвида, практику хифза, обучающие коранические игры и персональные подсказки ИИ в одном учебном пути. Начинаете ли вы с нуля, возвращаетесь спустя годы, заучиваете новые отрывки или укрепляете ежедневное чтение, QariAI помогает учиться, практиковаться и расти, всегда зная следующий шаг.</p>
+            <div class="arabic-quote">
+                <div class="arabic">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</div>
+                <div class="translation">«…и читай Коран размеренным чтением». — Сура «Аль-Муззаммиль» (73:4)</div>
+            </div>
+            <p>Этот аят — основа существования QariAI. Чтение Корана заслуживает заботы и точности, и наша задача — облегчить регулярную учёбу и практику: урок за уроком, аят за аятом, исправление за исправлением.</p>
+        </div>
+
+        <!-- Why we built it -->
+        <div class="section">
+            <h2 class="section-title">
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bulb"/></svg></span> Почему мы создали QariAI
+            </h2>
+            <p>Проблема реальна и распространена. Многие мусульмане хотят улучшить чтение или укрепить хифз, но путь от понимания правила до его постоянного применения часто остаётся неясным.</p>
+            <p>Квалифицированный учитель остаётся незаменимым: он передаёт знание, даёт экспертное исправление и живое общение, лежащее в основе изучения Корана. Но ученикам нужны ещё структура и повторение между уроками: возможность освежить основы, позаниматься наедине, заметить повторяющиеся слабости и вернуться к учителю с более точными вопросами.</p>
+            <p>Мы создали QariAI, чтобы поддержать этот ежедневный цикл обучения: короткие уроки, практика хифза с сопровождением, коранические игры и подсказки ИИ, которые направляют ученика к правилу или отрывку, требующему внимания.</p>
+            <div class="highlight-box">
+                <strong>Вот что такое QariAI.</strong> Платформа для изучения Корана с ИИ, созданная, чтобы дополнять квалифицированных учителей, а не заменять их, и делать время между уроками полезнее.
+            </div>
+        </div>
+
+        <!-- Values -->
+        <div class="section">
+            <h2 class="section-title">
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-leaf"/></svg></span> Наши ценности
+            </h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-hands"/></svg></div>
+                    <div class="v-title">Ихляс (искренность)</div>
+                    <div class="v-desc">Этот проект начат с искренним намерением. Мы просим Аллаха сохранить его таким.</div>
+                </div>
+                <div class="value-card">
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-globe"/></svg></div>
+                    <div class="v-title">Доступность для всех</div>
+                    <div class="v-desc">Каждый ученик, где бы он ни жил и каким бы ни был его график, заслуживает ясного пути к учёбе и практике.</div>
+                </div>
+                <div class="value-card">
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-quran"/></svg></div>
+                    <div class="v-title">Уважение к Корану</div>
+                    <div class="v-desc">Технологии служат Корану — и никогда наоборот.</div>
+                </div>
+                <div class="value-card">
+                    <div class="v-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-lock"/></svg></div>
+                    <div class="v-title">Конфиденциальность прежде всего</div>
+                    <div class="v-desc">Ваше чтение священно. Мы относимся к вашим данным с таким же уважением.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vision -->
+        <div class="section">
+            <h2 class="section-title">
+                <span class="section-icon"><svg class="ab-ic" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-rocket"/></svg></span> Наше видение
+            </h2>
+            <p>QariAI уже доступно на Android: режимы таджвида и хифза, структурированные уроки, персональный разбор чтения, инструменты для отслеживания прогресса и обучающие коранические игры. Мы продолжаем развивать этот единый учебный путь и работаем над версией для iOS и тщательно продуманными функциями для сообщества.</p>
+            <p>Мы видим мир, в котором <strong>каждый мусульманин может постоянно изучать Коран, практиковаться и укреплять свою связь с ним</strong> — при поддержке полезных технологий, с опорой на исламские ценности и в согласии с квалифицированными учителями.</p>
+            <p>Ин ша Аллах, пусть это станет садака джария для всех, кто участвовал в создании проекта.</p>
+        </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-card">
+        <h3>Готовы сделать следующий шаг?</h3>
+        <p>Изучайте таджвид, практикуйте хифз и получайте персональный разбор чтения с QariAI. Начать на Android можно бесплатно.</p>
+        <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener" class="cta-btn">
+            <svg class="ab-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4a.8.8 0 0 0 1.2.7l13.4-8.2a.8.8 0 0 0 0-1.4L7.2 3.1A.8.8 0 0 0 6 3.8z"/></svg>Скачать бесплатно в Google Play
+        </a>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div style="max-width:760px;margin:40px auto 0;padding:0 2rem">
+  <div style="background:#0d1820;border:1px solid rgba(16,185,129,0.15);border-radius:14px;padding:20px 24px">
+    <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#6b8a7a;margin-bottom:12px;display:flex;align-items:center;gap:8px"><svg class="ab-ic ab-ic--dark" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg>ОБЗОР</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <a href='/ru/luchshee-ii-prilozhenie-dlya-korana' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>→ Лучшие ИИ-приложения для Корана 2026</a>
+      <a href='/compare/qari-ai-vs-tarteel' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>→ Qari AI и Tarteel</a>
+      <a href='/ru/proverka-tadzhvida' style='display:inline-flex;align-items:center;gap:6px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.15);border-radius:100px;padding:6px 14px;font-size:0.8rem;color:#10b981;text-decoration:none'>→ Бесплатная проверка таджвида</a>
+    </div>
+  </div>
+</div>
+<footer style="background:#064e3b;color:#e2e8f0;padding:3rem 1.5rem 2rem;position:relative;z-index:1;">
+  <div style="max-width:80rem;margin:0 auto;">
+    <div style="display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:space-between;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.1);">
+      <div>
+        <img src="/logo.png?v=20260923" style="width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply;" alt="QariAI" style="height:52px;width:auto;object-fit:contain;margin-bottom:8px;">
+        <p style="font-size:0.875rem;color:#94a3b8;line-height:1.6;margin-top:0.5rem;">Платформа для изучения Корана с ИИ<br>Создано для уммы</p>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">Продукт</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ru/proverka-tadzhvida" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Бесплатная проверка таджвида</a>
+          <a href="/ru/kak-rabotaet-qariai" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Как это работает</a>
+          <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Скачать бесплатно</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">Обучение</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ru/zauchivanie-korana" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Практика хифза</a>
+          <a href="/ru/oshibki-tadzhvida" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Частые ошибки таджвида</a>
+          <a href="/ru/kak-proiznosit-ayn" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Произношение айна (ع)</a>
+          <a href="/learn/qalqalah-explained" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Калькаля: объяснение</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">Сравнение</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ru/luchshee-ii-prilozhenie-dlya-korana" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Лучшее ИИ-приложение для Корана</a>
+          <a href="/compare/qari-ai-vs-tarteel" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Qari AI и Tarteel</a>
+          <a href="/compare/qari-ai-vs-tajweedmate" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Qari AI и TajweedMate</a>
+          <a href="/ru/prilozheniya-kak-tarteel" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Приложения, похожие на Tarteel</a>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">Компания</p>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href="/ru/about" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">О нас</a>
+          <a href="/privacy" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Политика конфиденциальности</a>
+          <a href="/terms" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Условия использования</a>
+          <a href="mailto:salam@qariai.app" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;">
+      <p style="font-size:0.82rem;color:#94a3b8;">© 2026 QariAI · Создано <a href="/qaf" style="color:#94a3b8;">Qaf Studio</a> для уммы</p>
+      <div class="lang-row" aria-label="Язык"><a href="/about" hreflang="en" lang="en">English</a><a href="/ar/about" hreflang="ar" lang="ar">العربية</a><a href="/fr/about" hreflang="fr" lang="fr">Français</a><a href="/ms/about" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/about" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/about" hreflang="ur" lang="ur">اردو</a><a href="/ru/about" hreflang="ru" lang="ru" aria-current="page">Русский</a></div>
+    </div>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.sn-dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});</script>
+</body>
+</html>

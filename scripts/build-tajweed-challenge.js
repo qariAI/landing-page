@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds /tajweed-challenge in all six site languages from one template.
+// Builds /tajweed-challenge in all seven site languages from one template.
 // Edit scripts/tajweed-challenge/template.html or strings.json, then run:
 //   node scripts/build-tajweed-challenge.js
 const fs = require('node:fs');
@@ -9,9 +9,9 @@ const root = path.resolve(__dirname, '..');
 const dir = path.join(__dirname, 'tajweed-challenge');
 const template = fs.readFileSync(path.join(dir, 'template.html'), 'utf8');
 const strings = JSON.parse(fs.readFileSync(path.join(dir, 'strings.json'), 'utf8'));
-const langs = ['en', 'ar', 'fr', 'ms', 'tr', 'ur'];
-const names = { en: 'English', ar: 'العربية', fr: 'Français', ms: 'Bahasa Melayu', tr: 'Türkçe', ur: 'اردو' };
-const langLabels = { en: 'Language', ar: 'اللغة', fr: 'Langue', ms: 'Bahasa', tr: 'Dil', ur: 'زبان' };
+const langs = ['en', 'ar', 'fr', 'ms', 'tr', 'ur', 'ru'];
+const names = { en: 'English', ar: 'العربية', fr: 'Français', ms: 'Bahasa Melayu', tr: 'Türkçe', ur: 'اردو', ru: 'Русский' };
+const langLabels = { en: 'Language', ar: 'اللغة', fr: 'Langue', ms: 'Bahasa', tr: 'Dil', ur: 'زبان', ru: 'Язык' };
 const pagePath = (lang) => (lang === 'en' ? '' : '/' + lang) + '/tajweed-challenge';
 const file = (lang) => (lang === 'en' ? '' : lang + '/') + 'tajweed-challenge.html';
 const attr = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
