@@ -307,13 +307,19 @@
   .nav-brand .brand-tagline{max-width:110px}
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
+<nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
     <a class="qa-brand" href="/fr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-    <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">Télécharger l’appli</a>
+    <div class="sn-links"><a href="/fr#features">Fonctionnalités</a><a href="/fr/academy">Apprendre</a><a href="/fr/tajweed-challenge">Défi Tajweed</a><a href="/fr/about">À propos</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="Langue: Français"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>FR</span></summary><div class="sn-drop"><a href="/learn/beginner-tajweed-curriculum" hreflang="en" lang="en">English</a><a href="/ar/at-tajweed-lilmubtadiin" hreflang="ar" lang="ar">العربية</a><a href="/fr/tajwid-pour-debutants" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="/ms/tajwid-untuk-pemula" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/yeni-baslayanlar-icin-tecvid" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/mubtadi-ke-liye-tajweed" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Télécharger</span><span class="sn-cta__short">Installer</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/fr#features">Fonctionnalités</a><a href="/fr/academy">Apprendre</a><a href="/fr/tajweed-challenge">Défi Tajweed</a><a href="/fr/about">À propos</a></div></details>
+    </div>
   </div>
 </nav>
 
@@ -360,7 +366,7 @@
     <span class="level-num">Niveau 2</span>
     <h3>Noun sakin et tanwin</h3>
     <p>Ce qui arrive à un noun muet (<span dir="rtl" lang="ar">نْ</span>) ou à un tanwin dépend de la lettre qui suit : il est prononcé clairement, fondu dans la lettre suivante, converti en son mim ou dissimulé.</p>
-    <div class="see-also">Voir en détail : <a href="/tajweed-rules#idghaam_ghunnah">Idgham avec ghunna</a> · <a href="/tajweed-rules#idghaam_wo_ghunnah">Idgham sans ghunna</a> · <a href="/tajweed-rules#iqlab">Iqlab</a> · <a href="/tajweed-rules#ikhfa">Ikhfa</a></div>
+    <div class="see-also">Voir en détail : <a href="/fr/idgham">Idgham avec ghunna</a> · <a href="/fr/idgham">Idgham sans ghunna</a> · <a href="/fr/iqlab">Iqlab</a> · <a href="/fr/ikhfa">Ikhfa</a></div>
     <div class="practice-note"><strong>Pratiquer avec QariAI :</strong> Récitez des versets contenant chaque lettre déclencheur et vérifiez que la ghunna (maintien nasal) est présente là où elle doit l’être et absente ailleurs.</div>
   </div>
 
@@ -368,15 +374,15 @@
     <span class="level-num">Niveau 3</span>
     <h3>Mim sakin et qalqalah</h3>
     <p>Un mim muet (<span dir="rtl" lang="ar">مْ</span>) suit des règles plus simples. Séparément, la qalqalah est le son « rebondissant » distinct sur les lettres <span dir="rtl" lang="ar">ق ط ب ج د</span> lorsqu’elles portent un soukoun ou se trouvent à l’arrêt.</p>
-    <div class="see-also">Voir en détail : <a href="/tajweed-rules#ikhfa_shafawi">Ikhfa shafawi</a> · <a href="/tajweed-rules#idghaam_shafawi">Idgham shafawi</a> · <a href="/tajweed-rules#qalaqah">Qalqalah</a></div>
-    <div class="practice-note"><strong>Pratiquer avec QariAI :</strong> Récitez des mots finissant par des <a href="/learn/qalqalah-explained">lettres de qalqalah</a>, surtout à l’arrêt, et vérifiez que le rebond est présent et de bonne taille.</div>
+    <div class="see-also">Voir en détail : <a href="/tajweed-rules#ikhfa_shafawi">Ikhfa shafawi</a> · <a href="/tajweed-rules#idghaam_shafawi">Idgham shafawi</a> · <a href="/fr/qu-est-ce-que-le-qalqalah">Qalqalah</a></div>
+    <div class="practice-note"><strong>Pratiquer avec QariAI :</strong> Récitez des mots finissant par des <a href="/fr/qu-est-ce-que-le-qalqalah">lettres de qalqalah</a>, surtout à l’arrêt, et vérifiez que le rebond est présent et de bonne taille.</div>
   </div>
 
   <div class="level-card">
     <span class="level-num">Niveau 4</span>
     <h3>Madd (allongement)</h3>
     <p>Les voyelles se tiennent pendant un nombre précis de temps (en général 2, 4-5 ou 6) selon ce qui suit la lettre d’allongement. Se tromper change le rythme de la récitation et, parfois, le sens.</p>
-    <div class="see-also">Voir en détail : <a href="/tajweed-rules#madda_normal">Madd asli (2 temps)</a> · <a href="/tajweed-rules#madda_permissible">Madd munfasil</a> · <a href="/tajweed-rules#madda_obligatory">Madd muttasil</a> · <a href="/tajweed-rules#madda_necessary">Madd lazim (6 temps)</a></div>
+    <div class="see-also">Voir en détail : <a href="/fr/madd">Madd asli (2 temps)</a> · <a href="/fr/madd">Madd munfasil</a> · <a href="/fr/madd">Madd muttasil</a> · <a href="/fr/madd">Madd lazim (6 temps)</a></div>
     <div class="practice-note"><strong>Pratiquer avec QariAI :</strong> Récitez des versets avec chaque type de madd et vérifiez que la longueur correspond à ce que la règle exige.</div>
   </div>
 

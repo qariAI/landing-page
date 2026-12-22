@@ -25,7 +25,9 @@ nav.sn:not([style]){position:fixed;top:0;left:0;right:0;width:100%}
 .sn-menu{display:none}
 [dir=rtl] .sn-links a{font-family:'Noto Naskh Arabic',Inter,serif}
 @media(max-width:900px){.sn-links{display:none}.sn-menu{display:block}.sn-right{margin-inline-start:auto}}
-@media(max-width:600px){.sn-inner{padding:0 14px;gap:8px;min-height:64px}.sn-right{gap:8px}.sn-cta{padding:0 14px;font-size:13px}.sn-cta__long{display:none}.sn-cta__short{display:inline}}
+@media(max-width:600px){.sn-inner{padding:0 14px;gap:8px;min-height:64px}.sn-right{gap:8px}.sn-cta{padding:0 14px;font-size:13px}.sn-cta__long{display:none}.sn-cta__short{display:inline}
+/* Anchor dropdowns to the bar, not the button, so they never run off a narrow screen. */
+.sn-dd{position:static}.sn-drop{inset-inline-end:14px;top:58px}}
 /* Dark pages: brand forest-green bar instead of the cream one. */
 nav.sn.sn--dark{background:#0C3B2E !important;border-bottom:1px solid rgba(251,248,241,.14) !important}
 .sn--dark .qa-brand{color:#FBF8F1 !important}

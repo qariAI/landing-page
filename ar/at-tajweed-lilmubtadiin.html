@@ -314,13 +314,19 @@
   .nav-brand .brand-tagline{letter-spacing:0;text-transform:none}
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
+<nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
     <a class="qa-brand" href="/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-    <a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="nav-cta">حمّل التطبيق</a>
+    <div class="sn-links"><a href="/ar#features">المزايا</a><a href="/ar/academy">تعلّم</a><a href="/ar/tajweed-challenge">تحدّي التجويد</a><a href="/ar/about">من نحن</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="اللغة: العربية"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>AR</span></summary><div class="sn-drop"><a href="/learn/beginner-tajweed-curriculum" hreflang="en" lang="en">English</a><a href="/ar/at-tajweed-lilmubtadiin" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="/fr/tajwid-pour-debutants" hreflang="fr" lang="fr">Français</a><a href="/ms/tajwid-untuk-pemula" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/yeni-baslayanlar-icin-tecvid" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/mubtadi-ke-liye-tajweed" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">حمّل التطبيق</span><span class="sn-cta__short">حمّل</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="القائمة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ar#features">المزايا</a><a href="/ar/academy">تعلّم</a><a href="/ar/tajweed-challenge">تحدّي التجويد</a><a href="/ar/about">من نحن</a></div></details>
+    </div>
   </div>
 </nav>
 
@@ -367,7 +373,7 @@
     <span class="level-num">المستوى 2</span>
     <h3>النون الساكنة والتنوين</h3>
     <p>يتوقف حكم النون الساكنة (<span dir="rtl" lang="ar">نْ</span>) أو التنوين على الحرف الذي بعده: فإما أن تُنطق واضحة، أو تُدغم في الحرف التالي، أو تُقلب ميمًا، أو تُخفى.</p>
-    <div class="see-also">للتفصيل: <a href="/tajweed-rules#idghaam_ghunnah">الإدغام بغنّة</a> · <a href="/tajweed-rules#idghaam_wo_ghunnah">الإدغام بلا غنّة</a> · <a href="/tajweed-rules#iqlab">الإقلاب</a> · <a href="/tajweed-rules#ikhfa">الإخفاء</a></div>
+    <div class="see-also">للتفصيل: <a href="/ar/al-idgham">الإدغام بغنّة</a> · <a href="/ar/al-idgham">الإدغام بلا غنّة</a> · <a href="/ar/al-iqlab">الإقلاب</a> · <a href="/ar/al-ikhfa">الإخفاء</a></div>
     <div class="practice-note"><strong>التدرّب مع QariAI:</strong> اقرأ آيات فيها كل حرف من حروف الأحكام، وانظر هل الغنّة موجودة حيث ينبغي ومعدومة حيث لا ينبغي.</div>
   </div>
 
@@ -375,15 +381,15 @@
     <span class="level-num">المستوى 3</span>
     <h3>الميم الساكنة والقلقلة</h3>
     <p>للميم الساكنة أحكام أبسط خاصة بها. أما القلقلة فهي الصوت «المرتدّ» المميّز على حروف <span dir="rtl" lang="ar">ق ط ب ج د</span> إذا سكنت أو وقعت عند الوقف.</p>
-    <div class="see-also">للتفصيل: <a href="/tajweed-rules#ikhfa_shafawi">الإخفاء الشفوي</a> · <a href="/tajweed-rules#idghaam_shafawi">الإدغام الشفوي</a> · <a href="/tajweed-rules#qalaqah">القلقلة</a></div>
-    <div class="practice-note"><strong>التدرّب مع QariAI:</strong> اقرأ كلمات تنتهي بـ<a href="/learn/qalqalah-explained">حروف القلقلة</a>، خاصة عند الوقف، وانظر هل الارتداد موجود وبحجم مناسب.</div>
+    <div class="see-also">للتفصيل: <a href="/tajweed-rules#ikhfa_shafawi">الإخفاء الشفوي</a> · <a href="/tajweed-rules#idghaam_shafawi">الإدغام الشفوي</a> · <a href="/ar/ma-hiya-al-qalqala">القلقلة</a></div>
+    <div class="practice-note"><strong>التدرّب مع QariAI:</strong> اقرأ كلمات تنتهي بـ<a href="/ar/ma-hiya-al-qalqala">حروف القلقلة</a>، خاصة عند الوقف، وانظر هل الارتداد موجود وبحجم مناسب.</div>
   </div>
 
   <div class="level-card">
     <span class="level-num">المستوى 4</span>
     <h3>المد</h3>
     <p>تُمدّ أصوات اللين بمقدار معيّن، غالبًا حركتان أو أربع إلى خمس أو ست، بحسب ما يلي حرف المد. والخطأ في ذلك يغيّر إيقاع التلاوة، وقد يغيّر المعنى أحيانًا.</p>
-    <div class="see-also">للتفصيل: <a href="/tajweed-rules#madda_normal">المد الأصلي (حركتان)</a> · <a href="/tajweed-rules#madda_permissible">المد المنفصل</a> · <a href="/tajweed-rules#madda_obligatory">المد المتصل</a> · <a href="/tajweed-rules#madda_necessary">المد اللازم (6 حركات)</a></div>
+    <div class="see-also">للتفصيل: <a href="/ar/al-madd">المد الأصلي (حركتان)</a> · <a href="/ar/al-madd">المد المنفصل</a> · <a href="/ar/al-madd">المد المتصل</a> · <a href="/ar/al-madd">المد اللازم (6 حركات)</a></div>
     <div class="practice-note"><strong>التدرّب مع QariAI:</strong> اقرأ آيات فيها كل نوع من المد، وانظر هل يطابق طول المد ما يقتضيه الحكم.</div>
   </div>
 
