@@ -207,17 +207,20 @@
   .topbar { position: relative; top: auto; }
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 </head>
 <body>
 
-<nav class="site-nav">
-  <a class="qa-brand" href="https://qariai.app/fr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-  <ul class="site-nav-links">
-    <li><a href="https://qariai.app/fr#features">Fonctionnalités</a></li>
-    <li><a href="https://qariai.app/fr/academy" class="active">Académie</a></li>
-    <li><a href="https://qariai.app/fr/about">À propos</a></li>
-  </ul>
-  <div><a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="site-btn-primary" target="_blank" rel="noopener">Télécharger gratuitement</a></div>
+<nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/fr" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/fr#features">Fonctionnalités</a><a href="/fr/academy">Apprendre</a><a href="/fr/tajweed-challenge">Défi Tajweed</a><a href="/fr/about">À propos</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="Langue: Français"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>FR</span></summary><div class="sn-drop"><a href="/academy/makharij-chart" hreflang="en" lang="en">English</a><a href="/ar/makharij-al-huruf" hreflang="ar" lang="ar">العربية</a><a href="/fr/tableau-des-makharij" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="/ms/carta-makhraj" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/mahrec-tablosu" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/makharij-chart" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Télécharger</span><span class="sn-cta__short">Installer</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/fr#features">Fonctionnalités</a><a href="/fr/academy">Apprendre</a><a href="/fr/tajweed-challenge">Défi Tajweed</a><a href="/fr/about">À propos</a></div></details>
+    </div>
+  </div>
 </nav>
 
 <header class="site-hero">
@@ -271,7 +274,7 @@ function currentArea(){return areas.find(function(a){return a.id===state.area})|
 <section class="site-about-section">
   <h2>FAQ sur les makharij</h2>
   <details class="mk-faq"><summary>Combien y a-t-il de makharij ?</summary><p>La plupart des enseignants comptent 17 points d'articulation, regroupés en cinq zones : l'espace vide de la bouche et de la gorge (al-jawf), la gorge (al-halq), la langue (al-lisan), les lèvres (ach-chafatan) et la cavité nasale (al-khaychoum).</p></details><details class="mk-faq"><summary>Quelles sont les cinq zones principales des makharij ?</summary><p>Al-jawf (espace de la bouche et de la gorge), al-halq (gorge), al-lisan (langue), ach-chafatan (lèvres) et al-khaychoum (cavité nasale).</p></details><details class="mk-faq"><summary>Quelles lettres viennent de la gorge ?</summary><p>Six lettres : ء et ه du fond de la gorge, ع et ح du milieu, et غ et خ du haut de la gorge.</p></details><details class="mk-faq"><summary>Quelle est la différence entre makharij et sifat ?</summary><p>Le makhraj est l'endroit où une lettre se prononce. Les sifat sont ses qualités, comme épaisse ou fine, forte ou douce. Ensemble, ils définissent le son de la lettre.</p></details><details class="mk-faq"><summary>Comment pratiquer les makharij ?</summary><p>Dites chaque lettre avec une voyelle brève en étant attentif à l'endroit où elle se forme, puis comparez les paires qu'on confond, comme ح et ه, ou ص et س. Utilisez le schéma ci-dessus et demandez l'avis d'un enseignant ou du vérificateur de tajwid gratuit.</p></details>
-  <p>Ensuite : <a href="/fr/tajwid-pour-debutants" style="color:#0f7a53;font-weight:700;">Tajwid pour débutants</a> · <a href="/tajweed-rules" style="color:#0f7a53;font-weight:700;">Référence des règles de tajwid</a> · <a href="/fr/qu-est-ce-que-le-qalqalah" style="color:#0f7a53;font-weight:700;">Qu'est-ce que la qalqala ?</a></p>
+  <p>Ensuite : <a href="/fr/tajwid-pour-debutants" style="color:#0f7a53;font-weight:700;">Tajwid pour débutants</a> · <a href="/fr/regles-de-tajwid" style="color:#0f7a53;font-weight:700;">Référence des règles de tajwid</a> · <a href="/fr/qu-est-ce-que-le-qalqalah" style="color:#0f7a53;font-weight:700;">Qu'est-ce que la qalqala ?</a></p>
 </section>
 
 <footer class="site-footer">
@@ -279,7 +282,7 @@ function currentArea(){return areas.find(function(a){return a.id===state.area})|
     <a href="https://qariai.app/fr">Accueil</a>
     <a href="https://qariai.app/fr/academy">Académie</a>
     <a href="https://qariai.app/fr/tajwid-et-ia">Correction du tajwid par IA</a>
-    <a href="https://qariai.app/tajweed-rules">Référence des règles de tajwid</a>
+    <a href="/fr/regles-de-tajwid">Référence des règles de tajwid</a>
     <a href="https://qariai.app/fr/planificateur-de-revision-hifz">Planificateur de hifz</a>
     <a href="mailto:salam@qariai.app">Contact</a>
   </div>

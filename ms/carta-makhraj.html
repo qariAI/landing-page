@@ -207,17 +207,20 @@
   .topbar { position: relative; top: auto; }
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 </head>
 <body>
 
-<nav class="site-nav">
-  <a class="qa-brand" href="https://qariai.app/ms" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-  <ul class="site-nav-links">
-    <li><a href="https://qariai.app/ms#features">Ciri-ciri</a></li>
-    <li><a href="https://qariai.app/ms/academy" class="active">Akademi</a></li>
-    <li><a href="https://qariai.app/ms/about">Tentang kami</a></li>
-  </ul>
-  <div><a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="site-btn-primary" target="_blank" rel="noopener">Muat turun percuma</a></div>
+<nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ms" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ms#features">Ciri-ciri</a><a href="/ms/academy">Belajar</a><a href="/ms/tajweed-challenge">Cabaran Tajwid</a><a href="/ms/about">Tentang</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="Bahasa: Bahasa Melayu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>MS</span></summary><div class="sn-drop"><a href="/academy/makharij-chart" hreflang="en" lang="en">English</a><a href="/ar/makharij-al-huruf" hreflang="ar" lang="ar">العربية</a><a href="/fr/tableau-des-makharij" hreflang="fr" lang="fr">Français</a><a href="/ms/carta-makhraj" hreflang="ms" lang="ms" aria-current="page">Bahasa Melayu</a><a href="/tr/mahrec-tablosu" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/makharij-chart" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Muat Turun</span><span class="sn-cta__short">Muat Turun</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ms#features">Ciri-ciri</a><a href="/ms/academy">Belajar</a><a href="/ms/tajweed-challenge">Cabaran Tajwid</a><a href="/ms/about">Tentang</a></div></details>
+    </div>
+  </div>
 </nav>
 
 <header class="site-hero">
@@ -271,7 +274,7 @@ function currentArea(){return areas.find(function(a){return a.id===state.area})|
 <section class="site-about-section">
   <h2>Soalan lazim makhraj</h2>
   <details class="mk-faq"><summary>Berapakah bilangan makhraj?</summary><p>Kebanyakan guru mengira 17 tempat keluar huruf, dikumpulkan dalam lima kawasan: rongga mulut dan kerongkong (al-jauf), kerongkong (al-halq), lidah (al-lisan), dua bibir (asy-syafatan) dan rongga hidung (al-khaisyum).</p></details><details class="mk-faq"><summary>Apakah lima kawasan utama makhraj?</summary><p>Al-jauf (rongga mulut dan kerongkong), al-halq (kerongkong), al-lisan (lidah), asy-syafatan (bibir) dan al-khaisyum (rongga hidung).</p></details><details class="mk-faq"><summary>Huruf manakah yang keluar dari kerongkong?</summary><p>Enam huruf: ء dan ه dari pangkal kerongkong, ع dan ح dari tengah, serta غ dan خ dari hujung kerongkong.</p></details><details class="mk-faq"><summary>Apakah beza makhraj dan sifat?</summary><p>Makhraj ialah tempat huruf disebut. Sifat ialah cirinya, seperti tebal atau nipis, kuat atau lembut. Bersama-sama ia menentukan bunyi huruf.</p></details><details class="mk-faq"><summary>Bagaimana saya berlatih makhraj?</summary><p>Sebut setiap huruf dengan baris pendek sambil memberi perhatian kepada tempat ia terbentuk, kemudian bandingkan pasangan yang mudah keliru seperti ح dan ه, atau ص dan س. Gunakan rajah di atas dan dapatkan maklum balas daripada guru atau penyemak tajwid percuma.</p></details>
-  <p>Seterusnya: <a href="/ms/tajwid-untuk-pemula" style="color:#0f7a53;font-weight:700;">Tajwid untuk pemula</a> · <a href="/tajweed-rules" style="color:#0f7a53;font-weight:700;">Rujukan hukum tajwid</a> · <a href="/ms/apa-itu-qalqalah" style="color:#0f7a53;font-weight:700;">Apakah qalqalah?</a></p>
+  <p>Seterusnya: <a href="/ms/tajwid-untuk-pemula" style="color:#0f7a53;font-weight:700;">Tajwid untuk pemula</a> · <a href="/ms/hukum-tajwid" style="color:#0f7a53;font-weight:700;">Rujukan hukum tajwid</a> · <a href="/ms/apa-itu-qalqalah" style="color:#0f7a53;font-weight:700;">Apakah qalqalah?</a></p>
 </section>
 
 <footer class="site-footer">
@@ -279,7 +282,7 @@ function currentArea(){return areas.find(function(a){return a.id===state.area})|
     <a href="https://qariai.app/ms">Laman utama</a>
     <a href="https://qariai.app/ms/academy">Akademi</a>
     <a href="https://qariai.app/ms/tajwid-dan-ai">Pembetulan tajwid AI</a>
-    <a href="https://qariai.app/tajweed-rules">Rujukan hukum tajwid</a>
+    <a href="/ms/hukum-tajwid">Rujukan hukum tajwid</a>
     <a href="https://qariai.app/ms/perancang-ulangkaji-hafazan">Perancang hafazan</a>
     <a href="mailto:salam@qariai.app">Hubungi</a>
   </div>

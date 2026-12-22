@@ -255,20 +255,22 @@
     @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px}.hero{padding:64px 0}.hero__grid{gap:36px}h1{font-size:clamp(3rem,17vw,4.6rem)}.hero__actions{display:grid}.button{width:100%}.phone{width:min(300px,86vw)}.section{padding:76px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>html[lang="ur"] body,html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] h4,html[lang="ur"] p,html[lang="ur"] li,html[lang="ur"] a,html[lang="ur"] span,html[lang="ur"] button,html[lang="ur"] summary,html[lang="ur"] td,html[lang="ur"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ur"] p,html[lang="ur"] li{line-height:2}html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3{line-height:1.5;letter-spacing:0}</style>
 </head>
 <body>
-  <nav class="nav" aria-label="مرکزی مینو">
-    <div class="shell nav__inner">
-      <a class="qa-brand" href="https://qariai.app/ur" aria-label="QariAI ہوم"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-      <div class="nav__links">
-        <a href="https://qariai.app/ur/academy">سیکھیں</a>
-        <a href="https://qariai.app/ur/quran-games">کھیل</a>
-        <a class="button button--solid" href="https://play.google.com/store/apps/details?id=app.qari.ai">مفت شروع کریں</a>
-      </div>
+  <nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ur" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ur#features">خصوصیات</a><a href="/ur/academy">سیکھیں</a><a href="/ur/tajweed-challenge">تجوید چیلنج</a><a href="/ur/about">ہمارے بارے میں</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="زبان: اردو"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>UR</span></summary><div class="sn-drop"><a href="/hifz" hreflang="en" lang="en">English</a><a href="/ar/hifz-al-quran" hreflang="ar" lang="ar">العربية</a><a href="/fr/memoriser-le-coran" hreflang="fr" lang="fr">Français</a><a href="/ms/hafazan-al-quran" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/hafizlik" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/hifz-e-quran" hreflang="ur" lang="ur" aria-current="page">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">ڈاؤن لوڈ</span><span class="sn-cta__short">ڈاؤن لوڈ</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="مینو"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ur#features">خصوصیات</a><a href="/ur/academy">سیکھیں</a><a href="/ur/tajweed-challenge">تجوید چیلنج</a><a href="/ur/about">ہمارے بارے میں</a></div></details>
     </div>
-  </nav>
+  </div>
+</nav>
 
   <main>
     <section class="hero">

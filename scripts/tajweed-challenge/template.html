@@ -13,7 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Spectral:wght@600;700{{fontExtra}}&amp;display=swap">
-  <link rel="stylesheet" href="/tajweed-challenge.css?v=lang-2">
+  <link rel="stylesheet" href="/site-nav.css?v=4">
+  <link rel="stylesheet" href="/tajweed-challenge.css?v=lang-3">
   <script defer src="/tajweed-challenge.js?v=lang-2"></script>
   <script type="application/json" id="tc-i18n">{{i18n}}</script>
 </head>
@@ -21,7 +22,10 @@
   <header class="masthead">
     <div class="wrap">
       <a class="brand" href="{{home}}" aria-label="{{homeLabel}}"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40">QariAI</a>
-      <a class="academy" href="{{academyHref}}">{{academy}} <span aria-hidden="true">↗</span></a>
+      <div class="masthead__right">
+        <details class="sn-dd sn-lang"><summary aria-label="{{langLabel}}"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>{{langCode}}</span></summary><div class="sn-drop">{{langMenu}}</div></details>
+        <a class="academy" href="{{academyHref}}">{{academy}} <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
   <main class="wrap layout">

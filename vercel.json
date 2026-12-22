@@ -1332,6 +1332,34 @@
       "destination": "/fr/types-de-tajwid.html"
     },
     {
+      "source": "/fr/regles-de-tajwid",
+      "destination": "/fr/regles-de-tajwid.html"
+    },
+    {
+      "source": "/ms/hukum-tajwid",
+      "destination": "/ms/hukum-tajwid.html"
+    },
+    {
+      "source": "/tr/tecvid-kurallari",
+      "destination": "/tr/tecvid-kurallari.html"
+    },
+    {
+      "source": "/ur/tajweed-ke-qawaid",
+      "destination": "/ur/tajweed-ke-qawaid.html"
+    },
+    {
+      "source": "/learn/types-of-tajweed",
+      "destination": "/types-of-tajweed.html"
+    },
+    {
+      "source": "/tr/tecvid-cesitleri",
+      "destination": "/tr/tecvid-cesitleri.html"
+    },
+    {
+      "source": "/ur/tajweed-ki-aqsam",
+      "destination": "/ur/tajweed-ki-aqsam.html"
+    },
+    {
       "source": "/ms/about",
       "destination": "/ms/about.html"
     },
