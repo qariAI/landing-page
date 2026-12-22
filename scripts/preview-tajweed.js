@@ -20,7 +20,7 @@ const env = {
 const assets = new Map([
   ['/tajweed-challenge', ['tajweed-challenge.html', 'text/html']],
   ['/tajweed-challenge/thank-you', ['tajweed-challenge.html', 'text/html']],
-  ...['ar', 'fr', 'ms', 'tr', 'ur'].map((lang) => ['/' + lang + '/tajweed-challenge', [lang + '/tajweed-challenge.html', 'text/html']]),
+  ...['ar', 'fr', 'ms', 'tr', 'ur', 'ru'].map((lang) => ['/' + lang + '/tajweed-challenge', [lang + '/tajweed-challenge.html', 'text/html']]),
   ['/tajweed-challenge.js', ['tajweed-challenge.js', 'text/javascript']],
   ['/tajweed-challenge.css', ['tajweed-challenge.css', 'text/css']],
   ['/qariai-logo-mark.webp', ['qariai-logo-mark.webp', 'image/webp']],

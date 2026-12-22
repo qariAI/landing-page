@@ -167,3 +167,4 @@ html[lang=ar] body, html[lang=ur] body, html[lang=ar] button, html[lang=ur] butt
 html[lang=ar] h1, html[lang=ur] h1, html[lang=ar] h2, html[lang=ur] h2 { font-family: 'Noto Naskh Arabic', Amiri, serif; letter-spacing: 0; line-height: 1.45; }
 html[lang=ar] p, html[lang=ur] p, html[lang=ar] .steps span, html[lang=ur] .steps span { line-height: 1.95; }
 html[lang=ar] .eyebrow, html[lang=ur] .eyebrow { letter-spacing: 0; }
+@media (max-width: 340px) { :lang(ru) .academy { padding: .55rem .5rem; } }

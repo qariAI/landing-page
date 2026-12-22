@@ -32,7 +32,7 @@ const UTILITY = new Set([
   '/arabic-roots/plugin/privacy', '/arabic-roots/plugin/terms', '/arabic-roots/plugin/support', // plugin legal and help pages, linked from the plugin landing page
   '/challenge', // retired page, deliberately not promoted
   '/tajweed-challenge', '/tajweed-challenge/thank-you', // direct campaign routes
-  '/ar/tajweed-challenge', '/fr/tajweed-challenge', '/ms/tajweed-challenge', '/tr/tajweed-challenge', '/ur/tajweed-challenge',
+  '/ar/tajweed-challenge', '/fr/tajweed-challenge', '/ms/tajweed-challenge', '/tr/tajweed-challenge', '/ur/tajweed-challenge', '/ru/tajweed-challenge',
 ]);
 // Academy articles are discovered through the Academy hub link in llms.txt, so
 // check 3 skips /academy/* unless the article is pinned here (i.e. it has been
@@ -46,7 +46,7 @@ const ACADEMY_PINNED = new Set([
   '/academy/hifz-planner',
 ]);
 // Translated trees mirror English pages; llms.txt lists the English originals.
-const LOCALE_PREFIX = /^\/(ar|fr|ms|tr|ur)(\/|$)/;
+const LOCALE_PREFIX = /^\/(ar|fr|ms|tr|ur|ru)(\/|$)/;
 
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const exists = (rel) => fs.existsSync(path.join(ROOT, rel));
