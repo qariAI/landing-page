@@ -9,7 +9,9 @@ nav.sn:not([style]){position:fixed;top:0;left:0;right:0;width:100%}
 .sn-links a:hover{color:#0c6b48}
 .sn-right{display:flex;align-items:center;gap:10px}
 .sn-ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.sn-dd{position:relative}
+/* Reset page-level FAQ accordion styles that target bare details/summary. */
+.sn-dd{position:relative;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.sn-dd summary::after{content:none !important}
 .sn-dd summary{list-style:none;height:40px;min-width:40px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;border:1px solid #d8c6a6;border-radius:999px;background:#fff;color:#0c3b2e;font:700 13px Inter,system-ui,sans-serif;cursor:pointer;user-select:none}
 .sn-menu summary{border-radius:10px;padding:0}
 .sn-dd summary::-webkit-details-marker{display:none}

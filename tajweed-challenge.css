@@ -36,6 +36,8 @@ button { cursor: pointer; }
 :focus-visible { outline: 3px solid #735023; outline-offset: 4px; }
 .wrap { width: min(1240px, calc(100% - 36px)); margin-inline: auto; }
 .masthead { background: var(--paper); border-bottom: 1px solid transparent; border-image: var(--hairline) 1; }
+.masthead { position: relative; z-index: 10; }
+.masthead__right { display: flex; align-items: center; gap: .6rem; }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
 .masthead .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.18rem; text-decoration: none; }
 .brand img { object-fit: contain; background: white; border: 1px solid #d8c6a6; border-radius: 9px; padding: 4px; }

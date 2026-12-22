@@ -237,19 +237,22 @@
   .article-body > * { min-width: 0; }
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>html[lang="ar"] body,html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,html[lang="ar"] p,html[lang="ar"] li,html[lang="ar"] a,html[lang="ar"] span,html[lang="ar"] button,html[lang="ar"] summary,html[lang="ar"] td,html[lang="ar"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ar"] p,html[lang="ar"] li{line-height:2}html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{line-height:1.5;letter-spacing:0}</style>
 </head>
 <body>
 
-<nav>
-  <a class="qa-brand" href="https://qariai.app/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-  <ul class="nav-links">
-    <li><a href="https://qariai.app/ar#features">المزايا</a></li>
-    <li><a href="https://qariai.app/ar/academy" class="active">تعلّم</a></li>
-    <li><a href="https://qariai.app/ar/about">من نحن</a></li>
-  </ul>
-  <div><a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="btn-primary" target="_blank" rel="noopener">حمّل مجانًا</a></div>
+<nav class="sn" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ar" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ar#features">المزايا</a><a href="/ar/academy">تعلّم</a><a href="/ar/tajweed-challenge">تحدّي التجويد</a><a href="/ar/about">من نحن</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="اللغة: العربية"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>AR</span></summary><div class="sn-drop"><a href="/academy/tajweed-help-for-kids" hreflang="en" lang="en">English</a><a href="/ar/at-tajweed-lil-atfal" hreflang="ar" lang="ar" aria-current="page">العربية</a><a href="/fr/tajwid-pour-enfants" hreflang="fr" lang="fr">Français</a><a href="/ms/tajwid-untuk-kanak-kanak" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/cocuklar-icin-tecvid" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/bachon-ke-liye-tajweed" hreflang="ur" lang="ur">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">حمّل التطبيق</span><span class="sn-cta__short">حمّل</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="القائمة"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ar#features">المزايا</a><a href="/ar/academy">تعلّم</a><a href="/ar/tajweed-challenge">تحدّي التجويد</a><a href="/ar/about">من نحن</a></div></details>
+    </div>
+  </div>
 </nav>
 
 <header class="article-hero">

@@ -207,19 +207,22 @@
   .topbar { position: relative; top: auto; }
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
+<link rel="stylesheet" href="/site-nav.css?v=4"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>html[lang="ur"] body,html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] h4,html[lang="ur"] p,html[lang="ur"] li,html[lang="ur"] a,html[lang="ur"] span,html[lang="ur"] button,html[lang="ur"] summary,html[lang="ur"] td,html[lang="ur"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ur"] p,html[lang="ur"] li{line-height:2}html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3{line-height:1.5;letter-spacing:0}</style>
 </head>
 <body>
 
-<nav class="site-nav">
-  <a class="qa-brand" href="https://qariai.app/ur" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
-  <ul class="site-nav-links">
-    <li><a href="https://qariai.app/ur#features">خصوصیات</a></li>
-    <li><a href="https://qariai.app/ur/academy" class="active">اکیڈمی</a></li>
-    <li><a href="https://qariai.app/ur/about">ہمارے بارے میں</a></li>
-  </ul>
-  <div><a href="https://play.google.com/store/apps/details?id=app.qari.ai" class="site-btn-primary" target="_blank" rel="noopener">مفت ڈاؤن لوڈ کریں</a></div>
+<nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
+  <div class="sn-inner">
+    <a class="qa-brand" href="/ur" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a>
+    <div class="sn-links"><a href="/ur#features">خصوصیات</a><a href="/ur/academy">سیکھیں</a><a href="/ur/tajweed-challenge">تجوید چیلنج</a><a href="/ur/about">ہمارے بارے میں</a></div>
+    <div class="sn-right">
+      <details class="sn-dd sn-lang"><summary aria-label="زبان: اردو"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>UR</span></summary><div class="sn-drop"><a href="/academy/makharij-chart" hreflang="en" lang="en">English</a><a href="/ar/makharij-al-huruf" hreflang="ar" lang="ar">العربية</a><a href="/fr/tableau-des-makharij" hreflang="fr" lang="fr">Français</a><a href="/ms/carta-makhraj" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/mahrec-tablosu" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/makharij-chart" hreflang="ur" lang="ur" aria-current="page">اردو</a></div></details>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">ڈاؤن لوڈ</span><span class="sn-cta__short">ڈاؤن لوڈ</span></a>
+      <details class="sn-dd sn-menu"><summary aria-label="مینو"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/ur#features">خصوصیات</a><a href="/ur/academy">سیکھیں</a><a href="/ur/tajweed-challenge">تجوید چیلنج</a><a href="/ur/about">ہمارے بارے میں</a></div></details>
+    </div>
+  </div>
 </nav>
 
 <header class="site-hero">
