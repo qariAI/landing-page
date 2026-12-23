@@ -1268,7 +1268,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <p class="lx-qf"><img src="/images/quran-id/quran-id-mark.svg" width="20" height="20" alt="" aria-hidden="true"><span><b>Quran ID</b> ile giriş · Quran.com’da doğrulanmış uygulama</span></p>
         </div>
 
-        <div class="lx-stage" data-view="hifz">
+        <div class="lx-stage" data-view="recite">
         <div class="lx-tutor">
           <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
           <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>İdris <span lang="ar">إدريس</span></b><small>Yapay zekâ öğretmeniniz</small></span><span class="lx-tutor__msgs"><span class="is-on">Okuyun, düzeltmeniz gereken harfi tam olarak göstereyim.</span><span aria-hidden="true">Kur’an Arapçasını küçük ve kolay adımlarla öğretirim.</span><span aria-hidden="true">Bir kök, birçok kelime: <span lang="ar" dir="rtl">ع ل م</span> kökünden <span lang="ar" dir="rtl">عِلْم</span> (ilim) ve <span lang="ar" dir="rtl">عَلِيم</span> (her şeyi bilen) gelir.</span><span aria-hidden="true">Tek bir kök öğrenin, Kur’an’da 854 kez karşınıza çıksın.</span></span></span>
@@ -1285,8 +1285,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <div class="lx-screen">
             <div class="lx-notch" aria-hidden="true"><span>9:41</span><i></i><span class="lx-notch__r"><b></b><b></b><b></b></span></div>
             <div class="hh-switch" role="tablist" aria-label="QariAI">
-              <button type="button" role="tab" id="hh-t1" data-view="hifz" aria-controls="hh-panel" aria-selected="true">Ekransız Hıfz</button>
-              <button type="button" role="tab" id="hh-t2" data-view="recite" aria-controls="lx-p1" aria-selected="false" tabindex="-1">Oku</button>
+              <button type="button" role="tab" id="hh-t1" data-view="hifz" aria-controls="hh-panel" aria-selected="false" tabindex="-1">Ekransız Hıfz</button>
+              <button type="button" role="tab" id="hh-t2" data-view="recite" aria-controls="lx-p1" aria-selected="true">Oku</button>
             </div>
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Canlı deneyin</span><span>Etkileşimli önizleme</span></div>
             <!-- Parked 2026-12-19: Reflect + word tabs hidden; remove "hidden" to bring them back. -->
@@ -1300,7 +1300,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             </div>
 
             <!-- Hands-free Hifz: scripted example, strings are the app's own (motion in /hero-hifz.js) -->
-            <div class="hh" role="tabpanel" id="hh-panel" aria-labelledby="hh-t1" data-phase="qari" data-qari="Kârî okuyor" data-you="Sıra sizde" data-recite="{n}. âyeti okuyun" data-hint="İpucu" data-hintsay="Devamı böyle." data-ayah="Âyet">
+            <div class="hh" role="tabpanel" id="hh-panel" hidden aria-labelledby="hh-t1" data-phase="qari" data-qari="Kârî okuyor" data-you="Sıra sizde" data-recite="{n}. âyeti okuyun" data-hint="İpucu" data-hintsay="Devamı böyle." data-ayah="Âyet">
               <p class="hh-sr">Kârî ile sırayla okursunuz. Durur ya da yanılırsanız devamını duyarsınız.</p>
               <div class="hh-head"><span class="hh-surah">Al-Ikhlāṣ · <bdi class="hh-count">1/4</bdi></span><span class="hh-eg">Örnek</span></div>
               <div class="hh-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
@@ -1323,7 +1323,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             </div>
 
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
-            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="hh-t2" hidden>
+            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="hh-t2">
               <div class="lx-card lx-res" id="lx-fb">
                 <div class="lx-res__head"><b>Analiz sonucu</b><span>Örnek</span></div>
                 <div class="lx-words" id="lx-phones" lang="ar" aria-label="Kelime kelime sonuç. İpucu için bir kelimeye dokunun."></div>
