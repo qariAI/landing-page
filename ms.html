@@ -1267,7 +1267,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <p class="lx-qf"><img src="/images/quran-id/quran-id-mark.svg" width="20" height="20" alt="" aria-hidden="true"><span>Log masuk dengan <b>Quran ID</b> · aplikasi disahkan di Quran.com</span></p>
         </div>
 
-        <div class="lx-stage" data-view="hifz">
+        <div class="lx-stage" data-view="recite">
         <div class="lx-tutor">
           <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
           <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Tutor AI anda</small></span><span class="lx-tutor__msgs"><span class="is-on">Bacalah, dan saya tunjukkan huruf tepat yang perlu dibetulkan.</span><span aria-hidden="true">Saya ajar bahasa Arab al-Quran langkah demi langkah, mudah difahami.</span><span aria-hidden="true">Satu akar, banyak perkataan: <span lang="ar" dir="rtl">ع ل م</span> menjadi <span lang="ar" dir="rtl">عِلْم</span> (ilmu) dan <span lang="ar" dir="rtl">عَلِيم</span> (Maha Mengetahui).</span><span aria-hidden="true">Pelajari satu akar dan temuinya 854 kali dalam al-Quran.</span></span></span>
@@ -1284,8 +1284,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <div class="lx-screen">
             <div class="lx-notch" aria-hidden="true"><span>9:41</span><i></i><span class="lx-notch__r"><b></b><b></b><b></b></span></div>
             <div class="hh-switch" role="tablist" aria-label="QariAI">
-              <button type="button" role="tab" id="hh-t1" data-view="hifz" aria-controls="hh-panel" aria-selected="true">Hifz tanpa skrin</button>
-              <button type="button" role="tab" id="hh-t2" data-view="recite" aria-controls="lx-p1" aria-selected="false" tabindex="-1">Baca</button>
+              <button type="button" role="tab" id="hh-t1" data-view="hifz" aria-controls="hh-panel" aria-selected="false" tabindex="-1">Hifz tanpa skrin</button>
+              <button type="button" role="tab" id="hh-t2" data-view="recite" aria-controls="lx-p1" aria-selected="true">Baca</button>
             </div>
             <div class="lx-screen__top"><span class="lx-pill"><i></i>Cuba sekarang</span><span>Pratonton interaktif</span></div>
             <!-- Parked 2026-12-19: Reflect + word tabs hidden; remove "hidden" to bring them back. -->
@@ -1299,7 +1299,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             </div>
 
             <!-- Hands-free Hifz: scripted example, strings are the app's own (motion in /hero-hifz.js) -->
-            <div class="hh" role="tabpanel" id="hh-panel" aria-labelledby="hh-t1" data-phase="qari" data-qari="Qari sedang membaca" data-you="Giliran anda" data-recite="Baca ayat {n}" data-hint="Bantuan" data-hintsay="Beginilah sambungannya." data-ayah="Ayat">
+            <div class="hh" role="tabpanel" id="hh-panel" hidden aria-labelledby="hh-t1" data-phase="qari" data-qari="Qari sedang membaca" data-you="Giliran anda" data-recite="Baca ayat {n}" data-hint="Bantuan" data-hintsay="Beginilah sambungannya." data-ayah="Ayat">
               <p class="hh-sr">Anda dan qari membaca bergilir. Jika anda terhenti atau tersilap, anda dengar sambungannya.</p>
               <div class="hh-head"><span class="hh-surah">Al-Ikhlāṣ · <bdi class="hh-count">1/4</bdi></span><span class="hh-eg">Contoh</span></div>
               <div class="hh-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
@@ -1322,7 +1322,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             </div>
 
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
-            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="hh-t2" hidden>
+            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="hh-t2">
               <div class="lx-card lx-res" id="lx-fb">
                 <div class="lx-res__head"><b>Keputusan analisis</b><span>Contoh</span></div>
                 <div class="lx-words" id="lx-phones" lang="ar" aria-label="Keputusan perkataan demi perkataan. Tekan perkataan untuk melihat tip."></div>
