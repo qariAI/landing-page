@@ -1194,7 +1194,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
-</head>
+<link rel="stylesheet" href="/hero-hifz.css"></head>
 <body>
 
 
@@ -1268,7 +1268,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <p class="lx-qf"><img src="/images/quran-id/quran-id-mark.svg" width="20" height="20" alt="" aria-hidden="true"><span><b dir="ltr">Quran ID</b> سے سائن اِن · <span dir="ltr">Quran.com</span> پر تصدیق شدہ ایپ</span></p>
         </div>
 
-        <div class="lx-stage">
+        <div class="lx-stage" data-view="hifz">
         <div class="lx-tutor">
           <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
           <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>ادریس</b><small>آپ کے AI استاد</small></span><span class="lx-tutor__msgs"><span class="is-on">تلاوت کیجیے، میں آپ کو بالکل وہی حرف دکھاؤں گا جسے درست کرنا ہے۔</span><span aria-hidden="true">میں قرآنی عربی چھوٹے اور آسان مراحل میں سکھاتا ہوں۔</span><span aria-hidden="true">ایک مادہ، بہت سے الفاظ: «ع ل م» سے «عِلْم» (علم) اور «عَلِيم» (سب کچھ جاننے والا) بنتے ہیں۔</span><span aria-hidden="true">ایک مادہ سیکھیں اور قرآن میں اسے 854 بار پہچانیں۔</span></span></span>
@@ -1284,6 +1284,10 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <div id="demo" class="lx-device" aria-label="QariAI کی انٹرایکٹو جھلک"><span class="lx-side" aria-hidden="true"></span><span class="lx-side lx-side--l" aria-hidden="true"></span><span class="lx-side lx-side--l2" aria-hidden="true"></span>
           <div class="lx-screen">
             <div class="lx-notch" aria-hidden="true"><span>9:41</span><i></i><span class="lx-notch__r"><b></b><b></b><b></b></span></div>
+            <div class="hh-switch" role="tablist" aria-label="QariAI">
+              <button type="button" role="tab" id="hh-t1" data-view="hifz" aria-controls="hh-panel" aria-selected="true">بغیر اسکرین حفظ</button>
+              <button type="button" role="tab" id="hh-t2" data-view="recite" aria-controls="lx-p1" aria-selected="false" tabindex="-1">تلاوت</button>
+            </div>
             <div class="lx-screen__top"><span class="lx-pill"><i></i>ابھی آزمائیں</span><span>انٹرایکٹو جھلک</span></div>
             <!-- Parked 2026-12-19: Reflect + word tabs hidden; remove "hidden" to bring them back. -->
             <div class="lx-tabs" role="tablist" hidden aria-label="ڈیمو">
@@ -1295,8 +1299,31 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>لفظ بنائیں</button>
             </div>
 
+            <!-- Hands-free Hifz: scripted example, strings are the app's own (motion in /hero-hifz.js) -->
+            <div class="hh" role="tabpanel" id="hh-panel" aria-labelledby="hh-t1" data-phase="qari" data-qari="قاری پڑھ رہے ہیں" data-you="آپ کی باری" data-recite="آیت {n} پڑھیں" data-hint="اشارہ" data-hintsay="آیت یوں آگے چلتی ہے۔" data-ayah="آیت">
+              <p class="hh-sr">آپ اور قاری باری باری پڑھتے ہیں۔ اگر آپ رکیں یا غلطی کریں تو آگے کا حصہ سنائی دیتا ہے۔</p>
+              <div class="hh-head"><span class="hh-surah">الاخلاص · <bdi class="hh-count">1/4</bdi></span><span class="hh-eg">مثال</span></div>
+              <div class="hh-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
+              <div class="hh-orb" aria-hidden="true"><span class="hh-core"><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div class="hh-say" aria-hidden="true"><b>قاری پڑھ رہے ہیں</b><span>آیت 1</span></div>
+              <div class="hh-window" aria-hidden="true">
+                <div class="hh-list" lang="ar">
+                  <span class="hh-line hh-line--qari is-now"><span>قُلْ</span> <span>هُوَ</span> <span>ٱللَّهُ</span> <span>أَحَدٌ</span></span>
+                  <span class="hh-line"><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
+                  <span class="hh-line hh-line--qari"><span>لَمْ</span> <span>يَلِدْ</span> <span>وَلَمْ</span> <span>يُولَدْ</span></span>
+                  <span class="hh-line"><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
+                </div>
+              </div>
+              <div class="hh-sum" aria-hidden="true">
+                <strong>الاخلاص ⁦1–4⁩ مکمل</strong>
+                <div class="hh-stats"><span><b>1</b>بغیر غلطی</span><span><b>1</b>اشارے کے ساتھ</span><span><b>0</b>غلطیاں</span></div>
+                <small>جن آیات میں اشارہ لگا یا غلطی ہوئی، وہ دہرائی میں جلد واپس آئیں گی۔</small>
+              </div>
+              <button type="button" class="hh-pause"><span class="hh-stop"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg>روکیں</span><span class="hh-play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg>جاری رکھیں</span></button>
+            </div>
+
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
-            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="lx-t1">
+            <div class="lx-panel" role="tabpanel" id="lx-p1" aria-labelledby="hh-t2" hidden>
               <div class="lx-card lx-res" id="lx-fb">
                 <div class="lx-res__head"><b>تجزیے کا نتیجہ</b><span>مثال</span></div>
                 <div class="lx-words" id="lx-phones" lang="ar" aria-label="لفظ بہ لفظ نتیجہ۔ رہنمائی کے لیے لفظ دبائیں۔"></div>
@@ -2053,5 +2080,5 @@ function u(){b.classList.toggle('is-on',past&&!near);b.setAttribute('aria-hidden
 if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
-</body>
+<script src="/hero-hifz.js" defer></script></body>
 </html>

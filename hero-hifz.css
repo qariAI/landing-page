@@ -1,0 +1,74 @@
+/* Hands-free Hifz preview inside the homepage hero phone (6 homepages). Colours follow the app's hands-free screen:
+   dark emerald, gold orb = qari, mint orb = learner. Markup is in each homepage, motion in /hero-hifz.js. */
+.hh-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:8px 14px 0;padding:4px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--lx-line)}
+.hh-switch button{min-height:44px;padding:4px 6px;border:0;border-radius:12px;background:transparent;color:var(--lx-muted);font:700 13px/1.2 var(--lx-sans);cursor:pointer;transition:background .25s,color .25s}
+.hh-switch button[aria-selected=true]{background:var(--lx-em9);color:#fff}
+.hh-switch button:focus-visible,.hh-pause:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+
+.lx-screen{transition:background-color .35s}
+[data-view=hifz] .lx-screen{background:radial-gradient(120% 60% at 50% 34%,#0e5a44 0%,rgba(6,48,42,0) 70%),linear-gradient(#073a2d,#041c16)}
+.lx-stage[data-view] .lx-screen__top{display:none}
+[data-view=hifz] .lx-notch{color:#fff}
+[data-view=hifz] .lx-notch__r b{background:#fff}
+[data-view=hifz] .lx-notch__r::after{border-color:#fff;background:#fff;box-shadow:inset -6px 0 0 0 #073a2d,inset 0 0 0 1px #073a2d}
+[data-view=hifz] .lx-screen::after{background:#fff;opacity:.7}
+[data-view=hifz] .hh-switch{background:rgba(255,255,255,.08);box-shadow:none}
+[data-view=hifz] .hh-switch button{color:#d6e2da}
+[data-view=hifz] .hh-switch button[aria-selected=true]{background:#fbf7ee;color:#0b5a43}
+
+.hh{--gold:#d4ae55;--mint:#7fd1ae;--line:58px;position:relative;flex:1;display:flex;flex-direction:column;align-items:center;padding:12px 16px 4px;color:#eef2ea;font-family:var(--lx-sans);text-align:center;overflow:hidden}
+.hh[hidden]{display:none}
+.hh-head{align-self:stretch;display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700}
+.hh-surah{padding:5px 11px;border-radius:999px;background:rgba(212,174,85,.16);color:#e3c274}
+.hh-eg{color:#b9cdbf}
+.hh-prog{align-self:stretch;display:flex;gap:4px;margin-top:10px}
+.hh-prog i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s}
+.hh-prog i.is-done{background:var(--mint)}.hh-prog i.is-now{background:var(--gold)}.hh-prog i.is-hinted{background:#e9a08f}
+
+.hh-orb{position:relative;flex:none;width:92px;height:92px;margin:22px 0 14px;border-radius:50%;color:var(--mint);transition:color .4s}
+.hh-orb::before,.hh-orb::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid currentColor;opacity:.2;animation:hh-pulse 2.4s ease-out infinite}
+.hh-orb::after{animation-delay:1.2s}
+.hh-core,.hh-core::before{position:absolute;border-radius:50%}
+.hh-core{inset:12px;display:flex;align-items:center;justify-content:center;gap:3px;overflow:hidden;background:radial-gradient(circle at 35% 30%,#2a8f6e,#0b6e52 60%,#064634);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hh-core::before{content:"";inset:0;background:radial-gradient(circle at 35% 30%,#f2d48a,#d4ae55 55%,#9c7a2c);opacity:0;transition:opacity .4s}
+.hh-core i{position:relative;width:4px;height:26px;border-radius:2px;background:#fff;transform:scaleY(.3);animation:hh-wave 1s ease-in-out infinite;transition:background .4s}
+.hh-core i:nth-child(2n){animation-delay:.2s}.hh-core i:nth-child(3n){animation-delay:.45s}
+.hh:not([data-phase=you]) .hh-orb{color:var(--gold)}
+.hh:not([data-phase=you]) .hh-core::before{opacity:1}
+.hh:not([data-phase=you]) .hh-core i{background:#2a1f05}
+.hh.is-paused .hh-orb::before,.hh.is-paused .hh-orb::after,.hh.is-paused .hh-core i{animation-play-state:paused}
+@keyframes hh-pulse{from{transform:scale(1);opacity:.45}to{transform:scale(1.4);opacity:0}}
+@keyframes hh-wave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+
+.hh-say{min-height:42px;font-size:12.5px;line-height:1.35;color:#c5d5ca}
+.hh-say b{display:block;margin-bottom:2px;font-size:17px;font-weight:800;color:#fff}
+
+/* The ayat scroll up one line at a time; the current one sits in the middle. */
+.hh-window{align-self:stretch;height:calc(var(--line)*3);margin-top:8px;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+.hh-list{display:block;transform:translateY(calc(var(--line)*(1 - var(--at,0))));transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+.hh-line{display:block;height:var(--line);line-height:var(--line);white-space:nowrap;direction:rtl;font-family:var(--lx-ar);font-size:28px;color:#fff;opacity:.5;transition:opacity .5s}
+.hh-line.is-now{opacity:1}
+.hh-line span{display:inline-block;padding:0 3px;opacity:.3;filter:blur(2.5px);transition:opacity .35s,filter .35s,color .35s}
+.hh-line span.is-lit{opacity:1;filter:none}
+.hh-line--qari.is-now span.is-lit,.hh-line span.is-hint{color:#f0cf86}
+.hh-line span.is-hint{opacity:1;filter:none}
+
+.hh-pause{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:150px;margin-top:auto;padding:0 20px;border:0;border-radius:22px;background:var(--gold);color:#2a1f05;font:800 14px/1.2 var(--lx-sans);cursor:pointer}
+.hh-pause svg{width:15px;height:15px;fill:currentColor}
+.hh-pause .hh-play,.hh.is-paused .hh-pause .hh-stop{display:none}
+.hh.is-paused .hh-pause .hh-play{display:inline-flex}
+.hh-pause span{display:inline-flex;align-items:center;gap:8px}
+
+.hh-sum{position:absolute;inset:64px 12px 66px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;border-radius:24px;background:#fbf7ee;color:#14231d;opacity:0;visibility:hidden;transform:translateY(28px);transition:opacity .4s,transform .5s cubic-bezier(.3,.7,.2,1),visibility 0s .5s}
+.hh[data-phase=done] .hh-sum{opacity:1;visibility:visible;transform:none;transition:opacity .4s,transform .5s cubic-bezier(.3,.7,.2,1)}
+.hh-sum strong{font-size:20px;line-height:1.25;font-weight:800}
+.hh-stats{align-self:stretch;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hh-stats span{padding:10px 4px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px #eae1d0;font-size:11.5px;line-height:1.25;color:#5b645e}
+.hh-stats b{display:block;font-size:24px;line-height:1.2;color:#0b6e52}
+.hh-sum small{font-size:12.5px;line-height:1.45;color:#5b645e}
+.hh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:979px){.hh{--line:64px}.hh-orb{width:108px;height:108px;margin-top:28px}.hh-line{font-size:30px}}
+@media(max-width:370px){.hh-line{font-size:25px}.hh-switch{margin-inline:9px}.hh{padding-inline:10px}}
+/* Same phone height in both views, so switching does not move the page. */
+.lx-stage[data-view] .lx-screen{min-height:660px}
+@media(min-width:980px){.lx-stage[data-view] .lx-screen{min-height:637px}.hh{--line:64px}.hh-orb{width:104px;height:104px;margin-top:26px}}
