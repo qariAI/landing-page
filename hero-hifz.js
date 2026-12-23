@@ -82,7 +82,22 @@
 
   /* ---- Hands-free Hifz / Recite switch ---- */
   var tabs=[].slice.call(stage.querySelectorAll('.hh-switch button'));
-  function select(tab){
+  var modeTimer=0,modeSeen=false,hovered=false,focused=false,manual=false;
+  var MODE_MS=10000;
+  function canFlip(){
+    return modeSeen&&!document.hidden&&!manual&&!hovered&&!focused
+      &&!reduced.matches&&!root.classList.contains('quiet');
+  }
+  function syncMode(){
+    clearTimeout(modeTimer);
+    if(canFlip())modeTimer=setTimeout(function(){
+      var next=tabs.find(function(t){return t.getAttribute('aria-selected')!=='true';});
+      if(next)select(next,true);
+    },MODE_MS);
+  }
+  function holdManual(){manual=true;clearTimeout(modeTimer);}
+  function select(tab,automatic){
+    if(!automatic)holdManual();
     if(tab.getAttribute('aria-selected')==='true')return;
     tabs.forEach(function(t){
       var on=t===tab;
@@ -95,14 +110,30 @@
     if(view==='hifz'&&ref&&ref.getAttribute('aria-pressed')==='true')ref.click();
     stage.dispatchEvent(new CustomEvent('heroview'));
     sync();
-    try{if(window.gtag)window.gtag('event','hero_preview_mode',{mode:view});}catch(e){}
+    syncMode();
+    if(!automatic)try{if(window.gtag)window.gtag('event','hero_preview_mode',{mode:view});}catch(e){}
   }
   tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){select(t);});
+    t.addEventListener('click',function(){select(t,false);});
     t.addEventListener('keydown',function(e){
       if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
-      e.preventDefault();var next=tabs[1-i];select(next);next.focus();
+      e.preventDefault();var next=tabs[1-i];select(next,false);next.focus();
     });
   });
+  stage.addEventListener('pointerenter',function(){hovered=true;syncMode();});
+  stage.addEventListener('pointerleave',function(){hovered=false;syncMode();});
+  stage.addEventListener('focusin',function(){focused=true;syncMode();});
+  stage.addEventListener('focusout',function(e){
+    if(!stage.contains(e.relatedTarget)){focused=false;syncMode();}
+  });
+  stage.addEventListener('pointerdown',holdManual);
+  stage.addEventListener('keydown',holdManual);
+  document.addEventListener('visibilitychange',syncMode);
+  reduced.addEventListener('change',syncMode);
+  new MutationObserver(syncMode).observe(root,{attributes:true,attributeFilter:['class']});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){
+    modeSeen=e[e.length-1].isIntersecting;syncMode();
+  },{threshold:.25}).observe(stage);
+  else{modeSeen=true;syncMode();}
   sync();
 })();
