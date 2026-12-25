@@ -1,1 +1,1 @@
-import{t as e}from"./companion.js";e(document.querySelector(`.idris-gem`),{once:!0});
+import{t as e}from"./companion.js?v=20261225-idris3";e(document.querySelector(`.idris-gem`),{once:!0});

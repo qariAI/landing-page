@@ -341,7 +341,7 @@
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/arabic-roots/roots-nav.css?v=1">
-<link rel="stylesheet" href="/idris-phase1/roots.css"></head>
+<link rel="stylesheet" href="/idris-phase1/roots.css?v=20261225-idris3"></head>
 <body>
 
 <nav class="rn" aria-label="Main"><div class="nav-inner"><a class="qa-brand" href="/" aria-label="QariAI"><img src="/qariai-logo-mark.webp" alt="" width="40" height="40"><span class="qa-brand__word">QariAI</span></a><div class="rn-links"><a href="/academy">Academy</a><a href="/quran-games">Games</a><a href="/arabic-roots" aria-current="page">Arabic Roots</a></div><div class="rn-right"><select class="rn-lang" aria-label="Choose language" onchange="if(this.value)location.href=this.value"><option value="/arabic-roots" selected>EN</option><option value="/ar/arabic-roots">AR</option><option value="/fr/arabic-roots">FR</option><option value="/ms/arabic-roots">MS</option><option value="/tr/arabic-roots">TR</option><option value="/ur/arabic-roots">UR</option><option value="" disabled>RU — soon</option></select><a href="/arabic-roots/app" class="nav-cta">Open the app</a><details class="rn-menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="rn-drop"><a href="/academy">Academy</a><a href="/quran-games">Games</a><a href="/arabic-roots" aria-current="page">Arabic Roots</a><a href="/arabic-roots/roots">All roots</a></div></details></div></div></nav>
@@ -444,5 +444,5 @@ var w=ws[pi],h=window.fmtAr?window.fmtAr(w.ar,D[ri].rad,true,true):w.ar,rf=w.ref
 O.innerHTML='<div class="bw-f" dir="ltr"><span lang="ar" dir="rtl">'+D[ri].spaced+'</span> + <span lang="ar" dir="rtl">'+w.w+'</span> =</div><div class="bw-w" lang="ar" dir="rtl">'+h+'</div><div class="bw-m">'+esc(w.m)+'</div><div class="bw-s">'+esc(w.t)+' · '+esc(w.p)+(w.c?' · '+w.c+'× in the Qur’an':'')+(rf?' · <a href="https://quran.com/'+rf[0]+'/'+rf[1]+'" target="_blank" rel="noopener">first seen in '+w.ref+' →</a>':'')+'</div>'}
 R.onclick=function(e){var b=e.target.closest("button");if(b){ri=+b.dataset.i;pi=0;draw()}};P.onclick=function(e){var b=e.target.closest("button");if(b){pi=+b.dataset.i;draw()}};draw()})()</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script type="module" src="/idris-phase1/roots.js"></script></body>
+<script type="module" src="/idris-phase1/roots.js?v=20261225-idris3"></script></body>
 </html>
