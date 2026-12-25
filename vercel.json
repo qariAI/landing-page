@@ -1,6 +1,221 @@
 {
   "redirects": [
     {
+      "source": "/ru/tajweed-challenge",
+      "destination": "/tajweed-challenge",
+      "permanent": false
+    },
+    {
+      "source": "/ru/dlya-uchiteley",
+      "destination": "/for-teachers",
+      "permanent": false
+    },
+    {
+      "source": "/ru/tadzhvid-dlya-nachinayushchikh",
+      "destination": "/learn/beginner-tajweed-curriculum",
+      "permanent": false
+    },
+    {
+      "source": "/ru/arabic-roots",
+      "destination": "/arabic-roots",
+      "permanent": false
+    },
+    {
+      "source": "/ru/arabic-roots/plugin",
+      "destination": "/arabic-roots/plugin",
+      "permanent": false
+    },
+    {
+      "source": "/ru/watch/kalkalya-tadzhvid",
+      "destination": "/watch/qalqalah-tajweed",
+      "permanent": false
+    },
+    {
+      "source": "/ru/watch/ikhfa-tadzhvid",
+      "destination": "/watch/ikhfa-tajweed",
+      "permanent": false
+    },
+    {
+      "source": "/ru/chto-takoe-kalkalya",
+      "destination": "/learn/what-is-qalqalah",
+      "permanent": false
+    },
+    {
+      "source": "/ru/koranicheskie-igry-dlya-pozhilykh",
+      "destination": "/learn/quran-games-for-seniors",
+      "permanent": false
+    },
+    {
+      "source": "/ru",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/quran-games",
+      "destination": "/quran-games",
+      "permanent": false
+    },
+    {
+      "source": "/ru/about",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/ru/kak-ii-nakhodit-oshibki-tadzhvida",
+      "destination": "/academy/how-ai-detects-tajweed-mistakes",
+      "permanent": false
+    },
+    {
+      "source": "/ru/oshibki-tadzhvida",
+      "destination": "/learn/common-tajweed-mistakes",
+      "permanent": false
+    },
+    {
+      "source": "/ru/kak-rabotaet-qariai",
+      "destination": "/how-qari-ai-works",
+      "permanent": false
+    },
+    {
+      "source": "/ru/zauchivanie-korana",
+      "destination": "/hifz",
+      "permanent": false
+    },
+    {
+      "source": "/ru/faq",
+      "destination": "/faq",
+      "permanent": false
+    },
+    {
+      "source": "/ru/proverka-tadzhvida",
+      "destination": "/tajweed-mistakes-checker",
+      "permanent": false
+    },
+    {
+      "source": "/ru/nun-sakina-i-tanvin",
+      "destination": "/learn/noon-sakinah-and-tanween-rules",
+      "permanent": false
+    },
+    {
+      "source": "/ru/gunna",
+      "destination": "/learn/ghunnah-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/ikhfa",
+      "destination": "/learn/ikhfa-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/idgam",
+      "destination": "/learn/idgham-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/izkhar",
+      "destination": "/learn/izhar-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/iklyab",
+      "destination": "/learn/iqlab-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/madd",
+      "destination": "/learn/madd-explained",
+      "permanent": false
+    },
+    {
+      "source": "/ru/solnechnye-i-lunnye-bukvy",
+      "destination": "/learn/sun-and-moon-letters",
+      "permanent": false
+    },
+    {
+      "source": "/ru/kak-proiznosit-ayn",
+      "destination": "/learn/pronounce-ayn",
+      "permanent": false
+    },
+    {
+      "source": "/ru/tablitsa-makhradzhey",
+      "destination": "/academy/makharij-chart",
+      "permanent": false
+    },
+    {
+      "source": "/ru/koran-i-ii",
+      "destination": "/academy/ai-quran",
+      "permanent": false
+    },
+    {
+      "source": "/ru/tadzhvid-i-ii",
+      "destination": "/academy/ai-tajweed",
+      "permanent": false
+    },
+    {
+      "source": "/ru/khifz-i-ii",
+      "destination": "/academy/ai-hifz",
+      "permanent": false
+    },
+    {
+      "source": "/ru/zauchit-koran-doma",
+      "destination": "/academy/memorize-quran-at-home",
+      "permanent": false
+    },
+    {
+      "source": "/ru/plan-khifza-samostoyatelno",
+      "destination": "/academy/hifz-self-study-roadmap",
+      "permanent": false
+    },
+    {
+      "source": "/ru/planirovshchik-khifza",
+      "destination": "/academy/hifz-planner",
+      "permanent": false
+    },
+    {
+      "source": "/ru/tadzhvid-dlya-detey",
+      "destination": "/academy/tajweed-help-for-kids",
+      "permanent": false
+    },
+    {
+      "source": "/ru/programma-po-koranu",
+      "destination": "/academy/curriculum",
+      "permanent": false
+    },
+    {
+      "source": "/ru/luchshee-ii-prilozhenie-dlya-korana",
+      "destination": "/best-ai-quran-app",
+      "permanent": false
+    },
+    {
+      "source": "/ru/prilozheniya-kak-tarteel",
+      "destination": "/apps-like-tarteel",
+      "permanent": false
+    },
+    {
+      "source": "/ru/vidy-tadzhvida",
+      "destination": "/learn/types-of-tajweed",
+      "permanent": false
+    },
+    {
+      "source": "/ru/pravila-tadzhvida",
+      "destination": "/tajweed-rules",
+      "permanent": false
+    },
+    {
+      "source": "/ru/academy",
+      "destination": "/academy",
+      "permanent": false
+    },
+    {
+      "source": "/ru.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/(.*)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/maqamat",
       "destination": "https://qariai.app/maqamat-quran-guide",
       "permanent": true

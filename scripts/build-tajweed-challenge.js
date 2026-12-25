@@ -12,13 +12,14 @@ const strings = JSON.parse(fs.readFileSync(path.join(dir, 'strings.json'), 'utf8
 const langs = ['en', 'ar', 'fr', 'ms', 'tr', 'ur', 'ru'];
 const names = { en: 'English', ar: 'العربية', fr: 'Français', ms: 'Bahasa Melayu', tr: 'Türkçe', ur: 'اردو', ru: 'Русский' };
 const langLabels = { en: 'Language', ar: 'اللغة', fr: 'Langue', ms: 'Bahasa', tr: 'Dil', ur: 'زبان', ru: 'Язык' };
-// Languages shown grayed out as "soon" in the menus. Their pages are still built.
+// Languages shown grayed out as "soon" in the menus and left out of hreflang.
+// Their pages are still built, but vercel.json redirects them to English.
 const soon = new Set(['ru']);
 const pagePath = (lang) => (lang === 'en' ? '' : '/' + lang) + '/tajweed-challenge';
 const file = (lang) => (lang === 'en' ? '' : lang + '/') + 'tajweed-challenge.html';
 const attr = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-const hreflang = langs.map((lang) =>
+const hreflang = langs.filter((lang) => !soon.has(lang)).map((lang) =>
   `  <link rel="alternate" hreflang="${lang}" href="https://qariai.app${pagePath(lang)}">`)
   .concat(`  <link rel="alternate" hreflang="x-default" href="https://qariai.app${pagePath('en')}">`).join('\n');
 
