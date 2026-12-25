@@ -773,8 +773,8 @@ html{scroll-padding-top:76px}
 .lx-navlinks{display:none;gap:2px}
 .lx-navlinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;border-radius:999px;font:500 14.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
 .lx-navlinks a:hover{background:rgba(6,78,59,.07);color:var(--lx-em9)}
-.lx-lang{height:48px;min-width:48px;border:1px solid rgba(15,23,42,.14);border-radius:999px;background:#fff;color:var(--lx-navy);padding:0 10px;font:600 13px var(--lx-sans)}
-.lx-nav .lx-btn{padding:0 18px;font-size:14px}
+.lx-lang{flex:none;width:64px;height:48px;border:1px solid rgba(15,23,42,.14);border-radius:999px;background:#fff;color:var(--lx-navy);padding:0 10px;font:600 13px var(--lx-sans)}
+.lx-nav .lx-btn{flex:none;padding:0 18px;font-size:14px;white-space:nowrap}
 .lx-sublinks{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 0}
 .lx-sublinks::-webkit-scrollbar{display:none}
 .lx-sublinks a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:999px;background:#fff;border:1px solid var(--lx-line);font:600 13.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
@@ -1182,11 +1182,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 /* 2026-12 audit: sticky install bar (mobile), footer grid, pricing order */
 .lx-sb{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:95;display:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 12px;background:rgba(255,253,248,.96);border:1px solid rgba(18,56,41,.12);border-radius:20px;box-shadow:0 12px 34px rgba(18,56,41,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transform:translateY(140%);transition:transform .35s ease}
 .lx-sb.is-on{transform:none}
-.lx-sb__id{display:flex;align-items:center;gap:10px;min-width:0}
+.lx-sb__id{display:flex;align-items:center;gap:10px;min-width:0}.lx-sb__id>div{min-width:0}
 .lx-sb__id img{width:34px;height:34px;object-fit:contain;border-radius:9px;flex:0 0 34px}
 .lx-sb__id b{display:block;font:700 14px/1.15 Inter,system-ui,sans-serif;color:#123829}
-.lx-sb__id small{display:block;font:500 11.5px/1.2 Inter,system-ui,sans-serif;color:#5b6660;white-space:nowrap}
-.lx-sb__cta{flex:0 0 auto;background:#0c4a33;color:#fff;font:700 14px/1 Inter,system-ui,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none}
+.lx-sb__id small{display:block;font:500 11.5px/1.2 Inter,system-ui,sans-serif;color:#5b6660;text-wrap:balance}
+.lx-sb__cta{flex:0 0 auto;white-space:nowrap;background:#0c4a33;color:#fff;font:700 14px/1 Inter,system-ui,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none}
 @media(max-width:760px){.lx-sb{display:flex}}
 @media(prefers-reduced-motion:reduce){.lx-sb{transition:none}}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
@@ -1271,6 +1271,10 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <span class="lx-tutor__float" aria-hidden="true"><span class="lx-tutor__av idris-live"><img src="/images/idris/idris-v2.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span></span>
           <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Votre tuteur IA</small></span><span class="lx-tutor__msgs"><span class="is-on">Récitez, et je vous montre la lettre exacte à corriger.</span><span aria-hidden="true">J’enseigne l’arabe coranique par petites étapes faciles.</span><span aria-hidden="true">Une racine, beaucoup de mots : <span lang="ar" dir="rtl">ع ل م</span> donne <span lang="ar" dir="rtl">عِلْم</span> (savoir) et <span lang="ar" dir="rtl">عَلِيم</span> (Omniscient).</span><span aria-hidden="true">Apprenez une racine et repérez-la 854 fois dans le Coran.</span></span></span>
         </div>
+        <script>/* Bubble hugs the current line; the row keeps the tallest line's height so the page never jumps. */
+(function(){var t=document.querySelector('.lx-tutor'),b=t.querySelector('.lx-tutor__bub'),m=t.querySelector('.lx-tutor__msgs');
+function fit(){var h=0;[].forEach.call(m.children,function(s){h=Math.max(h,s.offsetHeight)});t.style.minHeight=b.offsetHeight-m.offsetHeight+h+'px'}
+fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)})();</script>
         <script>(function(){var t=document.querySelector('.lx-tutor');if(!t)return;var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var ms=t.querySelectorAll('.lx-tutor__msgs>span'),i=0,paused=false;
 if(!rm&&ms.length>1){t.addEventListener('mouseenter',function(){paused=true});t.addEventListener('mouseleave',function(){paused=false});

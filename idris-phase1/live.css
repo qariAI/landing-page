@@ -7,3 +7,6 @@
 .lx-step .lx-hud .idris-live>img{animation:none}
 .lx-step .lx-hud .idris-live>svg{filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
 @media(prefers-reduced-motion:reduce){.lx-step .lx-hud .idris-live{animation:none}}
+/* Speech bubble: waiting lines take no room, so the bubble fits the line on show. */
+.lx-tutor__msgs{position:relative}
+.lx-tutor__msgs>span:not(.is-on){position:absolute;inset:0 0 auto;transition:none}
