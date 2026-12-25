@@ -1,0 +1,7 @@
+/* Hero layout shared by the Arabic Roots hub in every language. */
+.article .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:18px 0;background:#fff;border:1px solid #e7e5e4;border-radius:16px;box-shadow:0 6px 20px rgba(12,59,46,.05)}
+.article .stats li{align-items:center;text-align:center;gap:4px;padding:0 8px}
+.article .stats li+li{border-inline-start:1px solid #e7e5e4}
+.article .stats span{line-height:1.35}
+.article .hero-img img[src*="arabic-roots-app"]{max-width:300px}
+@media(max-width:600px){.cta-row{flex-direction:column;align-items:flex-start;gap:12px}.cta-row a:not(.btn){padding:6px 0}}
