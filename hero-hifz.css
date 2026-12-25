@@ -1,8 +1,9 @@
 /* Hands-free Hifz preview inside the homepage hero phone (6 homepages). Colours follow the app's hands-free screen:
    dark emerald, gold orb = qari, mint orb = learner. Markup is in each homepage, motion in /hero-hifz.js. */
-.hh-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:8px 14px 0;padding:4px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--lx-line)}
-.hh-switch button{min-height:44px;padding:4px 6px;border:0;border-radius:12px;background:transparent;color:var(--lx-muted);font:700 13px/1.2 var(--lx-sans);cursor:pointer;transition:background .25s,color .25s}
-.hh-switch button[aria-selected=true]{background:var(--lx-em9);color:#fff}
+.hh-switch{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:8px 14px 0;padding:3px;border-radius:13px;background:rgba(6,78,59,.08)}
+.hh-switch button{position:relative;min-height:36px;padding:4px 6px;border:0;border-radius:10px;background:transparent;color:var(--lx-muted);font:700 13px/1.2 var(--lx-sans);cursor:pointer;transition:background .25s,color .25s}
+.hh-switch button::after{content:"";position:absolute;inset:-4px 0} /* slim to look at, still a 44px touch target */
+.hh-switch button[aria-selected=true]{background:#fff;color:var(--lx-em9);box-shadow:0 1px 3px rgba(15,23,42,.14)}
 .hh-switch button:focus-visible,.hh-pause:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
 
 .lx-screen{transition:background-color .35s}
@@ -12,7 +13,7 @@
 [data-view=hifz] .lx-notch__r b{background:#fff}
 [data-view=hifz] .lx-notch__r::after{border-color:#fff;background:#fff;box-shadow:inset -6px 0 0 0 #073a2d,inset 0 0 0 1px #073a2d}
 [data-view=hifz] .lx-screen::after{background:#fff;opacity:.7}
-[data-view=hifz] .hh-switch{background:rgba(255,255,255,.08);box-shadow:none}
+[data-view=hifz] .hh-switch{background:rgba(255,255,255,.08)}
 [data-view=hifz] .hh-switch button{color:#d6e2da}
 [data-view=hifz] .hh-switch button[aria-selected=true]{background:#fbf7ee;color:#0b5a43}
 
@@ -72,3 +73,28 @@
 /* Same phone height in both views, so switching does not move the page. */
 .lx-stage[data-view] .lx-screen{min-height:660px}
 @media(min-width:980px){.lx-stage[data-view] .lx-screen{min-height:637px}.hh{--line:64px}.hh-orb{width:104px;height:104px;margin-top:26px}}
+
+/* Recite result: the explanation takes the colour and outline of the selected word, so the two read as a pair. */
+.lx-legend{margin-bottom:18px}
+.lx-tip[data-k]{gap:8px;margin-inline:-6px;padding:8px 10px;border:1.5px solid;border-radius:14px}
+.lx-res .lx-diff{margin-inline:-6px}
+.lx-tip[data-k] .lx-tip__ic{width:28px;height:28px;background:#fff}
+.lx-tip[data-k=ok]{background:#D1FAE5;border-color:#065F46}
+.lx-tip[data-k=makh]{background:#FEE2E2;border-color:#B91C1C}
+.lx-tip[data-k=madd]{background:#DBEAFE;border-color:#1D4ED8}
+.lx-tip[data-k=sifa]{background:#EDE9FE;border-color:#6D28D9}
+
+/* Phones: no phone drawn inside a phone. The switch and the active view sit straight on the page at full width. */
+@media(max-width:639px){
+ .lx-stage .lx-device{max-width:440px;padding:0;border-radius:0;background:none;box-shadow:none}
+ .lx-stage .lx-device::after,.lx-device>.lx-side,.lx-stage .lx-notch,.lx-stage .lx-screen::after{display:none}
+ .lx-stage[data-view] .lx-screen{min-height:560px;border-radius:0;background:none;overflow:visible}
+ .lx-stage .hh-switch{margin:0}
+ .lx-stage .lx-panel{padding:10px 0 0}
+ .lx-stage .hh{margin-top:10px;border-radius:22px;padding-bottom:16px;background:radial-gradient(120% 60% at 50% 34%,#0e5a44 0%,rgba(6,48,42,0) 70%),linear-gradient(#073a2d,#041c16)}
+ [data-view=hifz] .hh-switch{background:rgba(6,78,59,.08)}
+ [data-view=hifz] .hh-switch button{color:var(--lx-muted)}
+ [data-view=hifz] .hh-switch button[aria-selected=true]{background:#fff;color:var(--lx-em9)}
+}
+@media(max-width:385px){.lx-stage[data-view] .lx-screen{min-height:600px}}
+@media(min-width:980px){.lx-stage .lx-panel{padding:10px 14px 6px}.lx-legend{margin-bottom:14px}}
