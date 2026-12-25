@@ -1192,7 +1192,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
-<link rel="stylesheet" href="/hero-hifz.css"></head>
+<link rel="stylesheet" href="/hero-hifz.css"><link rel="stylesheet" href="/idris-phase1/live.css"></head>
 <body>
 
 
@@ -1268,7 +1268,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
         <div class="lx-stage" data-view="recite">
         <div class="lx-tutor">
-          <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
+          <span class="lx-tutor__float" aria-hidden="true"><span class="lx-tutor__av idris-live"><img src="/images/idris/idris-v2.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span></span>
           <span class="lx-tutor__bub"><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Votre tuteur IA</small></span><span class="lx-tutor__msgs"><span class="is-on">Récitez, et je vous montre la lettre exacte à corriger.</span><span aria-hidden="true">J’enseigne l’arabe coranique par petites étapes faciles.</span><span aria-hidden="true">Une racine, beaucoup de mots : <span lang="ar" dir="rtl">ع ل م</span> donne <span lang="ar" dir="rtl">عِلْم</span> (savoir) et <span lang="ar" dir="rtl">عَلِيم</span> (Omniscient).</span><span aria-hidden="true">Apprenez une racine et repérez-la 854 fois dans le Coran.</span></span></span>
         </div>
         <script>(function(){var t=document.querySelector('.lx-tutor');if(!t)return;var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1510,7 +1510,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
           <h3>Progressez chaque jour</h3>
           <p>Votre coach fait revenir ce qui vous a posé problème jusqu’à ce que ce soit acquis, une courte séance par jour.</p>
-          <div class="lx-step__viz"><div class="lx-hud lx-viz"><img src="/images/idris/idris-avatar.webp" alt="" width="44" height="44" loading="lazy"><span><small>Idris</small>5 jours d’affilée ! Continuez, une ayah à la fois.</span></div></div>
+          <div class="lx-step__viz"><div class="lx-hud lx-viz"><span class="idris-live" aria-hidden="true"><img src="/images/idris/idris-v2.webp" alt="" width="44" height="44" loading="lazy"></span><span><small>Idris</small>5 jours d’affilée ! Continuez, une ayah à la fois.</span></div></div>
         </li>
       </ol>
       <div class="lx-trust">
@@ -2078,5 +2078,5 @@ function u(){b.classList.toggle('is-on',past&&!near);b.setAttribute('aria-hidden
 if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
-<script src="/hero-hifz.js?v=20261223-auto10" defer></script></body>
+<script src="/hero-hifz.js?v=20261223-auto10" defer></script><script type="module" src="/idris-phase1/live.js"></script></body>
 </html>

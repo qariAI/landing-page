@@ -1191,7 +1191,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 
-<link rel="stylesheet" href="/idris-phase1/home.css"><link rel="stylesheet" href="/hero-hifz.css"></head>
+<link rel="stylesheet" href="/idris-phase1/home.css"><link rel="stylesheet" href="/hero-hifz.css"><link rel="stylesheet" href="/idris-phase1/live.css"></head>
 <body>
 
 
@@ -1266,7 +1266,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 
         <div class="lx-stage" data-view="recite">
         <div class="lx-tutor">
-          <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-avatar.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
+          <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-v2.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
           <span class="lx-tutor__bub"><button aria-pressed="false" type="button" id="motion-toggle" aria-label="Reduce motion"><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="pause-icon" d="M5 4h3v12H5zm7 0h3v12h-3z"/><path class="play-icon" d="M5 3l12 7-12 7z"/></svg></button><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Your AI tutor</small></span><span class="lx-tutor__msgs"><span class="is-on">Recite, and I’ll show you the exact letter to fix.</span><span aria-hidden="true">I teach Qur’anic Arabic in small, easy steps.</span><span aria-hidden="true">One root, many words: <span lang="ar" dir="rtl">ع ل م</span> gives <span lang="ar" dir="rtl">عِلْم</span> (knowledge) and <span lang="ar" dir="rtl">عَلِيم</span> (all-knowing).</span><span aria-hidden="true">Learn one root and spot it 854 times in the Qur’an.</span></span></span>
         </div>
         
@@ -1515,7 +1515,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
           <h3>Build daily mastery</h3>
           <p>Your coach brings back what you struggled with until it sticks, one short session a day.</p>
-          <div class="lx-step__viz"><div class="lx-hud lx-viz"><img src="/images/idris/idris-avatar.webp" alt="" width="44" height="44" loading="lazy"><span><small>Idris</small>5-day streak! Keep going, one ayah at a time.</span></div></div>
+          <div class="lx-step__viz"><div class="lx-hud lx-viz"><span class="idris-live" aria-hidden="true"><img src="/images/idris/idris-v2.webp" alt="" width="44" height="44" loading="lazy"></span><span><small>Idris</small>5-day streak! Keep going, one ayah at a time.</span></div></div>
         </li>
       </ol>
       <div class="lx-trust">
@@ -2069,5 +2069,5 @@ function u(){
 if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
-<script type="module" src="/idris-phase1/home.js?v=20261223-hifz"></script><script src="/hero-hifz.js?v=20261223-auto10" defer></script></body>
+<script type="module" src="/idris-phase1/home.js?v=20261225-idris2"></script><script src="/hero-hifz.js?v=20261223-auto10" defer></script><script type="module" src="/idris-phase1/live.js"></script></body>
 </html>

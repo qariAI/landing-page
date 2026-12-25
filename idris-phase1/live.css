@@ -1,0 +1,9 @@
+/* Idris V2 live eyes: the SVG sits exactly over the still image it replaces. */
+.idris-live{position:relative;display:block;flex:none}
+.idris-live>img{display:block;width:100%;height:100%}
+.idris-live>svg{position:absolute;inset:0;width:100%;height:100%}
+.idris-live.rendered>img{visibility:hidden}
+.lx-step .lx-hud .idris-live{width:44px;height:44px;animation:lxIdrisBob 3.2s ease-in-out infinite}
+.lx-step .lx-hud .idris-live>img{animation:none}
+.lx-step .lx-hud .idris-live>svg{filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+@media(prefers-reduced-motion:reduce){.lx-step .lx-hud .idris-live{animation:none}}

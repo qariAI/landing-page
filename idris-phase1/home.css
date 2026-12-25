@@ -1,7 +1,6 @@
 .lx-tutor__float{display:grid;position:relative;place-items:center;width:72px;height:72px;animation:none;pointer-events:none}
-.lx-tutor__float :is(canvas,svg){position:absolute;inset:-50%;width:200%;height:200%;filter:drop-shadow(0 7px 8px #b4530924)}
-.lx-tutor__float.starting canvas{inset:0;width:100%;height:100%;background:#000;border-radius:16px}
-.lx-tutor__float:is(.starting,.rendered) img{visibility:hidden}
+.lx-tutor__float>svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 7px 8px #b4530924)}
+.lx-tutor__float.rendered img{visibility:hidden}
 .lx-tutor__av{display:block}
 .lx-tutor__bub{z-index:1}
 .lx-tutor__name{padding-right:28px}
