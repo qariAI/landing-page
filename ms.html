@@ -769,7 +769,7 @@ html{scroll-padding-top:76px}
 /* Navbar */
 .lx-nav{position:sticky;top:0;z-index:120;background:rgba(250,248,245,.92);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--lx-line);padding-top:env(safe-area-inset-top)}
 .lx-nav__in{display:flex;align-items:center;gap:12px;height:64px}
-.lx-nav .qbrand{margin-right:auto}
+.lx-nav .qbrand{margin-right:auto}[dir=rtl] .lx-nav .qbrand{margin:0 0 0 auto}
 .lx-navlinks{display:none;gap:2px}
 .lx-navlinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;border-radius:999px;font:500 14.5px var(--lx-sans);color:var(--lx-navy2);text-decoration:none}
 .lx-navlinks a:hover{background:rgba(6,78,59,.07);color:var(--lx-em9)}
@@ -923,6 +923,8 @@ html{scroll-padding-top:76px}
 .lx-days div{flex:1;border-radius:14px;padding:10px;font-size:12px;line-height:1.3;background:var(--lx-cream2)}
 .lx-days b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--lx-muted);margin-bottom:3px}
 .lx-days .d1{background:rgba(229,72,77,.1)}.lx-days .d2{background:rgba(245,158,11,.14)}.lx-days .d3{background:rgba(16,185,129,.14)}
+/* Phones: icon beside the heading, so the three days sit higher in view */
+@media(max-width:719px){.lx-b--days{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center}.lx-b--days>p,.lx-b--days>.lx-days{grid-column:1/-1}}
 .lx-rootpick{display:flex;gap:6px;flex-wrap:wrap}
 .lx-rootpick button{min-height:48px;min-width:64px;border-radius:12px;border:1.5px solid var(--lx-line);background:#fff;font:700 1.15rem var(--lx-ar);cursor:pointer;color:var(--lx-navy)}
 .lx-rootpick button[aria-pressed="true"]{background:var(--lx-em9);color:#fff;border-color:var(--lx-em9)}
@@ -1188,6 +1190,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-sb__id small{display:block;font:500 11.5px/1.2 Inter,system-ui,sans-serif;color:#5b6660;text-wrap:balance}
 .lx-sb__cta{flex:0 0 auto;white-space:nowrap;background:#0c4a33;color:#fff;font:700 14px/1 Inter,system-ui,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none}
 @media(max-width:760px){.lx-sb{display:flex}}
+@media(max-width:480px){.lx-sb{padding-inline-start:18px}.lx-sb__id img{display:none}}
 @media(prefers-reduced-motion:reduce){.lx-sb{transition:none}}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
@@ -1421,7 +1424,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <a class="lx-more" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid" style="color:#FCD34D">Cara analisis berfungsi →</a>
         </article>
 
-        <article class="lx-b lx-b--side">
+        <article class="lx-b lx-b--side lx-b--days">
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
           <h3>Jurulatih yang ingat anda</h3>
           <p>Kesilapan berulang dibawa ke latihan seterusnya sehingga anda mahir.</p>
