@@ -101,7 +101,7 @@ export const SCREENS = {
     s2: [['68', 'ort. tecvid'], ['140', 'bu hafta XP'], ['#19', 'sınıf sırası']],
     stuTask: 'Ödev: Mülk 1–10', oneOf3: '3’te 1', recent: 'Son okumalar',
     ses: [['الملك ١–٥', 'Salı · hafızlık modu', '68'], ['الفاتحة', 'Geçen hafta', '84'], ['الإخلاص', 'Geçen hafta', '90']],
-    mistakes: 'Sık yapılan hatalar', mistakesTxt: 'Gunne çok kısa (3×) · Med 4 elif (2×)', nudge: 'Hatırlatma gönder', remove: 'Çıkar',
+    mistakes: 'Sık yapılan hatalar', mistakesTxt: 'Gunne çok kısa (3×) · Med 4 hareke (2×)', nudge: 'Hatırlatma gönder', remove: 'Çıkar',
     newTask: 'Yeni ödev', what: 'Tür', kinds: ['Okuma', 'Ezber', 'Oyun'], surahAyahs: 'Sure ve ayetler', surahVal: '<span class="ar">الملك</span> · Mülk &nbsp; 1 – 10',
     times: 'Kaç kez', timesOpts: ['1', '2', '3', '5'], dueL: 'Son tarih', dueVal: 'Cuma 19 Aralık', note: 'Öğrencilere not (isteğe bağlı)', noteVal: '3. ayetteki gunneye dikkat edin.', assign: 'Sınıfa ver (24)',
     myClass: 'Sınıfım', join: 'Öğretmeninin sınıfına katıl', joinSub: 'Öğretmeninin verdiği kodu gir', teacherName: 'Öğretmen: Abdullah Hoca',
