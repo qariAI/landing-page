@@ -24,11 +24,11 @@
   <meta property="og:url" content="https://qariai.app/ar/hifz-al-quran">
   <meta property="og:title" content="QariAI للحفظ: قوِّ حفظك">
   <meta property="og:description" content="تدرّب من ذاكرتك، واكتشف نقاط الضعف، وحسّن تجويدك بملاحظات شخصية بالذكاء الاصطناعي.">
-  <meta property="og:image" content="https://qariai.app/screenshots/qariai-hifz-carousel-screen.png">
+  <meta property="og:image" content="https://qariai.app/screenshots/hifz-share-ar.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="QariAI للحفظ: قوِّ حفظك">
   <meta name="twitter:description" content="تدريب الحفظ، ومراجعة الكلمات الضعيفة، وملاحظات تراعي التجويد، في منصة واحدة لتعلّم القرآن.">
-  <meta name="twitter:image" content="https://qariai.app/screenshots/qariai-hifz-carousel-screen.png">
+  <meta name="twitter:image" content="https://qariai.app/screenshots/hifz-share-ar.png">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -197,25 +197,32 @@
     .phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
     .phone{position:relative;width:min(335px,88vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
     .phone img{width:100%;height:auto;aspect-ratio:1080/1920;object-fit:cover;object-position:top;border-radius:34px}
-    .hz{direction:rtl;background:#f3faf7;border-radius:32px;padding:22px 16px 20px;display:grid;gap:14px;text-align:right;font-family:'Noto Naskh Arabic','Inter',sans-serif}
-    .hz__tag{justify-self:start;font-size:11px;font-weight:800;color:var(--green);background:rgba(11,110,82,.1);border-radius:999px;padding:3px 11px}
-    .hz__card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 8px 20px rgba(18,56,41,.06)}
-    .hz__top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-    .hz__top b{font-size:16px;color:var(--deep)}
-    .hz__pct{font:800 34px/1 'Inter',sans-serif;color:var(--green);direction:ltr}
-    .hz__pct small{font-size:15px;opacity:.6}
-    .hz__bar{height:7px;border-radius:9px;background:#e7efe9;margin:12px 0 14px;overflow:hidden}
-    .hz__bar i{display:block;width:65%;height:100%;margin-inline-start:0;border-radius:9px;background:linear-gradient(90deg,var(--green),#3aa57e)}
-    .hz__stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-    .hz__stat{border-radius:14px;padding:10px 4px;text-align:center;font-size:12.5px;font-weight:700}
-    .hz__stat strong{display:block;font:800 22px/1.2 'Inter',sans-serif}
-    .hz__stat--o{background:#fff7e6;color:#9a5b00}.hz__stat--s{background:#eef3ff;color:#2446b8}.hz__stat--a{background:#f6efff;color:#6d28d9}
-    .hz__h{font-size:15px;font-weight:800;color:var(--deep);margin-bottom:10px}
-    .hz__verse{font-family:'Amiri Quran','Noto Naskh Arabic',serif;font-size:24px;line-height:2;color:var(--ink)}
-    .hz__verse mark{background:#f6efff;color:#6d28d9;border-radius:8px;padding:0 6px;box-shadow:inset 0 -2px 0 #c4b5fd}
-    .hz__chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-    .hz__chips span{font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px;background:#f6efff;color:#6d28d9}
-    .hz__chips span+span{background:#fef3c7;color:#92400e}
+    /* Hifz results, drawn from the app's own result screen (components/Feedback.tsx) so it stays sharp */
+    .hz{background:#f0fdfa;border-radius:32px;padding:20px 14px 18px;display:grid;gap:12px;text-align:start;font-family:'Inter','Noto Naskh Arabic',sans-serif;color:#1e293b}
+    .hz>*{min-width:0}
+    .hz [lang=ar]{font-family:'Noto Naskh Arabic',serif}
+    .hz__tag{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:#64748b;padding:0 4px}
+    .hz__tag b{color:var(--green);background:rgba(11,110,82,.1);border-radius:999px;padding:3px 11px}
+    .hz__verse{direction:rtl;text-align:center;font-size:25px;line-height:1.9;color:#0f172a}
+    .hz__verse mark{background:#fee2e2;color:#b91c1c;border-radius:8px;padding:2px 7px}
+    .hz__card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px 11px;box-shadow:0 1px 3px rgba(15,23,42,.07)}
+    .hz__top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+    .hz__top>b{font-size:16px;line-height:1.3}
+    .hz__mem{flex:none;display:grid;justify-items:end;gap:4px;font-size:12px;font-weight:500;color:#78716c}
+    .hz__mem i{font:700 11px 'Inter','Noto Naskh Arabic',sans-serif;color:#059669}
+    .hz__mem em{font:700 11px 'Inter','Noto Naskh Arabic',sans-serif;color:#b45309;background:#fef3c7;border-radius:999px;padding:3px 9px}
+    .hz__stats{display:grid;grid-template-columns:repeat(3,auto);gap:6px}
+    .hz__stat{border:1px solid;border-radius:12px;padding:10px 5px;text-align:center;font-size:10.5px;line-height:1.3;font-weight:700}
+    .hz__stat strong{display:block;font:900 23px/1.25 'Inter',sans-serif}
+    .hz__stat--o{background:#fffbeb;border-color:#fde68a;color:#b45309}.hz__stat--s{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}.hz__stat--a{background:#faf5ff;border-color:#e9d5ff;color:#7e22ce}
+    .hz__h{font-size:16px;font-weight:700;padding:2px 4px 0}
+    .hz__fix{background:#fff;border:2px solid #fdba74;border-radius:16px;overflow:hidden}
+    .hz__fix>b{display:block;background:linear-gradient(90deg,#c2410c,#dc2626);color:#fff;font-size:11.5px;line-height:1.4;padding:8px 14px}
+    .hz__word{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:10px 14px 0}
+    .hz__word [lang=ar]{font-size:25px;line-height:1.7}
+    .hz__word em{font:700 11px 'Inter','Noto Naskh Arabic',sans-serif;color:#92400e;background:#fef3c7;border:1px solid #fde68a;border-radius:6px;padding:3px 8px}
+    .hz .hz__fix p{margin:0;padding:4px 14px 14px;font-size:14px;line-height:1.6;color:#334155}
+    @media(max-width:350px){.hz__stats{gap:4px}.hz__stat{font-size:9px;padding-inline:2px}}
     .soon{display:inline-flex;align-items:center;gap:7px;margin:0 0 14px;padding:6px 12px;border-radius:999px;background:#fff6e2;border:1px solid rgba(190,138,44,.35);color:#8a5d12;font-size:12px;font-weight:800}
     .soon::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
     .hero__soon{max-width:620px;margin:-14px 0 26px;font-size:14.5px;line-height:1.65;color:#5b4a22}
@@ -313,21 +320,14 @@
         </div>
         <div class="phone-wrap" aria-label="شاشة نتائج الحفظ في QariAI">
           <div class="phone"><div class="hz" role="img" aria-label="نتائج الحفظ في QariAI تعرض دقّة الحفظ والسقط والإبدال والزيادة والكلمات المطلوب مراجعتها">
-            <span class="hz__tag">مثال</span>
+            <div class="hz__tag"><b>مثال</b><span>سورة 3:173</span></div>
+            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
             <div class="hz__card">
-              <div class="hz__top"><b>دقّة الحفظ</b><span class="hz__pct">65<small>%</small></span></div>
-              <div class="hz__bar"><i></i></div>
-              <div class="hz__stats">
-                <div class="hz__stat hz__stat--o"><strong>6</strong>السقط</div>
-                <div class="hz__stat hz__stat--s"><strong>0</strong>الإبدال</div>
-                <div class="hz__stat hz__stat--a"><strong>2</strong>الزيادة</div>
-              </div>
+              <div class="hz__top"><b>دقة الحفظ</b><span class="hz__mem"><span><bdi dir="ltr">16/17</bdi> كلمة</span><em>↻ مراجعة</em></span></div>
+              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>كلمات منسية</div><div class="hz__stat hz__stat--s"><strong>0</strong>استبدالات</div><div class="hz__stat hz__stat--a"><strong>0</strong>إضافات</div></div>
             </div>
-            <div class="hz__card">
-              <div class="hz__h">الكلمات المطلوب مراجعتها</div>
-              <div class="hz__verse">فَزَادَهُمُ <mark>ٱللَّهُ</mark></div>
-              <div class="hz__chips"><span>الزيادة</span><span>حفظ الكلمة</span></div>
-            </div>
+            <div class="hz__h">كلمات للمراجعة</div>
+            <div class="hz__fix"><b>أهم تصحيح في هذه التلاوة</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>حفظ الكلمة</em></div><p>نسيت هذه الكلمة بعد <span lang="ar" dir="rtl">فَزَادَهُمْ</span>.</p></div>
           </div></div>
         </div>
       </div>
@@ -359,21 +359,14 @@
     <section class="section section--soft">
       <div class="shell feature">
         <div class="screen-card"><div class="hz" role="img" aria-label="ملاحظات الحفظ على مستوى الكلمة في QariAI">
-            <span class="hz__tag">مثال</span>
+            <div class="hz__tag"><b>مثال</b><span>سورة 3:173</span></div>
+            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
             <div class="hz__card">
-              <div class="hz__top"><b>دقّة الحفظ</b><span class="hz__pct">65<small>%</small></span></div>
-              <div class="hz__bar"><i></i></div>
-              <div class="hz__stats">
-                <div class="hz__stat hz__stat--o"><strong>6</strong>السقط</div>
-                <div class="hz__stat hz__stat--s"><strong>0</strong>الإبدال</div>
-                <div class="hz__stat hz__stat--a"><strong>2</strong>الزيادة</div>
-              </div>
+              <div class="hz__top"><b>دقة الحفظ</b><span class="hz__mem"><span><bdi dir="ltr">16/17</bdi> كلمة</span><em>↻ مراجعة</em></span></div>
+              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>كلمات منسية</div><div class="hz__stat hz__stat--s"><strong>0</strong>استبدالات</div><div class="hz__stat hz__stat--a"><strong>0</strong>إضافات</div></div>
             </div>
-            <div class="hz__card">
-              <div class="hz__h">الكلمات المطلوب مراجعتها</div>
-              <div class="hz__verse">فَزَادَهُمُ <mark>ٱللَّهُ</mark></div>
-              <div class="hz__chips"><span>الزيادة</span><span>حفظ الكلمة</span></div>
-            </div>
+            <div class="hz__h">كلمات للمراجعة</div>
+            <div class="hz__fix"><b>أهم تصحيح في هذه التلاوة</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>حفظ الكلمة</em></div><p>نسيت هذه الكلمة بعد <span lang="ar" dir="rtl">فَزَادَهُمْ</span>.</p></div>
           </div></div>
         <div class="feature-copy">
           <span class="kicker">اعرف ما تراجعه</span>
