@@ -1193,7 +1193,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 
-<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"></head>
+<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"></head>
 <body>
 
 
@@ -1962,6 +1962,7 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
   ];
   var words=$('lx-phones'),tip=$('lx-tip');
   function setTip(w){
+    tip.dataset.k=w[2];
     if(w[2]==='ok'){tip.innerHTML='<span class="lx-tip__ic lx-k-ok">✓</span><div><b>'+w[1]+': correct</b>Clear articulation and the right vowel lengths.</div>';return;}
     var ic={makh:'✗',madd:'↔',sifa:'♪'}[w[2]];
     tip.innerHTML='<span class="lx-tip__ic lx-k-'+w[2]+'">'+ic+'</span><div><small>'+CAT[w[2]]+'</small><b>'+w[3]+'</b>'+w[4]+'</div>';
