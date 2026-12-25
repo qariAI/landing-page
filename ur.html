@@ -944,6 +944,8 @@ html{scroll-padding-top:76px}
 @media(prefers-reduced-motion:reduce){.lx-games img{transition:none}.lx-games a:hover img{transform:none}}
 @media(min-width:720px){.lx-bento{grid-template-columns:repeat(6,1fr)}.lx-b{grid-column:span 3}.lx-b--hero{grid-column:span 6}.lx-b--sm{grid-column:span 3}}
 @media(min-width:1040px){.lx-b--hero{grid-column:span 4;grid-row:span 2}.lx-b--side{grid-column:span 2}.lx-b--wide{grid-column:span 3}.lx-b--sm{grid-column:span 2}}
+/* Desktop: the hero card is as tall as the two cards beside it, so its table grows to fill the height */
+@media(min-width:1040px){.lx-b--hero .lx-cmp{flex:1 1 auto;grid-template-rows:auto repeat(3,1fr);gap:10px 12px;padding:16px}.lx-b--hero .lx-cmp .lx-ar{font-size:2.1rem;line-height:1.5;padding:0 10px}.lx-b--hero .lx-cmp code{align-self:stretch;display:flex;align-items:center;font-size:18px;padding:6px 16px;border-radius:12px}}
 /* How it works */
 .lx-steps{display:grid;gap:14px;counter-reset:s;list-style:none;margin:0;padding:0}
 .lx-step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px;position:relative}
