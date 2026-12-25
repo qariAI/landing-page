@@ -344,7 +344,7 @@ IA = {
   cta_h='Latih Ikhfa’ dengan Maklum Balas Segera', cta_p='Baca Surah Al-Falaq ke dalam QariAI dan ia memberitahu jika nun terlalu jelas atau dengung tiada.', cta_btn='Muat Turun QariAI Percuma'),
  'tr': dict(
   title='Tecvidde İhfa (Video Ders): Gizlenen Nun, Amme Cüzünden Örnekler | QariAI',
-  desc='2 dakikalık İhfa video dersi: 15 harf, nunu 2 elif miktarı gunne ile gizlemek, Amme cüzünden örnekler ve en yaygın hatalar.',
+  desc='2 dakikalık İhfa video dersi: 15 harf, nunu 2 hareke miktarı gunne ile gizlemek, Amme cüzünden örnekler ve en yaygın hatalar.',
   og='Tecvidde İhfa: Video Ders', tag='▶ Video Ders', h1='Tecvidde İhfa<br><em>Gizlenen Nun</em>',
   meta='2 dk · ekranda İngilizce metin, Arapça örnekler', crumb='İhfa Video Dersi', crumb2=('Yeni Başlayanlar İçin Tecvid', '/tr/yeni-baslayanlar-icin-tecvid'),
   lead=f'İhfa ({ar("إِخۡفَاء")}) gizlemek demektir. Sakin nun veya tenvin 15 harften birinden önce gelince nun açıkça okunmaz: dil nunun mahrecine dokunmaz ve yaklaşık iki hareke süren bir gunne (genizden ses) yapılır. Bu ders harfleri, Amme cüzünden beş örneği ve kaçınılması gereken hataları gösterir.',
