@@ -211,7 +211,7 @@
       "permanent": false
     },
     {
-      "source": "/ru/:path*",
+      "source": "/ru/(.*)",
       "destination": "/",
       "permanent": false
     },
