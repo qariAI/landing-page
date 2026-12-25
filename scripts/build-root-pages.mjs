@@ -229,7 +229,7 @@ ${rt ? `<p>${esc(r.compact)} is a <strong>${rt[0]}</strong> root: ${esc(rt[1])}.
   const coIds = new Set((corpus[r.id].co ?? []).map(([id]) => id));
   const sameGroup = roots.filter((x) => x.group === r.group && x.slug !== r.slug && !coIds.has(x.id)).sort((a, b) => Math.abs(a.rank - r.rank) - Math.abs(b.rank - r.rank)).slice(0, 8);
   const prev = byRank[i - 1], next = byRank[i + 1];
-  const rows = w.map((x) => `<tr><td class="ar" lang="ar" dir="rtl">${esc(x.vocalized)}</td><td>${esc(x.translit)}</td><td class="ar" lang="ar" dir="rtl" style="font-size:20px">${x.patternId ? esc(x.wazn ?? '') : '—'}</td><td>${esc(x.pos ?? '')}${x.form ? ` (form ${esc(x.form)})` : ''}</td><td><strong>${esc(x.meaning)}</strong></td><td>${x.quranCount > 0 ? `${x.quranCount}×${x.firstRef ? ` · <a href="${quranUrl(x.firstRef)}" rel="noopener">${esc(x.firstRef)}</a>` : ''}` : '—'}</td></tr>`).join('\n');
+  const rows = w.map((x) => `<tr><td class="ar" lang="ar" dir="rtl">${esc(x.vocalized)}</td><td>${esc(x.translit)}</td><td class="ar" lang="ar" dir="rtl" style="font-size:20px">${x.wazn && x.wazn !== x.vocalized ? esc(x.wazn) : '—'}</td><td>${esc(x.pos ?? '')}${x.form ? ` (form ${esc(x.form)})` : ''}</td><td><strong>${esc(x.meaning)}</strong></td><td>${x.quranCount > 0 ? `${x.quranCount}×${x.firstRef ? ` · <a href="${quranUrl(x.firstRef)}" rel="noopener">${esc(x.firstRef)}</a>` : ''}` : '—'}</td></tr>`).join('\n');
 
   const faq = [
     [`What does the Arabic root ${r.compact} (${r.translit}) mean?`, `It carries the core idea of ${r.core}. Words built from it, such as ${topList.map((x) => `${x.translit} (${x.meaning})`).join(', ')}, all share that idea.`],
