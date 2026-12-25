@@ -932,10 +932,16 @@ html{scroll-padding-top:76px}
 .lx-derived{display:flex;flex-wrap:wrap;gap:6px;min-height:84px;align-content:flex-start}
 .lx-derived span{display:inline-flex;align-items:baseline;gap:6px;padding:6px 10px;border-radius:10px;background:var(--lx-cream2);font-size:12.5px;color:var(--lx-muted)}
 .lx-derived span b{font:700 1.15rem var(--lx-ar);color:var(--lx-em9)}
-.lx-games{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.lx-games a{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;border-radius:14px;background:var(--lx-cream2);text-decoration:none;color:var(--lx-navy);font-weight:600;font-size:14px;transition:background .15s}
-.lx-games a:hover{background:rgba(6,78,59,.08)}
-.lx-games i{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font:700 1rem var(--lx-ar);font-style:normal;background:#fff;color:var(--lx-em9)}
+/* Games card: each tile is the game's own cover from the app's Games tab, name over a shade in the game's dark colour */
+.lx-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.lx-games a{--s:#0B3A4A;position:relative;display:flex;align-items:flex-end;aspect-ratio:6/5;padding:0 12px 10px;border-radius:18px;overflow:hidden;isolation:isolate;background:var(--s);color:#fff;font-weight:700;font-size:14.5px;line-height:1.25;text-decoration:none;box-shadow:0 4px 12px rgba(30,24,8,.12)}
+.lx-games a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--s) 20%,transparent 50%)}
+.lx-games img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.lx-games a:hover img{transform:scale(1.04)}
+.lx-games a:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:2px}
+@media(max-width:375px){.lx-games a{padding:0 9px 9px;font-size:12.5px}}
+@media(min-width:1040px){.lx-games{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.lx-games img{transition:none}.lx-games a:hover img{transform:none}}
 @media(min-width:720px){.lx-bento{grid-template-columns:repeat(6,1fr)}.lx-b{grid-column:span 3}.lx-b--hero{grid-column:span 6}.lx-b--sm{grid-column:span 3}}
 @media(min-width:1040px){.lx-b--hero{grid-column:span 4;grid-row:span 2}.lx-b--side{grid-column:span 2}.lx-b--wide{grid-column:span 3}.lx-b--sm{grid-column:span 2}}
 /* How it works */
@@ -1126,20 +1132,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 .lx-prog{display:flex;gap:5px;justify-content:center;margin-top:12px}
 .lx-prog i{width:22px;height:6px;border-radius:3px;background:#E2E8F0}
 .lx-prog .done{background:var(--lx-em7)}.lx-prog .now{background:var(--lx-gold4)}
-/* Games bento chips in each game's real look */
-.lx-games i.g-crypto{background:#0F2A5C;color:#FCD34D;box-shadow:inset 0 0 0 1px #FCD34D}
-.lx-games i.g-connect{background:var(--lx-em9);color:#fff}
-.lx-games i.g-quest{background:#ECFDF5;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-em7)}
-.lx-games i.g-wasl{background:#FED7AA;color:#7C2D12}
-.lx-games i.g-harf{background:#fff;color:var(--lx-em9);box-shadow:inset 0 0 0 1.5px var(--lx-line)}
-.lx-games i.g-taj{background:#DBEAFE;color:#1D4ED8}
 .lx-hud{display:flex;align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:16px;background:rgba(255,255,255,.08)}
 .lx-hud img{width:40px;height:40px;border-radius:50%;background:#fff}
 .lx-hud span{font-size:13px;color:#ECFDF5;line-height:1.35}
 .lx-hud small{display:block;font-size:10.5px;color:rgba(236,253,245,.6)}
 .lx-rootmeta{font-size:12.5px;color:var(--lx-muted);margin-top:-4px}
-.lx-games img{flex:none;width:40px;height:40px;border-radius:11px;object-fit:cover;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.12)}
-.lx-games img.wide{width:64px;height:38px;object-fit:contain;box-shadow:none;background:transparent;border-radius:0}
 .lx [hidden]{display:none!important}
 .lx-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:0;background:none;font:600 13.5px var(--lx-sans);color:var(--lx-em7);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .lx-nav .qbrand{min-height:48px;min-width:48px}
@@ -1459,12 +1456,12 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
           <h3>Altı sakin Kur’an oyunu</h3>
           <p>Günde birkaç dakikalık anlamlı çalışma: günlük Qur’an Quest görevi, Connect bulmacaları, Cryptogram ayetleri, harf yazma ve dahası.</p>
           <div class="lx-games">
-            <a href="/tr/quran-games"><img src="/images/games/quran-quest.webp" alt="" width="40" height="40" loading="lazy">Qur’an Quest</a>
-            <a href="/tr/quran-games"><img src="/images/games/tajweed-quest.webp" alt="" width="40" height="40" loading="lazy">Tajweed Quest</a>
-            <a href="/tr/quran-games"><img src="/images/games/harf-writer.webp" alt="" width="40" height="40" loading="lazy">Harf Writer</a>
-            <a href="/tr/quran-games"><img class="wide" src="/images/games/connect-logo.webp" alt="" width="64" height="38" loading="lazy">Qur’an Connect</a>
-            <a href="/tr/quran-games"><img src="/images/games/wasl.webp" alt="" width="40" height="40" loading="lazy">Wasl</a>
-            <a href="/tr/quran-games"><img src="/images/games/cryptogram.webp" alt="" width="40" height="40" loading="lazy">Cryptogram</a>
+            <a href="/tr/quran-games"><img src="/images/games/covers/quran-quest.webp" alt="" width="480" height="400" loading="lazy">Qur’an Quest</a>
+            <a href="/tr/quran-games" style="--s:#103A34"><img src="/images/games/covers/harf-loop.webp" alt="" width="480" height="400" loading="lazy">Harf Loop</a>
+            <a href="/tr/quran-games" style="--s:#6B3F0A"><img src="/images/games/covers/harf-writer.webp" alt="" width="480" height="400" loading="lazy">Harf Writer</a>
+            <a href="/tr/quran-games" style="--s:#0C1140"><img src="/images/games/covers/connect.webp" alt="" width="480" height="400" loading="lazy">Qur’an Connect</a>
+            <a href="/tr/quran-games" style="--s:#12463F"><img src="/images/games/covers/wasl.webp" alt="" width="480" height="400" loading="lazy">Wasl</a>
+            <a href="/tr/quran-games" style="--s:#0C2A2E"><img src="/images/games/covers/cryptogram.webp" alt="" width="480" height="400" loading="lazy">Cryptogram</a>
           </div>
         </article>
 
