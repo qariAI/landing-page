@@ -1,0 +1,70 @@
+/* Hands-free Hifz screen in the hero phone of the Hifz pages. Colours, sizes and layout follow the app's own screen
+   (QARI components/handsFree/handsFreeCss.ts); motion is in /hifz-live.js. */
+.hl{--hl-gold:#d4ae55;--hl-mint:#7fd1ae;position:relative;display:flex;flex-direction:column;height:632px;overflow:hidden;border-radius:33px;padding:16px 18px 18px;color:#eef2ea;text-align:center;font-family:Inter,'Noto Naskh Arabic',system-ui,sans-serif;background:radial-gradient(120% 70% at 50% 18%,#0e5a44 0%,rgba(6,48,42,0) 70%),linear-gradient(#073a2d,#041c16)}
+.hl *{box-sizing:border-box;min-width:0}
+.hl svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hl-sr{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hl-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;font-size:12px;font-weight:600;color:#b9cdbf}
+.hl-x{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hl .hl-x svg{width:18px;height:18px}
+.hl-surah{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:6px 12px;border-radius:999px;background:rgba(212,174,85,.16);color:var(--hl-gold);font-weight:700;white-space:nowrap}
+.hl .hl-surah svg{width:14px;height:14px}
+.hl-prog{display:flex;gap:4px;margin-top:14px}
+.hl-prog i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.14)}
+.hl-prog .is-done{background:var(--hl-mint)}
+.hl-prog .is-now{background:var(--hl-gold)}
+.hl-mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:8px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hl-who{font-size:13px;font-weight:700;letter-spacing:.02em;color:#b9cdbf}
+.hl-orb{position:relative;flex:none;display:grid;place-items:center;width:150px;height:150px;color:var(--hl-gold)}
+.hl-orb::before,.hl-orb::after{content:"";position:absolute;inset:0;border:2px solid currentColor;border-radius:50%;opacity:.25;animation:hl-pulse 2.4s ease-out infinite}
+.hl-orb::after{animation-delay:1.2s}
+.hl-core{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;color:#2a1f05;background:radial-gradient(circle at 35% 30%,#f2d48a,#d4ae55 55%,#9c7a2c);box-shadow:inset 0 -6px 14px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35)}
+.hl[data-phase=you] .hl-orb{color:var(--hl-mint)}
+.hl[data-phase=you] .hl-core{color:#fff;background:radial-gradient(circle at 35% 30%,#2a8f6e,#0b6e52 60%,#064634)}
+.hl .hl-core svg{display:none;width:34px;height:34px}
+.hl-wave{display:flex;align-items:center;gap:4px;height:34px}
+.hl-wave i{width:4px;height:30px;border-radius:2px;background:var(--hl-gold);transform:scaleY(.27);animation:hl-wave 1s ease-in-out infinite}
+.hl-wave i:nth-child(2n){animation-delay:.2s}
+.hl-wave i:nth-child(3n){animation-delay:.45s}
+/* two classes: the ar and ur pages set a Naskh font on every span */
+.hl .hl-ayah,.hl .hl-ayah span,.hl .hl-hint{font-family:'Amiri Quran','Noto Naskh Arabic',serif}
+.hl-ayah{font-size:22px;line-height:2;color:#fff}
+.hl-ayah span{transition:opacity .25s,filter .25s}
+.hl-ayah span:not(.is-lit){opacity:.22;filter:blur(1.5px)}
+.hl-hint{font-size:40px;line-height:1.6;color:var(--hl-gold)}
+.hl-say{max-width:260px;font-size:15px;line-height:1.45;color:#d6e2da}
+.hl-ref{font-size:12px;color:#9fb3a6}
+.hl [hidden]{display:none}
+.hl-bar{display:flex;align-items:center;gap:10px}
+.hl button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border:0;border-radius:26px;padding:0 14px;font:800 15px/1.2 Inter,'Noto Naskh Arabic',system-ui,sans-serif;cursor:pointer}
+.hl button:focus-visible{outline:3px solid var(--hl-gold);outline-offset:2px}
+.hl .hl-step{flex:none;width:52px;padding:0;background:rgba(255,255,255,.08);color:#eef2ea}
+[dir=rtl] .hl-step svg{transform:scaleX(-1)}
+.hl .hl-pause{flex:1;background:var(--hl-gold);color:#2a1f05}
+.hl .hl-pause svg{width:18px;height:18px}
+.hl-pause span{display:flex;align-items:center;gap:8px}
+.hl:not(.is-paused) .hl-play,.hl.is-paused .hl-stop,.hl.is-paused .hl-wave{display:none}
+.hl.is-paused .hl-core svg{display:block}
+.hl.is-paused .hl-orb::before,.hl.is-paused .hl-orb::after{animation:none;opacity:.18}
+.hl-tap{margin:10px 0 0;font-size:11.5px;color:#89a094}
+/* Summary: the app's cream screen */
+.hl-sum{position:absolute;inset:0;display:none;flex-direction:column;gap:12px;padding:16px 18px 18px;background:#fbf7ee;color:#14231d;text-align:start}
+.hl[data-phase=done] .hl-sum{display:flex}
+.hl-sum .hl-hd{color:#5b645e}
+.hl-sum .hl-x{background:#efe7d6;color:#14231d}
+.hl-big{margin-top:8px;font:900 28px/1.15 Spectral,Georgia,serif}
+[dir=rtl] .hl-big{font-family:inherit;font-weight:800;line-height:1.4}
+.hl-stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hl-stat span{padding:10px 4px;border:1px solid #eae1d0;border-radius:18px;background:#fff;text-align:center;font-size:11.5px;line-height:1.3;color:#5b645e}
+.hl-stat b{display:block;font-family:Inter,system-ui,sans-serif;font-size:22px;color:#14231d}
+.hl-rows{padding:4px 14px;border:1px solid #eae1d0;border-radius:20px;background:#fff;font-size:13.5px}
+.hl-rows>div{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.hl-rows>div+div{border-top:1px solid #f1eadc}
+.hl-chip{padding:4px 10px;border-radius:999px;background:#e6f4ed;color:#0b6e52;font-size:12px;font-weight:700}
+.hl-chip--hint{background:rgba(212,174,85,.2);color:#7a5b12}
+.hl-note{flex:1;font-size:13px;line-height:1.45;color:#5b645e}
+.hl .hl-again{width:100%;background:#0b6e52;color:#fff}
+[lang=ur] .hl-say,[lang=ur] .hl-who,[lang=ur] .hl-note{line-height:1.9}
+@keyframes hl-pulse{from{transform:scale(1);opacity:.45}to{transform:scale(1.45);opacity:0}}
+@keyframes hl-wave{0%,100%{transform:scaleY(.27)}50%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.hl-orb::before,.hl-orb::after,.hl-wave i{animation:none}.hl-ayah span{transition:none}}

@@ -282,7 +282,8 @@
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=5"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/hifz-live.css?v=1"/>
 <style>html[lang="ur"] body,html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] h4,html[lang="ur"] p,html[lang="ur"] li,html[lang="ur"] a,html[lang="ur"] span,html[lang="ur"] button,html[lang="ur"] summary,html[lang="ur"] td,html[lang="ur"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ur"] p,html[lang="ur"] li{line-height:2}html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3{line-height:1.5;letter-spacing:0}</style>
 </head>
 <body>
@@ -313,16 +314,36 @@
             <span>اینڈرائیڈ پر شروع کرنا مفت</span><span>•</span><span>استاد کی نشستوں کے درمیان مشق کریں</span>
           </div>
         </div>
-        <div class="phone-wrap" aria-label="QariAI حفظ نتائج کی اسکرین">
-          <div class="phone"><div class="hz" role="img" aria-label="QariAI حفظ کے نتائج: حفظ کی درستی، چھوٹے، بدلے اور زائد الفاظ، اور دہرانے والے الفاظ">
-            <div class="hz__tag"><b>مثال</b><span>سورت 3:173</span></div>
-            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
-            <div class="hz__card">
-              <div class="hz__top"><b>حفظ کی درستی</b><span class="hz__mem"><i>یادداشت</i><span><bdi dir="ltr">16/17</bdi> الفاظ</span><em>↻ دہرائی</em></span></div>
-              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>چھوٹے ہوئے الفاظ</div><div class="hz__stat hz__stat--s"><strong>0</strong>بدلے ہوئے الفاظ</div><div class="hz__stat hz__stat--a"><strong>0</strong>اضافی الفاظ</div></div>
+        <div class="phone-wrap" aria-label="ہینڈز فری حفظ">
+          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
+          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="ہینڈز فری حفظ" data-phase="qari" data-qari="قاری پڑھ رہے ہیں" data-you="آپ کی باری" data-recite="آیت {n} پڑھیں" data-hint="اشارہ" data-hintsay="آیت یوں آگے چلتی ہے۔" data-ayah="آیت" data-pause="روکیں">
+            <p class="hl-sr">آپ اور قاری باری باری پڑھتے ہیں۔ اگر آپ رکیں یا غلطی کریں تو آگے کا حصہ سنائی دیتا ہے۔</p>
+            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>مثال</span><span class="hl-surah">الاخلاص · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
+            <div class="hl-mid" aria-hidden="true">
+              <span class="hl-who">قاری پڑھ رہے ہیں</span>
+              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
+              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
+              <span class="hl-say" hidden></span>
+              <span class="hl-ref">آیت 1</span>
             </div>
-            <div class="hz__h">دہرانے کے الفاظ</div>
-            <div class="hz__fix"><b>اس تلاوت کی سب سے اہم اصلاح</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>لفظ کی یاد</em></div><p>آپ نے <span lang="ar" dir="rtl">فَزَادَهُمْ</span> کے بعد یہ لفظ چھوڑ دیا۔</p></div>
+            <div class="hl-bar">
+              <button type="button" class="hl-step hl-back" aria-label="آیت −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
+              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>روکیں</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>جاری رکھیں</span></button>
+              <button type="button" class="hl-step hl-skip" aria-label="آیت +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
+            </div>
+            <div class="hl-tap" aria-hidden="true">روکنے کے لیے اسکرین چھوئیں</div>
+            <div class="hl-sum">
+              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>مثال</span></div>
+              <div class="hl-big">الاخلاص <bdi dir="ltr">1–4</bdi> مکمل</div>
+              <div class="hl-stat"><span><b>1</b>بغیر غلطی</span><span><b>1</b>اشارے کے ساتھ</span><span><b>0</b>غلطیاں</span></div>
+              <div class="hl-rows"><div><span>آیت 2</span><span class="hl-chip">بغیر غلطی</span></div><div><span>آیت 4</span><span class="hl-chip hl-chip--hint">اشارے کے ساتھ</span></div></div>
+              <div class="hl-note">جن آیات میں اشارہ لگا یا غلطی ہوئی، وہ دہرائی میں جلد واپس آئیں گی۔</div>
+              <button type="button" class="hl-again">دوبارہ دہرائیں</button>
+            </div>
           </div></div>
         </div>
       </div>
@@ -430,5 +451,6 @@
     </div>
   </footer>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/hifz-live.js?v=1"></script>
 </body>
 </html>
