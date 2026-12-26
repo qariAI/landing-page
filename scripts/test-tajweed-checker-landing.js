@@ -42,8 +42,8 @@ function verifyCheckerLanding(html, vercel) {
     '/best-ai-quran-app', '/compare/qari-ai-vs-tarteel', '/compare/qari-ai-vs-tajweedmate',
     '/apps-like-tarteel', '/about', '/privacy', '/terms', 'mailto:salam@qariai.app',
     '/ar/fahs-akhta-al-tajweed', '/fr/verificateur-tajwid', '/ms/penyemak-tajwid',
-    '/tr/tecvid-kontrol', '/ur/tajweed-checker'];
-  assert.equal(footerLinks.join('|'), expectedFooter.join('|'), 'All 19 footer links and attribution preserved in order');
+    '/tr/tecvid-kontrol', '/ur/tajweed-checker', '/ru/proverka-tadzhvida'];
+  assert.equal(footerLinks.join('|'), expectedFooter.join('|'), 'All 20 footer links and attribution preserved in order');
   assert.ok(footerBlock.includes('<span class="checker-footer__logo"><img src="/logo.png?v=20260923" width="512" height="512" alt="QariAI">'), 'Original square logo inside light badge');
   assert.ok(!footerBlock.includes('mix-blend-mode') && html.includes('background:#fbf8f1; border:1px solid #d8c6a6;'), 'No dark-logo multiply blend; cream badge');
   assert.equal((footerBlock.match(/class="checker-footer__group"/g)||[]).length,4,'Four footer groups retained');
