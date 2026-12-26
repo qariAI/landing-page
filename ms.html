@@ -8,6 +8,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QariAI: Aplikasi AI Semak Tajwid &amp; Bacaan al-Quran</title>
+<link rel="preload" href="/home-soft.css?v=20261226-2" as="style">
 <link rel="icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="shortcut icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="apple-touch-icon" href="/favicon.png?v=20260726d">
@@ -1189,11 +1190,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
-<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"></head>
+<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261226-2"></head>
 <body>
 
 
-<div class="qariai-page" style="position:relative; background:#f4efe4; overflow:hidden;">
+<div class="qariai-page sf" style="position:relative; background:#f4efe4; overflow:hidden;">
 
   <!-- ═══════════════════════════════════════════════════════════════════
        QARIAI LANDING PAGE — production target: static HTML/CSS + minimal
@@ -1403,56 +1404,71 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <h2 id="new-title" class="lx-h2">Lebih daripada lulus atau gagal.</h2>
         <p class="lx-sub">Maklum balas tentang bunyi tepat yang anda sebut, jurulatih yang ingat kesukaran anda, dan latihan harian ringkas yang membina kosa kata al-Quran sebenar.</p>
       </div>
-      <div class="lx-bento" id="features">
-        <article class="lx-b lx-b--hero">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
-          <h3>Maklum balas tahap fonem</h3>
-          <p>QariAI membandingkan bunyi yang sepatutnya dengan bunyi yang anda sebut, bagi setiap huruf dan baris. Anda nampak apa yang perlu dibetulkan, bukan sekadar markah.</p>
-          <div class="lx-cmp" aria-label="Contoh bunyi yang sepatutnya berbanding yang didengar">
+      <div class="sf-stack" id="features">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Maklum balas tahap fonem</h3>
+            <p class="sf-card__lead">QariAI membandingkan bunyi yang sepatutnya dengan bunyi yang anda sebut, bagi setiap huruf dan baris.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span><h4>Pembetulan yang jelas</h4>Anda nampak apa yang perlu dibetulkan, bukan sekadar markah.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></span><h4>Panduan makhraj</h4>Kedudukan lidah dan bibir bagi setiap huruf.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid">Cara analisis berfungsi</a>
+          </div>
+          <div class="sf-art">
+            <div class="lx-cmp" aria-label="Contoh bunyi yang sepatutnya berbanding yang didengar">
             <span class="h">Huruf</span><span class="h">Sepatutnya</span><span class="h">Didengar</span>
             <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
             <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
             <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
           </div>
-          <p style="font-size:.85rem">Serta panduan makhraj tentang kedudukan lidah dan bibir bagi setiap huruf.</p>
-          <a class="lx-more" href="/ms/bagaimana-ai-mengesan-kesilapan-tajwid" style="color:#FCD34D">Cara analisis berfungsi →</a>
+          </div>
         </article>
-
-        <article class="lx-b lx-b--side lx-b--days">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Jurulatih yang ingat anda</h3>
-          <p>Kesilapan berulang dibawa ke latihan seterusnya sehingga anda mahir.</p>
-          <div class="lx-days" aria-hidden="true"><div class="d1"><b>Isn</b>Dengung tertinggal</div><div class="d2"><b>Rab</b>Hampir</div><div class="d3"><b>Jum</b>Mahir</div></div>
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Jurulatih yang ingat anda</h3>
+            <p class="sf-card__lead">Kesilapan berulang dibawa ke latihan seterusnya sehingga anda mahir.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></span><h4>Pelajaran tajwid</h4>Asas tersusun, daripada <a href="/learn/qalqalah-explained">Qalqalah</a> hingga mad.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3"/></svg></span><h4>Latihan hafazan</h4>Menjejak perkataan yang sering anda tersilap.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ms/hafazan-al-quran">Latihan hafazan</a>
+          </div>
+          <div class="sf-art sf-art--gold">
+            <div class="sf-coach"><span class="idris-live sf-idris" aria-hidden="true"><img src="/images/idris/idris-v2.webp" alt="" width="190" height="190" loading="lazy"></span><div class="lx-days" aria-hidden="true"><div class="d1"><b>Isn</b>Dengung tertinggal</div><div class="d2"><b>Rab</b>Hampir</div><div class="d3"><b>Jum</b>Mahir</div></div></div>
+          </div>
         </article>
-
-        <article class="lx-b lx-b--side">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
-          <h3>Pelajaran tajwid &amp; hafazan</h3>
-          <p>Asas tajwid tersusun, daripada <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">Qalqalah</a> hingga mad, dan latihan hafazan yang menjejak perkataan yang sering anda tersilap.</p>
-          <a class="lx-more" href="/ms/hafazan-al-quran">Latihan hafazan →</a>
-        </article>
-
-        <article class="lx-b lx-b--wide">
-          <span class="lx-tag">Baharu</span>
-          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
-          <h3>Tarakeeb: akar kata &amp; wazan Arab</h3>
-          <p>Kebanyakan perkataan al-Quran berasal daripada akar tiga huruf. Pelajari akarnya, tambah wazan, dan seluruh keluarga perkataan terbuka. Bersama <b>Idris</b>, pemandu bahasa Arab &amp; akar kata anda.</p>
-          <div class="lx-rootpick" role="group" aria-label="Pilih akar">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <div class="sf-top"><img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy"><span class="sf-tag">Baharu</span></div><h3>Tarakeeb: akar kata &amp; wazan Arab</h3>
+            <p class="sf-card__lead">Kebanyakan perkataan al-Quran berasal daripada akar tiga huruf. Bersama <b>Idris</b>, pemandu bahasa Arab &amp; akar kata anda.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 4 3 4c0 5 4 8 9 8zM12 14c0-4 3-6 8-6 0 4-3 6-8 6z"/></svg></span><h4>Pelajari akarnya</h4>Tiga huruf yang membawa makna.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><h4>Tambah wazan</h4>Seluruh keluarga perkataan terbuka.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Buka akar ini</a>
+          </div>
+          <div class="sf-art sf-art--sky">
+            <div class="sf-roots"><div class="lx-rootpick" role="group" aria-label="Pilih akar">
             <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
             <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
             <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
             <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
+          </div><p class="lx-rootmeta" id="lx-rootmeta"></p><div class="lx-derived" id="lx-derived" aria-live="polite"></div></div>
           </div>
-          <p class="lx-rootmeta" id="lx-rootmeta"></p>
-          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
-          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Buka akar ini →</a>
         </article>
-
-        <article class="lx-b lx-b--wide">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-          <h3>Enam permainan al-Quran yang tenang</h3>
-          <p>Beberapa minit sehari latihan bermakna: cabaran harian Qur’an Quest, silang kata Connect, ayat Cryptogram, menulis huruf dan banyak lagi.</p>
-          <div class="lx-games">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Enam permainan al-Quran yang tenang</h3>
+            <p class="sf-card__lead">Beberapa minit sehari latihan bermakna.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span><h4>Cabaran harian</h4>Kembali setiap hari untuk Qur’an Quest.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><h4>Perkataan dan huruf</h4>Silang kata Connect, ayat Cryptogram, menulis huruf dan banyak lagi.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ms/quran-games">Lihat permainan</a>
+          </div>
+          <div class="sf-art">
+            <div class="lx-games">
             <a href="/ms/quran-games"><img src="/images/games/covers/quran-quest.webp" alt="" width="480" height="400" loading="lazy">Qur’an Quest</a>
             <a href="/ms/quran-games" style="--s:#103A34"><img src="/images/games/covers/harf-loop.webp" alt="" width="480" height="400" loading="lazy">Harf Loop</a>
             <a href="/ms/quran-games" style="--s:#6B3F0A"><img src="/images/games/covers/harf-writer.webp" alt="" width="480" height="400" loading="lazy">Harf Writer</a>
@@ -1460,8 +1476,10 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             <a href="/ms/quran-games" style="--s:#12463F"><img src="/images/games/covers/wasl.webp" alt="" width="480" height="400" loading="lazy">Wasl</a>
             <a href="/ms/quran-games" style="--s:#0C2A2E"><img src="/images/games/covers/cryptogram.webp" alt="" width="480" height="400" loading="lazy">Cryptogram</a>
           </div>
+          </div>
         </article>
-
+      </div>
+      <div class="lx-bento">
         <article class="lx-b lx-b--sm">
           <span class="lx-tag">Baharu</span>
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 014 4v11a3 3 0 00-3-3H2z"/><path d="M22 5h-6a4 4 0 00-4 4v11a3 3 0 013-3h7z"/></svg></div>
@@ -1490,8 +1508,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   <section id="how" class="lx lx-sec lx-sec--dark" aria-labelledby="how-title">
     <div class="lx-wrap">
       <div class="lx-head">
-        <span class="lx-eyebrow" style="color:#FCD34D">Cara ia berfungsi</span>
-        <h2 id="how-title" class="lx-h2" style="color:#fff">Kitaran pembelajaran harian yang mudah.</h2>
+        <span class="lx-eyebrow">Cara ia berfungsi</span>
+        <h2 id="how-title" class="lx-h2">Kitaran pembelajaran harian yang mudah.</h2>
         <p class="lx-sub">Sesi ringkas dan fokus yang menjadikan setiap kesilapan latihan anda yang seterusnya.</p>
       </div>
       <ol class="lx-steps">
@@ -1551,7 +1569,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Disukai di Google Play.</h2>
       <div><div class="rv-stat"><b dir="ltr">10,000+</b><span>muat turun di Google Play</span></div></div>
     </div>
-    <div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid2">
+    <div class="sf-rv"><div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid2 sf-rv__track" id="rv-track" tabindex="0" role="group" aria-label="Ulasan Google Play">
       <div style="background:#fffdf8; border-radius:20px; padding:26px 28px; box-shadow:0 16px 40px rgba(18,56,41,0.07);">
         <span style="color:#c9973f; letter-spacing:2px; font-size:14px;">★★★★★</span>
         <p style="font-size:15px; color:#22302a; line-height:1.6; margin:12px 0 14px;">"Ia program terbaik"</p>
@@ -1601,6 +1619,11 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         </div>
       </div>
     </div>
+    <div class="sf-rv__nav"><button type="button" data-d="-1" aria-label="Ulasan sebelumnya"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-d="1" aria-label="Lagi ulasan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <script>(function(){var t=document.getElementById('rv-track'),b=document.querySelectorAll('.sf-rv__nav button'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+      function u(){var x=Math.abs(t.scrollLeft);b[0].disabled=x<8;b[1].disabled=x>t.scrollWidth-t.clientWidth-8;}
+      b.forEach(function(x){x.addEventListener('click',function(){t.scrollBy({left:x.dataset.d*(t.children[1].offsetLeft-t.children[0].offsetLeft),behavior:calm.matches?'auto':'smooth'});});});
+      t.addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();})();</script>
   </section>
 
   <!-- ══ PRICING ══ -->
@@ -1635,7 +1658,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   </section>
 
   <!-- ══ TOPIC HUB ══ -->
-  <section style="max-width:1120px; margin:0 auto; padding:80px max(24px,4vw) 40px;">
+  <section class="sf-guides" style="max-width:1120px; margin:0 auto; padding:80px max(24px,4vw) 40px;">
     <div style="text-align:center; margin-bottom:44px;">
       <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Akademi</span>
       <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Panduan untuk setiap peringkat perjalanan.</h2>
@@ -1685,6 +1708,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <a class="lx-btn lx-btn--ghost" href="#demo">Cuba demo sekali lagi</a>
       </div>
     </div>
+    <div class="sf-scene" aria-hidden="true"><span class="idris-live sf-idris"><img src="/images/idris/idris-v2.webp" alt="" width="200" height="200" loading="lazy"></span></div>
   </section>
 
 
