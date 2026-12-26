@@ -74,7 +74,7 @@
       "name": "How do I practise qalqalah?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly, release each letter without a vowel, then apply the bounce to short Quran examples. Recording yourself or using a tajweed checker helps you hear a flat or over-done bounce."
+        "text": "Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly, release each letter without a vowel, then apply the bounce to short Quran examples. Record yourself and compare, or use the QariAI Android app for AI recitation feedback."
       }
     }
   ]
@@ -177,6 +177,15 @@ strong{color:var(--text);font-weight:600}
 .cta-primary:hover{background:var(--emerald3);transform:translateY(-1px)}
 .cta-secondary{display:inline-block;color:var(--muted);font-size:0.82rem;margin-top:12px}
 .cta-secondary:hover{color:var(--text)}
+.qalqalah-practice{margin:-24px 0 0;max-width:600px}
+.qalqalah-practice p{margin:0 0 12px;color:var(--muted);font-size:.88rem;line-height:1.5}
+.qalqalah-practice__links{display:flex;flex-wrap:wrap;gap:10px}
+.qalqalah-practice__links a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;padding:10px 16px;border:1px solid var(--emerald3);border-radius:100px;font-weight:700;font-size:.9rem;text-align:center;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.qalqalah-practice__browse{background:var(--emerald3);color:#fff}
+.qalqalah-practice__app{background:var(--card);color:var(--emerald3)}
+.qalqalah-practice__links a:hover{text-decoration:underline}
+.qalqalah-practice__links a:focus-visible{outline:3px solid var(--emerald3);outline-offset:3px}
+@media(max-width:600px){.qalqalah-practice__links a{width:100%}}
 footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:28px 2rem;text-align:center;color:var(--muted);font-size:0.78rem}
 footer a{color:var(--emerald)}
 footer a:hover{text-decoration:underline}
@@ -196,7 +205,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <div class="sn-links"><a href="/learn/common-tajweed-mistakes">Learn Tajweed</a><a href="/best-ai-quran-app">Compare Apps</a></div>
     <div class="sn-right">
       <details class="sn-dd sn-lang"><summary aria-label="Language"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>EN</span></summary><div class="sn-drop"><a href="/learn/what-is-qalqalah" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/ma-hiya-al-qalqala" hreflang="ar" lang="ar">العربية</a><a href="/fr/qu-est-ce-que-le-qalqalah" hreflang="fr" lang="fr">Français</a><a href="/ms/apa-itu-qalqalah" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/kalkale-nedir" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/qalqalah-kya-hai" hreflang="ur" lang="ur">اردو</a><span class="lang-soon" lang="ru">Русский — soon</span></div></details>
-      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Download Free</span><span class="sn-cta__short">Download</span></a>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dqalqalah_guide%26utm_campaign%3Dseo_what_is_qalqalah%26utm_content%3Dnav" target="_blank" rel="noopener"><span class="sn-cta__long">Download Free</span><span class="sn-cta__short">Download</span></a>
       <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/learn/common-tajweed-mistakes">Learn Tajweed</a><a href="/best-ai-quran-app">Compare Apps</a></div></details>
     </div>
   </div>
@@ -206,6 +215,13 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <div class="hero-tag"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bell"/></svg> Tajweed Rule</div>
     <h1>What Is Qalqalah?<br><em>Meaning, Rules and Types in Tajweed</em></h1>
     <p class="lead"><strong>Qalqalah</strong> (قَلْقَلَة) is the short echo or bounce you hear on five Arabic letters — <strong>ق ط ب ج د</strong> — when they carry a sukoon. It is how a stopped letter is released clearly instead of being cut off.</p>
+    <div class="qalqalah-practice">
+      <p>Explore common mistakes by surah in the free browser tool (it does not listen to your recitation). For AI feedback on your own voice, use the QariAI Android app.</p>
+      <div class="qalqalah-practice__links">
+        <a class="qalqalah-practice__browse" href="/tajweed-mistakes-checker">Browse common mistakes (free)</a>
+        <a class="qalqalah-practice__app" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dqalqalah_guide%26utm_campaign%3Dseo_what_is_qalqalah%26utm_content%3Dbody_early" target="_blank" rel="noopener">Get recitation feedback on Android</a>
+      </div>
+    </div>
   </div>
 
   <h2>Qalqalah in one minute</h2>
@@ -257,7 +273,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
 
   <h2>How to practise</h2>
   <div class="highlight-box">
-    <p><strong>Step 1:</strong> Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly. <strong>Step 2:</strong> Close the letter, then release it without adding a vowel. <strong>Step 3:</strong> Apply it to the Quran examples above, first slowly and then in the full ayah. Record yourself or use the <a href="/tajweed-mistakes-checker">free tajweed mistakes checker</a> to hear whether the bounce is missing or over-done. If you are new to the rules, the <a href="/learn/beginner-tajweed-curriculum">beginner tajweed curriculum</a> shows where qalqalah fits in a sensible order.</p>
+    <p><strong>Step 1:</strong> Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly. <strong>Step 2:</strong> Close the letter, then release it without adding a vowel. <strong>Step 3:</strong> Apply it to the Quran examples above, first slowly and then in the full ayah. Record yourself and compare, or review common mistakes and suggested fixes in the <a href="/tajweed-mistakes-checker">free Tajweed mistakes checker</a>. For AI feedback on your own recitation, use the QariAI Android app. If you are new to the rules, the <a href="/learn/beginner-tajweed-curriculum">beginner tajweed curriculum</a> shows where qalqalah fits in a sensible order.</p>
   </div>
 
   <p>New to tajweed? Qalqalah is one rule in a bigger path: start with our <a href="/learn/beginner-tajweed-curriculum">tajweed for beginners</a> guide, then come back to practise.</p>
@@ -270,7 +286,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <details><summary>When does qalqalah happen?</summary><p>It happens when one of the five letters has a sukoon, written in the mushaf or created by stopping at the end of a word. If the letter carries a vowel, it is read with that vowel and there is no qalqalah.</p></details>
     <details><summary>What are the types of qalqalah?</summary><p>Most teachers describe a lighter bounce on a sakin letter inside a word (minor) and a clearer bounce when you stop on the letter (major). Some also name a strongest level for a stopped shaddah. Follow your teacher’s terms.</p></details>
     <details><summary>Is qalqalah the same as adding a vowel?</summary><p>No. Adding “a”, “i” or “u” after the letter changes the word. Qalqalah is only the release of the stopped sound.</p></details>
-    <details><summary>How do I practise qalqalah?</summary><p>Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly, release each letter without a vowel, then apply the bounce to short Quran examples. Recording yourself or using a tajweed checker helps you hear a flat or over-done bounce.</p></details>
+    <details><summary>How do I practise qalqalah?</summary><p>Say أَقْ، أَطْ، أَبْ، أَجْ، أَدْ slowly, release each letter without a vowel, then apply the bounce to short Quran examples. Record yourself and compare, or use the QariAI Android app for AI recitation feedback.</p></details>
   </div>
 
   <div class="internal-links">
@@ -294,9 +310,9 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
   </div>
 
   <div class="cta-box">
-    <h3>Check Your Qalqalah Instantly</h3>
-    <p>Most people don't realise they're missing Qalqalah until someone tells them. Our free checker detects missing or over-done Qalqalah in your recitation and shows you exactly what to adjust.</p>
-    <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:14px;background:#000;border-radius:12px;padding:12px 22px;text-decoration:none;transition:opacity 0.2s;margin-top:4px" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
+    <h3>Practise Qalqalah on Android</h3>
+    <p>Practise your recitation with the QariAI Android app for AI feedback. Free to download; use alongside a qualified teacher.</p>
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dqalqalah_guide%26utm_campaign%3Dseo_what_is_qalqalah%26utm_content%3Dbody_end" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:14px;background:#000;border-radius:12px;padding:12px 22px;text-decoration:none;transition:opacity 0.2s;margin-top:4px" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76a2.5 2.5 0 01-.93-.62 2.45 2.45 0 01-.55-1.68V2.54c0-.65.19-1.21.55-1.68A2.5 2.5 0 013.18.24L14.1 12 3.18 23.76z" fill="#EA4335"/><path d="M17.84 15.7L4.44 23.42a2.6 2.6 0 01-1.26.34L14.1 12l3.74 3.7z" fill="#FBBC04"/><path d="M21.75 10.54a1.3 1.3 0 01.5 1.08 1.3 1.3 0 01-.5 1.08l-3.91 2.26L14.1 12l3.74-3.7 3.91 2.24z" fill="#4285F4"/><path d="M3.18.24A2.6 2.6 0 014.44.58L17.84 8.3 14.1 12 3.18.24z" fill="#34A853"/></svg>
       <div style="text-align:left;line-height:1.2">
         <span style="display:block;font-size:10px;color:#aaa;font-family:sans-serif;letter-spacing:0.05em">GET IT ON</span>
@@ -318,7 +334,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
         <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;">Product</p>
         <div style="display:flex;flex-direction:column;gap:0.4rem;">
           <a href="/how-qari-ai-works" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">How It Works</a>
-          <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Download Free</a>
+          <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dqalqalah_guide%26utm_campaign%3Dseo_what_is_qalqalah%26utm_content%3Dfooter" target="_blank" style="font-size:0.875rem;color:#94a3b8;text-decoration:none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">Download Free</a>
         </div>
       </div>
       <div>
