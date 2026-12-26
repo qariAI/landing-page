@@ -245,7 +245,8 @@
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=5"/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/hifz-live.css?v=1"/></head>
 <body>
   <nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
   <div class="sn-inner">
@@ -275,16 +276,36 @@
             <span>Free to start on Android</span><span>•</span><span>Practise between teacher sessions</span>
           </div>
         </div>
-        <div class="phone-wrap" aria-label="QariAI Hifz results screen">
-          <div class="phone"><div class="hz" role="img" aria-label="QariAI Hifz results showing memory accuracy, omissions, substitutions, additions and words to review">
-            <div class="hz__tag"><b>Example</b><span>Surah 3:173</span></div>
-            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
-            <div class="hz__card">
-              <div class="hz__top"><b>Hifz Accuracy</b><span class="hz__mem"><i>Memory</i><span><bdi dir="ltr">16/17</bdi> words</span><em>↻ Review</em></span></div>
-              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>Omissions</div><div class="hz__stat hz__stat--s"><strong>0</strong>Substitutions</div><div class="hz__stat hz__stat--a"><strong>0</strong>Additions</div></div>
+        <div class="phone-wrap" aria-label="Hands-free Hifz">
+          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
+          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="Hands-free Hifz" data-phase="qari" data-qari="Qari is reciting" data-you="Your turn" data-recite="Recite ayah {n}" data-hint="Hint" data-hintsay="Here is how it goes on." data-ayah="Ayah" data-pause="Pause">
+            <p class="hl-sr">The qari and you take turns. If you pause or slip, you hear how it goes on.</p>
+            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Example</span><span class="hl-surah">Al-Ikhlāṣ · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
+            <div class="hl-mid" aria-hidden="true">
+              <span class="hl-who">Qari is reciting</span>
+              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
+              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
+              <span class="hl-say" hidden></span>
+              <span class="hl-ref">Ayah 1</span>
             </div>
-            <div class="hz__h">Words to review</div>
-            <div class="hz__fix"><b>Top fix in this recitation</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>Word Memory</em></div><p>You skipped this word after <span lang="ar" dir="rtl">فَزَادَهُمْ</span>.</p></div>
+            <div class="hl-bar">
+              <button type="button" class="hl-step hl-back" aria-label="Ayah −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
+              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>Pause</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>Resume</span></button>
+              <button type="button" class="hl-step hl-skip" aria-label="Ayah +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
+            </div>
+            <div class="hl-tap" aria-hidden="true">Tap anywhere to pause</div>
+            <div class="hl-sum">
+              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Example</span></div>
+              <div class="hl-big">Al-Ikhlāṣ 1–4 done</div>
+              <div class="hl-stat"><span><b>1</b>Clean</span><span><b>1</b>Hinted</span><span><b>0</b>Slips</span></div>
+              <div class="hl-rows"><div><span>Ayah 2</span><span class="hl-chip">Clean</span></div><div><span>Ayah 4</span><span class="hl-chip hl-chip--hint">Hinted</span></div></div>
+              <div class="hl-note">Ayat with a hint or a slip come back sooner in your revision.</div>
+              <button type="button" class="hl-again">Revise again</button>
+            </div>
           </div></div>
         </div>
       </div>
@@ -391,6 +412,7 @@
       <div class="footer-links"><a href="https://qariai.app/academy">Learn</a><a href="https://qariai.app/about">About</a><a href="https://qariai.app/privacy">Privacy</a><a href="mailto:salam@qariai.app">Contact</a></div><span class="lang-row" style="font-size:0.8rem;color:#94a3b8;"><a href="/ar/hifz-al-quran" style="color:#94a3b8;text-decoration:none;">العربية</a> · <a href="/fr/memoriser-le-coran" style="color:#94a3b8;text-decoration:none;">Français</a> · <a href="/ms/hafazan-al-quran" style="color:#94a3b8;text-decoration:none;">Bahasa Melayu</a> · <a href="/tr/hafizlik" style="color:#94a3b8;text-decoration:none;">Türkçe</a> · <a href="/ur/hifz-e-quran" style="color:#94a3b8;text-decoration:none;">اردو</a> · <span class="lang-soon" lang="ru" style="color:#94a3b8;text-decoration:none;opacity:.55;white-space:nowrap;align-self:center">Русский — soon</span></span>
     </div>
   </footer>
+<script defer src="/hifz-live.js?v=1"></script>
 <script defer src="/hifz-play-attribution.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>

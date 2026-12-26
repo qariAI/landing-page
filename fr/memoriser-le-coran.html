@@ -282,7 +282,8 @@
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=5"/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/hifz-live.css?v=1"/></head>
 <body>
   <nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
   <div class="sn-inner">
@@ -311,16 +312,36 @@
             <span>Gratuit pour commencer sur Android</span><span>•</span><span>Pratiquez entre deux cours</span>
           </div>
         </div>
-        <div class="phone-wrap" aria-label="Écran de résultats Hifz de QariAI">
-          <div class="phone"><div class="hz" role="img" aria-label="Résultats Hifz de QariAI : précision de mémoire, oublis, substitutions, ajouts et mots à réviser">
-            <div class="hz__tag"><b>Exemple</b><span>Surah 3:173</span></div>
-            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
-            <div class="hz__card">
-              <div class="hz__top"><b>Précision du Hifz</b><span class="hz__mem"><i>Mémoire</i><span><bdi dir="ltr">16/17</bdi> mots</span><em>↻ Réviser</em></span></div>
-              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>Mots oubliés</div><div class="hz__stat hz__stat--s"><strong>0</strong>Substitutions</div><div class="hz__stat hz__stat--a"><strong>0</strong>Ajouts</div></div>
+        <div class="phone-wrap" aria-label="Hifz mains libres">
+          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
+          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="Hifz mains libres" data-phase="qari" data-qari="Le qari récite" data-you="À vous" data-recite="Récitez le verset {n}" data-hint="Indice" data-hintsay="Voici la suite." data-ayah="Verset" data-pause="Pause">
+            <p class="hl-sr">Le qari et vous récitez à tour de rôle. Si vous hésitez ou vous trompez, vous entendez la suite.</p>
+            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Exemple</span><span class="hl-surah">Al-Ikhlāṣ · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
+            <div class="hl-mid" aria-hidden="true">
+              <span class="hl-who">Le qari récite</span>
+              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
+              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
+              <span class="hl-say" hidden></span>
+              <span class="hl-ref">Verset 1</span>
             </div>
-            <div class="hz__h">Mots à revoir</div>
-            <div class="hz__fix"><b>Correction prioritaire de cette récitation</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>Mémoire</em></div><p>Vous avez sauté ce mot après <span lang="ar" dir="rtl">فَزَادَهُمْ</span>.</p></div>
+            <div class="hl-bar">
+              <button type="button" class="hl-step hl-back" aria-label="Verset −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
+              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>Pause</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>Reprendre</span></button>
+              <button type="button" class="hl-step hl-skip" aria-label="Verset +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
+            </div>
+            <div class="hl-tap" aria-hidden="true">Touchez l’écran pour mettre en pause</div>
+            <div class="hl-sum">
+              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Exemple</span></div>
+              <div class="hl-big">Al-Ikhlāṣ 1–4 terminé</div>
+              <div class="hl-stat"><span><b>1</b>Sans faute</span><span><b>1</b>Avec indice</span><span><b>0</b>Erreurs</span></div>
+              <div class="hl-rows"><div><span>Verset 2</span><span class="hl-chip">Sans faute</span></div><div><span>Verset 4</span><span class="hl-chip hl-chip--hint">Avec indice</span></div></div>
+              <div class="hl-note">Les versets avec un indice ou une erreur reviennent plus tôt dans vos révisions.</div>
+              <button type="button" class="hl-again">Réviser encore</button>
+            </div>
           </div></div>
         </div>
       </div>
@@ -428,5 +449,6 @@
     </div>
   </footer>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/hifz-live.js?v=1"></script>
 </body>
 </html>
