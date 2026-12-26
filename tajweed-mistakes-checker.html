@@ -126,6 +126,25 @@ nav {
   animation: fadeDown 0.7s ease-out 0.2s both;
 }
 
+.hero-practice {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.hero-practice a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; max-width: 100%; padding: 12px 20px;
+  background: #065f46; color: #fff; border-radius: 100px;
+  font-weight: 700; text-align: center; text-decoration: none;
+}
+.hero-practice a:hover { background: #064e3b; }
+.hero-practice a:focus-visible { outline: 3px solid #065f46; outline-offset: 3px; }
+.hero-practice p { margin: 0; color: var(--muted); font-size: 0.88rem; line-height: 1.5; }
+.hero-sub { margin-bottom: 20px; }
+.hero { padding-bottom: 48px; }
+@media(max-width:600px) {
+  .hero { padding: 96px 1.2rem 32px; }
+  .hero-practice a { width: 100%; }
+}
+
 /* ── TOOL CARD ── */
 .tool-card {
   position: relative; z-index: 1;
@@ -373,6 +392,52 @@ footer a:hover { text-decoration: underline; }
   .nav-right .nav-link { display: none; }
 }
 footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{color:#cbd5e1}
+/* Checker-only footer polish; preserve shared navigation and page content. */
+.checker-footer {
+  background:#064e3b; color:#f1f5f3; padding:32px 24px 22px; text-align:start;
+}
+.checker-footer__inner { max-width:80rem; margin:0 auto; }
+.checker-footer__grid {
+  display:grid; grid-template-columns:minmax(0,1.45fr) repeat(4,minmax(0,1fr));
+  gap:20px; padding-bottom:22px; margin-bottom:16px;
+  border-bottom:1px solid rgba(251,248,241,.22);
+}
+.checker-footer__brand { min-width:0; }
+.checker-footer__logo {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:80px; padding:6px; border-radius:14px;
+  background:#fbf8f1; border:1px solid #d8c6a6;
+}
+.checker-footer__logo img { display:block; width:100%; height:auto; object-fit:contain; }
+.checker-footer__tagline {
+  color:#e5eee8; font-size:.875rem; line-height:1.45; margin-top:10px;
+}
+.checker-footer__group { min-width:0; }
+.checker-footer__heading { color:#fff8e8; font-size:.94rem; font-weight:700; margin:0 0 6px; }
+.checker-footer__links { display:grid; gap:2px; }
+.checker-footer__links a {
+  display:flex; align-items:center; min-height:32px; padding:4px 0;
+  color:#e5eee8; font-size:.875rem; line-height:1.4; overflow-wrap:anywhere;
+}
+.checker-footer__bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; }
+.checker-footer__bottom p, .checker-footer__bottom .lang-row { color:#d6e4da; font-size:.8rem; line-height:1.5; }
+.checker-footer__bottom a, .checker-footer__bottom .lang-soon { color:inherit; }
+.checker-footer__bottom .lang-soon { white-space:nowrap; }
+.checker-footer a:hover { color:#f5dba7; text-decoration:underline; }
+.checker-footer a:focus-visible { outline:2px solid #f5dba7; outline-offset:3px; border-radius:3px; }
+@media(max-width:900px) {
+  .checker-footer__grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 18px; }
+  .checker-footer__brand { grid-column:1 / -1; display:flex; align-items:center; gap:14px; }
+  .checker-footer__logo { flex:0 0 80px; }
+  .checker-footer__tagline { margin:0; }
+}
+@media(max-width:600px) {
+  .rules-section { margin-bottom:28px; }
+  .checker-footer { padding:24px 18px 18px; }
+  .checker-footer__grid { gap:14px 16px; padding-bottom:14px; margin-bottom:12px; }
+  .checker-footer__logo { width:72px; flex-basis:72px; padding:5px; }
+  .checker-footer__links a { min-height:40px; padding:6px 0; }
+}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
@@ -387,7 +452,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <div class="sn-links"><a href="/tajweed-mistakes-checker">Free Checker</a><a href="/learn/common-tajweed-mistakes">Learn Tajweed</a><a href="/best-ai-quran-app">Compare Apps</a></div>
     <div class="sn-right">
       <details class="sn-dd sn-lang"><summary aria-label="Language"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5S9.7 5.9 12 3.5z"/></svg><span>EN</span></summary><div class="sn-drop"><a href="/tajweed-mistakes-checker" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/fahs-akhta-al-tajweed" hreflang="ar" lang="ar">العربية</a><a href="/fr/verificateur-tajwid" hreflang="fr" lang="fr">Français</a><a href="/ms/penyemak-tajwid" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/tr/tecvid-kontrol" hreflang="tr" lang="tr">Türkçe</a><a href="/ur/tajweed-checker" hreflang="ur" lang="ur">اردو</a><span class="lang-soon" lang="ru">Русский — soon</span></div></details>
-      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener"><span class="sn-cta__long">Download Free</span><span class="sn-cta__short">Download</span></a>
+      <a class="sn-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker%26utm_campaign%3Dseo_tajweed_mistakes_checker%26utm_content%3Dnav" target="_blank" rel="noopener"><span class="sn-cta__long">Download Free</span><span class="sn-cta__short">Download</span></a>
       <details class="sn-dd sn-menu"><summary aria-label="Menu"><svg class="sn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sn-drop"><a href="/tajweed-mistakes-checker">Free Checker</a><a href="/learn/common-tajweed-mistakes">Learn Tajweed</a><a href="/best-ai-quran-app">Compare Apps</a></div></details>
     </div>
   </div>
@@ -398,6 +463,10 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
   <div class="hero-tag"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-mic"/></svg> Free Interactive Tool</div>
   <h1>Common Tajweed mistakes<br><em>surah by surah</em></h1>
   <p class="hero-sub">Pick a surah to see the Tajweed mistakes learners make most often in it, with a fix for each one: Makharij, Ghunnah, Madd and more. Completely free. To have your own recitation checked, use the QariAI app.</p>
+  <div class="hero-practice">
+    <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker%26utm_campaign%3Dseo_tajweed_mistakes_checker%26utm_content%3Dhero" target="_blank" rel="noopener">Check your recitation on Android</a>
+    <p>Free to start. AI feedback complements a qualified teacher.</p>
+  </div>
 </div>
 
 <!-- TOOL -->
@@ -437,7 +506,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
   <!-- STEP 3: Record/Check -->
   <div class="step" id="step3" style="display:none;">
     <div class="step-label"><span class="step-num">3</span> Common mistakes in this surah</div>
-    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">This page does not listen to your recitation. For feedback on your own voice, use the <a href="https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">QariAI app</a>.</p>
+    <p class="record-hint" id="record-hint" style="text-align:center;margin-bottom:16px;">This page does not listen to your recitation. For feedback on your own voice, use the <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker%26utm_campaign%3Dseo_tajweed_mistakes_checker%26utm_content%3Dnote" data-ga-event="tajweed_checker_note_app_click" target="_blank" rel="noopener" style="color:var(--emerald)">QariAI app</a>.</p>
     <button class="analyse-btn" id="analyse-btn" onclick="runAnalysis()">See common mistakes in this surah →</button>
   </div>
 
@@ -456,6 +525,21 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
 
     <div class="mistakes-list" id="mistakes-list"></div>
 
+  <div class="cta-box">
+      <h3>Ready to fix these mistakes?</h3>
+      <p>QariAI gives you personalised drills targeting exactly these rules — with real-time AI feedback on every recitation. Free to download.</p>
+      <div class="cta-box-btns">
+        <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker%26utm_campaign%3Dseo_tajweed_mistakes_checker%26utm_content%3Dresult" data-ga-event="tajweed_mistakes_checker_play_store_click_2" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:14px;background:#000;border-radius:12px;padding:12px 22px;text-decoration:none;transition:opacity 0.2s;margin-top:4px" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76a2.5 2.5 0 01-.93-.62 2.45 2.45 0 01-.55-1.68V2.54c0-.65.19-1.21.55-1.68A2.5 2.5 0 013.18.24L14.1 12 3.18 23.76z" fill="#EA4335"/><path d="M17.84 15.7L4.44 23.42a2.6 2.6 0 01-1.26.34L14.1 12l3.74 3.7z" fill="#FBBC04"/><path d="M21.75 10.54a1.3 1.3 0 01.5 1.08 1.3 1.3 0 01-.5 1.08l-3.91 2.26L14.1 12l3.74-3.7 3.91 2.24z" fill="#4285F4"/><path d="M3.18.24A2.6 2.6 0 014.44.58L17.84 8.3 14.1 12 3.18.24z" fill="#34A853"/></svg>
+      <div style="text-align:left;line-height:1.2">
+        <span style="display:block;font-size:10px;color:#aaa;font-family:sans-serif;letter-spacing:0.05em">GET IT ON</span>
+        <span style="display:block;font-size:18px;font-weight:700;color:#fff;font-family:sans-serif">Google Play</span>
+      </div>
+    </a>
+        
+      </div>
+    </div>
+
     <div class="internal-links">
     <h4><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-books"/></svg> Related Pages</h4>
     <ul>
@@ -468,20 +552,6 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
       <li><a href="/open-methodology">→ Open Evaluation Methodology</a></li>
     </ul>
   </div>
-  <div class="cta-box">
-      <h3>Ready to fix these mistakes?</h3>
-      <p>QariAI gives you personalised drills targeting exactly these rules — with real-time AI feedback on every recitation. Free to download.</p>
-      <div class="cta-box-btns">
-        <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="tajweed_mistakes_checker_play_store_click_2" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:14px;background:#000;border-radius:12px;padding:12px 22px;text-decoration:none;transition:opacity 0.2s;margin-top:4px" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3.18 23.76a2.5 2.5 0 01-.93-.62 2.45 2.45 0 01-.55-1.68V2.54c0-.65.19-1.21.55-1.68A2.5 2.5 0 013.18.24L14.1 12 3.18 23.76z" fill="#EA4335"/><path d="M17.84 15.7L4.44 23.42a2.6 2.6 0 01-1.26.34L14.1 12l3.74 3.7z" fill="#FBBC04"/><path d="M21.75 10.54a1.3 1.3 0 01.5 1.08 1.3 1.3 0 01-.5 1.08l-3.91 2.26L14.1 12l3.74-3.7 3.91 2.24z" fill="#4285F4"/><path d="M3.18.24A2.6 2.6 0 014.44.58L17.84 8.3 14.1 12 3.18.24z" fill="#34A853"/></svg>
-      <div style="text-align:left;line-height:1.2">
-        <span style="display:block;font-size:10px;color:#aaa;font-family:sans-serif;letter-spacing:0.05em">GET IT ON</span>
-        <span style="display:block;font-size:18px;font-weight:700;color:#fff;font-family:sans-serif">Google Play</span>
-      </div>
-    </a>
-        
-      </div>
-    </div>
 
     <button class="reset-btn" onclick="resetTool()">← Check a different Surah</button>
   </div>
@@ -533,51 +603,51 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
 </div>
 
 <!-- FOOTER -->
-<footer style="background:#064e3b;color:#e2e8f0;padding:3rem 1.5rem 2rem;position:relative;z-index:1;">
-  <div style="max-width:80rem;margin:0 auto;">
-    <div style="display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:space-between;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.1);">
-      <div>
-        <img src="/logo.png?v=20260923" style="width:76px;height:76px;object-fit:contain;mix-blend-mode:multiply;" alt="QariAI" style="height:52px;width:auto;object-fit:contain;margin-bottom:8px;">
-        <p style="font-size:0.875rem;color:#e2e8f0;line-height:1.6;margin-top:0.5rem;">AI-Powered Tajweed & Hifz Coach<br>Built for the Ummah</p>
+<footer class="checker-footer">
+  <div class="checker-footer__inner">
+    <div class="checker-footer__grid">
+      <div class="checker-footer__brand">
+        <span class="checker-footer__logo"><img src="/logo.png?v=20260923" width="512" height="512" alt="QariAI"></span>
+        <p class="checker-footer__tagline">AI-Powered Tajweed & Hifz Coach<br>Built for the Ummah</p>
       </div>
-      <div>
-        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Product</p>
-        <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/tajweed-mistakes-checker" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Free Tajweed Checker</a>
-          <a href="/how-qari-ai-works" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">How It Works</a>
-          <a href="https://play.google.com/store/apps/details?id=app.qari.ai" data-ga-event="tajweed_mistakes_checker_play_store_click_3" target="_blank" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Download Free</a>
+      <div class="checker-footer__group">
+        <p class="checker-footer__heading">Product</p>
+        <div class="checker-footer__links">
+          <a href="/tajweed-mistakes-checker">Free Tajweed Checker</a>
+          <a href="/how-qari-ai-works">How It Works</a>
+          <a href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dtajweed_checker%26utm_campaign%3Dseo_tajweed_mistakes_checker%26utm_content%3Dfooter" data-ga-event="tajweed_mistakes_checker_play_store_click_3" target="_blank">Download Free</a>
         </div>
       </div>
-      <div>
-        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Learn</p>
-        <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/learn/common-tajweed-mistakes" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Common Tajweed Mistakes</a>
-          <a href="/learn/pronounce-ayn" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Pronounce Ayn (ع)</a>
-          <a href="/learn/qalqalah-explained" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qalqalah Explained</a>
+      <div class="checker-footer__group">
+        <p class="checker-footer__heading">Learn</p>
+        <div class="checker-footer__links">
+          <a href="/learn/common-tajweed-mistakes">Common Tajweed Mistakes</a>
+          <a href="/learn/pronounce-ayn">Pronounce Ayn (ع)</a>
+          <a href="/learn/qalqalah-explained">Qalqalah Explained</a>
         </div>
       </div>
-      <div>
-        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Compare</p>
-        <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/best-ai-quran-app" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Best AI Quran App</a>
-          <a href="/compare/qari-ai-vs-tarteel" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qari AI vs Tarteel</a>
-          <a href="/compare/qari-ai-vs-tajweedmate" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Qari AI vs TajweedMate</a>
-          <a href="/apps-like-tarteel" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Apps Like Tarteel</a>
+      <div class="checker-footer__group">
+        <p class="checker-footer__heading">Compare</p>
+        <div class="checker-footer__links">
+          <a href="/best-ai-quran-app">Best AI Quran App</a>
+          <a href="/compare/qari-ai-vs-tarteel">Qari AI vs Tarteel</a>
+          <a href="/compare/qari-ai-vs-tajweedmate">Qari AI vs TajweedMate</a>
+          <a href="/apps-like-tarteel">Apps Like Tarteel</a>
         </div>
       </div>
-      <div>
-        <p style="font-weight:700;margin-bottom:0.75rem;font-size:0.9rem;color:#e2e8f0;">Company</p>
-        <div style="display:flex;flex-direction:column;gap:0.4rem;">
-          <a href="/about" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">About</a>
-          <a href="/privacy" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Privacy Policy</a>
-          <a href="/terms" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Terms of Service</a>
-          <a href="mailto:salam@qariai.app" style="font-size:0.875rem;color:#e2e8f0;text-decoration:none;" onmouseover="this.style.color='#059669'" onmouseout="this.style.color='#e2e8f0'">Contact</a>
+      <div class="checker-footer__group">
+        <p class="checker-footer__heading">Company</p>
+        <div class="checker-footer__links">
+          <a href="/about">About</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="mailto:salam@qariai.app">Contact</a>
         </div>
       </div>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;">
-      <p style="font-size:0.82rem;color:#e2e8f0;">© 2026 QariAI · Built for the Ummah · AI-Powered</p>
-      <span class="lang-row" style="font-size:0.8rem;color:#94a3b8;"><a href="/ar/fahs-akhta-al-tajweed" style="color:#94a3b8;text-decoration:none;">العربية</a> · <a href="/fr/verificateur-tajwid" style="color:#94a3b8;text-decoration:none;">Français</a> · <a href="/ms/penyemak-tajwid" style="color:#94a3b8;text-decoration:none;">Bahasa Melayu</a> · <a href="/tr/tecvid-kontrol" style="color:#94a3b8;text-decoration:none;">Türkçe</a> · <a href="/ur/tajweed-checker" style="color:#94a3b8;text-decoration:none;">اردو</a> · <span class="lang-soon" lang="ru" style="color:#94a3b8;text-decoration:none;opacity:.55;white-space:nowrap;align-self:center">Русский — soon</span></span>
+    <div class="checker-footer__bottom">
+      <p>© 2026 QariAI · Built for the Ummah · AI-Powered</p>
+      <span class="lang-row"><a href="/ar/fahs-akhta-al-tajweed">العربية</a> · <a href="/fr/verificateur-tajwid">Français</a> · <a href="/ms/penyemak-tajwid">Bahasa Melayu</a> · <a href="/tr/tecvid-kontrol">Türkçe</a> · <a href="/ur/tajweed-checker">اردو</a> · <span class="lang-soon" lang="ru">Русский — soon</span></span>
     </div>
   </div>
 </footer>
