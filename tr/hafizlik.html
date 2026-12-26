@@ -283,7 +283,8 @@
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=6"/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/hifz-live.css?v=1"/></head>
 <body>
   <nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
   <div class="sn-inner">
@@ -312,16 +313,36 @@
             <span>Android’de başlamak ücretsiz</span><span>•</span><span>Hoca dersleri arasında pratik yapın</span>
           </div>
         </div>
-        <div class="phone-wrap" aria-label="QariAI hafızlık sonuç ekranı">
-          <div class="phone"><div class="hz" role="img" aria-label="Ezber doğruluğu, atlanan, değişen ve eklenen kelimeler ile tekrar edilecek kelimeleri gösteren QariAI hafızlık sonuçları">
-            <div class="hz__tag"><b>Örnek</b><span>Sure 3:173</span></div>
-            <div class="hz__verse" lang="ar">فَزَادَهُمْ <mark>إِيمَٰنًۭا</mark> وَقَالُوا۟</div>
-            <div class="hz__card">
-              <div class="hz__top"><b>Hıfz Doğruluğu</b><span class="hz__mem"><i>Hafıza</i><span><bdi dir="ltr">16/17</bdi> kelime</span><em>↻ Tekrar</em></span></div>
-              <div class="hz__stats"><div class="hz__stat hz__stat--o"><strong>1</strong>Atlananlar</div><div class="hz__stat hz__stat--s"><strong>0</strong>Yer Değiştirmeler</div><div class="hz__stat hz__stat--a"><strong>0</strong>Eklemeler</div></div>
+        <div class="phone-wrap" aria-label="Eller Serbest Hıfz">
+          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
+          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="Eller Serbest Hıfz" data-phase="qari" data-qari="Kârî okuyor" data-you="Sıra sizde" data-recite="{n}. âyeti okuyun" data-hint="İpucu" data-hintsay="Devamı böyle." data-ayah="Âyet" data-pause="Duraklat">
+            <p class="hl-sr">Kârî ile sırayla okursunuz. Durur ya da yanılırsanız devamını duyarsınız.</p>
+            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Örnek</span><span class="hl-surah">Al-Ikhlāṣ · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
+            <div class="hl-mid" aria-hidden="true">
+              <span class="hl-who">Kârî okuyor</span>
+              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
+              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
+              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
+              <span class="hl-say" hidden></span>
+              <span class="hl-ref">Âyet 1</span>
             </div>
-            <div class="hz__h">Tekrar edilecek kelimeler</div>
-            <div class="hz__fix"><b>Bu tilavetin en önemli düzeltmesi</b><div class="hz__word"><span lang="ar" dir="rtl">إِيمَٰنًۭا</span><em>Kelime Hafızası</em></div><p><span lang="ar" dir="rtl">فَزَادَهُمْ</span> kelimesinden sonra bu kelimeyi atladınız.</p></div>
+            <div class="hl-bar">
+              <button type="button" class="hl-step hl-back" aria-label="Âyet −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
+              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>Duraklat</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>Devam et</span></button>
+              <button type="button" class="hl-step hl-skip" aria-label="Âyet +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
+            </div>
+            <div class="hl-tap" aria-hidden="true">Duraklatmak için ekrana dokunun</div>
+            <div class="hl-sum">
+              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Örnek</span></div>
+              <div class="hl-big">Al-Ikhlāṣ 1–4 tamamlandı</div>
+              <div class="hl-stat"><span><b>1</b>Hatasız</span><span><b>1</b>İpuçlu</span><span><b>0</b>Hata</span></div>
+              <div class="hl-rows"><div><span>Âyet 2</span><span class="hl-chip">Hatasız</span></div><div><span>Âyet 4</span><span class="hl-chip hl-chip--hint">İpuçlu</span></div></div>
+              <div class="hl-note">İpucu gereken ya da hata yapılan âyetler tekrarınızda daha erken gelir.</div>
+              <button type="button" class="hl-again">Yeniden tekrar et</button>
+            </div>
           </div></div>
         </div>
       </div>
@@ -429,5 +450,6 @@
     </div>
   </footer>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/hifz-live.js?v=1"></script>
 </body>
 </html>
