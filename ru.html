@@ -8,6 +8,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QariAI: ИИ-приложение для исправления таджвида и чтения Корана</title>
+<link rel="preload" href="/home-soft.css?v=20261226-2" as="style">
 <link rel="icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="shortcut icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="apple-touch-icon" href="/favicon.png?v=20260726d">
@@ -1190,11 +1191,11 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
-<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"></head>
+<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261226-2"></head>
 <body>
 
 
-<div class="qariai-page" style="position:relative; background:#f4efe4; overflow:hidden;">
+<div class="qariai-page sf" style="position:relative; background:#f4efe4; overflow:hidden;">
 
   <!-- ═══════════════════════════════════════════════════════════════════
        QARIAI LANDING PAGE — production target: static HTML/CSS + minimal
@@ -1404,56 +1405,71 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <h2 id="new-title" class="lx-h2">Больше, чем просто «верно» или «неверно».</h2>
         <p class="lx-sub">Разбор именно того звука, который вы произнесли, наставник, который помнит ваши трудности, и короткая ежедневная практика, формирующая настоящий коранический словарный запас.</p>
       </div>
-      <div class="lx-bento" id="features">
-        <article class="lx-b lx-b--hero">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/></svg></div>
-          <h3>Разбор на уровне фонем</h3>
-          <p>QariAI сравнивает ожидаемый звук с тем, что вы произнесли, — для каждой буквы и каждой гласной. Вы видите, что исправить, а не просто оценку.</p>
-          <div class="lx-cmp" aria-label="Пример ожидаемых и услышанных звуков">
+      <div class="sf-stack" id="features">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Разбор на уровне фонем</h3>
+            <p class="sf-card__lead">QariAI сравнивает ожидаемый звук с тем, что вы произнесли, — для каждой буквы и каждой гласной.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span><h4>Понятные исправления</h4>Вы видите, что исправить, а не просто оценку.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></span><h4>Подсказки по махраджам</h4>Куда поставить язык и губы для каждой буквы.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ru/kak-ii-nakhodit-oshibki-tadzhvida">Как работает анализ</a>
+          </div>
+          <div class="sf-art">
+            <div class="lx-cmp" aria-label="Пример ожидаемых и услышанных звуков">
             <span class="h">Буква</span><span class="h">Ожидалось</span><span class="h">Услышано</span>
             <span class="lx-ar" lang="ar">صِ</span><code class="ok">sˤi</code><code class="ok">sˤi</code>
             <span class="lx-ar" lang="ar">قِي</span><code class="ok">qiː</code><code class="miss">kiː</code>
             <span class="lx-ar" lang="ar">طَ</span><code class="ok">tˤa</code><code class="near">ta</code>
           </div>
-          <p style="font-size:.85rem">С подсказками по махраджам: куда поставить язык и губы для каждой буквы.</p>
-          <a class="lx-more" href="/ru/kak-ii-nakhodit-oshibki-tadzhvida" style="color:#FCD34D">Как работает анализ →</a>
+          </div>
         </article>
-
-        <article class="lx-b lx-b--side lx-b--days">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Наставник, который вас помнит</h3>
-          <p>Повторяющиеся ошибки возвращаются на следующих занятиях, пока вы их не освоите.</p>
-          <div class="lx-days" aria-hidden="true"><div class="d1"><b>Пн</b>Гунна пропущена</div><div class="d2"><b>Ср</b>Почти</div><div class="d3"><b>Пт</b>Освоено</div></div>
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Наставник, который вас помнит</h3>
+            <p class="sf-card__lead">Повторяющиеся ошибки возвращаются на следующих занятиях, пока вы их не освоите.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></span><h4>Уроки таджвида</h4>Структурированные основы: от <a href="/learn/qalqalah-explained">калькали</a> до мадда.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3"/></svg></span><h4>Практика заучивания</h4>Отслеживает слова, на которых вы запинаетесь. В режиме «Хифз без рук» вы читаете по очереди с чтецом.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ru/zauchivanie-korana">Практика хифза</a>
+          </div>
+          <div class="sf-art sf-art--gold">
+            <div class="sf-coach"><span class="idris-live sf-idris" aria-hidden="true"><img src="/images/idris/idris-v2.webp" alt="" width="190" height="190" loading="lazy"></span><div class="lx-days" aria-hidden="true"><div class="d1"><b>Пн</b>Гунна пропущена</div><div class="d2"><b>Ср</b>Почти</div><div class="d3"><b>Пт</b>Освоено</div></div></div>
+          </div>
         </article>
-
-        <article class="lx-b lx-b--side">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
-          <h3>Уроки таджвида и хифза</h3>
-          <p>Структурированные основы таджвида, от <a href="/learn/qalqalah-explained" style="color:var(--lx-em7);font-weight:600">калькали</a> до мадда, и практика заучивания, которая отслеживает слова, на которых вы запинаетесь. В режиме «Хифз без рук» вы читаете по очереди с чтецом и слышите подсказку, если остановитесь.</p>
-          <a class="lx-more" href="/ru/zauchivanie-korana">Практика хифза →</a>
-        </article>
-
-        <article class="lx-b lx-b--wide">
-          <span class="lx-tag">Новое</span>
-          <img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy">
-          <h3>Tarakeeb: арабские корни и модели</h3>
-          <p>Большинство слов Корана образованы от трёхбуквенного корня. Выучите корень, добавьте модель — и откроется целое семейство слов. Вместе с <b>Идрисом</b>, вашим проводником по арабскому языку и корням.</p>
-          <div class="lx-rootpick" role="group" aria-label="Выбрать корень">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <div class="sf-top"><img class="lx-tlogo" src="/images/tarakeeb-logo.webp" width="48" height="48" alt="" loading="lazy"><span class="sf-tag">Новое</span></div><h3>Tarakeeb: арабские корни и модели</h3>
+            <p class="sf-card__lead">Большинство слов Корана образованы от трёхбуквенного корня. Вам поможет <b>Идрис</b>, ваш проводник по арабскому языку и корням.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 4 3 4c0 5 4 8 9 8zM12 14c0-4 3-6 8-6 0 4-3 6-8 6z"/></svg></span><h4>Выучите корень</h4>Три буквы, которые несут смысл.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><h4>Добавьте модель</h4>И откроется целое семейство слов.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Открыть этот корень</a>
+          </div>
+          <div class="sf-art sf-art--sky">
+            <div class="sf-roots"><div class="lx-rootpick" role="group" aria-label="Выбрать корень">
             <button type="button" aria-pressed="true" data-root="ktb" lang="ar">ك ت ب</button>
             <button type="button" aria-pressed="false" data-root="elm" lang="ar">ع ل م</button>
             <button type="button" aria-pressed="false" data-root="rhm" lang="ar">ر ح م</button>
             <button type="button" aria-pressed="false" data-root="sbr" lang="ar">ص ب ر</button>
+          </div><p class="lx-rootmeta" id="lx-rootmeta"></p><div class="lx-derived" id="lx-derived" aria-live="polite"></div></div>
           </div>
-          <p class="lx-rootmeta" id="lx-rootmeta"></p>
-          <div class="lx-derived" id="lx-derived" aria-live="polite"></div>
-          <a class="lx-more" id="lx-rootlink" href="/arabic-roots/root/k-t-b">Открыть этот корень →</a>
         </article>
-
-        <article class="lx-b lx-b--wide">
-          <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-          <h3>Шесть спокойных коранических игр</h3>
-          <p>Несколько минут полезной практики в день: кроссворды Connect, слова в Wasl, аяты «Криптограммы», написание букв и многое другое.</p>
-          <div class="lx-games">
+        <article class="sf-card">
+          <div class="sf-card__copy">
+            <h3>Шесть спокойных коранических игр</h3>
+            <p class="sf-card__lead">Несколько минут полезной практики в день.</p>
+            <ul class="sf-minis">
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><h4>Слова Корана</h4>Кроссворды Connect и слова в Wasl.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><h4>Аяты и буквы</h4>Аяты «Криптограммы», написание букв и многое другое.</li>
+            </ul>
+            <a class="lx-btn lx-btn--primary" href="/ru/quran-games">Смотреть игры</a>
+          </div>
+          <div class="sf-art">
+            <div class="lx-games">
             <a href="/ru/quran-games"><img src="/images/games/covers/quran-quest.webp" alt="" width="480" height="400" loading="lazy">Коранический квест</a>
             <a href="/ru/quran-games" style="--s:#103A34"><img src="/images/games/covers/harf-loop.webp" alt="" width="480" height="400" loading="lazy">Harf Loop</a>
             <a href="/ru/quran-games" style="--s:#6B3F0A"><img src="/images/games/covers/harf-writer.webp" alt="" width="480" height="400" loading="lazy">Harf Writer</a>
@@ -1461,8 +1477,10 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
             <a href="/ru/quran-games" style="--s:#12463F"><img src="/images/games/covers/wasl.webp" alt="" width="480" height="400" loading="lazy">Wasl</a>
             <a href="/ru/quran-games" style="--s:#0C2A2E"><img src="/images/games/covers/cryptogram.webp" alt="" width="480" height="400" loading="lazy">Криптограмма</a>
           </div>
+          </div>
         </article>
-
+      </div>
+      <div class="lx-bento">
         <article class="lx-b lx-b--sm">
           <span class="lx-tag">Новое</span>
           <div class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 014 4v11a3 3 0 00-3-3H2z"/><path d="M22 5h-6a4 4 0 00-4 4v11a3 3 0 013-3h7z"/></svg></div>
@@ -1491,8 +1509,8 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   <section id="how" class="lx lx-sec lx-sec--dark" aria-labelledby="how-title">
     <div class="lx-wrap">
       <div class="lx-head">
-        <span class="lx-eyebrow" style="color:#FCD34D">Как это работает</span>
-        <h2 id="how-title" class="lx-h2" style="color:#fff">Простой ежедневный цикл обучения.</h2>
+        <span class="lx-eyebrow">Как это работает</span>
+        <h2 id="how-title" class="lx-h2">Простой ежедневный цикл обучения.</h2>
         <p class="lx-sub">Короткие целенаправленные занятия, которые превращают каждую ошибку в следующее упражнение.</p>
       </div>
       <ol class="lx-steps">
@@ -1552,7 +1570,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
       <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Нас ценят в Google Play.</h2>
       <div><div class="rv-stat"><b dir="ltr">10,000+</b><span>загрузок в Google Play</span></div></div>
     </div>
-    <div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid2">
+    <div class="sf-rv"><div style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:22px;" class="qgrid2 sf-rv__track" id="rv-track" tabindex="0" role="group" aria-label="Отзывы в Google Play">
       <div style="background:#fffdf8; border-radius:20px; padding:26px 28px; box-shadow:0 16px 40px rgba(18,56,41,0.07);">
         <span style="color:#c9973f; letter-spacing:2px; font-size:14px;">★★★★★</span>
         <p style="font-size:15px; color:#22302a; line-height:1.6; margin:12px 0 14px;">«Это лучшая программа»</p>
@@ -1602,6 +1620,11 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         </div>
       </div>
     </div>
+    <div class="sf-rv__nav"><button type="button" data-d="-1" aria-label="Предыдущие отзывы"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-d="1" aria-label="Ещё отзывы"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <script>(function(){var t=document.getElementById('rv-track'),b=document.querySelectorAll('.sf-rv__nav button'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+      function u(){var x=Math.abs(t.scrollLeft);b[0].disabled=x<8;b[1].disabled=x>t.scrollWidth-t.clientWidth-8;}
+      b.forEach(function(x){x.addEventListener('click',function(){t.scrollBy({left:x.dataset.d*(t.children[1].offsetLeft-t.children[0].offsetLeft),behavior:calm.matches?'auto':'smooth'});});});
+      t.addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();})();</script>
   </section>
 
   <!-- ══ PRICING ══ -->
@@ -1636,7 +1659,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
   </section>
 
   <!-- ══ TOPIC HUB ══ -->
-  <section style="max-width:1120px; margin:0 auto; padding:80px max(24px,4vw) 40px;">
+  <section class="sf-guides" style="max-width:1120px; margin:0 auto; padding:80px max(24px,4vw) 40px;">
     <div style="text-align:center; margin-bottom:44px;">
       <span style="display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#0c6b48; margin-bottom:14px;">Академия</span>
       <h2 style="font-family:'Spectral',serif; font-weight:800; font-size:clamp(2rem,3.4vw,2.9rem); line-height:1.12; letter-spacing:-.02em; color:#12251b;">Материалы для каждого этапа пути.</h2>
@@ -1686,6 +1709,7 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
         <a class="lx-btn lx-btn--ghost" href="#demo">Повторить демо</a>
       </div>
     </div>
+    <div class="sf-scene" aria-hidden="true"><span class="idris-live sf-idris"><img src="/images/idris/idris-v2.webp" alt="" width="200" height="200" loading="lazy"></span></div>
   </section>
 
 
