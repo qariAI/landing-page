@@ -35,6 +35,21 @@ function verifyCheckerLanding(html, vercel) {
   assert.equal(eventNames.join(','), 'tajweed_checker_note_app_click,tajweed_mistakes_checker_play_store_click_2,tajweed_mistakes_checker_play_store_click_3', 'Existing GA events unchanged; no new event');
   assert.ok(html.includes('min-height: 48px; max-width: 100%;') && html.includes('.hero-practice a { width: 100%; }'), 'Mobile full-width tap target');
   assert.ok(vercel.rewrites.some(r=>r.source==='/tajweed-mistakes-checker' && r.destination==='/tajweed-mistakes-checker.html'), 'Existing public route unchanged');
+  const footerBlock = html.match(/<footer class="checker-footer">[\s\S]*?<\/footer>/)[0];
+  const footerLinks = [...footerBlock.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
+  const expectedFooter = ['/tajweed-mistakes-checker', '/how-qari-ai-works', links[4][1],
+    '/learn/common-tajweed-mistakes', '/learn/pronounce-ayn', '/learn/qalqalah-explained',
+    '/best-ai-quran-app', '/compare/qari-ai-vs-tarteel', '/compare/qari-ai-vs-tajweedmate',
+    '/apps-like-tarteel', '/about', '/privacy', '/terms', 'mailto:salam@qariai.app',
+    '/ar/fahs-akhta-al-tajweed', '/fr/verificateur-tajwid', '/ms/penyemak-tajwid',
+    '/tr/tecvid-kontrol', '/ur/tajweed-checker'];
+  assert.equal(footerLinks.join('|'), expectedFooter.join('|'), 'All 19 footer links and attribution preserved in order');
+  assert.ok(footerBlock.includes('<span class="checker-footer__logo"><img src="/logo.png?v=20260923" width="512" height="512" alt="QariAI">'), 'Original square logo inside light badge');
+  assert.ok(!footerBlock.includes('mix-blend-mode') && html.includes('background:#fbf8f1; border:1px solid #d8c6a6;'), 'No dark-logo multiply blend; cream badge');
+  assert.equal((footerBlock.match(/class="checker-footer__group"/g)||[]).length,4,'Four footer groups retained');
+  assert.ok(html.includes('grid-template-columns:repeat(2,minmax(0,1fr))') && html.includes('.rules-section { margin-bottom:28px; }'), 'Mobile two-column groups and compact final-section gap');
+  assert.ok(html.includes('.checker-footer a:focus-visible') && html.includes('color:#f5dba7; text-decoration:underline;'), 'Visible keyboard focus and contrast-safe hover');
+
 }
 
 const root = path.resolve(__dirname, '..');
