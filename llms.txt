@@ -27,6 +27,7 @@ complements — but does not replace — a qualified human teacher.
 - Recite: phoneme-level Tajweed feedback and Hifz practice on any āyah.
 - Tadabbur: a 30-day journey of one āyah a day to reflect on, with its root word and a 20-second Tajweed clip. Shareable as an image with the āyah text.
 - Tarakeeb: Arabic roots and word patterns, guided by Idris, an Arabic roots tutor. Free web version: https://qariai.app/arabic-roots
+- Idris Notebook: one Qur'anic word at a time in three steps: understand its meaning and root, trace it, then listen and say it aloud. No microphone and no score.
 - Qur'an games: Qur'an Quest (daily challenge), Tajweed Quest, Harf Writer (letter tracing), Qur'an Connect, Wasl and Cryptogram, with a weekly ranking.
 - Teacher Classroom (coming soon): a class code for teachers to follow students' practice and set āyahs (see "For teachers" under Links).
 
