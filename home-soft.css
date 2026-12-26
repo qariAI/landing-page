@@ -93,7 +93,7 @@ html .qariai-page.sf>section#whats-new#whats-new.lx{background:
 @media(min-width:900px) and (min-height:680px){
  .sf-stack{gap:40px;margin-bottom:40px}
  .sf-card{position:sticky;top:92px}
- .sf-card:nth-child(2){top:106px}.sf-card:nth-child(3){top:120px}.sf-card:nth-child(4){top:134px}
+ .sf-card:nth-child(2){top:106px}.sf-card:nth-child(3){top:120px}.sf-card:nth-child(4){top:134px}.sf-card:nth-child(5){top:148px}
 }
 .sf .lx-bento .lx-b{box-shadow:var(--sf-card)}
 
@@ -170,3 +170,13 @@ html .qariai-page.sf>section#final#final.lx{background:
  [dir=rtl] .sf-card:nth-child(even) .sf-art::after{right:auto;left:-1px;transform:none}
 }
 [dir=rtl] .sf .lx-h1 em{background-image:linear-gradient(265deg,#047857,#0B8F62 55%,#A86F08)}
+
+/* Idris Notebook card: two real app screens, the first in front */
+.sf-nb{position:relative;width:100%;max-width:430px;margin:0 auto;padding-bottom:18px}
+.sf-nb img{display:block;width:54%;height:auto;border-radius:22px;background:#fff;box-shadow:0 16px 36px rgba(12,59,46,.16)}
+.sf-nb img:first-child{position:absolute;inset-inline-end:0;bottom:0;width:50%}
+.sf-nb img:last-child{position:relative}
+.sf-minis--rows{grid-template-columns:1fr;gap:16px}
+.sf-minis--rows li{position:relative;padding-inline-start:58px;min-height:44px}
+.sf-minis--rows .lx-ic{position:absolute;inset-inline-start:0;top:0}
+.sf-minis--rows h4{margin-top:0}
