@@ -33,7 +33,32 @@ links.slice(0,3).forEach(a => check(a.href));
 assert.equal(links[3].href, 'https://qariai.app/privacy');
 for (const file of ['hifz.html', 'ar/hifz-al-quran.html']) {
   const html = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
-  assert.equal((html.match(/<a\b[^>]*href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.qari\.ai"/g) || []).length, 3, file + ': three unchanged CTA fallbacks');
+  const hrefs = [...html.matchAll(/<a\b[^>]*href="(https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.qari\.ai&amp;listing=hands-free-hifz)"/g)].map(m => m[1].replace('&amp;', '&'));
+  assert.equal(hrefs.length, 3, file + ': three custom listing CTA fallbacks');
+  assert.equal((html.match(/"https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.qari\.ai"/g) || []).length, 2, file + ': unchanged JSON-LD store URLs');
+  for (const href of hrefs) {
+    const target = new URL(href);
+    assert.equal(target.searchParams.get('id'), 'app.qari.ai');
+    assert.equal(target.searchParams.get('listing'), 'hands-free-hifz');
+    assert.deepEqual([...target.searchParams.keys()], ['id', 'listing']);
+    const tagged = new URL(tag(href, raw));
+    assert.equal(tagged.searchParams.get('id'), 'app.qari.ai');
+    assert.equal(tagged.searchParams.get('listing'), 'hands-free-hifz');
+    assert.equal(tagged.searchParams.get('referrer'), expected);
+    assert.deepEqual([...tagged.searchParams.keys()], ['id', 'listing', 'referrer']);
+    assert.equal(tag(href, ''), href);
+    assert.equal(tag(href, '?utm_source=youtube&utm_campaign=hands_free_hifz'), href);
+    assert.equal(tag(href, raw.replace('youtube', 'invalid_source')), href);
+    assert.equal(tag(href, raw + '&utm_source=tiktok'), href);
+    assert.equal(tag(href + '&referrer=existing', raw), href + '&referrer=existing');
+  }
+  const pageLinks = hrefs.map(href => ({href}));
+  vm.runInNewContext(code, { URL, URLSearchParams, document: {querySelectorAll: () => pageLinks}, window: {location: {search: raw}} });
+  for (const link of pageLinks) {
+    const target = new URL(link.href);
+    assert.equal(target.searchParams.get('listing'), 'hands-free-hifz');
+    assert.equal(target.searchParams.get('referrer'), expected);
+  }
   assert.equal((html.match(/<script defer src="\/hifz-play-attribution\.js"><\/script>/g) || []).length, 1, file + ': helper included');
 }
-console.log('Passed Hifz campaign referrer tests (English/Arabic CTA wiring, encoded labels, fallback, validation, no new analytics dependency).');
+console.log('Passed Hifz campaign referrer tests (English/Arabic custom listing CTA wiring, encoded labels, fallback, validation, no new analytics dependency).');
