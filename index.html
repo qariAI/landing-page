@@ -2031,8 +2031,8 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
       w:[['كِتَاب','kitāb','فِعَال','book, scripture'],['كَتَبَ','kataba','فَعَلَ','he wrote'],['كَاتِب','kātib','فَاعِل','writer'],['مَكْتُوب','maktūb','مَفْعُول','written'],['مَكْتَبَة','maktaba','مَفْعَلَة','library, bookshop']],
       quiz:['مَكْتُوب','مَفْعُول',['فَاعِل','فِعَال']],total:8},
     elm:{ar:'ع ل م',tr:'ʿ-l-m',slug:'e-l-m',mean:'knowledge',n:854,ay:728,su:85,top:'Al-Baqarah (102×)',
-      w:[['عَلِمَ','ʿalima','فَعَلَ','he knew'],['عَلِيم','ʿalīm','فَعِيل','all-knowing'],['مَعْلُوم','maʿlūm','مَفْعُول','known'],['مُعَلِّم','muʿallim','مُفَعِّل','teacher'],['تَعْلِيم','taʿlīm','تَفْعِيل','teaching']],
-      quiz:['مُعَلِّم','مُفَعِّل',['مَفْعُول','فَعِيل']],total:7},
+      w:[['عَلِمَ','ʿalima','فَعَلَ','he knew'],['عَلِيم','ʿalīm','فَعِيل','all-knowing'],['مَعْلُوم','maʿlūm','مَفْعُول','known'],['مُعَلَّم','muʿallam','مُفَعَّل','one taught'],['تَعْلِيم','taʿlīm','تَفْعِيل','teaching']],
+      quiz:['مُعَلَّم','مُفَعَّل',['مَفْعُول','فَعِيل']],total:7},
     rhm:{ar:'ر ح م',tr:'r-ḥ-m',slug:'r-h-m',mean:'mercy; womb',n:339,ay:313,su:62,top:'Al-Baqarah and Maryam (20× each)',
       w:[['رَحْمَة','raḥma','فَعْلَة','mercy'],['رَحِيم','raḥīm','فَعِيل','merciful'],['رَحِمَ','raḥima','فَعَلَ','he showed mercy'],['أَرْحَام','arḥām','أَفْعَال','wombs, kinship ties'],['مَرْحُوم','marḥūm','مَفْعُول','shown mercy']],
       quiz:['رَحِيم','فَعِيل',['فَعْلَة','مَفْعُول']],total:7},
@@ -2052,7 +2052,7 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
       o.classList.add(ok?'ok':'no');if(!ok)q.querySelector('[data-ok]').classList.add('ok');$('tb-fb').hidden=false;buzz(ok?15:[30,40,30]);track('demo_reflect_quiz',{ok:ok});});});})();
 
   /* ---- Tab 3: Build the word (15 s) ---- */
-  var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعِّل','DOER','مُعَلِّم','teacher'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
+  var ROUNDS=[['فَعَلَ','VERB','عَلِمَ','he knew'],['فَعِيل','ADJECTIVE','عَلِيم','all-knowing'],['مَفْعُول','PASSIVE','مَعْلُوم','known'],['مُفَعَّل','PASSIVE','مُعَلَّم','one taught'],['تَفْعِيل','MASDAR','تَعْلِيم','teaching']];
   var FAMILY=ROUNDS.map(function(r){return r[2];});
   var opts=$('lx-words'),prog=$('lx-means'),start=$('lx-start'),res=$('lx-result'),ring=$('lx-ring'),timeEl=$('lx-time'),ansT=$('lx-ans');
   var order=[],ri=0,score=0,tick=0,t0=0,LEN=15000,C=138.2,lock=false;
