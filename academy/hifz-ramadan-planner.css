@@ -1,0 +1,54 @@
+/* English optional Ramadan planner. Scoped; existing planner remains untouched. */
+.rp { border: 1px solid #b4ded0; border-radius: 22px; background: #fff; padding: 24px; margin: 36px 0; color: #12382c; overflow-wrap: anywhere; scroll-margin-top: 85px; }
+.rp [hidden] { display: none !important; }
+.rp p { line-height: 1.6; margin: 0.5rem 0; }
+.rp h2 { font: 700 clamp(1.2rem,3vw,1.55rem)/1.3 'Merriweather',serif; margin: 0.3rem 0 0.65rem; }
+.rp h3 { font: 700 1.15rem/1.4 'Merriweather',serif; }
+.rp .rp-tag { font-size: .72rem; color: #065f46; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; margin: 0; }
+.rp details { margin: 1rem 0; border: 1px solid #b4ded0; border-radius: 14px; padding: 14px; }
+.rp summary { color: #065f46; font-weight: 750; cursor: pointer; min-height: 44px; display: list-item; align-content: center; }
+.rp .rp-form { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 12px; }
+.rp .rp-field { display:flex; flex-direction:column; gap: 5px; min-width: 0; }
+.rp .rp-field label { font-weight: 700; font-size: .9rem; color:#12382c; }
+.rp .rp-field :is(input,select,textarea) { border: 1.5px solid #a8cec0; background:#f5fbf8; color:#12382c; font: inherit; width:100%; min-width:0; max-width:100%; padding: 10px 12px; border-radius:10px; min-height:44px; box-sizing:border-box; }
+.rp textarea { resize:vertical; }
+.rp .rp-field small, .rp .rp-help { font-size:.82rem; color:#395b50; line-height:1.5; }
+.rp .rp-full { grid-column:1/-1; }
+.rp .rp-button { border:1px solid #075c43; background:#fff; color:#065f46; padding:10px 14px; min-height:44px; font:600 .9rem/1.3 'Inter',sans-serif; border-radius:10px; cursor:pointer; }
+.rp .rp-primary { background:#065f46; color:white; }
+.rp .rp-button:hover { background:#e5f5ec; }
+.rp .rp-primary:hover { background:#064e3b;color:white; }
+.rp :is(button,input,textarea,select,summary,a):focus-visible { outline:3px solid #0b805c; outline-offset:3px; }
+.rp .rp-error { background:#fef2f2; color:#991b1b; border-radius:10px; padding:10px 12px; }
+.rp .rp-warning { background:#fffbeb;color:#854d0e; border:1px solid #f0d38d; border-radius:10px; padding:10px 12px; }
+.rp .rp-results-head { background:#ecfdf5; border:1px solid #b4ded0; border-radius:14px; padding:14px; margin:10px 0; }
+.rp .rp-actions { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.rp .rp-days { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+.rp .rp-days > li { display:grid; grid-template-columns: minmax(100px, .9fr) minmax(140px,1fr) minmax(140px,1.3fr); align-items:start; gap:12px; padding: 13px 10px; border:1px solid #d4e9df; border-radius:12px; }
+.rp .rp-days > li[aria-current="date"] { border:2px solid #065f46; }
+.rp .rp-day-date { color:#234b3e;font-size:.85rem;font-weight:700; }
+.rp .rp-day-date small, .rp .rp-day-detail { display:block; font-weight:400; margin-top:4px; font-size:.75rem; color:#395b50; }
+.rp .rp-task { display:flex; align-items:flex-start; gap: 9px; min-height:44px; font-size:.9rem; line-height:1.4; cursor:pointer; }
+.rp .rp-task input { flex:0 0 21px; width:21px; height:21px; accent-color:#065f46; margin:2px 0; }
+.rp .rp-task-blank { font-size:.8rem;color:#395b50; }
+.rp .rp-feedback { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:8px 0; }
+.rp .rp-links { display:grid; gap:6px; margin-top:14px; font-size:.85rem; }
+.rp .rp-links a { color:#065f46; text-decoration:underline; font-weight:700; }
+.rp .rp-links span { color:#395b50; }
+.rp .rp-print-note { color:#395b50;font-size:.8rem; }
+@media (max-width:640px) { .rp { padding:14px; } .rp .rp-form { grid-template-columns:minmax(0,1fr); } .rp .rp-days > li { grid-template-columns:minmax(0,1fr); gap:4px; } .rp details { padding:10px; } }
+@media (prefers-reduced-motion:reduce) { .rp, .rp * { scroll-behavior:auto!important; transition:none!important; animation:none!important; } }
+@media print {
+  body.rp-printing { background:white!important; color:black!important; overflow:visible!important; }
+  body.rp-printing > :not(.app-wrap) { display:none!important; }
+  body.rp-printing .app-wrap { width:auto; max-width:none; margin:0; padding:0; }
+  body.rp-printing .app-wrap > :not(.rp) { display:none!important; }
+  body.rp-printing .rp { margin:0;padding:0;border:none;color:black;background:white; }
+  body.rp-printing .rp :is(details,.rp-actions,.rp-feedback,.rp-links,.rp-help,.rp-tag) { display:none!important; }
+  body.rp-printing .rp .rp-intro p { color:black; }
+  body.rp-printing .rp .rp-results-head { background:white;color:black; border:1px solid #888; }
+  body.rp-printing .rp .rp-days > li { grid-template-columns:1fr 1fr 1.5fr; break-inside:avoid; border:1px solid #999; color:black; }
+  body.rp-printing .rp .rp-task { min-height:0; color:black; }
+  body.rp-printing .rp .rp-day-date, body.rp-printing .rp small { color:black; }
+  body.rp-printing .rp .rp-days { gap:4px; }
+}
