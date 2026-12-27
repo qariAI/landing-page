@@ -195,6 +195,12 @@
     .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
     .hero__proof{display:flex;flex-wrap:wrap;gap:10px 18px;color:#647168;font-size:12.5px;font-weight:700}
     .phone-wrap{position:relative;display:flex;justify-content:center}
+    .hifz-pause-example{position:relative;width:min(100%,335px);padding:32px 24px;background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 56px rgba(18,56,41,.13);text-align:center}
+    .hifz-pause-example__label{color:var(--green);font-size:14px;font-weight:800;line-height:1.5}
+    .hifz-pause-example__duration{display:block;margin:24px 0 8px;color:var(--deep);font-size:clamp(2rem,8vw,3rem);line-height:1.2;font-weight:800}
+    .hifz-pause-example__caption{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+    .hero__soon{max-width:620px;margin:-14px 0 26px;font-size:14.5px;line-height:1.65;color:#5b4a22}
+    @media(max-width:900px){.hero__soon{margin-left:auto;margin-right:auto}}
     .phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
     .phone{position:relative;width:min(335px,88vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
     /* Hifz results, drawn from the app's own result screen (components/Feedback.tsx) so it stays sharp */
@@ -287,7 +293,7 @@
 @media(max-width:480px){h1,h2,h3,h4,summary{overflow-wrap:break-word}th,td{hyphens:auto}.app-verdict{white-space:normal;flex-shrink:1;border-radius:14px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/hifz-live.css?v=1"/>
+
 <style>/* longer Russian labels on small phones */@media(max-width:370px){.hl .hl-stat span{font-size:10px;padding-inline:2px}.hl .hl-hd{font-size:11px}.hl .hl-surah{font-size:11px;padding-inline:9px}}</style></head>
 <body>
   <nav class="sn" style="position:sticky;top:0" aria-label="QariAI">
@@ -309,6 +315,7 @@
           <span class="eyebrow">Режим хифза + разбор таджвида</span>
           <h1>Укрепите свой хифз. <em>Чтение за чтением.</em></h1>
           <p class="hero__lede">Читайте наизусть, находите ускользающие слова и улучшайте таджвид благодаря персональному разбору ИИ.</p>
+          <p class="hero__soon">Хифз без рук. Читайте наизусть, отложив телефон. QariAI отслеживает чтение слово за словом и показывает, сколько времени длится пауза.</p>
           <div class="hero__actions">
             <a class="button button--solid" href="https://play.google.com/store/apps/details?id=app.qari.ai">Начать хифз</a>
             <a class="button button--ghost" href="#how-it-works">Как это работает</a>
@@ -318,36 +325,12 @@
           </div>
         </div>
         <div class="phone-wrap" aria-label="Хифз без рук">
-          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
-          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="Хифз без рук" data-phase="qari" data-qari="Читает чтец" data-you="Ваша очередь" data-recite="Прочитайте аят {n}" data-hint="Подсказка" data-hintsay="Дальше аят звучит так." data-ayah="Аят" data-pause="Пауза">
-            <p class="hl-sr">Вы читаете по очереди с чтецом. Если вы остановитесь или ошибётесь, прозвучит продолжение.</p>
-            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Пример</span><span class="hl-surah">Аль-Ихляс · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
-            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
-            <div class="hl-mid" aria-hidden="true">
-              <span class="hl-who">Читает чтец</span>
-              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
-              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
-              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
-              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
-              <span class="hl-say" hidden></span>
-              <span class="hl-ref">Аят 1</span>
-            </div>
-            <div class="hl-bar">
-              <button type="button" class="hl-step hl-back" aria-label="Аят −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
-              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>Пауза</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>Продолжить</span></button>
-              <button type="button" class="hl-step hl-skip" aria-label="Аят +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
-            </div>
-            <div class="hl-tap" aria-hidden="true">Коснитесь экрана для паузы</div>
-            <div class="hl-sum">
-              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>Пример</span></div>
-              <div class="hl-big">Аль-Ихляс 1–4: готово</div>
-              <div class="hl-stat"><span><b>1</b>Чисто</span><span><b>1</b>С подсказкой</span><span><b>0</b>Ошибки</span></div>
-              <div class="hl-rows"><div><span>Аят 2</span><span class="hl-chip">Чисто</span></div><div><span>Аят 4</span><span class="hl-chip hl-chip--hint">С подсказкой</span></div></div>
-              <div class="hl-note">Аяты с подсказкой или ошибкой вернутся в повторение раньше.</div>
-              <button type="button" class="hl-again">Повторить ещё раз</button>
-            </div>
-          </div></div>
+          <!-- Illustrative pause-duration example, not a representation of the actual app UI. -->
+          <div class="hifz-pause-example">
+            <div class="hifz-pause-example__label">Хифз без рук · Длительность паузы</div>
+            <strong class="hifz-pause-example__duration">4 секунды</strong>
+            <p class="hifz-pause-example__caption">Иллюстративный пример, не скриншот приложения.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -454,6 +437,5 @@
     </div>
   </footer>
 <script defer src="/_vercel/insights/script.js"></script>
-<script defer src="/hifz-live.js?v=1"></script>
 </body>
 </html>
