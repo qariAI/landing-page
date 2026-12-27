@@ -256,6 +256,43 @@
     .footer-links a{text-decoration:none}
     @media(max-width:900px){.hero__grid,.feature{grid-template-columns:1fr;text-align:center}.hero__lede{margin-left:auto;margin-right:auto}.hero__actions,.hero__proof{justify-content:center}.phone-wrap{margin-top:25px}.truth-grid,.steps{grid-template-columns:1fr}.truth-grid{gap:0}.truth{border-bottom:1px solid rgba(255,255,255,.1)}.feature-copy>p{margin-left:auto;margin-right:auto}.checks{text-align:left}.difference{grid-template-columns:1fr}.teacher{grid-template-columns:1fr;text-align:center}.nav__links a:not(.button){display:none}}
     @media(max-width:580px){.shell{width:min(100% - 28px,1180px)}.nav__links{gap:0}.nav__links .button{padding:11px 15px;font-size:12px}.hero{padding:64px 0}.hero__grid{gap:36px}h1{font-size:clamp(3rem,17vw,4.6rem)}.hero__actions{display:grid}.button{width:100%}.phone{width:min(300px,86vw)}.section{padding:76px 0}.steps{gap:12px}.step{padding:24px}.teacher{padding:28px 22px}.footer-inner{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
+
+    /* Gentle, screen-led Hands-Free Hifz demonstration. */
+    .hero{padding:clamp(30px,4vw,60px) 0}
+    .hero .hero__grid{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);grid-template-areas:"intro demo" "closing demo";grid-template-rows:1fr 1fr;column-gap:clamp(24px,4vw,62px);row-gap:18px;text-align:start}
+    .hero__intro{grid-area:intro;align-self:end;min-width:0}
+    .hero__closing{grid-area:closing;align-self:start;min-width:0}
+    .hero h1{font-size:clamp(2.25rem,3.8vw,3.65rem);line-height:1.04;letter-spacing:-.04em;margin:14px 0 16px;max-width:13ch}
+    html[lang="ar"] .hero h1{line-height:1.4;letter-spacing:0;max-width:none}
+    .hero .eyebrow{margin-bottom:8px;font-size:10px}
+    .hero .soon{margin-bottom:0}
+    .hero .hero__soon{margin:0;max-width:38ch;font-size:clamp(1.05rem,1.7vw,1.22rem);line-height:1.6;color:var(--deep);font-weight:650}
+    .hero .hero__lede{font-size:14px;line-height:1.65;margin:0 0 18px;max-width:48ch}
+    .hero .hero__actions{margin:0 0 16px;gap:8px;justify-content:flex-start}
+    .hero .hero__proof{justify-content:flex-start;gap:6px 10px}
+    .hero .phone-wrap{grid-area:demo;min-width:0;margin:0;align-self:center}
+    .hero .phone-wrap::before{width:100%;height:100%;top:0}
+    .hero .hf-hero-shot{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,9.5rem);align-items:center;gap:14px;text-align:start}
+    .hf-stage{position:relative;isolation:isolate;width:min(100%,320px);aspect-ratio:520/1028;margin:auto;border-radius:24px;overflow:hidden;box-shadow:0 18px 44px rgba(18,56,41,.17);background:#f0f0f0}
+    .hf-stage .hf-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none;opacity:0;visibility:hidden;transition:none}
+    .hf-stage .hf-frame.is-current{opacity:1;visibility:visible;animation:hf-frame-in 230ms ease-out both}
+    .hero .hf-hero-shot figcaption{margin:0;text-align:start;font-size:13px;line-height:1.55}
+    .hf-demo-label{color:var(--green);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
+    .hf-demo-caption{font-size:15px;font-weight:750;line-height:1.45;color:var(--deep);min-height:4.4em;margin-bottom:10px}
+    .hf-steps{display:grid;gap:6px}
+    .hf-steps button,.hf-toggle{font:inherit;font-size:12px;font-weight:700;line-height:1.25;color:var(--deep);border:1px solid var(--line);background:rgba(255,255,255,.7);border-radius:11px;padding:7px 8px;cursor:pointer;text-align:start;min-height:44px}
+    .hf-steps button{display:flex;align-items:center;gap:6px}
+    .hf-steps button span{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e6eee8;color:var(--green);font-size:11px}
+    .hf-steps button[aria-pressed="true"]{border-color:var(--green);background:#e4f1e8;color:#124c36}
+    .hf-steps button[aria-pressed="true"] span{background:var(--green);color:white}
+    .hf-steps button:focus-visible,.hf-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+    .hf-toggle{margin-top:8px;width:100%;text-align:center}
+    .hf-disclaimer{display:block;margin-top:9px;font-size:11px;line-height:1.4;color:var(--muted)}
+    .hf-controls[hidden],.hf-toggle[hidden]{display:none}
+    @media(max-width:1000px){.hero .hero__grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "demo" "closing";grid-template-rows:auto;gap:14px;text-align:center}.hero__intro,.hero__closing{align-self:auto}.hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:none;margin:10px 0}.hero .hero__soon,.hero .hero__lede{margin-inline:auto}.hero .hero__actions,.hero .hero__proof{justify-content:center}.hero .hf-hero-shot{max-width:520px;grid-template-columns:minmax(0,1fr) 9.5rem}.hero .hf-stage{width:min(100%,290px)}}
+    @media(max-width:580px){.hero{padding:20px 0 34px}.hero .hero__grid{gap:14px}.hero h1{font-size:clamp(1.85rem,7vw,2.55rem);line-height:1.1}.hero .hero__soon{font-size:15px;line-height:1.45}.hero .eyebrow{display:none}.hero .eyebrow+br{display:none}.hero .hf-hero-shot{grid-template-columns:minmax(0,1fr);gap:10px}.hero .hf-stage{width:min(100%,265px)}.hero .hf-hero-shot figcaption{text-align:center}.hf-demo-caption{min-height:2.9em;margin-bottom:7px}.hf-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.hf-steps button{font-size:12px}.hf-demo-label{margin-bottom:4px}.hf-toggle{width:auto;min-width:110px}.hf-disclaimer{margin-top:6px}.hero .hero__actions{display:grid}}
+    @keyframes hf-frame-in{from{opacity:0}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.hf-stage .hf-frame{animation:none!important;transition:none!important}}
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=6"/>
@@ -277,11 +314,37 @@
   <main>
     <section class="hero">
       <div class="shell hero__grid">
-        <div>
+        <div class="hero__intro">
           <span class="eyebrow">Hifz mode + Tajweed feedback</span><br><span class="soon">New: hands-free Hifz</span>
           <h1>Strengthen your Hifz. <em>One recitation at a time.</em></h1>
-          <p class="hero__lede">Recite from memory, catch the words that slip and improve your Tajweed with personalised AI feedback.</p>
           <p class="hero__soon">Recite from memory with your phone set down. QariAI follows word by word and displays how long you have paused.</p>
+        </div>
+        <div class="phone-wrap" aria-label="Hands-free Hifz">
+          <figure class="hf-hero-shot" data-hf-demo>
+            <div class="hf-stage">
+            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/en-start.webp" width="520" height="1028" alt="Hands-Free Hifz start card with surah and ayah selection, Hide Text switch and Start reciting button." aria-hidden="true" decoding="async">
+            <img class="hf-frame is-current" data-hf-frame src="/images/hifz-walkthrough/en-follow.webp" width="520" height="1028" alt="Hands-Free Hifz screen example showing Al-Mulk 67:1, six of nine words caught and a silence timer." aria-hidden="false" decoding="async">
+            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/en-next.webp" width="520" height="1028" alt="Hands-Free Hifz example showing the next ayah at 2 of 10 and three of eleven words caught." aria-hidden="true" decoding="async">
+            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/en-skip.webp" width="520" height="1028" alt="Al-Mulk 67:2 example with caught words in green, a skipped word in red, and word progress." aria-hidden="true" decoding="async">
+            </div>
+            <figcaption>
+              <div class="hf-demo-label">Illustrative demo</div>
+              <p class="hf-demo-caption" data-hf-caption>Words turn green as you recite; the screen shows pause duration.</p>
+              <div class="hf-controls" data-hf-controls hidden>
+                <div class="hf-steps">
+                <button type="button" data-hf-step data-summary="Choose a sūrah, then start reciting. Hide Text to practise from memory." aria-pressed="false"><span aria-hidden="true">1</span>Start</button>
+                <button type="button" data-hf-step data-summary="Words turn green as you recite; the screen shows pause duration." aria-pressed="true"><span aria-hidden="true">2</span>Follows your words</button>
+                <button type="button" data-hf-step data-summary="Finish an āyah and the next opens automatically, without a tap." aria-pressed="false"><span aria-hidden="true">3</span>Next āyah automatically</button>
+                <button type="button" data-hf-step data-summary="A missed word turns red, so you can see what you skipped." aria-pressed="false"><span aria-hidden="true">4</span>See skipped word</button>
+                </div>
+                <button class="hf-toggle" type="button" data-hf-toggle data-play="Play demo" data-pause="Pause demo">Play demo</button>
+              </div>
+              <small class="hf-disclaimer">App-screen examples · no microphone or recording on this page.</small>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="hero__closing">
+          <p class="hero__lede">Recite from memory, catch the words that slip and improve your Tajweed with personalised AI feedback.</p>
           <div class="hero__actions">
             <a class="button button--solid" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;listing=hands-free-hifz">Start Hifz practice</a>
             <a class="button button--ghost" href="#how-it-works">See how it works</a>
@@ -289,12 +352,6 @@
           <div class="hero__proof">
             <span>Free to start on Android</span><span>•</span><span>Practise between teacher sessions</span>
           </div>
-        </div>
-        <div class="phone-wrap" aria-label="Hands-free Hifz">
-          <figure class="hf-hero-shot">
-            <img src="/images/hifz-walkthrough/en-follow.webp" width="520" height="1028" alt="Hands-Free Hifz screen example showing Al-Mulk 67:1, six of nine words caught and a silence timer." decoding="async">
-            <figcaption>App-screen example: live word following and pause duration.</figcaption>
-          </figure>
         </div>
       </div>
     </section>
@@ -418,6 +475,49 @@
       <div class="footer-links"><a href="https://qariai.app/academy">Learn</a><a href="https://qariai.app/about">About</a><a href="https://qariai.app/privacy">Privacy</a><a href="mailto:salam@qariai.app">Contact</a></div><span class="lang-row" style="font-size:0.8rem;color:#94a3b8;"><a href="/ar/hifz-al-quran" style="color:#94a3b8;text-decoration:none;">العربية</a> · <a href="/fr/memoriser-le-coran" style="color:#94a3b8;text-decoration:none;">Français</a> · <a href="/ms/hafazan-al-quran" style="color:#94a3b8;text-decoration:none;">Bahasa Melayu</a> · <a href="/tr/hafizlik" style="color:#94a3b8;text-decoration:none;">Türkçe</a> · <a href="/ur/hifz-e-quran" style="color:#94a3b8;text-decoration:none;">اردو</a> · <a href="/ru/zauchivanie-korana" style="color:#94a3b8;text-decoration:none;">Русский</a></span>
     </div>
   </footer>
+<script>
+(function(){
+  'use strict';
+  const demo=document.querySelector('[data-hf-demo]');
+  if(!demo)return;
+  const frames=Array.from(demo.querySelectorAll('[data-hf-frame]'));
+  const buttons=Array.from(demo.querySelectorAll('[data-hf-step]'));
+  const caption=demo.querySelector('[data-hf-caption]');
+  const controls=demo.querySelector('[data-hf-controls]');
+  const toggle=demo.querySelector('[data-hf-toggle]');
+  const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let current=1, timer=null, playing=false;
+  function clear(){if(timer!==null){window.clearTimeout(timer);timer=null;}}
+  function schedule(){clear();if(playing&&!document.hidden&&!motion.matches){timer=window.setTimeout(function(){show((current+1)%frames.length);schedule();},4000);}}
+  function show(index){
+    current=index;
+    frames.forEach(function(frame,i){frame.classList.toggle('is-current',i===index);frame.setAttribute('aria-hidden',String(i!==index));});
+    buttons.forEach(function(button,i){button.setAttribute('aria-pressed',String(i===index));});
+    caption.textContent=buttons[index].dataset.summary;
+  }
+  function setPlaying(value){
+    playing=value&&!motion.matches;
+    toggle.textContent=playing?toggle.dataset.pause:toggle.dataset.play;
+    toggle.hidden=motion.matches;
+    schedule();
+  }
+  function motionChanged(){setPlaying(false);}
+  function init(){
+    if(frames.length!==4||buttons.length!==4)return;
+    controls.hidden=false;
+    buttons.forEach(function(button,index){button.addEventListener('click',function(){setPlaying(false);show(index);});});
+    toggle.addEventListener('click',function(){setPlaying(!playing);});
+    document.addEventListener('visibilitychange',schedule);
+    if(motion.addEventListener){motion.addEventListener('change',motionChanged);}else if(motion.addListener){motion.addListener(motionChanged);}
+    if(!motion.matches){show(0);setPlaying(true);}else{show(1);setPlaying(false);}
+  }
+  // Leave the existing static example visible if any frame cannot load.
+  Promise.all(frames.map(function(frame){
+    if(frame.decode)return frame.decode();
+    return new Promise(function(resolve,reject){if(frame.complete){frame.naturalWidth?resolve():reject();}else{frame.addEventListener('load',resolve,{once:true});frame.addEventListener('error',reject,{once:true});}});
+  })).then(init).catch(function(){});
+})();
+</script>
 <script defer src="/hifz-play-attribution.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
