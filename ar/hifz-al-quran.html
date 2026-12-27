@@ -314,26 +314,23 @@
     .hero .phone-wrap{grid-area:demo;min-width:0;margin:0;align-self:center}
     .hero .phone-wrap::before{width:100%;height:100%;top:0}
     .hero .hf-hero-shot{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,9.5rem);align-items:center;gap:14px;text-align:start}
-    .hf-stage{position:relative;isolation:isolate;width:min(100%,320px);aspect-ratio:520/1028;margin:auto;border-radius:24px;overflow:hidden;box-shadow:0 18px 44px rgba(18,56,41,.17);background:#f0f0f0}
-    .hf-stage .hf-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none;opacity:0;visibility:hidden;transition:none}
-    .hf-stage .hf-frame.is-current{opacity:1;visibility:visible;animation:hf-frame-in 230ms ease-out both}
-    .hero .hf-hero-shot figcaption{margin:0;text-align:start;font-size:13px;line-height:1.55}
+    .hf-stage{position:relative;width:min(100%,330px);aspect-ratio:700/1384;margin:auto;border-radius:24px;overflow:hidden;box-shadow:0 18px 44px rgba(18,56,41,.17);background:#fff}
+    .hf-stage img,.hf-stage svg{display:block;width:100%;height:100%;border-radius:0;box-shadow:none}
+    .hf-stage [hidden],.hf-controls[hidden],.hf-toggle[hidden]{display:none!important}
+    .hf-stage svg{font-family:Arial,'Noto Naskh Arabic',sans-serif}
+    .hf-hero-shot figcaption{margin:0;text-align:start;font-size:13px;line-height:1.55}
     .hf-demo-label{color:var(--green);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
-    .hf-demo-caption{font-size:15px;font-weight:750;line-height:1.45;color:var(--deep);min-height:4.4em;margin-bottom:10px}
-    .hf-steps{display:grid;gap:6px}
-    .hf-steps button,.hf-toggle{font:inherit;font-size:12px;font-weight:700;line-height:1.25;color:var(--deep);border:1px solid var(--line);background:rgba(255,255,255,.7);border-radius:11px;padding:7px 8px;cursor:pointer;text-align:start;min-height:44px}
-    .hf-steps button{display:flex;align-items:center;gap:6px}
-    .hf-steps button span{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e6eee8;color:var(--green);font-size:11px}
-    .hf-steps button[aria-pressed="true"]{border-color:var(--green);background:#e4f1e8;color:#124c36}
-    .hf-steps button[aria-pressed="true"] span{background:var(--green);color:white}
-    .hf-steps button:focus-visible,.hf-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-    .hf-toggle{margin-top:8px;width:100%;text-align:center}
-    .hf-disclaimer{display:block;margin-top:9px;font-size:11px;line-height:1.4;color:var(--muted)}
-    .hf-controls[hidden],.hf-toggle[hidden]{display:none}
+    .hf-demo-caption{font-size:16px;font-weight:750;line-height:1.45;color:var(--deep);min-height:5.5em;margin-bottom:10px}
+    .hf-control-row{display:grid;gap:7px}
+    .hf-control-row button{font:inherit;font-size:13px;font-weight:700;line-height:1.3;color:var(--deep);border:1px solid var(--line);background:rgba(255,255,255,.8);border-radius:11px;padding:10px 9px;cursor:pointer;text-align:center;min-height:44px}
+    .hf-control-row .hf-toggle{background:var(--green);color:#fff;border-color:var(--green)}
+    .hf-control-row button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+    .hf-demo-help{font-size:11px;color:var(--muted);margin-top:10px}
+    .hf-word.is-revealed{animation:hf-word-in 180ms ease-out both}
+    @keyframes hf-word-in{from{opacity:0}to{opacity:1}}
     @media(max-width:1000px){.hero .hero__grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "demo" "closing";grid-template-rows:auto;gap:14px;text-align:center}.hero__intro,.hero__closing{align-self:auto}.hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:none;margin:10px 0}.hero .hero__soon,.hero .hero__lede{margin-inline:auto}.hero .hero__actions,.hero .hero__proof{justify-content:center}.hero .hf-hero-shot{max-width:520px;grid-template-columns:minmax(0,1fr) 9.5rem}.hero .hf-stage{width:min(100%,290px)}}
-    @media(max-width:580px){.hero{padding:20px 0 34px}.hero .hero__grid{gap:14px}.hero h1{font-size:clamp(1.85rem,7vw,2.55rem);line-height:1.1}.hero .hero__soon{font-size:15px;line-height:1.45}.hero .eyebrow{display:none}.hero .eyebrow+br{display:none}.hero .hf-hero-shot{grid-template-columns:minmax(0,1fr);gap:10px}.hero .hf-stage{width:min(100%,265px)}.hero .hf-hero-shot figcaption{text-align:center}.hf-demo-caption{min-height:2.9em;margin-bottom:7px}.hf-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.hf-steps button{font-size:12px}.hf-demo-label{margin-bottom:4px}.hf-toggle{width:auto;min-width:110px}.hf-disclaimer{margin-top:6px}.hero .hero__actions{display:grid}}
-    @keyframes hf-frame-in{from{opacity:0}to{opacity:1}}
-    @media(prefers-reduced-motion:reduce){.hf-stage .hf-frame{animation:none!important;transition:none!important}}
+    @media(max-width:580px){.hero{padding:20px 0 34px}.hero .hero__grid{gap:14px}.hero h1{font-size:clamp(1.85rem,7vw,2.55rem);line-height:1.1}.hero .hero__soon{font-size:15px;line-height:1.45}.hero .eyebrow{display:none}.hero .eyebrow+br{display:none}.hero .hf-hero-shot{grid-template-columns:minmax(0,1fr);gap:10px}.hero .hf-stage{width:min(100%,265px)}.hero .hf-hero-shot figcaption{text-align:center}.hf-demo-caption{min-height:2.9em;margin-bottom:7px}.hf-control-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.hf-control-row button{font-size:12px}.hf-demo-label{margin-bottom:4px}.hf-demo-help{margin-top:6px}.hero .hero__actions{display:grid}}
+    @media(prefers-reduced-motion:reduce){.hf-word{animation:none!important}}
   </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=6"/>
@@ -363,28 +360,22 @@
           <p class="hero__soon">اتلُ من ذاكرتك وهاتفك جانبًا، يتابعك QariAI كلمةً كلمة ويعرض مدة توقّفك عن التلاوة.</p>
         </div>
         <div class="phone-wrap" aria-label="الحفظ دون لمس">
-          <figure class="hf-hero-shot" data-hf-demo>
-            <div class="hf-stage">
-            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/ar-start.webp" width="520" height="1028" alt="واجهة بدء الحفظ دون لمس مع اختيار السورة والآيات وخيار إخفاء النص وزر ابدأ التلاوة." aria-hidden="true" decoding="async">
-            <img class="hf-frame is-current" data-hf-frame src="/images/hifz-walkthrough/ar-follow.webp" width="520" height="1028" alt="مثال لواجهة الحفظ دون لمس، سورة الملك، مع الكلمات الخضراء وعدد الكلمات التي التُقطت ومدة التوقّف." aria-hidden="false" decoding="async">
-            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/ar-next.webp" width="520" height="1028" alt="مثال للآية التالية من سورة الملك مع متابعة الكلمات والتقدّم في الآيات." aria-hidden="true" decoding="async">
-            <img class="hf-frame" data-hf-frame src="/images/hifz-walkthrough/ar-skip.webp" width="520" height="1028" alt="مثال لآية من سورة الملك مع كلمات خضراء وكلمة حمراء وعدد الكلمات التي التُقطت." aria-hidden="true" decoding="async">
-            </div>
-            <figcaption>
-              <div class="hf-demo-label">عرض توضيحي</div>
-              <p class="hf-demo-caption" data-hf-caption>تخضرّ الكلمات عند نطقها، ويعرض التطبيق مدة التوقّف.</p>
-              <div class="hf-controls" data-hf-controls hidden>
-                <div class="hf-steps">
-                <button type="button" data-hf-step data-summary="اختر السورة وابدأ التلاوة. فعّل «إخفاء النص» لتختبر حفظك." aria-pressed="false"><span aria-hidden="true">١</span>ابدأ التلاوة</button>
-                <button type="button" data-hf-step data-summary="تخضرّ الكلمات عند نطقها، ويعرض التطبيق مدة التوقّف." aria-pressed="true"><span aria-hidden="true">٢</span>يتابعك كلمةً كلمة</button>
-                <button type="button" data-hf-step data-summary="عند إتمام الآية تُفتح الآية التالية تلقائيًا دون لمس الشاشة." aria-pressed="false"><span aria-hidden="true">٣</span>الآية التالية تلقائيًا</button>
-                <button type="button" data-hf-step data-summary="الكلمة التي تفوتك تصير حمراء، لتعرف ما فاتك." aria-pressed="false"><span aria-hidden="true">٤</span>اعرف ما فاتك</button>
-                </div>
-                <button class="hf-toggle" type="button" data-hf-toggle data-play="تشغيل العرض" data-pause="إيقاف العرض">تشغيل العرض</button>
-              </div>
-              <small class="hf-disclaimer">أمثلة من واجهة التطبيق، دون استخدام الميكروفون أو التسجيل في هذه الصفحة.</small>
-            </figcaption>
-          </figure>
+          <figure class="hf-hero-shot" data-hf-demo data-captions="[&quot;ابدأ والكلمات مخفية.&quot;,&quot;تظهر كل كلمة باللون الأخضر عند نطقها.&quot;,&quot;توقّف متى احتجت؛ تبقى الكلمات المتبقية مخفية.&quot;,&quot;عند إتمام الآية تُفتح الآية التالية تلقائيًا.&quot;,&quot;الآية التالية جاهزة، وكلماتها مخفية.&quot;]" data-silence="صمت 0.3 ث" data-pause-status="توقّف · 3.2 ث" data-listening="يستمع…">
+ <div class="hf-stage"><img data-hf-fallback src="/images/hifz-walkthrough/hf-hide-ar.webp" width="700" height="1384" alt="مثال لإخفاء النص في الحفظ دون لمس، سورة الملك 67:1، خمس كلمات خضراء وأربع كلمات لا تزال مخفية." decoding="async"><svg data-hf-screen hidden viewBox="0 0 700 1384" role="img" aria-label="مثال لإخفاء النص في الحفظ دون لمس، سورة الملك 67:1، خمس كلمات خضراء وأربع كلمات لا تزال مخفية." xmlns="http://www.w3.org/2000/svg">
+ <defs><image id="hf-verse" data-sprite href="/images/hifz-walkthrough/hf-verse67-1.webp" x="70" y="584" width="580" height="260"/><clipPath id="hf-w0"><rect x="535" y="596" width="92" height="112"/></clipPath><clipPath id="hf-w1"><rect x="430" y="596" width="105" height="112"/></clipPath><clipPath id="hf-w2"><rect x="349" y="596" width="81" height="112"/></clipPath><clipPath id="hf-w3"><rect x="240" y="596" width="109" height="112"/></clipPath><clipPath id="hf-w4"><rect x="155" y="596" width="85" height="112"/></clipPath><clipPath id="hf-w5"><rect x="82" y="596" width="73" height="112"/></clipPath><clipPath id="hf-w6"><rect x="544" y="716" width="79" height="107"/></clipPath><clipPath id="hf-w7"><rect x="449" y="716" width="95" height="107"/></clipPath><clipPath id="hf-w8"><rect x="357" y="716" width="92" height="107"/></clipPath></defs>
+ <image href="/images/hifz-walkthrough/hf-hide-ar.webp" width="700" height="1384"/>
+ <rect x="73" y="520" width="554" height="380" fill="white"/><rect x="75" y="1014" width="550" height="77" fill="white"/><rect x="70" y="1150" width="557" height="55" fill="white"/><rect x="535" y="366" width="72" height="35" fill="#f5f5f5"/><rect x="267" y="364" width="70" height="42" fill="white"/><rect x="84" y="354" width="208" height="58" rx="29" fill="#f5f5f5" stroke="#e5e5e5" stroke-width="2"/>
+ <text data-ref x="571" y="392" text-anchor="middle" font-size="28" font-weight="700" fill="#1c1c1e">67:1</text><text data-progress x="302" y="392" text-anchor="middle" font-size="26" fill="#66666b">1/10</text>
+ <g transform="translate(252 372)" stroke="#d3a43f" stroke-width="3" stroke-linecap="round"><path d="M-8 8v4 M-2 2v16 M4 0v20 M10 5v10 M16 8v4"/></g>
+ <text data-status x="175" y="390" text-anchor="middle" font-size="22" fill="#66666b">صمت 0.3 ث</text>
+ <line data-slot x1="545" x2="615" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="435" x2="525" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="353" x2="420" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="250" x2="336" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="164" x2="226" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="94" x2="150" y1="691" y2="691" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="552" x2="616" y1="804" y2="804" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="458" x2="536" y1="804" y2="804" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-slot x1="375" x2="442" y1="804" y2="804" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="533" x2="617" y1="635" y2="635" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="432" x2="513" y1="635" y2="635" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="311" x2="415" y1="635" y2="635" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="176" x2="294" y1="635" y2="635" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="493" x2="617" y1="747" y2="747" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="399" x2="482" y1="747" y2="747" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="268" x2="384" y1="747" y2="747" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="170" x2="258" y1="747" y2="747" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="84" x2="151" y1="747" y2="747" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="521" x2="615" y1="861" y2="861" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><line data-next-slot x1="402" x2="507" y1="861" y2="861" stroke="#cfcfd2" stroke-width="3" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w0)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w1)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w2)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w3)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w4)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w5)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w6)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w7)" visibility="hidden"/><use class="hf-word" data-word href="#hf-verse" clip-path="url(#hf-w8)" visibility="hidden"/>
+ <rect x="375" y="1023" width="240" height="55" rx="28" fill="#f5f5f5" stroke="#e5e5e5" stroke-width="2"/>
+ <circle cx="585" cy="1050" r="12" stroke="#e5e5e5" stroke-width="4" fill="none"/><circle data-ring cx="585" cy="1050" r="12" stroke="#d3a43f" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="0 75.398" transform="rotate(-90 585 1050)"/>
+ <text data-count x="479" y="1058" text-anchor="middle" font-size="20" fill="#66666b"></text>
+ <text data-heard x="626" y="1187" text-anchor="start" direction="rtl" style="unicode-bidi:plaintext" font-size="24" fill="#1c1c1e"></text>
+ </svg></div>
+ <figcaption><div class="hf-demo-label">عرض توضيحي · دون ميكروفون</div><p class="hf-demo-caption" data-hf-caption>تظهر كل كلمة باللون الأخضر عند نطقها.</p><div class="hf-controls" data-hf-controls hidden><div class="hf-control-row"><button class="hf-toggle" type="button" data-hf-toggle data-play="تشغيل العرض" data-pause="إيقاف العرض">تشغيل العرض</button><button type="button" data-hf-step>الخطوة التالية</button><button type="button" data-hf-replay>إعادة العرض</button></div></div><p class="hf-demo-help">مثال للواجهة؛ لا يستخدم هذا العرض الميكروفون أو يسجّل صوتًا.</p></figcaption>
+ </figure>
         </div>
         <div class="hero__closing">
           <p class="hero__lede">اتلُ من ذاكرتك، واكتشف الكلمات التي تفلت منك، وحسّن تجويدك بملاحظات شخصية بالذكاء الاصطناعي.</p>
@@ -520,45 +511,43 @@
   </footer>
 <script>
 (function(){
-  'use strict';
-  const demo=document.querySelector('[data-hf-demo]');
-  if(!demo)return;
-  const frames=Array.from(demo.querySelectorAll('[data-hf-frame]'));
-  const buttons=Array.from(demo.querySelectorAll('[data-hf-step]'));
-  const caption=demo.querySelector('[data-hf-caption]');
-  const controls=demo.querySelector('[data-hf-controls]');
-  const toggle=demo.querySelector('[data-hf-toggle]');
-  const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
-  let current=1, timer=null, playing=false;
-  function clear(){if(timer!==null){window.clearTimeout(timer);timer=null;}}
-  function schedule(){clear();if(playing&&!document.hidden&&!motion.matches){timer=window.setTimeout(function(){show((current+1)%frames.length);schedule();},4000);}}
-  function show(index){
-    current=index;
-    frames.forEach(function(frame,i){frame.classList.toggle('is-current',i===index);frame.setAttribute('aria-hidden',String(i!==index));});
-    buttons.forEach(function(button,i){button.setAttribute('aria-pressed',String(i===index));});
-    caption.textContent=buttons[index].dataset.summary;
-  }
-  function setPlaying(value){
-    playing=value&&!motion.matches;
-    toggle.textContent=playing?toggle.dataset.pause:toggle.dataset.play;
-    toggle.hidden=motion.matches;
-    schedule();
-  }
-  function motionChanged(){setPlaying(false);}
-  function init(){
-    if(frames.length!==4||buttons.length!==4)return;
-    controls.hidden=false;
-    buttons.forEach(function(button,index){button.addEventListener('click',function(){setPlaying(false);show(index);});});
-    toggle.addEventListener('click',function(){setPlaying(!playing);});
-    document.addEventListener('visibilitychange',schedule);
-    if(motion.addEventListener){motion.addEventListener('change',motionChanged);}else if(motion.addListener){motion.addListener(motionChanged);}
-    if(!motion.matches){show(0);setPlaying(true);}else{show(1);setPlaying(false);}
-  }
-  // Leave the existing static example visible if any frame cannot load.
-  Promise.all(frames.map(function(frame){
-    if(frame.decode)return frame.decode();
-    return new Promise(function(resolve,reject){if(frame.complete){frame.naturalWidth?resolve():reject();}else{frame.addEventListener('load',resolve,{once:true});frame.addEventListener('error',reject,{once:true});}});
-  })).then(init).catch(function(){});
+ 'use strict';
+ const root=document.querySelector('[data-hf-demo]');if(!root)return;
+ const svg=root.querySelector('[data-hf-screen]'),fallback=root.querySelector('[data-hf-fallback]'),controls=root.querySelector('[data-hf-controls]'),caption=root.querySelector('[data-hf-caption]'),toggle=root.querySelector('[data-hf-toggle]'),step=root.querySelector('[data-hf-step]'),replay=root.querySelector('[data-hf-replay]');
+ const words=[...svg.querySelectorAll('[data-word]')], slots=[...svg.querySelectorAll('[data-slot]')], nextSlots=[...svg.querySelectorAll('[data-next-slot]')], motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const ref=svg.querySelector('[data-ref]'),progress=svg.querySelector('[data-progress]'),status=svg.querySelector('[data-status]'),count=svg.querySelector('[data-count]'),ring=svg.querySelector('[data-ring]'),heard=svg.querySelector('[data-heard]');
+ const ar=document.documentElement.lang==='ar';
+ // The words below are transcriptions from Quran.com Al-Mulk 67:1; the green Qur'anic glyphs are unmodified approved artwork.
+ const transcript=['تبارك','الذي','بيده','الملك','وهو','على','كل','شيء','قدير'];
+ // One continuous illustrative recitation. Hide Text stays on; completion advances after the app's 900ms delay.
+ const stages=[{n:0,d:1200,c:0},{n:1,d:650,c:1},{n:2,d:650,c:1},{n:3,d:650,c:1},{n:4,d:650,c:1},{n:5,d:3200,c:1},{n:5,d:1500,c:2,p:true},{n:6,d:680,c:1},{n:7,d:680,c:1},{n:8,d:680,c:1},{n:9,d:900,c:3},{n:0,d:2500,c:4,next:true}];
+ let index=5,timer=null,playing=false;
+ const caps=JSON.parse(root.dataset.captions);
+ function clear(){if(timer!==null){window.clearTimeout(timer);timer=null;}}
+ function show(i){
+  index=i;const x=stages[i],total=x.next?11:9;
+  words.forEach((word,j)=>{const on=!x.next&&j<x.n;word.setAttribute('visibility',on?'visible':'hidden');word.classList.toggle('is-revealed',on);});
+  slots.forEach((line,j)=>{line.setAttribute('visibility',!x.next&&j>=x.n?'visible':'hidden');line.setAttribute('stroke',j===x.n?'#d3a43f':'#cfcfd2');});
+  nextSlots.forEach((line,j)=>{line.setAttribute('visibility',x.next?'visible':'hidden');line.setAttribute('stroke',j===0?'#d3a43f':'#cfcfd2');});
+  ref.textContent=x.next?'67:2':'67:1';progress.textContent=x.next?'2/10':'1/10';
+  status.textContent=x.p?root.dataset.pauseStatus:root.dataset.silence;
+  count.textContent=(ar?'التُقط ':'Caught ')+x.n+'/'+total+' ('+Math.round(x.n/total*100)+'%)';
+  ring.setAttribute('stroke-dasharray',(x.n/total*75.398)+' 75.398');
+  heard.textContent=x.n?transcript.slice(Math.max(0,x.n-5),x.n).join(' '):root.dataset.listening;
+  caption.textContent=caps[x.c];
+  svg.setAttribute('aria-label',(ar?'مثال توضيحي: ':'Illustrative app screen: ')+(x.next?'67:2':'67:1')+' · '+count.textContent+' · '+caps[x.c]);
+ }
+ function schedule(){clear();if(playing&&!document.hidden&&!motion.matches)timer=window.setTimeout(()=>{show((index+1)%stages.length);schedule();},stages[index].d);}
+ function play(on){playing=on&&!motion.matches;toggle.textContent=playing?toggle.dataset.pause:toggle.dataset.play;toggle.hidden=motion.matches;schedule();}
+ function init(){fallback.hidden=true;svg.removeAttribute('hidden');controls.hidden=false;
+  toggle.addEventListener('click',()=>play(!playing));step.addEventListener('click',()=>{play(false);show((index+1)%stages.length);});
+  replay.addEventListener('click',()=>{const wasPlaying=playing;play(false);show(0);play(wasPlaying);});
+  document.addEventListener('visibilitychange',schedule);
+  const reduced=()=>play(false);if(motion.addEventListener)motion.addEventListener('change',reduced);else if(motion.addListener)motion.addListener(reduced);
+  show(motion.matches?5:0);play(!motion.matches);
+ }
+ // Keep original Hide Text screenshot as fallback if either image is unavailable.
+ Promise.all([fallback,svg.querySelector('[data-sprite]')].map(el=>{const img=new Image();const source=el.getAttribute('src')||el.getAttribute('href');if(img.decode){img.src=source;return img.decode();}return new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=source;});})).then(init).catch(()=>{});
 })();
 </script>
 <script defer src="/hifz-play-attribution.js"></script>
