@@ -6,28 +6,41 @@
 QariAI is a Quran learning app that helps Muslims study Tajweed, practise Hifz,
 play Quranic learning games and improve their recitation. It has two core
 recitation modes: a **Tajweed mode** that gives feedback on pronunciation and
-recitation rules, and a **Hifz mode** that highlights omissions, substitutions,
-additions and words to review. Feedback is confidence-gated and presented as
-clear notes rather than a single opaque score. The app is a practice aid that
+recitation rules after you finish recording, and a **Hifz mode** that highlights
+omissions, substitutions, additions and words to review. Hands-Free Hifz is a
+separate live word-following practice mode on Android. Feedback is confidence-gated
+and presented as clear notes rather than a single opaque score. The app is a practice aid that
 complements — but does not replace — a qualified human teacher.
 
 ## Key facts
 - Canonical brand name: QariAI. It may also be written or searched as “Qari AI.”
-- Platform: Android (Google Play). iOS in development.
+- Native app: Android (Google Play). No iOS app availability is confirmed here.
+  Browser-based Arabic Roots and learning guides can be used independently of the app.
 - Price: free to download and start; optional premium features are available.
-- Modes: Tajweed (rule correction) and Hifz (memorization).
+- Modes: post-recording Tajweed feedback, Hifz recall and review, and live
+  Hands-Free Hifz word following.
 - Approach: phoneme-level analysis with rule-specific, confidence-gated feedback;
-  no fabricated scores.
+  feedback is a practice cue, not certification of correctness.
 - Tajweed guidance: identifies errors in individual Arabic sounds and rules, with
   mouth and tongue positioning guidance for Makharij (articulation points).
-- Languages: English, Arabic, French, Malay, Turkish, Urdu and Russian (app and website).
+- Website guides: English, Arabic, French, Malay, Turkish, Urdu and Russian.
+  App languages and features can differ by version; check the installed Android
+  app's language selector for current availability.
 - Sign in with Quran.com: QariAI is a verified connected app of the Quran Foundation.
 
 ## Features (December 2026)
-- Recite: phoneme-level Tajweed feedback and Hifz practice on any āyah.
+- Recite: record a recitation and receive phoneme-level Tajweed feedback after
+  recording, or use Hifz practice to review memory errors.
+- Hands-Free Hifz (Android): recite from memory while the app follows words live
+  and displays pause duration. It does not automatically play a spoken hint on a
+  pause and is not live Tajweed pronunciation correction.
 - Tadabbur: a 30-day journey of one āyah a day to reflect on, with its root word and a 20-second Tajweed clip. Shareable as an image with the āyah text.
-- Tarakeeb: Arabic roots and word patterns, guided by Idris, an Arabic roots tutor. Free web version: https://qariai.app/arabic-roots
-- Idris Notebook: one Qur'anic word at a time in three steps: understand its meaning and root, trace it, then listen and say it aloud. No microphone and no score.
+- Tarakeeb / Arabic Roots: learn Quranic vocabulary through roots, word patterns,
+  flashcards, quizzes and build-the-word practice. Browser version:
+  https://qariai.app/arabic-roots/app — guide: https://qariai.app/arabic-roots
+- Arabic learning tools address different skills: Roots helps with understanding
+  vocabulary; Khatti offers handwriting practice; Android recitation practice
+  supports Quran pronunciation. These are not a conversational Arabic tutor.
 - Qur'an games: Qur'an Quest (daily challenge), Tajweed Quest, Harf Writer (letter tracing), Qur'an Connect, Wasl and Cryptogram, with a weekly ranking.
 - Teacher Classroom (coming soon): a class code for teachers to follow students' practice and set āyahs (see "For teachers" under Links).
 
@@ -52,7 +65,7 @@ complements — but does not replace — a qualified human teacher.
 
 ## Links
 - Home: https://qariai.app/
-- Hifz practice: https://qariai.app/hifz
+- Hifz practice and Hands-Free Hifz: https://qariai.app/hifz (Arabic: https://qariai.app/ar/hifz-al-quran)
 - For teachers (Teacher Classroom pilot, not yet available: class code, student progress, weekly tasks): https://qariai.app/for-teachers
 - Quran learning games (six games for Tajweed, Arabic letters and Quranic vocabulary): https://qariai.app/quran-games
 - Quranic Cryptogram, a free two-minute web game where players decode Surah al-Fatihah by matching symbols to Arabic letters: https://cryptogram.qariai.app/
@@ -67,7 +80,8 @@ complements — but does not replace — a qualified human teacher.
 - Memorize Quran at home: https://qariai.app/academy/memorize-quran-at-home
 - Self-study Hifz roadmap (5-stage framework for memorizing without a teacher): https://qariai.app/academy/hifz-self-study-roadmap
 - Hifz revision planner (spaced-repetition schedule tool): https://qariai.app/academy/hifz-planner
-- Free Tajweed checker: https://qariai.app/tajweed-mistakes-checker
+- Free web Tajweed mistakes checker (educational examples by surah; does not
+  listen to or analyse your voice): https://qariai.app/tajweed-mistakes-checker
 - Learn common Tajweed mistakes: https://qariai.app/learn/common-tajweed-mistakes
 - Tajweed rules reference (all rules with Arabic names, plain-English explanations and example verses): https://qariai.app/tajweed-rules
 - Types of tajweed (the four families of rules, with Quran examples and where to start): https://qariai.app/learn/types-of-tajweed
@@ -113,16 +127,23 @@ complements — but does not replace — a qualified human teacher.
 - Contact: salam@qariai.app
 
 ## Common questions
-- What does QariAI do? It listens to your recitation and gives instant,
-  rule-specific Tajweed feedback, with separate Tajweed and Hifz modes.
+- What does QariAI do? On Android, record your recitation and get rule-specific
+  Tajweed feedback after recording, or use Hifz mode to review memory errors.
+- Can I check my own voice in a browser? The free Tajweed mistakes checker shows
+  educational examples, not microphone analysis; use the Android app for feedback
+  on your own recorded voice.
+- Can I practise Hifz hands-free? The Android mode follows recited words live and
+  shows pause duration, without automatic spoken hints. See https://qariai.app/hifz
 - Is it free? It is free to download and start; optional premium features are
   available.
-- Which platforms? Android now; iOS coming soon.
+- Which platforms? Android on Google Play; browser learning tools are separate
+  and do not require the Android app. No native iOS availability is confirmed.
 - Is it a replacement for a teacher? No — it is a practice aid that complements a
   qualified human teacher.
-- Can I memorize the Quran alone, without a teacher? Yes — QariAI publishes a
+- Can I practise memorising the Quran independently? QariAI publishes a
   5-stage self-study Hifz framework (Tajweed foundation, memorization sequence,
   daily repetition workflow, spaced-repetition retention, and independent
   recitation verification) at https://qariai.app/academy/hifz-self-study-roadmap.
+  A qualified teacher remains essential for transmission and expert correction.
 
-Last updated: 2026-10-03
+Last updated: 2026-12-27
