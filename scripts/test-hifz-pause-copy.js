@@ -4,6 +4,11 @@ const path = require('node:path');
 const entries = [
   {file:'hifz.html', route:'/hifz', label:'Hands-free Hifz', copy:'QariAI follows word by word and displays how long you have paused.', duration:'4 seconds', caption:'Illustrative example, not an app screenshot.'},
   {file:'ar/hifz-al-quran.html', route:'/ar/hifz-al-quran', label:'الحفظ دون لمس', copy:'يتابعك QariAI كلمةً كلمة ويعرض مدة توقّفك عن التلاوة.', duration:'٤ ثوانٍ', caption:'مثال توضيحي، وليس لقطة شاشة من التطبيق.'}
+  ,{"file":"fr/memoriser-le-coran.html","label":"Hifz mains libres","desc":"Durée de la pause","duration":"4 secondes","caption":"Exemple illustratif, pas une capture d’écran de l’application.","copy":"Récitez de mémoire, téléphone posé. QariAI suit votre récitation mot à mot et affiche la durée de votre pause.","bad":["Le qari et vous récitez à tour de rôle","vous entendez la suite","Avec indice","Les versets avec un indice","Voici la suite."],"route":"/fr/memoriser-le-coran","attribution":false},
+  {"file":"ms/hafazan-al-quran.html","label":"Hifz bebas tangan","desc":"Tempoh berhenti","duration":"4 saat","caption":"Contoh ilustrasi, bukan tangkapan skrin aplikasi.","copy":"Letakkan telefon di sisi dan baca daripada hafalan. QariAI mengikuti bacaan anda perkataan demi perkataan dan memaparkan tempoh anda berhenti.","bad":["Anda dan qari membaca bergilir","anda dengar sambungannya","Dengan bantuan","Ayat yang perlu bantuan","Beginilah sambungannya."],"route":"/ms/hafazan-al-quran","attribution":false},
+  {"file":"tr/hafizlik.html","label":"Eller Serbest Hıfz","desc":"Duraklama süresi","duration":"4 saniye","caption":"Temsili örnek; uygulamanın ekran görüntüsü değildir.","copy":"Telefonunuzu bir kenara koyarak ezberden okuyun. QariAI okumanızı kelime kelime takip eder ve ne kadar süre durakladığınızı gösterir.","bad":["Kârî ile sırayla okursunuz","devamını duyarsınız","İpuçlu","İpucu gereken","Devamı böyle."],"route":"/tr/hafizlik","attribution":false},
+  {"file":"ur/hifz-e-quran.html","label":"ہینڈز فری حفظ","desc":"وقفے کا دورانیہ","duration":"۴ سیکنڈ","caption":"یہ صرف ایک وضاحتی مثال ہے، ایپ کا اسکرین شاٹ نہیں۔","copy":"فون ایک طرف رکھ کر زبانی تلاوت کریں۔ QariAI آپ کی تلاوت کے ہر لفظ کے ساتھ چلتا ہے اور دکھاتا ہے کہ آپ کتنی دیر رکے ہیں۔","bad":["آپ اور قاری باری باری پڑھتے ہیں","آگے کا حصہ سنائی دیتا ہے","اشارے کے ساتھ","جن آیات میں اشارہ لگا","آیت یوں آگے چلتی ہے۔"],"route":"/ur/hifz-e-quran","attribution":false},
+  {"file":"ru/zauchivanie-korana.html","label":"Хифз без рук","desc":"Длительность паузы","duration":"4 секунды","caption":"Иллюстративный пример, не скриншот приложения.","copy":"Читайте наизусть, отложив телефон. QariAI отслеживает чтение слово за словом и показывает, сколько времени длится пауза.","bad":["Вы читаете по очереди с чтецом","прозвучит продолжение","С подсказкой","Аяты с подсказкой","Дальше аят звучит так."],"route":"/ru/zauchivanie-korana","attribution":false}
 ];
 let checks=0;
 function check(v,d){assert.ok(v,d);checks++;}
@@ -23,7 +28,8 @@ function verify(html,e,vercel){
   check(illustration[0].includes(caption),p+'visible example disclaimer');
   check(!/<(?:button|audio|video|img|input|script)\b/i.test(illustration[0]),p+'no false interactive controls, screenshot, or audio');
   check(html.includes('width:min(100%,335px)')&&html.includes('font-size:clamp(2rem,8vw,3rem)'),p+'responsive illustration');
-  check(html.includes('src="/hifz-play-attribution.js"'),p+'existing attribution script retained');
+  if(e.attribution !== false) check(html.includes('src="/hifz-play-attribution.js"'),p+'existing attribution script retained');
+  if(e.bad){for(const phrase of e.bad) check(!html.includes(phrase),p+'outdated translated claim removed: '+phrase);}
   equal([...html.matchAll(/href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.qari\.ai[^"]*"/g)].length,3,p+'all three existing Play CTA destinations retained');
   check(html.includes('href="#how-it-works"'),p+'existing guide link retained');
   check(html.includes('id="how-it-works"'),p+'existing Hifz guide retained');
