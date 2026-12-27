@@ -195,6 +195,10 @@
     .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
     .hero__proof{display:flex;flex-wrap:wrap;gap:10px 18px;color:#647168;font-size:12.5px;font-weight:700}
     .phone-wrap{position:relative;display:flex;justify-content:center}
+    .hifz-pause-example{position:relative;width:min(100%,335px);padding:32px 24px;background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 56px rgba(18,56,41,.13);text-align:center}
+    .hifz-pause-example__label{color:var(--green);font-size:14px;font-weight:800;line-height:1.5}
+    .hifz-pause-example__duration{display:block;margin:24px 0 8px;color:var(--deep);font-size:clamp(2rem,8vw,3rem);line-height:1.2;font-weight:800}
+    .hifz-pause-example__caption{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
     .phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
     .phone{position:relative;width:min(335px,88vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
     .phone img{width:100%;height:auto;aspect-ratio:1080/1920;object-fit:cover;object-position:top;border-radius:34px}
@@ -288,7 +292,7 @@
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=6"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Amiri+Quran&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/hifz-live.css?v=1"/>
+
 <style>html[lang="ar"] body,html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4,html[lang="ar"] p,html[lang="ar"] li,html[lang="ar"] a,html[lang="ar"] span,html[lang="ar"] button,html[lang="ar"] summary,html[lang="ar"] td,html[lang="ar"] th{font-family:'Noto Naskh Arabic','Inter',sans-serif;letter-spacing:0}html[lang="ar"] p,html[lang="ar"] li{line-height:2}html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{line-height:1.5;letter-spacing:0}</style>
 </head>
 <body>
@@ -308,10 +312,10 @@
     <section class="hero">
       <div class="shell hero__grid">
         <div>
-          <span class="eyebrow">وضع الحفظ + ملاحظات التجويد</span><br><span class="soon">جديد: الحفظ بلا شاشة</span>
+          <span class="eyebrow">وضع الحفظ + ملاحظات التجويد</span><br><span class="soon">جديد: الحفظ دون لمس</span>
           <h1>قوِّ حفظك. <em>تلاوةً بعد تلاوة.</em></h1>
           <p class="hero__lede">اتلُ من ذاكرتك، واكتشف الكلمات التي تفلت منك، وحسّن تجويدك بملاحظات شخصية بالذكاء الاصطناعي.</p>
-          <p class="hero__soon">اتلُ من ذاكرتك وهاتفك جانبًا، يتابعك QariAI كلمةً كلمة ويعطيك تلميحًا فقط حين تتوقّف.</p>
+          <p class="hero__soon">اتلُ من ذاكرتك وهاتفك جانبًا، يتابعك QariAI كلمةً كلمة ويعرض مدة توقّفك عن التلاوة.</p>
           <div class="hero__actions">
             <a class="button button--solid" href="https://play.google.com/store/apps/details?id=app.qari.ai">ابدأ تدريب الحفظ</a>
             <a class="button button--ghost" href="#how-it-works">اطّلع على طريقة العمل</a>
@@ -321,36 +325,12 @@
           </div>
         </div>
         <div class="phone-wrap" aria-label="الحفظ دون لمس">
-          <!-- The app's Hands-free Hifz screen, scripted example; strings are the app's own (motion in /hifz-live.js) -->
-          <div class="phone"><div class="hl" id="hifz-live" role="group" aria-label="الحفظ دون لمس" data-phase="qari" data-qari="القارئ يتلو" data-you="دورك" data-recite="اتلُ الآية {n}" data-hint="تلميح" data-hintsay="هكذا تكمل الآية." data-ayah="آية" data-pause="إيقاف">
-            <p class="hl-sr">تتناوب مع القارئ. إن توقفتَ أو أخطأتَ تسمع كيف تكمل الآية.</p>
-            <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>مثال</span><span class="hl-surah">الإخلاص · <bdi class="hl-count">1/4</bdi><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
-            <div class="hl-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
-            <div class="hl-mid" aria-hidden="true">
-              <span class="hl-who">القارئ يتلو</span>
-              <span class="hl-orb"><span class="hl-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg></span></span>
-              <span class="hl-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="hl-hint" lang="ar" dir="rtl" hidden>كُفُوًا</span>
-              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
-              <span class="hl-ayah" lang="ar" dir="rtl" hidden><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
-              <span class="hl-say" hidden></span>
-              <span class="hl-ref">آية 1</span>
-            </div>
-            <div class="hl-bar">
-              <button type="button" class="hl-step hl-back" aria-label="آية −1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
-              <button type="button" class="hl-pause"><span class="hl-stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>إيقاف</span><span class="hl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg>متابعة</span></button>
-              <button type="button" class="hl-step hl-skip" aria-label="آية +1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
-            </div>
-            <div class="hl-tap" aria-hidden="true">المس الشاشة للإيقاف</div>
-            <div class="hl-sum">
-              <div class="hl-hd"><span class="hl-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span>مثال</span></div>
-              <div class="hl-big">أتممتَ الإخلاص <bdi dir="ltr">1–4</bdi></div>
-              <div class="hl-stat"><span><b>1</b>بلا خطأ</span><span><b>1</b>بتلميح</span><span><b>0</b>أخطاء</span></div>
-              <div class="hl-rows"><div><span>آية 2</span><span class="hl-chip">بلا خطأ</span></div><div><span>آية 4</span><span class="hl-chip hl-chip--hint">بتلميح</span></div></div>
-              <div class="hl-note">الآيات التي احتاجت تلميحًا أو فيها خطأ تعود إليك أسرع في المراجعة.</div>
-              <button type="button" class="hl-again">راجع مرة أخرى</button>
-            </div>
-          </div></div>
+          <!-- Illustrative pause-duration example, not a representation of the actual app UI. -->
+          <div class="hifz-pause-example">
+            <div class="hifz-pause-example__label">الحفظ دون لمس · مدة التوقّف</div>
+            <strong class="hifz-pause-example__duration">٤ ثوانٍ</strong>
+            <p class="hifz-pause-example__caption">مثال توضيحي، وليس لقطة شاشة من التطبيق.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -456,7 +436,6 @@
       <div class="footer-links"><a href="https://qariai.app/ar/academy">تعلّم</a><a href="https://qariai.app/ar/about">من نحن</a><a href="https://qariai.app/privacy">الخصوصية</a><a href="mailto:salam@qariai.app">تواصل</a></div><span class="lang-row" style="font-size:0.8rem;color:#94a3b8;"><a href="/hifz" style="color:#94a3b8;text-decoration:none;">English</a> · <a href="/fr/memoriser-le-coran" style="color:#94a3b8;text-decoration:none;">Français</a> · <a href="/ms/hafazan-al-quran" style="color:#94a3b8;text-decoration:none;">Bahasa Melayu</a> · <a href="/tr/hafizlik" style="color:#94a3b8;text-decoration:none;">Türkçe</a> · <a href="/ur/hifz-e-quran" style="color:#94a3b8;text-decoration:none;">اردو</a> · <a href="/ru/zauchivanie-korana" style="color:#94a3b8;text-decoration:none;">Русский</a></span>
     </div>
   </footer>
-<script defer src="/hifz-live.js?v=1"></script>
 <script defer src="/hifz-play-attribution.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
