@@ -195,10 +195,19 @@
     .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
     .hero__proof{display:flex;flex-wrap:wrap;gap:10px 18px;color:#647168;font-size:12.5px;font-weight:700}
     .phone-wrap{position:relative;display:flex;justify-content:center}
-    .hifz-pause-example{position:relative;width:min(100%,335px);padding:32px 24px;background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 56px rgba(18,56,41,.13);text-align:center}
-    .hifz-pause-example__label{color:var(--green);font-size:14px;font-weight:800;line-height:1.5}
-    .hifz-pause-example__duration{display:block;margin:24px 0 8px;color:var(--deep);font-size:clamp(2rem,8vw,3rem);line-height:1.2;font-weight:800}
-    .hifz-pause-example__caption{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+    .hf-hero-shot{position:relative;z-index:1;margin:0;width:min(100%,270px);text-align:center}
+    .hf-hero-shot img,.hf-shot img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 12px 28px rgba(18,56,41,.14)}
+    .hf-hero-shot figcaption,.hf-walk-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.55;text-align:center}
+    .hf-walkthrough{margin-bottom:72px}
+    .hf-walkthrough .section-head{margin-bottom:28px}
+    .hf-walk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .hf-shot{margin:0;min-width:0;padding:22px 16px;background:white;border:1px solid var(--line);border-radius:24px;text-align:center}
+    .hf-shot img{width:min(100%,220px);margin:0 auto 20px}
+    .hf-shot h3{margin:0 0 8px;color:var(--deep);font-size:18px;line-height:1.45}
+    .hf-shot p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    @media(max-width:900px){.hf-walk-grid{grid-template-columns:1fr}.hf-shot{display:grid;grid-template-columns:minmax(0,145px) minmax(0,1fr);align-items:center;gap:18px;text-align:start}.hf-shot img{margin:0;width:100%;border-radius:15px}.hf-hero-shot{width:min(100%,245px)}}
+    @media(max-width:580px){.hf-hero-shot{width:min(100%,225px)}.hf-walkthrough{margin-bottom:46px}.hf-shot{grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:12px;padding:14px 10px}.hf-shot h3{font-size:16px}.hf-shot p{font-size:13px}}
+    @media(max-width:430px){.hf-shot{grid-template-columns:minmax(0,1fr);text-align:center;padding:16px}.hf-shot img{width:min(100%,190px);margin:auto}}
     .phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
     .phone{position:relative;width:min(335px,88vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
     .phone img{width:100%;height:auto;aspect-ratio:1080/1920;object-fit:cover;object-position:top;border-radius:34px}
@@ -325,12 +334,10 @@
           </div>
         </div>
         <div class="phone-wrap" aria-label="الحفظ دون لمس">
-          <!-- Illustrative pause-duration example, not a representation of the actual app UI. -->
-          <div class="hifz-pause-example">
-            <div class="hifz-pause-example__label">الحفظ دون لمس · مدة التوقّف</div>
-            <strong class="hifz-pause-example__duration">٤ ثوانٍ</strong>
-            <p class="hifz-pause-example__caption">مثال توضيحي، وليس لقطة شاشة من التطبيق.</p>
-          </div>
+          <figure class="hf-hero-shot">
+            <img src="/images/hifz-walkthrough/ar-follow.webp" width="520" height="1028" alt="مثال لواجهة الحفظ دون لمس، سورة الملك، مع الكلمات الخضراء وعدد الكلمات التي التُقطت ومدة التوقّف." decoding="async">
+            <figcaption>مثال من واجهة التطبيق: متابعة الكلمات ومدة التوقّف.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -345,6 +352,24 @@
 
     <section id="how-it-works" class="section section--paper">
       <div class="shell">
+        <div class="hf-walkthrough">
+          <div class="section-head"><h2>الحفظ دون لمس، خطوة بخطوة.</h2><p>ضع هاتفك قريبًا منك واقرأ. يساعدك QariAI على مراجعة حفظك للقرآن دون لمس الشاشة بين الآيات.</p></div>
+          <div class="hf-walk-grid">
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/ar-start.webp" width="520" height="1028" alt="واجهة بدء الحفظ دون لمس مع اختيار السورة والآيات وخيار إخفاء النص وزر ابدأ التلاوة." loading="lazy" decoding="async">
+              <figcaption><h3>١. اختر السورة وابدأ التلاوة</h3><p>حدّد الآية الأولى، ثم اضغط «ابدأ التلاوة». فعّل «إخفاء النص» لتختبر حفظك.</p></figcaption>
+            </figure>
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/ar-skip.webp" width="520" height="1028" alt="مثال لآية من سورة الملك مع كلمات خضراء وكلمة حمراء وعدد الكلمات التي التُقطت." loading="lazy" decoding="async">
+              <figcaption><h3>٢. اعرف ما فاتك</h3><p>تخضرّ كل كلمة عند نطقها. الكلمة التي تفوتك تصير حمراء، ويظهر لك عدد الكلمات التي التُقطت من الآية.</p></figcaption>
+            </figure>
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/ar-next.webp" width="520" height="1028" alt="مثال للآية التالية من سورة الملك مع متابعة الكلمات والتقدّم في الآيات." loading="lazy" decoding="async">
+              <figcaption><h3>٣. واصل التلاوة</h3><p>عند إتمام الآية تُفتح الآية التالية تلقائيًا.</p></figcaption>
+            </figure>
+          </div>
+          <p class="hf-walk-note">أمثلة من واجهة الحفظ دون لمس. لا يغني QariAI عن المعلّم المؤهّل، وقد يخطئ التعرّف على الكلام.</p>
+        </div>
         <div class="section-head">
           <span class="kicker">طريقة العمل</span>
           <h2>من التلاوة إلى مراجعة مركّزة.</h2>

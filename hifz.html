@@ -154,10 +154,19 @@
     .hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
     .hero__proof{display:flex;flex-wrap:wrap;gap:10px 18px;color:#647168;font-size:12.5px;font-weight:700}
     .phone-wrap{position:relative;display:flex;justify-content:center}
-    .hifz-pause-example{position:relative;width:min(100%,335px);padding:32px 24px;background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 56px rgba(18,56,41,.13);text-align:center}
-    .hifz-pause-example__label{color:var(--green);font-size:14px;font-weight:800;line-height:1.5}
-    .hifz-pause-example__duration{display:block;margin:24px 0 8px;color:var(--deep);font-size:clamp(2rem,8vw,3rem);line-height:1.2;font-weight:800}
-    .hifz-pause-example__caption{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+    .hf-hero-shot{position:relative;z-index:1;margin:0;width:min(100%,270px);text-align:center}
+    .hf-hero-shot img,.hf-shot img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 12px 28px rgba(18,56,41,.14)}
+    .hf-hero-shot figcaption,.hf-walk-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.55;text-align:center}
+    .hf-walkthrough{margin-bottom:72px}
+    .hf-walkthrough .section-head{margin-bottom:28px}
+    .hf-walk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .hf-shot{margin:0;min-width:0;padding:22px 16px;background:white;border:1px solid var(--line);border-radius:24px;text-align:center}
+    .hf-shot img{width:min(100%,220px);margin:0 auto 20px}
+    .hf-shot h3{margin:0 0 8px;color:var(--deep);font-size:18px;line-height:1.45}
+    .hf-shot p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    @media(max-width:900px){.hf-walk-grid{grid-template-columns:1fr}.hf-shot{display:grid;grid-template-columns:minmax(0,145px) minmax(0,1fr);align-items:center;gap:18px;text-align:start}.hf-shot img{margin:0;width:100%;border-radius:15px}.hf-hero-shot{width:min(100%,245px)}}
+    @media(max-width:580px){.hf-hero-shot{width:min(100%,225px)}.hf-walkthrough{margin-bottom:46px}.hf-shot{grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:12px;padding:14px 10px}.hf-shot h3{font-size:16px}.hf-shot p{font-size:13px}}
+    @media(max-width:430px){.hf-shot{grid-template-columns:minmax(0,1fr);text-align:center;padding:16px}.hf-shot img{width:min(100%,190px);margin:auto}}
     .phone-wrap::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(190,138,44,.18),rgba(11,110,82,.08) 45%,transparent 70%);top:8%;left:50%;transform:translateX(-50%)}
     .phone{position:relative;width:min(335px,88vw);padding:9px;border-radius:42px;background:#111a16;box-shadow:0 36px 80px rgba(18,56,41,.26);transform:rotate(1.2deg)}
     /* Hifz results, drawn from the app's own result screen (components/Feedback.tsx) so it stays sharp */
@@ -282,12 +291,10 @@
           </div>
         </div>
         <div class="phone-wrap" aria-label="Hands-free Hifz">
-          <!-- Illustrative pause-duration example, not a representation of the actual app UI. -->
-          <div class="hifz-pause-example">
-            <div class="hifz-pause-example__label">Hands-free Hifz · Pause duration</div>
-            <strong class="hifz-pause-example__duration">4 seconds</strong>
-            <p class="hifz-pause-example__caption">Illustrative example, not an app screenshot.</p>
-          </div>
+          <figure class="hf-hero-shot">
+            <img src="/images/hifz-walkthrough/en-follow.webp" width="520" height="1028" alt="Hands-Free Hifz screen example showing Al-Mulk 67:1, six of nine words caught and a silence timer." decoding="async">
+            <figcaption>App-screen example: live word following and pause duration.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -302,6 +309,24 @@
 
     <section id="how-it-works" class="section section--paper">
       <div class="shell">
+        <div class="hf-walkthrough">
+          <div class="section-head"><h2>Hands-Free Hifz, step by step.</h2><p>Set your phone down nearby and recite from memory. Use the word-following display to guide your practice between lessons.</p></div>
+          <div class="hf-walk-grid">
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/en-start.webp" width="520" height="1028" alt="Hands-Free Hifz start card with surah and ayah selection, Hide Text switch and Start reciting button." loading="lazy" decoding="async">
+              <figcaption><h3>1. Pick a surah and start</h3><p>Choose your first ayah and tap Start reciting. Turn on Hide Text to test yourself.</p></figcaption>
+            </figure>
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/en-skip.webp" width="520" height="1028" alt="Al-Mulk 67:2 example with caught words in green, a skipped word in red, and word progress." loading="lazy" decoding="async">
+              <figcaption><h3>2. Follow the words</h3><p>Words turn green as you say them; a skipped word turns red. See how many words were caught and pause whenever you need.</p></figcaption>
+            </figure>
+            <figure class="hf-shot">
+              <img src="/images/hifz-walkthrough/en-next.webp" width="520" height="1028" alt="Hands-Free Hifz example showing the next ayah at 2 of 10 and three of eleven words caught." loading="lazy" decoding="async">
+              <figcaption><h3>3. Keep reciting</h3><p>Finish the ayah and the next one opens by itself.</p></figcaption>
+            </figure>
+          </div>
+          <p class="hf-walk-note">App-screen examples from the Hands-Free Hifz interface. Speech recognition can be wrong; QariAI does not replace a qualified teacher.</p>
+        </div>
         <div class="section-head">
           <span class="kicker">How it works</span>
           <h2>From recitation to focused review.</h2>
