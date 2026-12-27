@@ -347,6 +347,35 @@
     .quran { font-size: 19px; }
     .summary-box { padding: 28px 20px; }
   }
+  /* RTL quick reference: keep the full article and existing sections intact. */
+  .tajweed-quick{margin:30px 0 44px;padding:clamp(14px,3vw,24px);background:#fffdf6;border:1px solid #ded4bc;border-radius:18px;min-width:0}
+  .tajweed-quick h2{display:block;margin:0 0 12px;padding:0 0 10px;border-bottom:3px solid #be8a2c;font-size:clamp(1.25rem,4vw,1.55rem);color:#123829}
+  .tajweed-quick__intro,.tajweed-quick__note{color:#48564d;font-size:.92rem;line-height:1.75;margin:0 0 16px}
+  .tajweed-quick__table{width:100%;table-layout:fixed;border-collapse:collapse;direction:rtl;text-align:right;white-space:normal;overflow-wrap:anywhere}
+  .tajweed-quick__table caption{color:#48564d;font-weight:700;font-size:.9rem;text-align:right;padding:0 0 8px}
+  .tajweed-quick__table th,.tajweed-quick__table td{border:1px solid #d7dfd5;padding:12px;vertical-align:top;line-height:1.75;font-size:.95rem;white-space:normal;overflow-wrap:anywhere}
+  .tajweed-quick__table th:first-child{width:36%}
+  .tajweed-quick__table thead th{background:#065f46;color:white;font-weight:700}
+  .tajweed-quick__table tbody th{background:#e8f2e9;font-weight:700;color:#123829}
+  .tajweed-quick__table td{background:#fff;color:#1c1917}
+  .tajweed-quick__table a{display:flex;align-items:center;min-height:44px;color:#065f46;text-decoration:underline;text-underline-offset:3px}
+  .tajweed-quick__table a:focus-visible{outline:3px solid #065f46;outline-offset:3px}
+  .tajweed-quick__table .tajweed-quick__example{margin:8px 0 0;padding:8px 0 0;border-top:1px solid #e7e5e4;color:#48564d;font-size:.84rem}
+  .tajweed-quick__verse{font-family:'Amiri',serif;font-size:1.14rem;color:#123829;line-height:1.8}
+  .tajweed-quick__note{margin:12px 0 0}
+  .article h2[id^="tajweed-"]{scroll-margin-top:112px}
+  @media(max-width:480px){
+    .tajweed-quick{padding:12px}
+    .tajweed-quick__table th,.tajweed-quick__table td{padding:8px;font-size:.86rem}
+    .tajweed-quick__table th:first-child{width:38%}
+  }
+  @media print{
+    .tajweed-quick{box-shadow:none;border-color:#777;background:white}
+    .tajweed-quick__table thead th,.tajweed-quick__table tbody th,.tajweed-quick__table td{background:white;color:#111;border-color:#777}
+    .tajweed-quick__table tr{break-inside:avoid}
+    .tajweed-quick__table thead{display:table-header-group}
+    .tajweed-quick__table a{color:#111}
+  }
 </style>
 <link rel="stylesheet" href="/site-brand.css?v=1"/>
 <link rel="stylesheet" href="/site-nav.css?v=6"/>
@@ -386,6 +415,50 @@
   </div>
 
 
+  <section class="tajweed-quick" dir="rtl" aria-labelledby="tajweed-quick-heading">
+    <h2 id="tajweed-quick-heading">جدول أحكام التجويد للمراجعة السريعة</h2>
+    <p class="tajweed-quick__intro">اختر مجموعة من الجدول للانتقال إلى شرحها المفصّل. هذا ملخّص للمراجعة، لا يغني عن الشرح والتدرّب مع معلّم.</p>
+    <table class="tajweed-quick__table">
+      <caption>أقسام التجويد والأحكام الواردة في الدليل</caption>
+      <thead><tr><th scope="col">المجموعة (انتقل إلى الشرح)</th><th scope="col">الأحكام</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="#tajweed-noon">أحكام النون الساكنة والتنوين</a></th>
+          <td>الإظهار الحلقي، الإدغام بغنّة وبغير غنّة، الإقلاب، الإخفاء الحقيقي، الإظهار المطلق.
+            <p class="tajweed-quick__example"><span>مثال — الإظهار الحلقي:</span> <span lang="ar" class="tajweed-quick__verse">مِنْ <span class="highlight">عِ</span>لْمٍ</span></p></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-meem">أحكام الميم الساكنة</a></th>
+          <td>الإخفاء الشفوي، الإدغام الشفوي، الإظهار الشفوي.
+            <p class="tajweed-quick__example"><span>مثال — الإخفاء الشفوي:</span> <span lang="ar" class="tajweed-quick__verse">تَرْمِيهِمْ <span class="highlight">بِ</span>حِجَارَةٍ</span></p></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-madd">أحكام المدود</a></th>
+          <td>المدّ الطبيعي، المدّ الواجب المتصل، المدّ الجائز المنفصل، المدّ اللازم، المدّ العارض للسكون.
+            <p class="tajweed-quick__example"><span>مثال — المدّ الطبيعي:</span> <span lang="ar" class="tajweed-quick__verse">قَالَ</span></p></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-qalqalah">القلقلة</a></th>
+          <td>القلقلة الصغرى والوسطى والكبرى.
+            <p class="tajweed-quick__example"><span>مثال — القلقلة الصغرى:</span> <span lang="ar" class="tajweed-quick__verse">يَ<span class="highlight">ق</span>ْطَعُونَ</span></p></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-tafkhim">التفخيم والترقيق</a></th>
+          <td>تفخيم حروف الاستعلاء، أحكام الراء، لفظ الجلالة، اللام الشمسية والقمرية.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-idgham">إدغام المتماثلين والمتجانسين والمتقاربين</a></th>
+          <td>إدغام المتماثلين، إدغام المتجانسين، إدغام المتقاربين.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#tajweed-other">أحكام أخرى</a></th>
+          <td>الغنّة ومراتبها، همزة الوصل والقطع، السكت، الوقف والابتداء، الإمالة، التسهيل والإبدال، الشدّة والتوسط والرخاوة.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="tajweed-quick__note">الأمثلة المختارة من الشرح المفصّل أدناه. ارجع إلى الشرح لمعرفة شروط كل حكم وتفصيلاته.</p>
+  </section>
+
   <!-- ============================================================
        1. مقدمة
   ============================================================ -->
@@ -416,7 +489,7 @@
        2. أحكام النون الساكنة والتنوين
   ============================================================ -->
 
-  <h2>أحكام النون الساكنة والتنوين <span class="rule-count">5 أحكام</span></h2>
+  <h2 id="tajweed-noon">أحكام النون الساكنة والتنوين <span class="rule-count">5 أحكام</span></h2>
 
   <div class="section-intro">
     تتعلق هذه الأحكام بالنون الساكنة (نْ) أو التنوين (ـً ـٍ ـٌ) إذا جاء بعدها حرف من حروف المعجم. وهي خمسة أحكام تتوقف على الحرف التالي.
@@ -518,7 +591,7 @@
        3. أحكام الميم الساكنة
   ============================================================ -->
 
-  <h2>أحكام الميم الساكنة <span class="rule-count">3 أحكام</span></h2>
+  <h2 id="tajweed-meem">أحكام الميم الساكنة <span class="rule-count">3 أحكام</span></h2>
 
   <div class="section-intro">
     الميم الساكنة (مْ) لها ثلاثة أحكام تتحدد بالحرف الذي يليها. وجميعها وصفه العلماء بـ"الشفوي" لأن الميم من حروف الشفتين.
@@ -571,7 +644,7 @@
        4. المدود
   ============================================================ -->
 
-  <h2>أحكام المدود <span class="rule-count">4 أنواع رئيسية</span></h2>
+  <h2 id="tajweed-madd">أحكام المدود <span class="rule-count">4 أنواع رئيسية</span></h2>
 
   <div class="section-intro">
     المدّ في التجويد: إطالة الصوت بحرف المدّ (الألف، الواو، الياء). وينقسم إلى أصلي (طبيعي) وفرعي، والفرعي له أنواع متعددة بحسب سبب المدّ ومقداره.
@@ -652,7 +725,7 @@
        5. القلقلة
   ============================================================ -->
 
-  <h2>القلقلة <span class="rule-count">3 درجات</span></h2>
+  <h2 id="tajweed-qalqalah">القلقلة <span class="rule-count">3 درجات</span></h2>
 
   <div class="section-intro">
     القلقلة هي اضطراب الصوت عند النطق بالحرف الساكن اضطراباً يُنشئ جرساً خفياً. وحروفها خمسة مجموعة في: <strong>قُطُب جَد</strong> (ق، ط، ب، ج، د).
@@ -679,7 +752,7 @@
        6. التفخيم والترقيق
   ============================================================ -->
 
-  <h2>التفخيم والترقيق <span class="rule-count">4 أحكام</span></h2>
+  <h2 id="tajweed-tafkhim">التفخيم والترقيق <span class="rule-count">4 أحكام</span></h2>
 
   <div class="section-intro">
     التفخيم: تسمين الحرف وتعليته. والترقيق: ترفيع الحرف وإرقاقه. وينطبق هذا التمييز بصفة رئيسية على حروف الاستعلاء وعلى لفظ الجلالة ولام الإمالة.
@@ -743,7 +816,7 @@
        7. الإدغام (المتماثلان، المتجانسان، المتقاربان)
   ============================================================ -->
 
-  <h2>إدغام المتماثلين والمتجانسين والمتقاربين <span class="rule-count">3 أحكام</span></h2>
+  <h2 id="tajweed-idgham">إدغام المتماثلين والمتجانسين والمتقاربين <span class="rule-count">3 أحكام</span></h2>
 
   <div class="rule-card">
     <div class="rule-badge">الحكم الرابع عشر</div>
@@ -786,7 +859,7 @@
        8. أحكام أخرى
   ============================================================ -->
 
-  <h2>أحكام أخرى <span class="rule-count">8 أحكام</span></h2>
+  <h2 id="tajweed-other">أحكام أخرى <span class="rule-count">8 أحكام</span></h2>
 
   <!-- الغنّة -->
   <div class="rule-card">
