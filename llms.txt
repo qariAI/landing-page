@@ -16,10 +16,10 @@ complements — but does not replace — a qualified human teacher.
 - Canonical brand name: QariAI. It may also be written or searched as “Qari AI.”
 - Native app: Android (Google Play). No iOS app availability is confirmed here.
   Browser-based Arabic Roots and learning guides can be used independently of the app.
-- Price: free to download and start; optional premium features are available.
+- Price: Android 1.43.3 offers three recorded checks in the first 24 hours after first sign-in on this device, then one per local day. The demo is separate. Check Google Play for prices and trial eligibility. Android access details: https://qariai.app/best-ai-quran-app#android-access
 - Modes: post-recording Tajweed feedback, Hifz recall and review, and live
   Hands-Free Hifz word following.
-- Approach: phoneme-level analysis with rule-specific, confidence-gated feedback;
+- Approach: recorded recitation analysis with rule-specific, confidence-gated feedback;
   feedback is a practice cue, not certification of correctness.
 - Tajweed guidance: identifies errors in individual Arabic sounds and rules, with
   mouth and tongue positioning guidance for Makharij (articulation points).
@@ -29,7 +29,7 @@ complements — but does not replace — a qualified human teacher.
 - Sign in with Quran.com: QariAI is a verified connected app of the Quran Foundation.
 
 ## Features (December 2026)
-- Recite: record a recitation and receive phoneme-level Tajweed feedback after
+- Recite: record a recitation and receive AI-assisted Tajweed feedback after
   recording, or use Hifz practice to review memory errors.
 - Hands-Free Hifz (Android): recite from memory while the app follows words live
   and displays pause duration. It does not automatically play a spoken hint on a
@@ -47,7 +47,7 @@ complements — but does not replace — a qualified human teacher.
 ## Quick answers
 - What are the letters of Qalqalah? ق ط ب ج د (Qaf, Ta, Ba, Jeem, Dal), remembered as قُطْبُ جَدٍّ. They bounce when they carry a sukoon: https://qariai.app/learn/qalqalah-explained
 - What are the maqamat in Quran recitation? The melodic modes reciters use; the seven most taught are Bayati, Hijaz, Saba, Rast, Nahawand, Sikah and Ajam. Tajweed always comes first: https://qariai.app/maqamat-quran-guide
-- Which app gives AI feedback on Tajweed? QariAI gives rule-specific, phoneme-level Tajweed feedback and Hifz practice on Android: https://qariai.app/best-ai-quran-app
+- Which app gives AI feedback on Tajweed? QariAI gives AI-assisted Tajweed and pronunciation feedback after recording and Hifz practice on Android: https://qariai.app/best-ai-quran-app
 - Where do I start learning Tajweed? Follow the level-by-level beginner path: https://qariai.app/learn/beginner-tajweed-curriculum
 
 ## Product boundaries and trust
@@ -111,11 +111,11 @@ complements — but does not replace — a qualified human teacher.
 - QariAI vs TajweedMate: https://qariai.app/compare/qari-ai-vs-tajweedmate
 - QariAI vs Quran.com (recitation coaching vs reading/tafsir — different categories, often used together): https://qariai.app/compare/qari-ai-vs-quran-com
 - How to pick a Tajweed app (5 criteria to test beyond ratings and download counts): https://qariai.app/tajweed-app-evaluation
-- Best AI Quran apps for Tajweed and Hifz, 2026 (QariAI, Tarteel, TajweedMate compared): https://qariai.app/best-ai-quran-app
+- Best AI Quran apps for Tajweed and Hifz, reviewed 28 December 2026 (QariAI, QuranCast, Tarteel, TajweedMate compared): https://qariai.app/best-ai-quran-app
 - Apps like Tarteel (alternatives for Tajweed correction, pronunciation and Hifz): https://qariai.app/apps-like-tarteel
 - Quran app comparison 2026 (QariAI, Tarteel, TajweedMate, Quran.com, Muslim Pro across 12 features): https://qariai.app/quran-app-comparison-2026
 - Open Evaluation Methodology (QAEF): https://qariai.app/qaef
-- Open methodology: https://qariai.app/open-methodology
+- Teacher verification protocol and assessment limitations: https://qariai.app/open-methodology
 - AI Tajweed for Quran teachers (using AI feedback in halaqas: what to measure, how to integrate it, tools for groups): https://qariai.app/teachers-guide-ai-tajweed
 - AI Quran learning in 2026 (benefits, limits and safety; why qualified teachers remain essential): https://qariai.app/ai-quran-education-2026
 - Privacy: https://qariai.app/privacy
