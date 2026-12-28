@@ -12,10 +12,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qariai.app"},{"@type":"ListItem","position":2,"name":"Academy","item":"https://qariai.app/academy"},{"@type":"ListItem","position":3,"name":"Open Evaluation Methodology","item":"https://qariai.app/open-methodology"}]}
 </script>
-<meta name="description" content="A free, reproducible framework for evaluating AI-powered Quran recitation tools across 5 dimensions: phoneme accuracy, Tajweed detection, timing, feedback quality, and demographic robustness.">
+<meta name="description" content="Evaluate AI Quran recitation feedback with teacher-reviewed recordings. Test Tajweed, pronunciation, timing, practical corrections and consistency.">
 <meta name="keywords" content="quran recitation evaluation, tajweed ai evaluation, quran speech recognition benchmark, ai quran app methodology, open tajweed benchmark">
 <meta property="og:title" content="Open Evaluation Methodology for AI Quran Recitation Tools | QariAI">
-<meta property="og:description" content="A reproducible, openly licensed framework for evaluating AI-powered Quran recitation tools. Free to adopt, cite, and improve.">
+<meta property="og:description" content="Evaluate AI Quran recitation feedback with teacher-reviewed recordings. Test Tajweed, pronunciation, timing, practical corrections and consistency.">
 <meta property="og:url" content="https://qariai.app/open-methodology">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
@@ -25,13 +25,15 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
+  "@type": "Article",
+  "inLanguage": "en",
+  "citation": ["https://arxiv.org/abs/2510.12858", "https://arxiv.org/abs/2305.07034"],
   "headline": "Open Evaluation Methodology for AI-Powered Quranic Recitation Tools",
   "description": "A reproducible, openly licensed framework for evaluating AI Quran recitation tools across five dimensions: phoneme accuracy, tajweed rule detection, timing and prosody, feedback quality, and demographic robustness.",
   "author": {"@type": "Organization", "name": "QariAI", "url": "https://qariai.app"},
   "publisher": {"@type": "Organization", "name": "QariAI", "url": "https://qariai.app"},
   "datePublished": "2026-03-01",
-  "dateModified": "2026-03-31",
+  "dateModified": "2026-12-28",
   "url": "https://qariai.app/open-methodology",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "keywords": ["Quran recitation", "Tajweed", "AI evaluation", "speech recognition", "Islamic education technology"],
@@ -159,13 +161,22 @@ footer a{color:var(--emerald);margin:0 6px}
     <a href="https://qariai.app/open-methodology" class="share-btn primary" onclick="navigator.clipboard.writeText('https://qariai.app/open-methodology');this.textContent='✓ Copied!';setTimeout(()=>this.textContent='<svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-link"/></svg> Copy Link',2000);return false;"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-link"/></svg> Copy Link</a>
   </div>
 
+  <h2>How can a teacher verify an AI correction?</h2>
+  <p>Updated 28 December 2026. This protocol describes a test. It provides no measured accuracy rate for QariAI or any other app. QariAI gives AI-assisted suggestions after recording. Hands-Free Hifz tracks words during recall. Neither a highlighted word nor a score certifies a sound.</p>
+  <ol>
+    <li>Choose one target, such as the final د when stopping on أَحَدْ. With permission, record a first attempt in context. Note the reading tradition, stop, device and background noise.</li>
+    <li>Before showing the AI result, ask two qualified teachers to mark the word independently as acceptable, needing correction or unclear. Ask what they heard and what they would change. Keep unresolved cases separate.</li>
+    <li>Compare the app’s word and rule with the agreed assessment. Count missed errors and false alerts separately, including correct examples. Report unclear audio and abstentions alongside the number of samples.</li>
+    <li>Try one cue, such as releasing the د without adding a vowel. Have a teacher listen to both recordings in random order. Record whether the second attempt improved, stayed the same or became less clear.</li>
+  </ol>
+  <p>For a Makhraj correction, check the articulation itself. For Madd, check duration. A correct word transcript alone answers neither question. See the <a href="/learn/qalqalah-explained">Qalqalah exercise</a> and <a href="/best-ai-quran-app">app comparison</a>.</p>
   <h2>1. Purpose &amp; Scope</h2>
-  <p>This document defines a <strong>practical testing protocol</strong> that anyone can apply to assess how well a recitation tool performs its stated functions. It is not a certification or seal of approval. It draws on established research in Quranic speech recognition, including work on the Ar-DAD dataset and the knowledge-centric evaluation approach described in Hakami et al. (2025, arXiv:2510.12858).</p>
+  <p>This document defines a <strong>practical testing protocol</strong> that anyone can apply to assess how well a recitation tool performs its stated functions. It is not a certification or seal of approval. It draws on established research in Quranic speech recognition, including the knowledge-centric evaluation approach described in Al-Kharusi et al. (2025, arXiv:2510.12858).</p>
 
   <h3>What this document is</h3>
   <ul>
     <li><strong>A testing protocol</strong> — specific, repeatable tests anyone can run against any tool</li>
-    <li><strong>Transparent</strong> — published openly; QariAI's own results published alongside competitor results</li>
+    <li><strong>Transparent</strong> — publish the same measures and sample counts for each tool, including QariAI</li>
     <li><strong>Improvable</strong> — community contributions and critiques are welcomed</li>
   </ul>
 
@@ -177,6 +188,7 @@ footer a{color:var(--emerald);margin:0 6px}
   </ul>
 
   <h2>2. Evaluation Dimensions</h2>
+  <p>The thresholds below are proposed scoring criteria. They do not report results for any product.</p>
   <p>The methodology assesses recitation tools across five dimensions, each scored on a 1–5 scale.</p>
 
   <table class="dim-table">
@@ -275,11 +287,8 @@ footer a{color:var(--emerald);margin:0 6px}
   <h2>4. Academic References</h2>
   <div class="cite-box">
     <h4>References</h4>
-    <p>• Hakami et al. (2025). "A Critical Review of the Need for Knowledge-Centric Evaluation of Quranic Recitation." arXiv:2510.12858.</p>
-    <p>• Atef et al. (2023). "Quran Recitation Recognition using End-to-End Deep Learning." arXiv:2305.07034.</p>
-    <p>• Al-Ayyoub et al. (2023). "Speech Recognition Models for Holy Quran Recitation." IJACSA, Vol. 14, No. 12.</p>
-    <p>• TajweedAI (2025). "A Hybrid ASR-Classifier for Real-Time Qalqalah Detection." NeurIPS 2025.</p>
-    <p>• Tarteel AI (2024–2025). ML Journey blog series.</p>
+    <p>• Al-Kharusi et al. (2025). "A Critical Review of the Need for Knowledge-Centric Evaluation of Quranic Recitation." <a href="https://arxiv.org/abs/2510.12858">arXiv:2510.12858</a>.</p>
+    <p>• Al Harere and Al Jallad (2023). "Quran Recitation Recognition using End-to-End Deep Learning." <a href="https://arxiv.org/abs/2305.07034">arXiv:2305.07034</a>.</p>
   </div>
 
   <div class="license-box">
@@ -306,7 +315,7 @@ footer a{color:var(--emerald);margin:0 6px}
 
   <div class="cta-box">
     <h3>Try QariAI Free</h3>
-    <p>The app this methodology was built around. Check your Tajweed in real time — no signup needed.</p>
+    <p>Sign in on Android to review a recorded ayah. <a href="/best-ai-quran-app#android-access">Free checks and subscription options</a>.</p>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai">Start Reciting →</a>
   </div>
 
