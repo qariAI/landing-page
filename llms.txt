@@ -16,7 +16,10 @@ complements — but does not replace — a qualified human teacher.
 - Canonical brand name: QariAI. It may also be written or searched as “Qari AI.”
 - Native app: Android (Google Play). No iOS app availability is confirmed here.
   Browser-based Arabic Roots and learning guides can be used independently of the app.
-- Price: free to download and start; optional premium features are available.
+- Status: released on Google Play. It is not a beta.
+- Price: free to download and start. As of 28 December 2026, signed-in free users get
+  up to 3 recitation checks a day in the first 24 hours, then 1 a day. Optional
+  QariAI Pro removes that limit.
 - Modes: post-recording Tajweed feedback, Hifz recall and review, and live
   Hands-Free Hifz word following.
 - Approach: phoneme-level analysis with rule-specific, confidence-gated feedback;

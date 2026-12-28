@@ -5,7 +5,8 @@ const sources = 'https://support.tarteel.ai/en/articles/12267535-can-i-use-tarte
 const pages = {
   'best-ai-quran-app.html': {
     canonical: 'https://qariai.app/best-ai-quran-app',
-    faq: 5,
+    reviewed: '28 December 2026',
+    faq: 6,
     links: ['/compare/qari-ai-vs-tarteel','/compare/qari-ai-vs-tajweedmate','/apps-like-tarteel','/academy/ai-vs-human-quran-teacher','/open-methodology','/hifz','https://tajweedmate.com/','https://tilawa.dev/app','https://www.qurancast.co/ai-teacher-guide','https://www.kalaamapp.com/'],
     events: ['best_ai_quran_app_play_store_click_2','best_ai_quran_app_play_store_click_3'],
     columns: 4,
@@ -37,7 +38,7 @@ for (const [filename, expected] of Object.entries(pages)) {
   const msg = text => filename + ': ' + text;
   assert.ok(html.includes('href="' + expected.canonical + '"'), msg('canonical retained'));
   assert.ok(html.includes('<link rel="canonical"'), msg('canonical element retained'));
-  assert.ok(body.includes('27 December 2026'), msg('current evidence review date'));
+  assert.ok(body.includes(expected.reviewed || '27 December 2026'), msg('current evidence review date'));
   assert.ok(/2027 planning guide/i.test(body), msg('2027 edition labelled as planning'));
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
   const faq = blocks.find(x => x['@type'] === 'FAQPage');

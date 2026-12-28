@@ -76,7 +76,7 @@
       "name": "كيف أتدرّب على القلقلة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء وأفلت كل حرف دون حركة، ثم طبّق الاهتزاز على أمثلة قرآنية قصيرة. ويساعدك تسجيل صوتك أو استعمال فاحص التجويد على اكتشاف القلقلة الغائبة أو المبالغ فيها."
+        "text": "انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء وأفلت كل حرف دون حركة، ثم طبّق الاهتزاز على أمثلة قرآنية قصيرة. وسجّل صوتك وقارنه، أو استعمل تطبيق QariAI على Android لملاحظات ذكية على تلاوتك."
       }
     }
   ]
@@ -103,7 +103,7 @@
   "mainEntityOfPage": "https://qariai.app/ar/ma-hiya-al-qalqala",
   "image": "https://qariai.app/screenshots/og-image.png",
   "datePublished": "2026-11-12",
-  "dateModified": "2026-11-12"
+  "dateModified": "2026-12-28"
 }</script>
 <meta property="og:title" content="ما هي القلقلة؟ المعنى والأحكام والأنواع في التجويد">
 <meta property="og:description" content="حكم القلقلة في التجويد على حروف ق ط ب ج د: معناها ومتى تقع وأنواعها وأمثلة.">
@@ -195,6 +195,15 @@ p,li,td,th,summary{line-height:1.95}
 .mistake-item{border-left:1px solid rgba(12,59,46,0.09)!important;border-right:3px solid}
 .mistake-item.bad{border-right-color:#ef4444}.mistake-item.good{border-right-color:var(--emerald)}.mistake-item.tip{border-right-color:var(--gold)}
 .letter-table th,.letter-table td{text-align:right}
+.qalqalah-practice{margin:-24px 0 0;max-width:600px}
+.qalqalah-practice p{margin:0 0 12px;color:var(--muted);font-size:.88rem;line-height:1.5}
+.qalqalah-practice__links{display:flex;flex-wrap:wrap;gap:10px}
+.qalqalah-practice__links a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;padding:10px 16px;border:1px solid var(--emerald3);border-radius:100px;font-weight:700;font-size:.9rem;text-align:center;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.qalqalah-practice__browse{background:var(--emerald3);color:#fff}
+.qalqalah-practice__app{background:var(--card);color:var(--emerald3)}
+.qalqalah-practice__links a:hover{text-decoration:underline}
+.qalqalah-practice__links a:focus-visible{outline:3px solid var(--emerald3);outline-offset:3px}
+@media(max-width:600px){.qalqalah-practice__links a{width:100%}}
 .m-text .m-title{text-transform:none;letter-spacing:0}
 .hero-tag{letter-spacing:0}
 ul{padding-right:1.2rem;padding-left:0}
@@ -222,6 +231,13 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <div class="hero-tag"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-bell"/></svg> حكم تجويدي</div>
     <h1>ما هي القلقلة؟<br><em>المعنى والأحكام والأنواع في التجويد</em></h1>
     <p class="lead"><strong>القلقلة</strong> (قَلْقَلَة) هي ذلك الصدى القصير أو الاهتزاز الخفيف الذي يُسمع على خمسة أحرف — <strong>ق ط ب ج د</strong> — إذا كانت ساكنة. وهي طريقة إخراج الحرف الساكن بوضوح بدلًا من قطعه قطعًا.</p>
+    <div class="qalqalah-practice">
+      <p>تصفّح الأخطاء الشائعة بحسب السورة في أداة المتصفّح المجانية (وهي لا تستمع إلى تلاوتك). ولملاحظات ذكية على صوتك، استعمل تطبيق QariAI على Android.</p>
+      <div class="qalqalah-practice__links">
+        <a class="qalqalah-practice__browse" href="/ar/fahs-akhta-al-tajweed">تصفّح الأخطاء الشائعة (مجانًا)</a>
+        <a class="qalqalah-practice__app" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai_web%26utm_medium%3Dqalqalah_guide%26utm_campaign%3Dseo_ar_qalqala%26utm_content%3Dbody_early" target="_blank" rel="noopener">احصل على ملاحظات على تلاوتك في Android</a>
+      </div>
+    </div>
   </div>
 
   <h2>القلقلة في دقيقة</h2>
@@ -258,7 +274,17 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
   <div class="mistake-grid"><div class="mistake-item bad"><span class="m-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span><div class="m-text"><div class="m-title">قطع الحرف</div><p>لا انفكاك إطلاقًا، فتنتهي الكلمة فجأة.</p></div></div><div class="mistake-item bad"><span class="m-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span><div class="m-text"><div class="m-title">إضافة حركة</div><p>تحويل الاهتزاز إلى «أَ» أو «إِ» أو «أُ» مما يغيّر الكلمة.</p></div></div><div class="mistake-item bad"><span class="m-icon"><svg class="qi" width="1em" height="1em" style="display:inline-block;vertical-align:-0.14em;flex:none;color:#dc2626" aria-hidden="true"><use href="/icons/qa-icons.svg#qi-x"/></svg></span><div class="m-text"><div class="m-title">المبالغة</div><p>نبرة عالية مبالغ فيها تكسر انسياب التلاوة. المطلوب انفكاك قصير مضبوط.</p></div></div></div>
 
   <h2>كيف تتدرّب</h2>
-  <div class="highlight-box"><p><strong>الخطوة 1:</strong> انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء. <strong>الخطوة 2:</strong> أغلق الحرف ثم أفلته دون إضافة حركة. <strong>الخطوة 3:</strong> طبّق ذلك على الأمثلة القرآنية أعلاه، ببطء أولًا ثم في الآية كاملة. سجّل صوتك أو استعمل <a href="/ar/fahs-akhta-al-tajweed">فاحص أخطاء التجويد المجاني</a> لتعرف هل القلقلة غائبة أو مبالغ فيها. وإن كنت مبتدئًا فإن <a href="/ar/at-tajweed-lilmubtadiin">منهج التجويد للمبتدئين</a> يبيّن موضع القلقلة في ترتيب مناسب.</p></div>
+  <div class="highlight-box"><p><strong>الخطوة 1:</strong> انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء. <strong>الخطوة 2:</strong> أغلق الحرف ثم أفلته دون إضافة حركة. <strong>الخطوة 3:</strong> طبّق ذلك على الأمثلة القرآنية أعلاه، ببطء أولًا ثم في الآية كاملة. سجّل صوتك وقارنه، أو راجع الأخطاء الشائعة وطرق تصحيحها في <a href="/ar/fahs-akhta-al-tajweed">أداة أخطاء التجويد المجانية</a>. ولملاحظات ذكية على تلاوتك أنت، استعمل تطبيق QariAI على Android. وإن كنت مبتدئًا فإن <a href="/ar/at-tajweed-lilmubtadiin">منهج التجويد للمبتدئين</a> يبيّن موضع القلقلة في ترتيب مناسب.</p></div>
+
+  <h2>مثال تطبيقي: تصحيح الدال في أَحَدْ</h2>
+  <p>قف على آخر كلمة من الآية الأولى من سورة الإخلاص، <strong class="arabic" style="font-size:1.3rem;">أَحَدْ</strong>. سجّل صوتك واستمع إليه، ثم ابحث عمّا تسمعه في الجدول:</p>
+  <div class="letter-table-wrap">
+    <table class="letter-table">
+      <thead><tr><th>ما تسمعه</th><th>ما الذي حدث</th><th>ما الذي تفعله</th></tr></thead>
+      <tbody><tr><td>تنتهي الكلمة بصمت</td><td>انغلقت الدال ولم تنفكّ</td><td>ضع طرف اللسان في موضعه، واحبس الصوت لحظة، ثم أفلته</td></tr><tr><td>«أَحَدَ» أو «أَحَدُ»</td><td>تحوّل الانفكاك إلى حركة</td><td>أعد الانفكاك، وأوقف الصوت بعده مباشرة</td></tr><tr><td>صدى عالٍ ثقيل</td><td>القلقلة مبالغ فيها</td><td>أبقِ الانفكاك نفسه بقوة أقل</td></tr><tr><td>نبرة قصيرة واضحة</td><td>هذا هو الصوت المطلوب</td><td>اقرأ الآية كاملة وحافظ عليه</td></tr></tbody>
+    </table>
+  </div>
+  <p>كرّر الكلمة ثلاث مرات، ثم الآية كاملة. هذا مثال تعليمي وليس نموذجًا من نتائج التطبيق. ويستطيع QariAI على Android فحص تسجيلك للآية نفسها: يحصل المستخدم المجاني بعد تسجيل الدخول على ما يصل إلى 3 فحوص للتلاوة يوميًا خلال أول 24 ساعة، ثم فحص واحد يوميًا (حتى 28 ديسمبر 2026). وقد يفوّت الذكاء الاصطناعي القلقلة أو ينبّه عليها خطأً. ولدى QariAI <a href="/open-methodology">منهجية تقييم مفتوحة</a>، لكنه لم ينشر بعد نتائج دقة راجعها معلّمون، فاطلب من معلّم أن يؤكّد لك.</p>
 
   <h2>أسئلة شائعة عن القلقلة</h2>
   <div class="faq-list">
@@ -268,7 +294,7 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     <details><summary>متى تقع القلقلة؟</summary><p>تقع إذا كان أحد الأحرف الخمسة ساكنًا، سواء كان السكون في المصحف أو عارضًا بالوقف في آخر الكلمة. فإذا كان الحرف متحركًا قُرئ بحركته ولا قلقلة.</p></details>
     <details><summary>ما أنواع القلقلة؟</summary><p>يصف أكثر المعلمين قلقلة أخفّ على الحرف الساكن في وسط الكلمة (صغرى) وأوضح عند الوقف على الحرف (كبرى)، ويسمّي بعضهم مرتبة أقوى للحرف المشدّد الموقوف عليه. فاتّبع مصطلحات معلّمك.</p></details>
     <details><summary>هل القلقلة مثل إضافة حركة؟</summary><p>لا. إضافة فتحة أو كسرة أو ضمة بعد الحرف تغيّر الكلمة. أما القلقلة فهي انفكاك الصوت الساكن فحسب.</p></details>
-    <details><summary>كيف أتدرّب على القلقلة؟</summary><p>انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء وأفلت كل حرف دون حركة، ثم طبّق الاهتزاز على أمثلة قرآنية قصيرة. ويساعدك تسجيل صوتك أو استعمال فاحص التجويد على اكتشاف القلقلة الغائبة أو المبالغ فيها.</p></details>
+    <details><summary>كيف أتدرّب على القلقلة؟</summary><p>انطق أَقْ، أَطْ، أَبْ، أَجْ، أَدْ ببطء وأفلت كل حرف دون حركة، ثم طبّق الاهتزاز على أمثلة قرآنية قصيرة. وسجّل صوتك وقارنه، أو استعمل تطبيق QariAI على Android لملاحظات ذكية على تلاوتك.</p></details>
   </div>
 
   <div class="internal-links">
