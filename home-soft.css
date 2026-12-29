@@ -194,3 +194,9 @@ html .qariai-page.sf>section#final#final.lx{background:
 @media(max-width:979px){.sf-proof{max-width:none}}
 @media(min-width:980px) and (max-width:1279px){.sf-proof{max-width:370px}}
 @media(min-width:980px) and (max-width:1050px){.sf-proof{max-width:340px}}
+/* No-install way in: the free web checker, directly under the hero buttons. */
+.sf-try{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:8px;color:var(--lx-em7);font:700 15.5px/1.35 var(--lx-sans);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.sf-try:hover{color:var(--lx-em9)}
+.sf-try:focus-visible{outline:3px solid var(--lx-gold4);outline-offset:3px;border-radius:6px}
+.sf-try+.sf-proof{margin-top:8px}
+@media(max-width:640px){.sf-try{display:flex;justify-content:center}}
