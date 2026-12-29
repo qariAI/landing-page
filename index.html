@@ -1848,12 +1848,11 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
     } catch (e) { /* analytics should never break the page */ }
   }
 
-  document.querySelectorAll('[data-ga-event]').forEach(function (el) {
-    if (el.id === 'qscreens') return; // carousel handled separately below (scroll, not click)
-    el.addEventListener('click', function () {
-      qTrack(el.getAttribute('data-ga-event'), { cta_placement: el.getAttribute('data-ga-event') });
-    });
-  });
+  // Delegated, so elements after this script (the sticky install bar) are tracked too.
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-ga-event]');
+    if (el) qTrack(el.getAttribute('data-ga-event'), { cta_placement: el.getAttribute('data-ga-event') });
+  }, true);
 
   // The app showcase is a CSS-driven continuous loop, isolated beside its markup.
 
