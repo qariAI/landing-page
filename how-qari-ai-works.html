@@ -8,8 +8,8 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <title>How Qari AI Works: AI-Powered Tajweed Correction Explained | QariAI</title>
-<meta name="description" content="Learn how Qari AI uses phoneme-level analysis, Tajweed rule classification, and real-time feedback to correct Quran recitation mistakes instantly.">
-<meta name="keywords" content="how qari ai works, ai tajweed correction, phoneme analysis quran, real-time tajweed feedback, makharij detection ai">
+<meta name="description" content="Learn how Qari AI uses phoneme-level analysis, Tajweed rule classification, and detailed feedback after you recite to correct Quran recitation mistakes.">
+<meta name="keywords" content="how qari ai works, ai tajweed correction, phoneme analysis quran, tajweed feedback, makharij detection ai">
 <link rel="canonical" href="https://qariai.app/how-qari-ai-works">
 <link rel="alternate" hreflang="en" href="https://qariai.app/how-qari-ai-works">
 <link rel="alternate" hreflang="ar" href="https://qariai.app/ar/how-qari-ai-works">
@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="ru" href="https://qariai.app/ru/kak-rabotaet-qariai">
 <link rel="alternate" hreflang="x-default" href="https://qariai.app/how-qari-ai-works">
 <meta property="og:title" content="How Qari AI Works: AI-Powered Tajweed Correction Explained | QariAI">
-<meta property="og:description" content="Learn how Qari AI uses phoneme-level analysis, Tajweed rule classification, and real-time feedback to correct Quran recitation mistakes instantly.">
+<meta property="og:description" content="Learn how Qari AI uses phoneme-level analysis, Tajweed rule classification, and detailed feedback after you recite to correct Quran recitation mistakes.">
 <meta property="og:url" content="https://qariai.app/how-qari-ai-works">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
@@ -33,7 +33,7 @@
   "@context":"https://schema.org",
   "@type":"TechArticle",
   "headline":"How Qari AI Works: AI-Powered Tajweed Correction Explained",
-  "description":"Qari AI uses a multi-layer AI system that analyzes recitation at the phoneme level and applies Tajweed rules in real time.",
+  "description":"Qari AI uses a multi-layer AI system that analyzes recitation at the phoneme level and applies Tajweed rules once you finish reciting.",
   "url":"https://qariai.app/how-qari-ai-works",
   "author":{"@type":"Organization","name":"QariAI","url":"https://qariai.app"},
   "publisher":{"@type":"Organization","name":"QariAI","url":"https://qariai.app"},
@@ -46,7 +46,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to use QariAI for tajweed practice",
-  "description": "A step-by-step guide to using the QariAI app to receive instant, rule-level Tajweed correction on your Quran recitation.",
+  "description": "A step-by-step guide to using the QariAI app to receive rule-level Tajweed correction on your Quran recitation.",
   "step": [
     {
       "@type": "HowToStep",
@@ -56,11 +56,11 @@
     {
       "@type": "HowToStep",
       "name": "Tap the microphone and recite any verse",
-      "text": "Press the microphone button and recite any Quranic verse at your normal pace. The app captures your audio and begins analysis in real time."
+      "text": "Press the microphone button and recite any Quranic verse at your normal pace. The app records your voice and starts the analysis when you finish."
     },
     {
       "@type": "HowToStep",
-      "name": "Receive instant Tajweed analysis with mouth position guidance",
+      "name": "Receive your Tajweed analysis with mouth position guidance",
       "text": "After reciting, QariAI displays a detailed breakdown by Tajweed rule, highlighting any violations and showing the correct mouth and articulation position for each error."
     },
     {
@@ -197,20 +197,20 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
 
   <div class="hero-tag">Technical Overview</div>
   <h1>How Qari AI Works:<br><em>AI-Powered Tajweed Correction</em></h1>
-  <p class="lead">Most Quran apps detect mistakes. Very few can explain and correct them at the level of Tajweed. Qari AI uses a multi-layer AI system that analyzes recitation at the phonetic level and applies Tajweed rules in real time.</p>
+  <p class="lead">Most Quran apps detect mistakes. Very few can explain and correct them at the level of Tajweed. Qari AI uses a multi-layer AI system that analyzes recitation at the phonetic level and applies Tajweed rules once you finish reciting.</p>
 
   <h2>System Overview</h2>
-  <p>Qari AI processes every recitation in three stages — each optimized for accuracy, speed, and real-time correction:</p>
+  <p>Qari AI processes every recitation in three stages:</p>
   <div class="pipeline">
     <div class="pipeline-step">
       <div class="step-circle">1</div>
       <div class="step-body">
-        <div class="step-title">Audio Processing</div>
-        <p>Raw audio is captured, cleaned, and prepared for analysis.</p>
+        <div class="step-title">Recording</div>
+        <p>You recite and the app records. Analysis starts when you finish.</p>
         <ul>
-          <li>Noise reduction and signal cleaning</li>
-          <li>Conversion into spectrogram representation</li>
-          <li>Feature extraction (MFCC-based acoustic features)</li>
+          <li>Mono audio at 16,000 samples per second</li>
+          <li>A check that the recording is Quran recitation</li>
+          <li>The ayah is identified and its Mushaf text is loaded</li>
         </ul>
       </div>
     </div>
@@ -218,11 +218,11 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
       <div class="step-circle">2</div>
       <div class="step-body">
         <div class="step-title">Phoneme-Level Analysis</div>
-        <p>Unlike word-matching apps, Qari AI breaks recitation into individual sound units.</p>
+        <p>Unlike word-matching apps, Qari AI evaluates how each word sounds.</p>
         <ul>
-          <li>Recitation segmented into individual phonemes</li>
-          <li>Each phoneme aligned with expected Quranic pronunciation</li>
-          <li>Subtle articulation deviations detected at sound level</li>
+          <li>The Google Gemini AI model listens to the recording together with the ayah text</li>
+          <li>The expected sound is compared with what was heard</li>
+          <li>Every note is tied to a word in the ayah</li>
         </ul>
       </div>
     </div>
@@ -230,11 +230,11 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
       <div class="step-circle">3</div>
       <div class="step-body">
         <div class="step-title">Tajweed Rule Classification + Feedback</div>
-        <p>Each phoneme is evaluated against Tajweed rules and feedback is generated instantly.</p>
+        <p>The recitation is evaluated against Tajweed rules, and each mistake gets its own feedback.</p>
         <ul>
-          <li>Rule applied correctly or violated — classified immediately</li>
+          <li>Rule applied correctly or not</li>
           <li>Articulation compared against expected Makharij</li>
-          <li>Specific correction guidance delivered in real time</li>
+          <li>Correction guidance usually appears within a few seconds</li>
         </ul>
       </div>
     </div>
@@ -309,8 +309,8 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     </div>
   </div>
 
-  <h2>Real-Time Feedback Engine</h2>
-  <p>Once an error is detected, feedback is generated and delivered instantly — giving the user specific correction guidance rather than a generic error flag.</p>
+  <h2>Feedback After You Recite</h2>
+  <p>After the analysis, each mistake comes with specific correction guidance rather than a generic error flag.</p>
   <div class="feedback-compare">
     <div class="fb bad">
       <div class="fb-label">Generic feedback</div>
@@ -334,48 +334,41 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     </ul>
   </div>
 
-  <h2>Hybrid AI Architecture</h2>
+  <h2>Where Your Recitation Is Processed</h2>
   <div class="card-grid">
     <div class="card green">
-      <div class="card-label">On-Device Processing</div>
+      <div class="card-label">On Your Phone</div>
       <ul>
-        <li>Low latency — near-instant feedback</li>
-        <li>Works in low connectivity</li>
-        <li>Privacy-first — audio not stored</li>
+        <li>Recording your recitation</li>
+        <li>Showing the results on the words of the Mushaf</li>
       </ul>
     </div>
     <div class="card green">
-      <div class="card-label">Cloud Enhancement</div>
+      <div class="card-label">In the Cloud</div>
       <ul>
-        <li>Deeper analysis for complex rules</li>
+        <li>Analysis by Google Gemini</li>
+        <li>Needs an internet connection</li>
         <li>Model updates without app update</li>
-        <li>Scalable performance</li>
       </ul>
     </div>
   </div>
 
-  <h2>Training Data</h2>
-  <p>The quality of an AI system depends entirely on what it was trained on. Qari AI is trained on Tajweed-specific data — not general speech recognition data.</p>
+  <p>Audio is kept only for the session unless you choose to save it.</p>
+
+  <h2>Which AI Model Is Used</h2>
+  <p>QariAI uses Google Gemini, an AI model that can listen to audio. QariAI gives it the Mushaf text and its own Tajweed instructions, then runs its own checks on the results before you see them.</p>
   <div class="highlight">
-    <p><strong>Text-aligned training → detects word errors.</strong> Tajweed-trained models → detect pronunciation errors. Qari AI is specifically trained to detect Tajweed mistakes at the phonetic level.</p>
-  </div>
-  <div class="card green" style="margin-top:16px">
-    <div class="card-label">Training Sources</div>
-    <ul>
-      <li>Annotated Tajweed datasets</li>
-      <li>Scholar-reviewed recitations</li>
-      <li>Error-labelled phonetic samples</li>
-    </ul>
+    <p>The model catches clear mistakes well but can miss small ones. A teacher has the last word. Read more: <a href="/academy/how-ai-detects-tajweed-mistakes">how AI detects Tajweed mistakes</a>.</p>
   </div>
 
   <h2>Summary</h2>
   <div class="summary">
     <ol>
-      <li>Audio is captured, cleaned, and converted into acoustic features</li>
-      <li>Recitation is broken into individual phonemes</li>
-      <li>Each phoneme is evaluated against Tajweed rules and Makharij expectations</li>
+      <li>The app records your recitation and identifies the ayah</li>
+      <li>The AI model listens to the recording and checks it against the Mushaf text</li>
+      <li>Each word is evaluated against Tajweed rules and Makharij expectations</li>
       <li>Errors are classified by type — substitution, weak articulation, rule violation</li>
-      <li>Specific, actionable feedback is delivered in real time</li>
+      <li>Specific, actionable feedback appears after you recite</li>
       <li>Hifz tracking runs simultaneously — memorization and Tajweed corrected together</li>
     </ol>
   </div>

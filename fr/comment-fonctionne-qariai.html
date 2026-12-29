@@ -8,8 +8,8 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=2">
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <title>Comment fonctionne Qari AI : la correction du tajwid par IA expliquée | QariAI</title>
-<meta name="description" content="Découvrez comment Qari AI combine analyse au niveau du phonème, classification des règles de tajwid et retour en temps réel pour corriger instantanément les erreurs de récitation du Coran.">
-<meta name="keywords" content="fonctionnement qari ai, correction tajwid ia, analyse phonèmes coran, retour tajwid temps réel, détection makharij ia">
+<meta name="description" content="Découvrez comment Qari AI combine analyse au niveau du phonème, classification des règles de tajwid et retour détaillé après la récitation pour corriger les erreurs de récitation du Coran.">
+<meta name="keywords" content="fonctionnement qari ai, correction tajwid ia, analyse phonèmes coran, retour tajwid, détection makharij ia">
 <link rel="canonical" href="https://qariai.app/fr/comment-fonctionne-qariai">
 <link rel="alternate" hreflang="en" href="https://qariai.app/how-qari-ai-works">
 <link rel="alternate" hreflang="ar" href="https://qariai.app/ar/how-qari-ai-works">
@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="ru" href="https://qariai.app/ru/kak-rabotaet-qariai">
 <link rel="alternate" hreflang="x-default" href="https://qariai.app/how-qari-ai-works">
 <meta property="og:title" content="Comment fonctionne Qari AI : la correction du tajwid par IA expliquée | QariAI">
-<meta property="og:description" content="Découvrez comment Qari AI combine analyse au niveau du phonème, classification des règles de tajwid et retour en temps réel pour corriger instantanément les erreurs de récitation du Coran.">
+<meta property="og:description" content="Découvrez comment Qari AI combine analyse au niveau du phonème, classification des règles de tajwid et retour détaillé après la récitation pour corriger les erreurs de récitation du Coran.">
 <meta property="og:url" content="https://qariai.app/fr/comment-fonctionne-qariai">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://qariai.app/screenshots/og-image.png">
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Comment fonctionne Qari AI : la correction du tajwid par IA expliquée",
-  "description": "Qari AI utilise un système d’IA à plusieurs couches qui analyse la récitation au niveau du phonème et applique les règles du tajwid en temps réel.",
+  "description": "Qari AI utilise un système d’IA à plusieurs couches qui analyse la récitation au niveau du phonème et applique les règles du tajwid dès que vous avez fini de réciter.",
   "url": "https://qariai.app/fr/comment-fonctionne-qariai",
   "author": {
     "@type": "Organization",
@@ -54,7 +54,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Utiliser QariAI pour pratiquer le tajwid",
-  "description": "Guide pas à pas pour recevoir avec l’application QariAI une correction immédiate de votre récitation, règle par règle.",
+  "description": "Guide pas à pas pour recevoir avec l’application QariAI une correction de votre récitation, règle par règle.",
   "step": [
     {
       "@type": "HowToStep",
@@ -64,7 +64,7 @@
     {
       "@type": "HowToStep",
       "name": "Touchez le micro et récitez un verset",
-      "text": "Appuyez sur le micro et récitez n’importe quel verset à votre rythme habituel. L’application capte votre voix et lance l’analyse en temps réel."
+      "text": "Appuyez sur le micro et récitez n’importe quel verset à votre rythme habituel. L’application enregistre votre voix et lance l’analyse quand vous avez terminé."
     },
     {
       "@type": "HowToStep",
@@ -228,20 +228,20 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
 
   <div class="hero-tag">Présentation technique</div>
   <h1>Comment fonctionne Qari AI :<br><em>la correction du tajwid par IA</em></h1>
-  <p class="lead">La plupart des applications coraniques détectent les erreurs. Très peu savent les expliquer et les corriger au niveau du tajwid. Qari AI utilise un système d’IA à plusieurs couches qui analyse la récitation au niveau phonétique et applique les règles du tajwid en temps réel.</p>
+  <p class="lead">La plupart des applications coraniques détectent les erreurs. Très peu savent les expliquer et les corriger au niveau du tajwid. Qari AI utilise un système d’IA à plusieurs couches qui analyse la récitation au niveau phonétique et applique les règles du tajwid dès que vous avez fini de réciter.</p>
 
   <h2>Vue d’ensemble du système</h2>
-  <p>Qari AI traite chaque récitation en trois étapes, chacune pensée pour la précision, la rapidité et la correction en temps réel :</p>
+  <p>Qari AI traite chaque récitation en trois étapes :</p>
   <div class="pipeline">
     <div class="pipeline-step">
       <div class="step-circle">1</div>
       <div class="step-body">
-        <div class="step-title">Traitement audio</div>
-        <p>Le son brut est capté, nettoyé et préparé pour l’analyse.</p>
+        <div class="step-title">Enregistrement</div>
+        <p>Vous récitez, l’application enregistre. L’analyse commence quand vous avez terminé.</p>
         <ul>
-          <li>Réduction du bruit et nettoyage du signal</li>
-          <li>Conversion en spectrogramme</li>
-          <li>Extraction de caractéristiques acoustiques (MFCC)</li>
+          <li>Son mono à 16 000 échantillons par seconde</li>
+          <li>Vérification qu’il s’agit bien d’une récitation du Coran</li>
+          <li>Identification du verset et chargement de son texte dans le Mushaf</li>
         </ul>
       </div>
     </div>
@@ -249,11 +249,11 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
       <div class="step-circle">2</div>
       <div class="step-body">
         <div class="step-title">Analyse au niveau du phonème</div>
-        <p>Contrairement aux applications qui comparent des mots, Qari AI découpe la récitation en unités sonores.</p>
+        <p>Contrairement aux applications qui comparent des mots, Qari AI évalue la façon dont chaque mot est prononcé.</p>
         <ul>
-          <li>Récitation découpée en phonèmes</li>
-          <li>Chaque phonème aligné sur la prononciation coranique attendue</li>
-          <li>Écarts d’articulation subtils détectés au niveau du son</li>
+          <li>Le modèle d’IA Google Gemini écoute l’enregistrement avec le texte du verset</li>
+          <li>Le son attendu est comparé au son entendu</li>
+          <li>Chaque remarque est rattachée à un mot du verset</li>
         </ul>
       </div>
     </div>
@@ -261,11 +261,11 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
       <div class="step-circle">3</div>
       <div class="step-body">
         <div class="step-title">Classification des règles de tajwid et retour</div>
-        <p>Chaque phonème est évalué selon les règles du tajwid et le retour est généré instantanément.</p>
+        <p>La récitation est évaluée selon les règles du tajwid, et chaque erreur reçoit son propre retour.</p>
         <ul>
-          <li>Règle appliquée ou non : classée immédiatement</li>
+          <li>Règle appliquée ou non</li>
           <li>Articulation comparée aux makharij attendus</li>
-          <li>Conseils de correction précis en temps réel</li>
+          <li>Les conseils de correction s’affichent en général en quelques secondes</li>
         </ul>
       </div>
     </div>
@@ -340,8 +340,8 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     </div>
   </div>
 
-  <h2>Moteur de retour en temps réel</h2>
-  <p>Dès qu’une erreur est détectée, le retour est généré et affiché immédiatement : une indication de correction précise plutôt qu’un simple signal d’erreur.</p>
+  <h2>Le retour après la récitation</h2>
+  <p>Après l’analyse, chaque erreur est accompagnée d’une indication de correction précise plutôt que d’un simple signal d’erreur.</p>
   <div class="feedback-compare">
     <div class="fb bad">
       <div class="fb-label">Retour générique</div>
@@ -365,48 +365,41 @@ footer{--muted:#b7cfc3;--text:#f1f5f9;--emerald:#6ee7b7;--gold:#e7c98f}footer p{
     </ul>
   </div>
 
-  <h2>Architecture d’IA hybride</h2>
+  <h2>Où votre récitation est traitée</h2>
   <div class="card-grid">
     <div class="card green">
-      <div class="card-label">Traitement sur l’appareil</div>
+      <div class="card-label">Sur votre téléphone</div>
       <ul>
-        <li>Faible latence : retour quasi immédiat</li>
-        <li>Fonctionne avec une connexion faible</li>
-        <li>Confidentialité d’abord : l’audio n’est pas conservé</li>
+        <li>Enregistrement de la récitation</li>
+        <li>Affichage des résultats sur les mots du Mushaf</li>
       </ul>
     </div>
     <div class="card green">
-      <div class="card-label">Renfort dans le cloud</div>
+      <div class="card-label">Dans le cloud</div>
       <ul>
-        <li>Analyse plus poussée des règles complexes</li>
+        <li>Analyse par Google Gemini</li>
+        <li>Connexion internet nécessaire</li>
         <li>Mises à jour du modèle sans mise à jour de l’app</li>
-        <li>Performances évolutives</li>
       </ul>
     </div>
   </div>
 
-  <h2>Données d’entraînement</h2>
-  <p>La qualité d’un système d’IA dépend entièrement de ses données d’entraînement. Qari AI est entraîné sur des données propres au tajwid, pas sur de la reconnaissance vocale générale.</p>
+  <p>L’audio n’est conservé que pendant la session, sauf si vous choisissez de l’enregistrer.</p>
+
+  <h2>Le modèle d’IA utilisé</h2>
+  <p>QariAI utilise Google Gemini, un modèle d’IA capable d’écouter de l’audio. QariAI lui fournit le texte du Mushaf et ses propres consignes de tajwid, puis vérifie les résultats avant de vous les montrer.</p>
   <div class="highlight">
-    <p><strong>Entraînement aligné sur le texte → détecte les erreurs de mots.</strong> Modèles entraînés au tajwid → détectent les erreurs de prononciation. Qari AI est entraîné spécifiquement à repérer les erreurs de tajwid au niveau phonétique.</p>
-  </div>
-  <div class="card green" style="margin-top:16px">
-    <div class="card-label">Sources d’entraînement</div>
-    <ul>
-      <li>Jeux de données de tajwid annotés</li>
-      <li>Récitations vérifiées par des savants</li>
-      <li>Échantillons phonétiques annotés par type d’erreur</li>
-    </ul>
+    <p>Le modèle repère bien les erreurs nettes, mais peut manquer les plus fines. Le dernier mot revient à l’enseignant. En savoir plus : <a href="/fr/comment-ia-detecte-erreurs-tajwid">comment l’IA détecte les erreurs de tajwid</a>.</p>
   </div>
 
   <h2>En résumé</h2>
   <div class="summary">
     <ol>
-      <li>L’audio est capté, nettoyé et converti en caractéristiques acoustiques</li>
-      <li>La récitation est découpée en phonèmes</li>
-      <li>Chaque phonème est évalué selon les règles du tajwid et les makharij attendus</li>
+      <li>L’application enregistre la récitation et identifie le verset</li>
+      <li>Le modèle d’IA écoute l’enregistrement et le compare au texte du Mushaf</li>
+      <li>Chaque mot est évalué selon les règles du tajwid et les makharij attendus</li>
       <li>Les erreurs sont classées par type : substitution, articulation faible, règle non respectée</li>
-      <li>Un retour précis et concret est donné en temps réel</li>
+      <li>Un retour précis et concret s’affiche après la récitation</li>
       <li>Le suivi du Hifz fonctionne en parallèle : mémorisation et tajwid corrigés ensemble</li>
     </ol>
   </div>

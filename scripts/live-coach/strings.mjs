@@ -8,7 +8,7 @@ export const FILES = { en: 'index.html', fr: 'fr.html', ms: 'ms.html', tr: 'tr.h
 export const S = {
   en: {
     pill: 'Interactive preview',
-    eyebrow: 'Your live Tajweed coach',
+    eyebrow: 'Your Tajweed coach',
     lede: 'Recite one āyah. {idris} hears every letter and vowel, shows you the exact sound to fix, and brings it back until it sticks.',
     privacy: 'Recordings aren’t kept unless you save them',
     top: '10-second Tajweed check',
@@ -56,7 +56,7 @@ export const S = {
   },
   fr: {
     pill: 'Aperçu interactif',
-    eyebrow: 'Votre coach de tajwid en direct',
+    eyebrow: 'Votre coach de tajwid',
     lede: 'Récitez une āyah. {idris} entend chaque lettre et chaque voyelle, vous montre le son exact à corriger et le fait revenir jusqu’à ce qu’il soit acquis.',
     privacy: 'Enregistrements non conservés, sauf si vous les sauvegardez',
     top: 'Test de tajwid en 10 secondes',
@@ -104,7 +104,7 @@ export const S = {
   },
   ms: {
     pill: 'Pratonton interaktif',
-    eyebrow: 'Jurulatih tajwid langsung anda',
+    eyebrow: 'Jurulatih tajwid anda',
     lede: 'Bacalah satu ayat. {idris} mendengar setiap huruf dan baris, menunjukkan bunyi tepat yang perlu dibetulkan, dan mengulanginya sehingga anda mahir.',
     privacy: 'Rakaman tidak disimpan melainkan anda menyimpannya',
     top: 'Ujian tajwid 10 saat',
@@ -152,7 +152,7 @@ export const S = {
   },
   tr: {
     pill: 'Etkileşimli önizleme',
-    eyebrow: 'Canlı tecvid koçunuz',
+    eyebrow: 'Tecvid koçunuz',
     lede: 'Bir ayet okuyun. {idris} her harfi ve harekeyi duyar, düzeltmeniz gereken sesi tam olarak gösterir ve oturana kadar tekrar karşınıza çıkarır.',
     privacy: 'Kayıtlar, siz kaydetmedikçe saklanmaz',
     top: '10 saniyelik tecvid testi',
@@ -200,7 +200,7 @@ export const S = {
   },
   ar: {
     pill: 'معاينة تفاعلية',
-    eyebrow: 'مدرّبك المباشر في التجويد',
+    eyebrow: 'مدرّبك في التجويد',
     lede: 'اقرأ آية واحدة. يسمع {idris} كل حرف وحركة، ويُريك الصوت الذي تحتاج إلى تصحيحه بالضبط، ويعيده عليك حتى تتقنه.',
     privacy: 'لا نحتفظ بالتسجيلات إلا إذا حفظتها',
     top: 'اختبار تجويد في 10 ثوانٍ',
@@ -248,7 +248,7 @@ export const S = {
   },
   ur: {
     pill: 'انٹرایکٹو جھلک',
-    eyebrow: 'آپ کا براہِ راست تجوید کوچ',
+    eyebrow: 'آپ کا تجوید کوچ',
     lede: 'ایک آیت پڑھیں۔ {idris} ہر حرف اور حرکت سنتا ہے، آپ کو وہ آواز بتاتا ہے جسے درست کرنا ہے، اور اسے تب تک دہراتا ہے جب تک وہ پختہ نہ ہو جائے۔',
     privacy: 'ریکارڈنگز محفوظ نہیں رکھی جاتیں، جب تک آپ خود محفوظ نہ کریں',
     top: '10 سیکنڈ کا تجوید ٹیسٹ',

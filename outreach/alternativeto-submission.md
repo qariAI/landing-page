@@ -16,7 +16,7 @@ AI-powered Quran recitation coach. Records your recitation, detects Tajweed mist
 **Long description:**
 QariAI is an AI Quranic recitation tool that listens to you recite, identifies phonetic errors and Tajweed rule violations, and gives actionable coaching feedback. It covers Tajweed rules including Madd, Ghunnah, Ikhfa, Idgham, Qalqalah, and more.
 
-Unlike static flashcard or memorization apps, QariAI analyzes audio in real time and tells you specifically which rule you missed and why — like a knowledgeable teacher in your pocket.
+Unlike static flashcard or memorization apps, QariAI analyzes your recording and tells you specifically which rule you missed and why — like a knowledgeable teacher in your pocket.
 
 Built on an open evaluation methodology (CC BY 4.0): https://github.com/qariAI/open-eval-methodology
 

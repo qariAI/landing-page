@@ -2,7 +2,7 @@
 
 [**Try QariAI**](https://qariai.app) · [**Get it on Google Play**](https://play.google.com/store/apps/details?id=app.qari.ai)
 
-The marketing and content site for [QariAI](https://qariai.app) — an AI-powered Quran recitation coach that gives real-time Tajweed feedback and tracks Hifz (memorization) progress.
+The marketing and content site for [QariAI](https://qariai.app) — an AI-powered Quran recitation coach that gives Tajweed feedback after each recitation and tracks Hifz (memorization) progress.
 
 This repository is the **static landing/content site**, not the QariAI app itself. It's what people see at qariai.app before downloading the app.
 
@@ -12,7 +12,7 @@ This repository is the **static landing/content site**, not the QariAI app itsel
 
 ## What QariAI (the app) does
 
-- **Real-time Tajweed analysis** — detects mistakes in Makharij (articulation points), Ghunnah, Madd, Qalqalah, and other Tajweed rules from live audio
+- **Tajweed analysis** — detects mistakes in Makharij (articulation points), Ghunnah, Madd, Qalqalah, and other Tajweed rules from the recorded recitation
 - **Hifz Companion** — spaced-repetition memorization tracking with a word-level heatmap of recurring mistakes
 - **Separate scoring** for Tajweed accuracy and Hifz memory accuracy, rather than one blended score
 - Built on Google Gemini for audio analysis
