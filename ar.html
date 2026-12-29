@@ -8,7 +8,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QariAI القارئ الذكي: تصحيح التلاوة والتجويد بالذكاء الاصطناعي</title>
-<link rel="preload" href="/home-soft.css?v=20261229-1" as="style">
+<link rel="preload" href="/home-soft.css?v=20261229-2" as="style">
 <link rel="icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="shortcut icon" type="image/png" href="/favicon.png?v=20260726d">
 <link rel="apple-touch-icon" href="/favicon.png?v=20260726d">
@@ -1196,7 +1196,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:760px){.lx-footgrid{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.lx-footgrid>:first-child{grid-column:1/-1}footer{padding-bottom:96px!important}}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
-<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-1"></head>
+<link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-2"></head>
 <body>
 
 
@@ -1263,8 +1263,9 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
               شاهد العرض (30 ثانية)
             </button>
           </div>
+          <a class="sf-try" href="/ar/fahs-akhta-al-tajweed" data-ga-event="hero_checker_click">مدقّق التجويد المجاني <span aria-hidden="true">←</span></a>
           <div class="sf-proof">
-            <p class="sf-proof__claim"><b>19,000 شخص</b>استخدموا QariAI خلال 90 يومًا</p>
+            <p class="sf-proof__claim"><b>13,000 شخص</b>استخدموا QariAI خلال 90 يومًا</p>
             <div class="sf-proof__row"><p><b><bdi dir="ltr">10,000+</bdi></b>تلاوة راجعها الذكاء الاصطناعي</p><p><b><bdi dir="ltr">4.8 ★</bdi></b>على Google Play، متوسط 28 يومًا</p></div>
             <p class="sf-proof__note">مستخدمو التطبيق والموقع، من 30 سبتمبر إلى 28 ديسمبر 2026، أرقام مقرّبة. المصدر: Google Analytics.</p>
           </div>
@@ -1845,12 +1846,11 @@ document.addEventListener('mouseleave',function(){av.style.transform='';});})();
     } catch (e) { /* analytics should never break the page */ }
   }
 
-  document.querySelectorAll('[data-ga-event]').forEach(function (el) {
-    if (el.id === 'qscreens') return; // carousel handled separately below (scroll, not click)
-    el.addEventListener('click', function () {
-      qTrack(el.getAttribute('data-ga-event'), { cta_placement: el.getAttribute('data-ga-event') });
-    });
-  });
+  // Delegated, so elements after this script (the sticky install bar) are tracked too.
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-ga-event]');
+    if (el) qTrack(el.getAttribute('data-ga-event'), { cta_placement: el.getAttribute('data-ga-event') });
+  }, true);
 
   // The app showcase is a CSS-driven continuous loop, isolated beside its markup.
 
