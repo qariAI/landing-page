@@ -1,0 +1,5 @@
+# Kept in the repo but left out of Vercel deployments to save Deployment Storage.
+# No site page uses these files. The daily Shorts upload reads videos/shorts from
+# raw.githubusercontent.com, so those files must stay in the repo.
+/videos/shorts
+/marketing
