@@ -614,7 +614,7 @@ footer a:hover { color: var(--green); }
   <p>For the estimated <strong>1.8 billion Muslims worldwide</strong>, the ratio of available certified teachers to students seeking instruction is stark. The result: millions of learners are either waiting for access, learning from less qualified sources, or not learning at all.</p>
 
   <h3>2. Feedback consistency</h3>
-  <p>Even with access to a teacher, most learners see their teacher once or twice a week at most. Between sessions, they practice on their own — with no real-time feedback. Errors made in solo practice get reinforced. Habits calcify. By the time the next session arrives, a student may have spent hours drilling an incorrect pronunciation.</p>
+  <p>Even with access to a teacher, most learners see their teacher once or twice a week at most. Between sessions, they practice on their own — with no feedback. Errors made in solo practice get reinforced. Habits calcify. By the time the next session arrives, a student may have spent hours drilling an incorrect pronunciation.</p>
 
   <h3>3. Feedback volume</h3>
   <p>In a group halaqah, a student's recitation time might be five minutes in a one-hour class. That's the tradeoff of the circle: community and shared listening, at the cost of individual throughput. For learners who need intensive correction — beginners, children, anyone working to un-learn bad habits — five minutes per session is rarely enough.</p>
@@ -635,15 +635,15 @@ footer a:hover { color: var(--green); }
 
   <p>The technology that makes AI Quran education possible is a convergence of three fields: Arabic speech recognition, phonetic analysis, and adaptive learning systems. None of these is trivial — Arabic is notoriously difficult for ASR systems due to its rich morphology, the absence of vowel markers in standard text, and the precise phonetic distinctions that Tajweed demands.</p>
 
-  <p>But in 2026, models trained specifically on Quranic recitation data have reached accuracy levels that make real-time feedback genuinely useful. This is the key threshold: not just recognition, but <strong>correction that a learner can act on</strong>.</p>
+  <p>But in 2026, models trained specifically on Quranic recitation data have reached accuracy levels that make feedback genuinely useful. This is the key threshold: not just recognition, but <strong>correction that a learner can act on</strong>.</p>
 
   <h3>Speech recognition tuned for recitation</h3>
   <p>General-purpose speech recognition fails on Quranic Arabic because it wasn't trained for it. Purpose-built models for Quran recitation are trained on large corpora of verified recitations — across multiple qira'at (recitation traditions) — and learn to distinguish between subtle phonetic variations that carry religious and linguistic significance.</p>
 
   <p>This means the system can hear, for example, the difference between a proper Ghunnah (nasal nasalization held for two counts) and one that is truncated or absent. It can detect whether a Qalqalah letter at sukoon has the required echo bounce. It can flag whether a Madd is stretched to the correct count.</p>
 
-  <h3>Real-time, actionable feedback</h3>
-  <p>The most important quality of a good teacher is immediacy — the correction happens at the moment of the error, before the wrong sound is reinforced. AI systems built on low-latency pipelines can now approximate this: a student recites, the system processes the audio, and a correction appears within seconds, mapped to the exact word and rule that was violated.</p>
+  <h3>Fast, actionable feedback</h3>
+  <p>The most important quality of a good teacher is immediacy — the correction happens at the moment of the error, before the wrong sound is reinforced. AI systems can now come close to this: a student recites, the system processes the audio, and a correction appears within seconds, mapped to the exact word and rule that was violated.</p>
 
   <p>Crucially, this feedback is available at any hour, in any location, as many times as the student wants to practice.</p>
 
@@ -669,15 +669,15 @@ footer a:hover { color: var(--green); }
   <div class="case-study">
     <div class="case-study-label">Case Study — QariAI</div>
     <h3>Tajweed Feedback, Hifz Mode, and the Word Heatmap</h3>
-    <p>QariAI is an AI recitation coach built specifically for tajweed correction and hifz memorization. When a student opens the app and begins reciting, the system listens in real time and evaluates the recitation against <strong>the Tajweed rules</strong> simultaneously — not as a post-hoc analysis, but as a live overlay on the Quranic text.</p>
+    <p>QariAI is an AI recitation coach built specifically for tajweed correction and hifz memorization. A student opens the app and recites; when they finish, the system evaluates the recording against <strong>the Tajweed rules</strong> and marks the results on the Quranic text, usually within a few seconds.</p>
     <p>Errors are surfaced at the word level. The student sees which word triggered a rule violation, which rule was violated, and — critically — what the correct application should sound like. The system doesn't just say "wrong"; it explains the rule and offers a model pronunciation.</p>
-    <p>In <strong>Hifz mode</strong>, the interface shifts to support memorization: the text gradually fades or is hidden, the student recites from memory, and any deviation from the memorized text is flagged in real time. Progress is tracked across sessions, with the system surfacing ayat (verses) that are approaching the forgetting threshold based on each student's retention curve.</p>
+    <p>In <strong>Hifz mode</strong>, the interface shifts to support memorization: the text gradually fades or is hidden, the student recites from memory, and any deviation from the memorized text is flagged. Progress is tracked across sessions, with the system surfacing ayat (verses) that are approaching the forgetting threshold based on each student's retention curve.</p>
     <p>The <strong>word heatmap</strong> shows, at a glance, which words in a surah have been recited incorrectly most frequently over time. Red words need attention; green words have been consistently correct. This gives the student a visual map of their personal strengths and weaknesses — something that would require a teacher to maintain manually across dozens of sessions.</p>
     <div class="feature-chips">
       <span class="chip green">Tajweed feedback</span>
       <span class="chip green">Hifz mode</span>
       <span class="chip green">Word heatmap</span>
-      <span class="chip">Real-time correction</span>
+      <span class="chip">Feedback after you recite</span>
       <span class="chip">Rule explanations</span>
       <span class="chip">Session history</span>
     </div>
@@ -703,7 +703,7 @@ footer a:hover { color: var(--green); }
   <ul class="feature-list">
     <li>Student attends weekly halaqah or one-on-one session with a teacher</li>
     <li>Teacher identifies areas for improvement and assigns specific surahs or rules to practice</li>
-    <li>Student uses an AI tool for daily practice sessions, receiving immediate corrective feedback</li>
+    <li>Student uses an AI tool for daily practice sessions, receiving corrective feedback</li>
     <li>AI tracks errors and generates a summary report the student can share with their teacher</li>
     <li>Teacher receives richer data about the student's practice, making the weekly session more targeted</li>
   </ul>
@@ -782,7 +782,7 @@ footer a:hover { color: var(--green); }
   <!-- CTA -->
   <div class="cta-box">
     <h3>Try AI-Assisted Quran Practice</h3>
-    <p>QariAI gives you real-time tajweed correction, hifz tracking, and word-level error heatmaps — free to download, no subscription required to start.</p>
+    <p>QariAI gives you tajweed correction, hifz tracking, and word-level error heatmaps — free to download, no subscription required to start.</p>
     <a href="https://play.google.com/store/apps/details?id=app.qari.ai" target="_blank" rel="noopener" class="cta-primary">
       Download QariAI — Free
     </a>

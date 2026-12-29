@@ -102,7 +102,7 @@ T['ikhfa', 'en'] = dict(
         ('/learn/idgham-explained', 'Idgham Explained'), ('/learn/izhar-explained', 'Izhar Explained'),
         ('/learn/ghunnah-explained', 'Ghunnah Explained'), ('/watch/qalqalah-tajweed', 'Qalqalah Video Lesson'),
         ('/tajweed-rules', 'Tajweed Rules Overview')],
- cta_h='Practise Ikhfa with Instant Feedback', cta_p='Recite Surah Al-Falaq into QariAI and it tells you if your noon is too clear or your ghunnah is missing.',
+ cta_h='Practise Ikhfa with Feedback', cta_p='Recite Surah Al-Falaq into QariAI and it tells you if your noon is too clear or your ghunnah is missing.',
  cta_btn='Download QariAI Free',
 )
 
@@ -135,7 +135,7 @@ QA = {
   related='📚 روابط ذات صلة',
   links=[('/ar/ma-hiya-al-qalqala', 'ما هي القلقلة؟'), ('/ar/watch/al-ikhfa', 'درس الإخفاء بالفيديو'), ('/ar/tajweed-mistakes', 'أخطاء التجويد الشائعة'),
          ('/ar/anwa-al-tajweed', 'أنواع التجويد'), ('/ar/at-tajweed-lilmubtadiin', 'التجويد للمبتدئين')],
-  cta_h='تدرّب على القلقلة مع تصحيح فوري', cta_p='اقرأ سورة الإخلاص في تطبيق QariAI وسيخبرك إن كانت القلقلة ناقصة أو تحولت إلى حركة زائدة.', cta_btn='حمّل QariAI مجاناً'),
+  cta_h='تدرّب على القلقلة مع التصحيح', cta_p='اقرأ سورة الإخلاص في تطبيق QariAI وسيخبرك إن كانت القلقلة ناقصة أو تحولت إلى حركة زائدة.', cta_btn='حمّل QariAI مجاناً'),
  'fr': dict(
   title='La Qalqalah en tajwid (leçon vidéo) : exemples de la sourate Al-Ikhlas et de Juz Amma | QariAI',
   desc='Leçon vidéo courte sur la Qalqalah : les cinq lettres qui rebondissent (ق ط ب ج د), sughra et kubra, des exemples d’Al-Ikhlas et Al-Falaq, et l’erreur la plus fréquente.',
@@ -163,7 +163,7 @@ QA = {
   related='📚 À lire aussi',
   links=[('/fr/qu-est-ce-que-le-qalqalah', 'Qu’est-ce que la Qalqalah ?'), ('/fr/watch/ikhfa-tajwid', 'Leçon vidéo : l’Ikhfa'), ('/fr/erreurs-de-tajwid', 'Erreurs de tajwid'),
          ('/fr/types-de-tajwid', 'Types de tajwid'), ('/fr/tajwid-pour-debutants', 'Tajwid pour débutants')],
-  cta_h='Pratiquez la Qalqalah avec une correction instantanée', cta_p='Récitez la sourate Al-Ikhlas dans QariAI : l’appli vous dit si le rebond manque ou devient une voyelle en trop.', cta_btn='Télécharger QariAI gratuitement'),
+  cta_h='Pratiquez la Qalqalah et recevez une correction', cta_p='Récitez la sourate Al-Ikhlas dans QariAI : l’appli vous dit si le rebond manque ou devient une voyelle en trop.', cta_btn='Télécharger QariAI gratuitement'),
  'ms': dict(
   title='Qalqalah dalam Tajwid (Video): Contoh dari Surah Al-Ikhlas dan Juz Amma | QariAI',
   desc='Video pendek tentang Qalqalah: lima huruf yang melantun (ق ط ب ج د), sughra dan kubra, contoh dari Surah Al-Ikhlas dan Al-Falaq, serta kesilapan yang paling biasa.',
@@ -191,7 +191,7 @@ QA = {
   related='📚 Berkaitan',
   links=[('/ms/apa-itu-qalqalah', 'Apa itu Qalqalah?'), ('/ms/watch/ikhfa-tajwid', 'Video Ikhfa'), ('/ms/kesilapan-tajwid', 'Kesilapan Tajwid'),
          ('/ms/jenis-jenis-tajwid', 'Jenis-jenis Tajwid'), ('/ms/tajwid-untuk-pemula', 'Tajwid untuk Pemula')],
-  cta_h='Latih Qalqalah dengan Maklum Balas Segera', cta_p='Baca Surah Al-Ikhlas ke dalam QariAI dan ia memberitahu jika lantunan anda tiada atau bertukar menjadi baris tambahan.', cta_btn='Muat Turun QariAI Percuma'),
+  cta_h='Latih Qalqalah dengan Maklum Balas', cta_p='Baca Surah Al-Ikhlas ke dalam QariAI dan ia memberitahu jika lantunan anda tiada atau bertukar menjadi baris tambahan.', cta_btn='Muat Turun QariAI Percuma'),
  'tr': dict(
   title='Tecvidde Kalkale (Video Ders): İhlas Suresi ve Amme Cüzünden Örnekler | QariAI',
   desc='Kısa kalkale video dersi: sekeli beş harf (ق ط ب ج د), küçük ve büyük kalkale, İhlas ve Felak surelerinden örnekler ve en yaygın hata.',
@@ -219,7 +219,7 @@ QA = {
   related='📚 İlgili',
   links=[('/tr/kalkale-nedir', 'Kalkale nedir?'), ('/tr/watch/ihfa-tecvid', 'İhfa video dersi'), ('/tr/yeni-baslayanlar-icin-tecvid', 'Yeni Başlayanlar İçin Tecvid'),
          ('/tr/academy', 'QariAI Akademi')],
-  cta_h='Kalkaleyi Anında Geri Bildirimle Çalışın', cta_p='İhlas suresini QariAI’ye okuyun; sekmeniz eksikse ya da fazladan harekeye dönüşüyorsa size söylesin.', cta_btn='QariAI’yi Ücretsiz İndirin'),
+  cta_h='Kalkaleyi Geri Bildirimle Çalışın', cta_p='İhlas suresini QariAI’ye okuyun; sekmeniz eksikse ya da fazladan harekeye dönüşüyorsa size söylesin.', cta_btn='QariAI’yi Ücretsiz İndirin'),
  'ur': dict(
   title='تجوید میں قلقلہ (ویڈیو سبق): سورۃ الاخلاص اور پارہ عم کی مثالیں | QariAI',
   desc='قلقلہ کا مختصر ویڈیو سبق: پانچ حروف (ق ط ب ج د)، قلقلہ صغریٰ اور کبریٰ، سورۃ الاخلاص اور الفلق سے مثالیں، اور سب سے عام غلطی۔',
@@ -247,7 +247,7 @@ QA = {
   related='📚 متعلقہ',
   links=[('/ur/qalqalah-kya-hai', 'قلقلہ کیا ہے؟'), ('/ur/watch/ikhfa-tajweed', 'اخفاء ویڈیو سبق'), ('/ur/mubtadi-ke-liye-tajweed', 'مبتدی کے لیے تجوید'),
          ('/ur/academy', 'QariAI اکیڈمی')],
-  cta_h='فوری رہنمائی کے ساتھ قلقلہ کی مشق کریں', cta_p='سورۃ الاخلاص QariAI میں پڑھیں، ایپ بتائے گی کہ قلقلہ کم ہے یا اضافی حرکت بن رہا ہے۔', cta_btn='QariAI مفت ڈاؤن لوڈ کریں'),
+  cta_h='رہنمائی کے ساتھ قلقلہ کی مشق کریں', cta_p='سورۃ الاخلاص QariAI میں پڑھیں، ایپ بتائے گی کہ قلقلہ کم ہے یا اضافی حرکت بن رہا ہے۔', cta_btn='QariAI مفت ڈاؤن لوڈ کریں'),
 }
 for l, d in QA.items():
     T['qalqalah', l] = d
@@ -283,7 +283,7 @@ IA = {
   related='📚 روابط ذات صلة',
   links=[('/ar/watch/al-qalqala', 'درس القلقلة بالفيديو'), ('/ar/anwa-al-tajweed', 'أنواع التجويد'), ('/ar/tajweed-rules', 'أحكام التجويد'),
          ('/ar/tajweed-mistakes', 'أخطاء التجويد الشائعة'), ('/ar/at-tajweed-lilmubtadiin', 'التجويد للمبتدئين')],
-  cta_h='تدرّب على الإخفاء مع تصحيح فوري', cta_p='اقرأ سورة الفلق في تطبيق QariAI وسينبهك إذا أظهرت النون أو نقصت الغنة.', cta_btn='حمّل QariAI مجاناً'),
+  cta_h='تدرّب على الإخفاء مع التصحيح', cta_p='اقرأ سورة الفلق في تطبيق QariAI وسينبهك إذا أظهرت النون أو نقصت الغنة.', cta_btn='حمّل QariAI مجاناً'),
  'fr': dict(
   title='L’Ikhfa en tajwid (leçon vidéo) : le Noun caché, exemples de Juz Amma | QariAI',
   desc='Leçon vidéo de 2 minutes sur l’Ikhfa : les 15 lettres, comment cacher le noun avec une ghunnah de 2 temps, des exemples de Juz Amma et les erreurs les plus fréquentes.',
@@ -312,7 +312,7 @@ IA = {
   related='📚 À lire aussi',
   links=[('/fr/watch/qalqalah-tajwid', 'Leçon vidéo : la Qalqalah'), ('/fr/types-de-tajwid', 'Types de tajwid'), ('/fr/erreurs-de-tajwid', 'Erreurs de tajwid'),
          ('/fr/tajwid-pour-debutants', 'Tajwid pour débutants')],
-  cta_h='Pratiquez l’Ikhfa avec une correction instantanée', cta_p='Récitez la sourate Al-Falaq dans QariAI : l’appli vous dit si le noun est trop clair ou si la ghunnah manque.', cta_btn='Télécharger QariAI gratuitement'),
+  cta_h='Pratiquez l’Ikhfa et recevez une correction', cta_p='Récitez la sourate Al-Falaq dans QariAI : l’appli vous dit si le noun est trop clair ou si la ghunnah manque.', cta_btn='Télécharger QariAI gratuitement'),
  'ms': dict(
   title='Ikhfa’ Haqiqi dalam Tajwid (Video): Nun Yang Disembunyikan, Contoh Juz Amma | QariAI',
   desc='Video 2 minit tentang Ikhfa’: 15 huruf, cara menyembunyikan nun dengan dengung 2 harakat, contoh dari Juz Amma dan kesilapan paling biasa.',
@@ -341,7 +341,7 @@ IA = {
   related='📚 Berkaitan',
   links=[('/ms/watch/qalqalah-tajwid', 'Video Qalqalah'), ('/ms/jenis-jenis-tajwid', 'Jenis-jenis Tajwid'), ('/ms/kesilapan-tajwid', 'Kesilapan Tajwid'),
          ('/ms/tajwid-untuk-pemula', 'Tajwid untuk Pemula')],
-  cta_h='Latih Ikhfa’ dengan Maklum Balas Segera', cta_p='Baca Surah Al-Falaq ke dalam QariAI dan ia memberitahu jika nun terlalu jelas atau dengung tiada.', cta_btn='Muat Turun QariAI Percuma'),
+  cta_h='Latih Ikhfa’ dengan Maklum Balas', cta_p='Baca Surah Al-Falaq ke dalam QariAI dan ia memberitahu jika nun terlalu jelas atau dengung tiada.', cta_btn='Muat Turun QariAI Percuma'),
  'tr': dict(
   title='Tecvidde İhfa (Video Ders): Gizlenen Nun, Amme Cüzünden Örnekler | QariAI',
   desc='2 dakikalık İhfa video dersi: 15 harf, nunu 2 hareke miktarı gunne ile gizlemek, Amme cüzünden örnekler ve en yaygın hatalar.',
@@ -370,7 +370,7 @@ IA = {
   related='📚 İlgili',
   links=[('/tr/watch/kalkale-tecvid', 'Kalkale video dersi'), ('/tr/kalkale-nedir', 'Kalkale nedir?'), ('/tr/yeni-baslayanlar-icin-tecvid', 'Yeni Başlayanlar İçin Tecvid'),
          ('/tr/academy', 'QariAI Akademi')],
-  cta_h='İhfayı Anında Geri Bildirimle Çalışın', cta_p='Felak suresini QariAI’ye okuyun; nun fazla açıksa ya da gunne eksikse size söylesin.', cta_btn='QariAI’yi Ücretsiz İndirin'),
+  cta_h='İhfayı Geri Bildirimle Çalışın', cta_p='Felak suresini QariAI’ye okuyun; nun fazla açıksa ya da gunne eksikse size söylesin.', cta_btn='QariAI’yi Ücretsiz İndirin'),
  'ur': dict(
   title='تجوید میں اخفاء (ویڈیو سبق): چھپا ہوا نون، پارہ عم کی مثالیں | QariAI',
   desc='اخفاء کا 2 منٹ کا ویڈیو سبق: 15 حروف، نون کو دو حرکت غنہ کے ساتھ چھپانا، پارہ عم سے مثالیں اور سب سے عام غلطیاں۔',
@@ -399,7 +399,7 @@ IA = {
   related='📚 متعلقہ',
   links=[('/ur/watch/qalqalah-tajweed', 'قلقلہ ویڈیو سبق'), ('/ur/qalqalah-kya-hai', 'قلقلہ کیا ہے؟'), ('/ur/mubtadi-ke-liye-tajweed', 'مبتدی کے لیے تجوید'),
          ('/ur/academy', 'QariAI اکیڈمی')],
-  cta_h='فوری رہنمائی کے ساتھ اخفاء کی مشق کریں', cta_p='سورۃ الفلق QariAI میں پڑھیں، ایپ بتائے گی کہ نون زیادہ صاف ہے یا غنہ کم ہے۔', cta_btn='QariAI مفت ڈاؤن لوڈ کریں'),
+  cta_h='رہنمائی کے ساتھ اخفاء کی مشق کریں', cta_p='سورۃ الفلق QariAI میں پڑھیں، ایپ بتائے گی کہ نون زیادہ صاف ہے یا غنہ کم ہے۔', cta_btn='QariAI مفت ڈاؤن لوڈ کریں'),
 }
 for l, d in IA.items():
     T['ikhfa', l] = d
