@@ -1195,7 +1195,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 
-<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-3"></head>
+<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-3"><link rel="stylesheet" href="/home-learner-proof.css?v=20261230-1"></head>
 <body>
 
 
@@ -1409,6 +1409,59 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
       </div>
     </div>
   </section>
+
+  <!-- Learner proof and one optional preview at a time. English pilot only. -->
+  <section id="learner-proof" class="lx" aria-labelledby="lp-title">
+    <div class="lx-wrap">
+      <div class="lp-shell">
+        <div class="lp-heading">
+          <h2 id="lp-title">Small steps. Real stories.</h2>
+          <div class="lp-rating"><strong>4.46 / 5</strong><span>37 rating users · 23 written reviews</span></div>
+        </div>
+        <p class="lp-source">Google Play Console rating and review snapshot, 30 December 2026. Selected anonymised 5-star reviews; individual experiences vary.</p>
+        <div class="lp-reviews">
+          <figure class="lp-review">
+            <span class="lp-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“I've been using it every day for 39 days straight — everything is clear, easy to follow, and super helpful.”</blockquote>
+            <figcaption>Google Play review · <time datetime="2026-12-22">22 Dec 2026</time></figcaption>
+          </figure>
+          <figure class="lp-review">
+            <span class="lp-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“this program has become a real motivation and encouragement for me to continue.”</blockquote>
+            <figcaption>Google Play review · <time datetime="2026-12-26">26 Dec 2026</time> · translated from Arabic</figcaption>
+          </figure>
+          <figure class="lp-review">
+            <span class="lp-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“it is very good for spotting mistakes especially tajweed mistakes”</blockquote>
+            <figcaption>Google Play review · <time datetime="2026-12-12">12 Dec 2026</time></figcaption>
+          </figure>
+        </div>
+        <div class="lp-view" aria-labelledby="lp-demo-title">
+          <div class="lp-view__copy">
+            <h3 id="lp-demo-title">See how QariAI works.</h3>
+            <p>Explore the actual app through short, silent previews.</p>
+            <div class="lp-picker" role="group" aria-label="Choose a feature preview" hidden>
+              <button type="button" aria-pressed="true" data-feature="recite" data-alt="Example recitation feedback showing a word flagged for mouth position." data-description="See an example of a word-level recitation result, including a flagged word and the option to fix mistakes.">Recite</button>
+              <button type="button" aria-pressed="false" data-feature="word-coach" data-alt="Word practice screen with a Makharij guidance card and practice button." data-description="Open the word practice screen for specific Makharij guidance and a chance to practise the word.">Word coach</button>
+              <button type="button" aria-pressed="false" data-feature="hifz" data-alt="Hands-Free Hifz example with words revealed and caught-word progress." data-description="See sample captured states of Hands-Free Hifz revealing words as progress advances. This is an illustration, not a live recording.">Hands-Free Hifz</button>
+              <button type="button" aria-pressed="false" data-feature="roots" data-alt="Tarakeeb Root of the Day and Roots, Quiz, Flashcards and Build the word tiles." data-description="Explore Tarakeeb's Root of the Day, Roots, Quiz, Flashcards and Build the word.">Arabic roots</button>
+              <button type="button" aria-pressed="false" data-feature="wasl" data-alt="Wasl Arabic letter-linking game with a letter wheel." data-description="See captured gameplay states from the Wasl Arabic letter-linking game.">Wasl game</button>
+            </div>
+            <p id="lp-feature-text" aria-live="polite">See an example of a word-level recitation result, including a flagged word and the option to fix mistakes.</p>
+            <p class="lp-note">Illustrative app captures with decorative highlights. No live microphone, recording or scoring on this preview.</p>
+            <a class="lx-btn lx-btn--primary lp-cta" href="https://play.google.com/store/apps/details?id=app.qari.ai&amp;referrer=utm_source%3Dqariai.app%26utm_medium%3Dhomepage_en%26utm_content%3Dlearner_proof">Get QariAI on Google Play</a>
+          </div>
+          <figure class="lp-media">
+            <img src="/images/feature-showcase/recite.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Example recitation feedback showing a word flagged for mouth position.">
+            <video width="720" height="1280" preload="none" muted playsinline hidden aria-label="Example recitation feedback showing a word flagged for mouth position."></video>
+            <button class="lp-play" type="button" hidden>Play silent preview</button>
+            <p id="lp-status" class="lp-note" role="status"></p>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="/home-learner-proof.js?v=20261230-1" defer></script>
 
   <!-- ══ WHAT'S NEW ══ -->
   <section id="whats-new" class="lx lx-sec lx-pattern" aria-labelledby="new-title">
