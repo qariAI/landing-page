@@ -21,13 +21,24 @@ function verify(html,e,vercel){
   check(html.match(/<p class="hero__soon">([^<]+)<\/p>/)[1].includes(copy),p+'owner-confirmed pause-duration behaviour');
   check(!/hint|تلميح|بلا شاشة|هكذا تكمل الآية|تسمع كيف تكمل الآية|Here is how it goes on|you hear how it goes on/i.test(html),p+'no false hint claims or old label');
   check(!/hifz-live\.(?:js|css)|id="hifz-live"|data-phase="qari"/.test(html),p+'obsolete demo disabled on this page');
-  const illustration=html.match(/<div class="hifz-pause-example">([\s\S]*?)<\/div>\s*<\/div>\s*<\/div>/);
-  check(illustration,p+'illustrative example exists');
-  check(illustration[0].includes(label),p+'correct feature label');
-  check(illustration[0].includes('<strong class="hifz-pause-example__duration">'+duration+'</strong>'),p+'pause duration shown');
-  check(illustration[0].includes(caption),p+'visible example disclaimer');
-  check(!/<(?:button|audio|video|img|input|script)\b/i.test(illustration[0]),p+'no false interactive controls, screenshot, or audio');
-  check(html.includes('width:min(100%,335px)')&&html.includes('font-size:clamp(2rem,8vw,3rem)'),p+'responsive illustration');
+  if(file==='hifz.html'||file==='ar/hifz-al-quran.html'){
+    // The approved December 27 walkthrough replaced the static timer mockup.
+    const figure=html.match(/<figure class="hf-hero-shot" data-hf-demo[\s\S]*?<\/figure>/);
+    check(figure,p+'current illustrative walkthrough exists');
+    check(figure[0].includes('data-pause-status=')&&figure[0].includes('3.2'),p+'visual pause duration shown');
+    check(figure[0].includes('data-hf-fallback')&&figure[0].includes('data-hf-screen'),p+'static fallback and illustration retained');
+    check(figure[0].includes('data-hf-toggle')&&figure[0].includes('data-hf-step'),p+'explicit demo controls retained');
+    check(figure[0].includes(file==='hifz.html'?'Illustrative demo · no microphone':'عرض توضيحي · دون ميكروفون'),p+'visible no-microphone disclosure');
+    check(!/<(?:audio|video|input)\b/i.test(figure[0]),p+'no audio or recording controls');
+  }else{
+    const illustration=html.match(/<div class="hifz-pause-example">([\s\S]*?)<\/div>\s*<\/div>\s*<\/div>/);
+    check(illustration,p+'illustrative example exists');
+    check(illustration[0].includes(label),p+'correct feature label');
+    check(illustration[0].includes('<strong class="hifz-pause-example__duration">'+duration+'</strong>'),p+'pause duration shown');
+    check(illustration[0].includes(caption),p+'visible example disclaimer');
+    check(!/<(?:button|audio|video|img|input|script)\b/i.test(illustration[0]),p+'no false interactive controls, screenshot, or audio');
+    check(html.includes('width:min(100%,335px)')&&html.includes('font-size:clamp(2rem,8vw,3rem)'),p+'responsive illustration');
+  }
   if(e.attribution !== false) check(html.includes('src="/hifz-play-attribution.js"'),p+'existing attribution script retained');
   if(e.bad){for(const phrase of e.bad) check(!html.includes(phrase),p+'outdated translated claim removed: '+phrase);}
   equal([...html.matchAll(/href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.qari\.ai[^"]*"/g)].length,3,p+'all three existing Play CTA destinations retained');

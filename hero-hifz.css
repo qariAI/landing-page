@@ -1,5 +1,4 @@
-/* Hands-free Hifz preview inside the homepage hero phone (6 homepages). Colours follow the app's hands-free screen:
-   dark emerald, gold orb = qari, mint orb = learner. Markup is in each homepage, motion in /hero-hifz.js. */
+/* Hands-free Hifz preview inside the seven homepage hero phones. Green = word tracking, gold = visual pause. */
 .hh-switch{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:8px 14px 0;padding:3px;border-radius:13px;background:rgba(6,78,59,.08)}
 .hh-switch button{position:relative;min-height:36px;padding:4px 6px;border:0;border-radius:10px;background:transparent;color:var(--lx-muted);font:700 13px/1.2 var(--lx-sans);cursor:pointer;transition:background .25s,color .25s}
 .hh-switch button::after{content:"";position:absolute;inset:-4px 0} /* slim to look at, still a 44px touch target */
@@ -24,7 +23,7 @@
 .hh-eg{color:#b9cdbf}
 .hh-prog{align-self:stretch;display:flex;gap:4px;margin-top:10px}
 .hh-prog i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s}
-.hh-prog i.is-done{background:var(--mint)}.hh-prog i.is-now{background:var(--gold)}.hh-prog i.is-hinted{background:#e9a08f}
+.hh-prog i.is-done{background:var(--mint)}.hh-prog i.is-now{background:var(--gold)}
 
 .hh-orb{position:relative;flex:none;width:92px;height:92px;margin:22px 0 14px;border-radius:50%;color:var(--mint);transition:color .4s}
 .hh-orb::before,.hh-orb::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid currentColor;opacity:.2;animation:hh-pulse 2.4s ease-out infinite}
@@ -34,9 +33,9 @@
 .hh-core::before{content:"";inset:0;background:radial-gradient(circle at 35% 30%,#f2d48a,#d4ae55 55%,#9c7a2c);opacity:0;transition:opacity .4s}
 .hh-core i{position:relative;width:4px;height:26px;border-radius:2px;background:#fff;transform:scaleY(.3);animation:hh-wave 1s ease-in-out infinite;transition:background .4s}
 .hh-core i:nth-child(2n){animation-delay:.2s}.hh-core i:nth-child(3n){animation-delay:.45s}
-.hh:not([data-phase=you]) .hh-orb{color:var(--gold)}
-.hh:not([data-phase=you]) .hh-core::before{opacity:1}
-.hh:not([data-phase=you]) .hh-core i{background:#2a1f05}
+.hh[data-phase=pause] .hh-orb{color:var(--gold)}
+.hh[data-phase=pause] .hh-core::before{opacity:1}
+.hh[data-phase=pause] .hh-core i{background:#2a1f05}
 .hh.is-paused .hh-orb::before,.hh.is-paused .hh-orb::after,.hh.is-paused .hh-core i{animation-play-state:paused}
 @keyframes hh-pulse{from{transform:scale(1);opacity:.45}to{transform:scale(1.4);opacity:0}}
 @keyframes hh-wave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
@@ -51,8 +50,6 @@
 .hh-line.is-now{opacity:1}
 .hh-line span{display:inline-block;padding:0 3px;opacity:.3;filter:blur(2.5px);transition:opacity .35s,filter .35s,color .35s}
 .hh-line span.is-lit{opacity:1;filter:none}
-.hh-line--qari.is-now span.is-lit,.hh-line span.is-hint{color:#f0cf86}
-.hh-line span.is-hint{opacity:1;filter:none}
 
 .hh-pause{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:150px;margin-top:auto;padding:0 20px;border:0;border-radius:22px;background:var(--gold);color:#2a1f05;font:800 14px/1.2 var(--lx-sans);cursor:pointer}
 .hh-pause svg{width:15px;height:15px;fill:currentColor}
@@ -98,3 +95,37 @@
 }
 @media(max-width:385px){.lx-stage[data-view] .lx-screen{min-height:600px}}
 @media(min-width:980px){.lx-stage .lx-panel{padding:10px 14px 6px}.lx-legend{margin-bottom:14px}}
+
+/* Silent illustrative preview uses the current light Hands-Free Hifz palette.
+   All rules are scoped to the Hifz view; Recite retains the existing design. */
+[data-view=hifz] .lx-screen{background:#fff}
+[data-view=hifz] .lx-notch{color:#17251e}
+[data-view=hifz] .lx-notch__r b{background:#17251e}
+[data-view=hifz] .lx-notch__r::after{border-color:#17251e;background:#17251e;box-shadow:inset -6px 0 0 0 #fff,inset 0 0 0 1px #fff}
+[data-view=hifz] .lx-screen::after{background:#17251e}
+[data-view=hifz] .hh-switch{background:rgba(6,78,59,.08)}
+[data-view=hifz] .hh-switch button{color:var(--lx-muted)}
+[data-view=hifz] .hh-switch button[aria-selected=true]{background:#fff;color:var(--lx-em9)}
+.hh{--mint:#168653;--gold:#a76e13;color:#17251e;background:#fff}
+.hh-surah{color:#076345;background:#e1f5e9;white-space:nowrap}
+.hh-head{gap:8px}
+.hh-eg{color:#52665d;font-size:11px;text-align:end;line-height:1.25;max-width:58%}
+.hh-prog i{background:#e2e8e4}
+.hh-say{color:#52665d;min-height:62px}
+.hh-say b{color:#0b6e52}
+.hh-caught{display:block;margin-top:4px;font-size:12px;font-weight:700;color:#52665d}
+.hh[data-phase=pause] .hh-say b{color:#85580f}
+.hh[data-phase=pause] .hh-orb::before,.hh[data-phase=pause] .hh-orb::after,.hh[data-phase=pause] .hh-core i{animation-play-state:paused}
+.hh-line{color:#17251e}
+.hh-line span.is-lit{color:#107447}
+.hh-line span:not(.is-lit){color:transparent;background:#e5eae6;border-radius:5px;height:.48em;line-height:.48em;vertical-align:middle;opacity:1;filter:none;user-select:none}
+.hh-pause{background:#0b6e52;color:white}
+.hh-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hh-sum{background:#f5faf6}
+@media(max-width:639px){
+ .lx-stage[data-view] .lx-screen{background:none}
+ .lx-stage .hh{background:#fff;border:1px solid #dce5dd}
+}
+@media(prefers-reduced-motion:reduce){
+ .hh *, .hh *::before, .hh *::after{animation:none!important;transition:none!important}
+}
