@@ -362,6 +362,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/gift/:code", "destination": "/gift.html" },
     {
       "source": "/tajweed-challenge",
       "destination": "/tajweed-challenge.html"

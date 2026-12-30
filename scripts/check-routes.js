@@ -30,6 +30,7 @@ const UTILITY = new Set([
   '/', '/privacy', '/khatti/privacy', '/terms', '/delete-account', '/feedback', '/thank-you',
   '/arabic-roots/app', // noindex app shell, linked from the landing page
   '/arabic-roots/plugin/privacy', '/arabic-roots/plugin/terms', '/arabic-roots/plugin/support', // plugin legal and help pages, linked from the plugin landing page
+  '/gift/:code', // private gift links from the app, noindex
   '/challenge', // retired page, deliberately not promoted
   '/tajweed-challenge', '/tajweed-challenge/thank-you', // direct campaign routes
   '/ar/tajweed-challenge', '/fr/tajweed-challenge', '/ms/tajweed-challenge', '/tr/tajweed-challenge', '/ur/tajweed-challenge', '/ru/tajweed-challenge',
