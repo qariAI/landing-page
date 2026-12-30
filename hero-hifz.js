@@ -1,5 +1,4 @@
-/* Hands-free Hifz preview in the homepage hero phone (6 homepages): a scripted example on Al-Ikhlas that mirrors the app's
-   turn-taking (qari, learner, hint after a pause, summary). It never opens the microphone and plays no sound. */
+/* Scripted, silent word-following and visual pause timer example. No microphone, audio hints or alternating reader. */
 (function(){
   'use strict';
   var stage=document.querySelector('.lx-stage'),hh=document.getElementById('hh-panel');
@@ -12,19 +11,16 @@
   var btn=hh.querySelector('.hh-pause'),text=hh.dataset;
 
   /* ---- Script: one entry per change on screen ---- */
-  var HINTED=3,HINT_WORD=3,steps=[];
-  function add(ayah,phase,lit,ms){steps.push({ayah:ayah,phase:phase,lit:lit,ms:ms});}
+  var PAUSED_AYAH=3,PAUSED_WORD=3,steps=[];
+  function add(ayah,phase,lit,ms,elapsed){steps.push({ayah:ayah,phase:phase,lit:lit,ms:ms,elapsed:elapsed});}
   lines.forEach(function(line,a){
     var n=line.children.length,i;
-    if(a%2===0){                                   // the qari's ayah
-      add(a,'qari',0,500);
-      for(i=1;i<=n;i++)add(a,'qari',i,i===n?1000:560);
-      return;
-    }
-    add(a,'you',0,900);                            // the learner's ayah
+    add(a,'you',0,650);
     for(i=1;i<=n;i++){
-      if(a===HINTED&&i===HINT_WORD+1)add(a,'hint',HINT_WORD,2000);
-      add(a,'you',i,i===n?1100:a===HINTED&&i===HINT_WORD?1900:680);
+      if(a===PAUSED_AYAH&&i===PAUSED_WORD+1){
+        for(var second=1;second<=3;second++)add(a,'pause',PAUSED_WORD,1000,second);
+      }
+      add(a,'you',i,i===n?1100:680);
     }
   });
   add(lines.length-1,'done',99,4600);
@@ -38,16 +34,16 @@
       line.classList.toggle('is-now',a===s.ayah);
       [].forEach.call(line.children,function(w,i){
         w.classList.toggle('is-lit',a<s.ayah||(a===s.ayah&&i<s.lit));
-        w.classList.toggle('is-hint',s.phase==='hint'&&a===s.ayah&&i===HINT_WORD);
+
       });
     });
     bars.forEach(function(b,a){
       var over=a<s.ayah||s.phase==='done';
-      b.className=over?(a===HINTED?'is-hinted':'is-done'):a===s.ayah?'is-now':'';
+      b.className=over?'is-done':a===s.ayah?'is-now':'';
     });
     if(s.phase==='done')return;
-    who.textContent=text[s.phase];
-    sub.textContent=s.phase==='you'?text.recite.replace('{n}',s.ayah+1):s.phase==='hint'?text.hintsay:text.ayah+' '+(s.ayah+1);
+    who.textContent=s.phase==='pause'?text.pause:text.recite.replace('{n}',s.ayah+1);
+    sub.textContent=s.phase==='pause'?'00:0'+s.elapsed:'';
   }
 
   /* ---- Clock: runs only while the preview is on screen, selected and not paused ---- */
