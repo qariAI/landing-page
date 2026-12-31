@@ -1195,7 +1195,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
 @media(max-width:820px){.price-card--featured{order:-1}}
 </style>
 
-<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css?v=20261225-noframe"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-3"><link rel="stylesheet" href="/home-learner-proof.css?v=20261230-1"></head>
+<link rel="stylesheet" href="/idris-phase1/home.css?v=20261225-idris3"><link rel="stylesheet" href="/hero-hifz.css?v=20261230-accurate"><link rel="stylesheet" href="/idris-phase1/live.css?v=20261225-idris3"><link rel="stylesheet" href="/home-soft.css?v=20261229-3"><link rel="stylesheet" href="/home-learner-proof.css?v=20261230-1"></head>
 <body>
 
 
@@ -1275,7 +1275,7 @@ html .qariai-page>section#final#final.lx{background:var(--lx-navy)!important}
         <div class="lx-stage" data-view="recite">
         <div class="lx-tutor">
           <span class="lx-tutor__float" aria-hidden="true"><img class="lx-tutor__av" src="/images/idris/idris-v2.webp" width="72" height="72" alt="" loading="eager" decoding="async"></span>
-          <span class="lx-tutor__bub"><button aria-pressed="false" type="button" id="motion-toggle" aria-label="Reduce motion"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 3l1.6 4.4L14 9l-4.4 1.6L8 15l-1.6-4.4L2 9l4.4-1.6zM15.5 2l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8zM15 12.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/><path class="play-icon" d="M3 17L17 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Your AI tutor</small></span><span class="lx-tutor__msgs"><span class="is-on">Recite, and I’ll show you the exact letter to fix.</span><span aria-hidden="true">Recite from memory. The qari helps if you pause.</span></span></span>
+          <span class="lx-tutor__bub"><button aria-pressed="false" type="button" id="motion-toggle" aria-label="Reduce motion"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 3l1.6 4.4L14 9l-4.4 1.6L8 15l-1.6-4.4L2 9l4.4-1.6zM15.5 2l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8zM15 12.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/><path class="play-icon" d="M3 17L17 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span class="lx-tutor__name"><b>Idris <span lang="ar">إدريس</span></b><small>Your AI tutor</small></span><span class="lx-tutor__msgs"><span class="is-on">Recite, and I’ll show you the exact letter to fix.</span><span aria-hidden="true">Recite from memory. Words light up as you go.</span></span></span>
         </div>
         <script>/* Bubble hugs the current line; the row keeps the tallest line's height so the page never jumps. */
 (function(){var t=document.querySelector('.lx-tutor'),b=t.querySelector('.lx-tutor__bub'),m=t.querySelector('.lx-tutor__msgs');
@@ -1300,27 +1300,27 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 12c0-5 4-7 8-7 0 5-3 7-8 7z"/></svg>Build a word</button>
             </div>
 
-            <!-- Hands-free Hifz: scripted example, strings are the app's own (motion in /hero-hifz.js) -->
-            <div class="hh" role="tabpanel" id="hh-panel" hidden aria-labelledby="hh-t1" data-phase="qari" data-qari="Qari is reciting" data-you="Your turn" data-recite="Recite ayah {n}" data-hint="Hint" data-hintsay="Here is how it goes on." data-ayah="Ayah">
-              <p class="hh-sr">The qari and you take turns. If you pause or slip, you hear how it goes on.</p>
-              <div class="hh-head"><span class="hh-surah">Al-Ikhlāṣ · <bdi class="hh-count">1/4</bdi></span><span class="hh-eg">Example</span></div>
+            <!-- Hands-free Hifz: silent illustrative word tracking and visual pause timer. -->
+            <div class="hh" role="tabpanel" id="hh-panel" hidden aria-labelledby="hh-t1" data-phase="you" data-you="Listening…" data-recite="Recite ayah {n}" data-pause="Pause" data-unit="s" data-word-label="Words caught">
+              <p class="hh-sr">Recite from memory. QariAI follows word by word and displays how long you have paused. Illustrative preview only. No audio or pronunciation assessment.</p>
+              <div class="hh-head"><span class="hh-surah">Al-Ikhlāṣ · <bdi class="hh-count">1/4</bdi></span><span class="hh-eg">Illustrative demo · no microphone</span></div>
               <div class="hh-prog" aria-hidden="true"><i class="is-now"></i><i></i><i></i><i></i></div>
               <div class="hh-orb" aria-hidden="true"><span class="hh-core"><i></i><i></i><i></i><i></i><i></i></span></div>
-              <div class="hh-say" aria-hidden="true"><b>Qari is reciting</b><span>Ayah 1</span></div>
+              <div class="hh-say" aria-hidden="true"><b>Listening…</b><span>Recite ayah 1</span><span class="hh-caught">0/4 · Words caught</span></div>
               <div class="hh-window" aria-hidden="true">
                 <div class="hh-list" lang="ar">
-                  <span class="hh-line hh-line--qari is-now"><span>قُلْ</span> <span>هُوَ</span> <span>ٱللَّهُ</span> <span>أَحَدٌ</span></span>
+                  <span class="hh-line is-now"><span>قُلْ</span> <span>هُوَ</span> <span>ٱللَّهُ</span> <span>أَحَدٌ</span></span>
                   <span class="hh-line"><span>ٱللَّهُ</span> <span>ٱلصَّمَدُ</span></span>
-                  <span class="hh-line hh-line--qari"><span>لَمْ</span> <span>يَلِدْ</span> <span>وَلَمْ</span> <span>يُولَدْ</span></span>
+                  <span class="hh-line"><span>لَمْ</span> <span>يَلِدْ</span> <span>وَلَمْ</span> <span>يُولَدْ</span></span>
                   <span class="hh-line"><span>وَلَمْ</span> <span>يَكُن</span> <span>لَّهُۥ</span> <span>كُفُوًا</span> <span>أَحَدٌۢ</span></span>
                 </div>
               </div>
               <div class="hh-sum" aria-hidden="true">
-                <strong>Al-Ikhlāṣ 1–4 done</strong>
-                <div class="hh-stats"><span><b>1</b>Clean</span><span><b>1</b>Hinted</span><span><b>0</b>Slips</span></div>
-                <small>Ayat with a hint or a slip come back sooner in your revision.</small>
+                <strong>Demo complete</strong>
+                <div class="hh-stats"><span><b>15</b>Words caught</span><span><b>4</b>Ayahs shown</span></div>
+                <small>Illustrative preview only. No audio or pronunciation assessment.</small>
               </div>
-              <button type="button" class="hh-pause"><span class="hh-stop"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg>Pause</span><span class="hh-play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg>Resume</span></button>
+              <button type="button" class="hh-pause"><span class="hh-stop"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg>Pause demo</span><span class="hh-play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg>Resume demo</span></button>
             </div>
 
             <!-- Tab 1: recite + analysis result (mirrors the app's Recite card and "Analysis result" screen) -->
@@ -1512,7 +1512,7 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
             <p class="sf-card__lead">Recurring mistakes are carried into your next practice until they stick.</p>
             <ul class="sf-minis">
               <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></span><h4>Tajweed lessons</h4>Structured foundations, from <a href="/learn/qalqalah-explained">Qalqalah</a> to Madd.</li>
-              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3"/></svg></span><h4>Hands-free Hifz</h4>Memorisation practice that tracks the words you keep slipping on. Take turns with the qari and hear a hint when you pause.</li>
+              <li><span class="lx-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3"/></svg></span><h4>Hands-free Hifz</h4>Recite from memory. QariAI follows word by word and displays how long you have paused.</li>
             </ul>
             <a class="lx-btn lx-btn--primary" href="/hifz">Hifz practice</a>
           </div>
@@ -2164,5 +2164,5 @@ function u(){
 if(hero)new IntersectionObserver(function(e){past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 var vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});near=vis.size>0;u()});end.forEach(function(el){io.observe(el)});})();
 </script>
-<script type="module" src="/idris-phase1/home.js?v=20261225-idris3"></script><script src="/hero-hifz.js?v=20261223-auto10" defer></script><script type="module" src="/idris-phase1/live.js?v=20261225-idris3"></script></body>
+<script type="module" src="/idris-phase1/home.js?v=20261230-hifz"></script><script src="/hero-hifz.js?v=20261230-accurate" defer></script><script type="module" src="/idris-phase1/live.js?v=20261225-idris3"></script></body>
 </html>
