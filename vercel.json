@@ -1561,6 +1561,12 @@
       "source": "/partners",
       "destination": "/partners.html"
     },
+    { "source": "/ar/partners", "destination": "/ar/partners.html" },
+    { "source": "/fr/partners", "destination": "/fr/partners.html" },
+    { "source": "/ms/partners", "destination": "/ms/partners.html" },
+    { "source": "/tr/partners", "destination": "/tr/partners.html" },
+    { "source": "/ur/partners", "destination": "/ur/partners.html" },
+    { "source": "/ru/partners", "destination": "/ru/partners.html" },
     {
       "source": "/learn/madd-explained",
       "destination": "/madd-explained.html"
