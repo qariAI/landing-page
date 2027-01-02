@@ -19,7 +19,7 @@ This repository is the **static landing/content site**, not the QariAI app itsel
 
 ## What's in this repository
 
-Plain static HTML — no build step, no framework, no `npm install`. Pages are deployed directly to Vercel from this repo.
+Plain static HTML, no framework. Vercel deploys from this repo; its only build step minifies the JS and CSS.
 
 ```
 landing-page/
@@ -45,7 +45,7 @@ QariAI is transparent that it is both the publisher and a subject of this method
 
 - **Hosting:** Vercel
 - **DNS/CDN:** Cloudflare
-- **No build tooling** — HTML/CSS/JS is authored and deployed directly
+- **Build step:** `scripts/build-site.mjs` copies the site into `dist/` on Vercel and minifies the JS and CSS. Edit the readable sources here; never commit `dist/`
 
 ## Contributing / Issues
 

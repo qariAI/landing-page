@@ -3,5 +3,8 @@
   "private": true,
   "dependencies": {
     "@upstash/blob": "0.0.14"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
   }
 }
