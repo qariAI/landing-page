@@ -23,6 +23,11 @@
       "permanent": false
     },
     {
+      "source": "/nooralquran",
+      "destination": "https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Dnooralquran%26utm_medium%3Dpartner",
+      "permanent": false
+    },
+    {
       "source": "/deeneqayyim",
       "destination": "https://play.google.com/store/apps/details?id=app.qari.ai&referrer=utm_source%3Ddeeneqayyim%26utm_medium%3Dpartner",
       "permanent": false
